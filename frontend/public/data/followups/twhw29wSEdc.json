@@ -1,0 +1,194 @@
+{
+  "id": "twhw29wSEdc",
+  "caseName": "韓國梨泰院事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "真兇 Arthur Patterson 於 2017 年經大法院確定判處有期徒刑 20 年並服刑中；遺族對國家的國賠訴訟一審勝訴，影片發布後的主要新聞為 2023 年當年承辦檢察官身亡。",
+  "events": [
+    {
+      "date": "1997-04-03",
+      "datePrecision": "day",
+      "title": "梨泰院速食店廁所殺人案發生",
+      "detail": "1997 年 4 月 3 日晚間約 10 時，弘益大學休學生趙重弼（조중필，當時 23 歲）在首爾梨泰院一家漢堡店一樓廁所遭刺九刀身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘이태원 살인사건’ 미해결로 끝나나",
+          "publisher": "주간경향（京鄉新聞）",
+          "url": "https://weekly.khan.co.kr/article/200909031357071",
+          "publishedAt": "2009-09-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1999-08",
+      "datePrecision": "month",
+      "title": "Patterson 趁出境禁令未延長離境赴美",
+      "detail": "Patterson 原僅以非法持有凶器等罪名服刑，1998 年 8 月獲特赦假釋；因檢方未延長出境禁令，他於 1999 年 8 月離開韓國返回美國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Itaewon murder' suspect arrested in US",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20111011/itaewon-murder-suspect-arrested-in-us",
+          "publishedAt": "2011-10-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-09-03",
+      "datePrecision": "day",
+      "title": "Edward Lee 獲判無罪確定",
+      "detail": "被以殺人罪起訴的 Edward Lee 一、二審均被判 20 年，但大法院 1998 年以 Patterson 證詞可信度存疑發回更審，1999 年 9 月 3 日再上訴審確定無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘이태원 살인사건’ 미해결로 끝나나",
+          "publisher": "주간경향（京鄉新聞）",
+          "url": "https://weekly.khan.co.kr/article/200909031357071",
+          "publishedAt": "2009-09-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "電影上映帶動輿論，檢方重啟調查",
+      "detail": "2009 年電影《梨泰院殺人事件》（The Case of Itaewon Homicide）與媒體報導引發輿論壓力，促使檢方重啟調查，法務部並向美方請求引渡 Patterson。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Itaewon killer's 20-year term confirmed",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20170125/itaewon-killers-20-year-term-confirmed",
+          "publishedAt": "2017-01-25",
+          "lang": "en"
+        },
+        {
+          "title": "'Itaewon murder' suspect arrested in US",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20111011/itaewon-murder-suspect-arrested-in-us",
+          "publishedAt": "2011-10-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-06",
+      "datePrecision": "month",
+      "title": "Patterson 在美國被捕",
+      "detail": "韓國檢方與法務部證實 Patterson 於 2011 年 6 月在美國被捕，加州法院隨後審理引渡案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Itaewon murder' suspect arrested in US",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20111011/itaewon-murder-suspect-arrested-in-us",
+          "publishedAt": "2011-10-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-09",
+      "datePrecision": "month",
+      "title": "Patterson 被引渡回韓國",
+      "detail": "Patterson 於 2015 年 9 月被引渡回韓國受審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Patterson guilty of 'Itaewon murder,' gets 20 years",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20160129/patterson-guilty-of-itaewon-murder-gets-20-years",
+          "publishedAt": "2016-01-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-01-29",
+      "datePrecision": "day",
+      "title": "首爾中央地方法院判 Patterson 有期徒刑 20 年",
+      "detail": "首爾中央地方法院認定 Patterson 為殺害趙重弼的兇手，判處有期徒刑 20 年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Patterson guilty of 'Itaewon murder,' gets 20 years",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20160129/patterson-guilty-of-itaewon-murder-gets-20-years",
+          "publishedAt": "2016-01-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-25",
+      "datePrecision": "day",
+      "title": "大法院確定 Patterson 有期徒刑 20 年",
+      "detail": "大法院駁回上訴，確定 Patterson 有期徒刑 20 年；檢方認定其犯案動機是為了在朋友面前「炫耀」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Itaewon killer's 20-year term confirmed",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20170125/itaewon-killers-20-year-term-confirmed",
+          "publishedAt": "2017-01-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-26",
+      "datePrecision": "day",
+      "title": "法院判國家須賠償遺族 3 億 6 千萬韓元",
+      "detail": "首爾中央地方法院認定當年承辦檢察官的偵查與不起訴判斷明顯不合理，判國家賠償遺族共 3 億 6 千萬韓元，並駁回國家的時效抗辯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[판결] \"국가, '이태원 살인사건' 유족에 3억6000만원 배상\"",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=145196",
+          "publishedAt": "2018-07-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-13",
+      "datePrecision": "day",
+      "title": "遺族對 Patterson 與 Lee 的另案求償敗訴",
+      "detail": "遺族向 Patterson 與 Edward Lee 求償 6 億 3 千萬韓元的訴訟被首爾中央地方法院部分駁回、部分判敗訴，理由包括先前民事判決已確定約 2 億韓元賠償。遺族律師並呼籲國家撤回國賠案上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'이태원 살인사건' 유족들 손해배상 패소…모친 \"억울\"(종합2보)",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20181213_0000502030",
+          "publishedAt": "2018-12-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-29",
+      "datePrecision": "day",
+      "title": "當年承辦檢察官被發現身亡",
+      "detail": "當年起訴 Edward Lee、主張其為真兇的前承辦檢察官（已轉任律師）於 2023 年 6 月 29 日清晨被發現陳屍於全北井邑市一棟商業大樓，警方表示未發現他殺跡象。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Lawyer Who Was Prosecutor for 'Itaewon Murder Case' Found Dead",
+          "publisher": "The Asia Business Daily（아시아경제）",
+          "url": "https://view.asiae.co.kr/en/article/2023062920320942584",
+          "publishedAt": "2023-06-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "此案又稱「梨泰院漢堡王殺人事件」。被害人英文拼法不一（Cho Joong-pil / Jo Jung-pil），年齡有 22 歲與 23 歲兩種說法。Edward Lee 無罪確定的時間，多數來源為 1999 年 9 月，亞洲經濟英文版則寫 1998 年（應指大法院發回更審）。國家已對 2018 年國賠一審判決上訴，二審以後結果未能查證。未找到 2023 年以後 Patterson 服刑狀況的可靠報導；依 20 年刑期推算尚未刑滿，但未經證實。"
+}

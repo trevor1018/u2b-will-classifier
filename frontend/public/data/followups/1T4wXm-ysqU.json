@@ -1,0 +1,178 @@
+{
+  "id": "1T4wXm-ysqU",
+  "caseName": "古茲曼偽造金礦詐騙案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Bre-X 公司 Busang 金礦造假案始終無人被定罪：地質師 de Guzman 1997年墜機身亡（生死仍有傳聞），唯一受審的 Felderhof 於2007年獲判無罪、2019年病逝；揭穿騙局的 Strathcona 創辦人 Farquharson 於2022年辭世。",
+  "events": [
+    {
+      "date": "1993",
+      "datePrecision": "year",
+      "title": "Bre-X 進軍印尼 Busang 探礦",
+      "detail": "地質師 John Felderhof 與 David Walsh 以 Bre-X 名義合作，開始勘探印尼的 Busang 礦區。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former Bre-X geologist John Felderhof, key player in gold mining scandal, dies",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/business/article-former-bre-x-geologist-john-felderhof-key-player-in-gold-mining/",
+          "publishedAt": "2019-10-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-02-17",
+      "datePrecision": "day",
+      "title": "Bre-X 將資源估計上調至7,100萬盎司",
+      "detail": "在印尼政府主導下與 Freeport-McMoRan 達成持股協議後，Bre-X 發布新聞稿，將 Busang 黃金資源估計由5,700萬盎司上調至7,100萬盎司，其持股則由90%降至45%。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Collapses",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+          "publishedAt": "1997-05-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-03",
+      "datePrecision": "month",
+      "title": "Freeport 查核鑽探未見黃金",
+      "detail": "Freeport 在 Busang 東南區鑽了7個孔，結果幾乎找不到黃金，其高層致電 Bre-X 告知嚴重問題，騙局開始曝光。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Collapses",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+          "publishedAt": "1997-05-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-03-19",
+      "datePrecision": "day",
+      "title": "de Guzman 從直升機墜落",
+      "detail": "官方說法指 Busang 專案地質師 Michael de Guzman 從約800英尺高的直升機跳下，數日後遺體在叢林沼澤中尋獲，已嚴重腐爛，未經牙科比對即火化，也未做 DNA 檢驗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Geologist Mike de Guzman Rumoured to be Alive",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive",
+          "publishedAt": "2005-06-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-05",
+      "datePrecision": "month",
+      "title": "Strathcona 報告證實樣本遭摻金",
+      "detail": "獨立顧問公司 Strathcona Mineral Services 的報告認定 Busang 岩芯樣本遭人動手腳；Bre-X 股價崩跌至仙股，遭多倫多證交所與 NASDAQ 下市並申請破產保護。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Collapses",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-collapses",
+          "publishedAt": "1997-05-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999",
+      "datePrecision": "year",
+      "title": "加拿大騎警放棄刑事調查；證監會起訴 Felderhof",
+      "detail": "加拿大皇家騎警（RCMP）於1999年放棄刑事調查；同年安大略證券委員會以內線交易及誤導性披露起訴 Felderhof。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Geologist Mike de Guzman Rumoured to be Alive",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive",
+          "publishedAt": "2005-06-13",
+          "lang": "en"
+        },
+        {
+          "title": "Bre-X gold scam figure not guilty on all counts",
+          "publisher": "International Business Times",
+          "url": "https://ibtimes.com/bre-x-gold-scam-figure-not-guilty-all-counts-198874",
+          "publishedAt": "2007-07-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "傳出 de Guzman 仍在人世",
+      "detail": "de Guzman 的一名遺孀聲稱當年收到他從巴西花旗銀行寄出的2.5萬美元匯票，但始終未提出證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X Geologist Mike de Guzman Rumoured to be Alive",
+          "publisher": "Maclean's / The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/bre-x-geologist-mike-de-guzman-rumoured-to-be-alive",
+          "publishedAt": "2005-06-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-07-31",
+      "datePrecision": "day",
+      "title": "Felderhof 全部罪名不成立",
+      "detail": "法官 Peter Hryn 裁定 Felderhof 四項內線交易及四項誤導投資人罪名全部不成立，認為沒有應讓他察覺樣本造假的警訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bre-X gold scam figure not guilty on all counts",
+          "publisher": "International Business Times",
+          "url": "https://ibtimes.com/bre-x-gold-scam-figure-not-guilty-all-counts-198874",
+          "publishedAt": "2007-07-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-10",
+      "datePrecision": "month",
+      "title": "Felderhof 於菲律賓病逝",
+      "detail": "前 Bre-X 探勘副總裁 Felderhof 在菲律賓因自然原因去世，享年79歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former Bre-X geologist John Felderhof, key player in gold mining scandal, dies",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/business/article-former-bre-x-geologist-john-felderhof-key-player-in-gold-mining/",
+          "publishedAt": "2019-10-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-02",
+      "datePrecision": "day",
+      "title": "揭穿騙局的 Farquharson 辭世",
+      "detail": "Strathcona Mineral Services 創辦人 Graham Farquharson 於2022年5月2日去世，享年81歲；他主持的查核揭露 Bre-X 在 Busang 樣本中摻金。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "In memoriam",
+          "publisher": "Canadian Institute of Mining, Metallurgy and Petroleum (CIM)",
+          "url": "https://www.cim.org/news/2022/in-memoriam/",
+          "publishedAt": "2022-12-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片 metadata 將地點標為「印度」有誤：Busang 位於印尼東加里曼丹（婆羅洲），Bre-X 為加拿大公司，de Guzman 為菲律賓籍地質師。metadata 的1993年為 Bre-X 進入 Busang 的年份。Freeport 告知鑽探結果的確切日期各來源說法不一，故僅標示月份。影片發布後除 Farquharson 去世外，未找到可靠來源報導的新調查、訴訟或 de Guzman 下落的新證據。"
+}

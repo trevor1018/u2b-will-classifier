@@ -1,0 +1,105 @@
+{
+  "id": "ejMT-5LWJgU",
+  "caseName": "曼迪失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "提摩西·巴斯（Timothy Bass）2019年被判一級謀殺罪成立並處320個月徒刑；本次研究未能找到影片發布後的可靠後續報導。",
+  "events": [
+    {
+      "date": "1989-11-24",
+      "datePrecision": "day",
+      "title": "18歲的曼迪·斯塔維克慢跑途中失蹤",
+      "detail": "華盛頓州霍特科姆郡18歲的曼迪·斯塔維克（Mandy Stavik）於1989年感恩節隔天帶狗外出慢跑後未歸；三天後遺體在努克薩克河被發現，驗屍顯示溺斃且曾遭性侵。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'I 100% volunteered to do it': How bakery worker got DNA to crack 30-year-old murder case",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/100-volunteered-bakery-worker-dna-crack-30-year/story?id=65537828",
+          "publishedAt": "2019-09-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "鄰居巴斯成為嫌疑人",
+      "detail": "調查人員在當地男性中進行DNA採樣時鎖定案發時住在同一條路上的提摩西·巴斯，他拒絕提供DNA樣本。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'I 100% volunteered to do it': How bakery worker got DNA to crack 30-year-old murder case",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/100-volunteered-bakery-worker-dna-crack-30-year/story?id=65537828",
+          "publishedAt": "2019-09-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-12-12",
+      "datePrecision": "day",
+      "title": "同事取得水杯DNA，巴斯被捕",
+      "detail": "巴斯在麵包公司的同事協助警方取得他用過的塑膠杯，DNA與被害人身上採得的樣本吻合；巴斯在公司被捕，被控一級謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'I 100% volunteered to do it': How bakery worker got DNA to crack 30-year-old murder case",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/100-volunteered-bakery-worker-dna-crack-30-year/story?id=65537828",
+          "publishedAt": "2019-09-19",
+          "lang": "en"
+        },
+        {
+          "title": "Cold case arrest: Residents had feared for 28 years that murder suspect lived among them",
+          "publisher": "FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/news/cold-case-arrest-residents-had-feared-for-28-years-that-murder-suspect-lived-among-them",
+          "publishedAt": "2017-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-24",
+      "datePrecision": "day",
+      "title": "陪審團判決一級謀殺罪成立",
+      "detail": "陪審團經一天多的評議，判定巴斯強暴並殺害曼迪、棄屍於努克薩克河南支流等罪名成立；巴斯未出庭作證，辯稱與被害人是在她失蹤前數小時兩相情願發生性行為。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'I 100% volunteered to do it': How bakery worker got DNA to crack 30-year-old murder case",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/100-volunteered-bakery-worker-dna-crack-30-year/story?id=65537828",
+          "publishedAt": "2019-09-19",
+          "lang": "en"
+        },
+        {
+          "title": "Man found guilty in 1989 Whatcom County murder",
+          "publisher": "KING 5",
+          "url": "https://www.king5.com/article/news/local/man-found-guilty-in-1989-whatcom-county-murder/281-803e68a1-2579-45f1-a6a3-570fab16d086",
+          "publishedAt": "2019-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-02",
+      "datePrecision": "day",
+      "title": "判處法定上限320個月徒刑",
+      "detail": "法官判處巴斯320個月（逾26年）徒刑，為法律允許的最高刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man found guilty of 1989 Whatcom County murder sentenced to more than 26 years in prison",
+          "publisher": "KING 5",
+          "url": "https://www.king5.com/article/news/crime/man-found-guilty-of-1989-whatcom-county-murder-sentenced-to-more-than-26-years-in-prison/281-5b067e7c-c70f-46c0-bd6d-b5fa830f5eb7",
+          "publishedAt": "2019-07-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "失蹤日期說法不一：KING 5寫「感恩節當天」，ABC News寫「感恩節隔天」（1989年11月24日），此處採後者。DNA來源報導亦有塑膠杯與可樂罐兩說。刑期報導有「320個月（逾26年）」與「近27年」兩種表述，實為同一判決。2026-12-06查證時，KING 5、ABC News與英文維基百科條目的參考資料均未提及巴斯上訴；Seattle Times、Bellingham Herald、News Tribune、Lynden Tribune、People、Washington Post等頁面無法讀取。巴斯是否曾向華盛頓州上訴法院或最高法院上訴及其結果仍未能確認，故維持未找到影片後續；後續可查詢華盛頓州上訴法院第一分庭「State v. Bass」判決。"
+}

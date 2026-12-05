@@ -1,0 +1,207 @@
+{
+  "id": "pgDhEYzwLgE",
+  "caseName": "斯科特·彼得森案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "彼得森仍服無期徒刑（不得假釋）；洛杉磯無辜計畫提出的人身保護令請求於2026年4月遭駁回，辯方表示將上訴，陪審員不當行為的上訴仍在加州最高法院審理中。",
+  "events": [
+    {
+      "date": "2002-12-24",
+      "datePrecision": "day",
+      "title": "懷孕8個月的萊西·彼得森失蹤",
+      "detail": "27歲、懷孕8個月的萊西·彼得森於平安夜從加州莫德斯托家中失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 years after Scott Peterson's conviction, Laci Peterson's murder is revisited in new documentaries",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/scott-peterson-murder-docu-series-netflix-peacock-rcna166217",
+          "publishedAt": "2024-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-04",
+      "datePrecision": "month",
+      "title": "遺體在舊金山灣尋獲，彼得森被捕",
+      "detail": "萊西與未出世兒子的遺體於2003年4月13、14日在舊金山灣岸邊被沖上岸；同月斯科特·彼得森在聖地牙哥附近被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Scott Peterson convicted",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/november-12/scott-peterson-convicted",
+          "lang": "en"
+        },
+        {
+          "title": "20 years after Scott Peterson's conviction, Laci Peterson's murder is revisited in new documentaries",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/scott-peterson-murder-docu-series-netflix-peacock-rcna166217",
+          "publishedAt": "2024-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-11-12",
+      "datePrecision": "day",
+      "title": "陪審團判決謀殺罪成立",
+      "detail": "彼得森被判妻子萊西一級謀殺、未出世兒子二級謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Scott Peterson convicted",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/november-12/scott-peterson-convicted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-03-16",
+      "datePrecision": "day",
+      "title": "被判處死刑",
+      "detail": "法官依陪審團建議判處彼得森注射死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Scott Peterson convicted",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/november-12/scott-peterson-convicted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-08-24",
+      "datePrecision": "day",
+      "title": "加州最高法院撤銷死刑判決",
+      "detail": "加州最高法院認定選任陪審員時有重大錯誤，撤銷死刑判決，但維持謀殺罪判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "California justices toss death penalty for Scott Peterson",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/california-justices-toss-death-penalty-for-scott-peterson",
+          "publishedAt": "2020-08-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-08",
+      "datePrecision": "day",
+      "title": "改判無期徒刑不得假釋",
+      "detail": "聖馬刁郡高等法院法官馬蘇洛將彼得森改判終身監禁不得假釋，萊西的家人在庭上發表陳述。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Scott Peterson, convicted of killing his wife and unborn child, re-sentenced to life in prison without parole",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/scott-peterson-sentence-life-prison-no-parole",
+          "publishedAt": "2021-12-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-20",
+      "datePrecision": "day",
+      "title": "陪審員不當行為主張遭駁回，不予重審",
+      "detail": "法官馬蘇洛裁定第7號陪審員理切爾·奈斯（Richelle Nice）的不實回答不構成須重審的不當行為，駁回彼得森重新審判的請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "California judge rejects new murder trial for Scott Peterson",
+          "publisher": "KPBS (Associated Press)",
+          "url": "https://www.kpbs.org/news/national/2022/12/20/california-judge-rejects-new-murder-trial-for-scott-peterson",
+          "publishedAt": "2022-12-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01",
+      "datePrecision": "month",
+      "title": "洛杉磯無辜計畫接手此案",
+      "detail": "洛杉磯無辜計畫（LAIP）接受彼得森為委託人，並於2024年1月表示正為原審尋找新證據。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "20 years after Scott Peterson's conviction, Laci Peterson's murder is revisited in new documentaries",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/scott-peterson-murder-docu-series-netflix-peacock-rcna166217",
+          "publishedAt": "2024-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-29",
+      "datePrecision": "day",
+      "title": "法官僅准許一項證物重新做DNA檢測",
+      "detail": "辯方要求檢測14項證物，聖馬刁郡法官僅准許重驗萊西褲子上的膠帶，其餘請求大多駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge in Scott Peterson case allows new DNA test on 1 item, denies others in bid to prove innocence",
+          "publisher": "ABC7",
+          "url": "https://abc7.com/post/scott-peterson-court-requesting-additional-dna-testing-revisit/14886761/",
+          "publishedAt": "2024-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-08",
+      "datePrecision": "month",
+      "title": "Netflix與Peacock推出兩部紀錄影集",
+      "detail": "Netflix《American Murder: Laci Peterson》於8月14日上線，Peacock《Face to Face with Scott Peterson》於8月20日上線，後者收錄彼得森2003年以來首次的鏡頭前訪談。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "20 years after Scott Peterson's conviction, Laci Peterson's murder is revisited in new documentaries",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/scott-peterson-murder-docu-series-netflix-peacock-rcna166217",
+          "publishedAt": "2024-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04",
+      "datePrecision": "month",
+      "title": "無辜計畫提出近400頁請願主張清白",
+      "detail": "洛杉磯無辜計畫向加州上訴法院提交近400頁請願，主張警方與檢方忽略有利證據，並提出胎兒死亡時間等新科學證據，請求撤銷判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "LA Innocence Project seeks to overturn Scott Peterson's conviction in murder of wife, unborn child",
+          "publisher": "ABC7",
+          "url": "https://abc7.com/post/scott-peterson-case-los-angeles-innocence-project-seeks-overturn-conviction-san-francisco-bay-murder-laci/16217923/",
+          "publishedAt": "2025-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-27",
+      "datePrecision": "day",
+      "title": "法院駁回人身保護令請求，辯方將上訴",
+      "detail": "聖馬刁郡高等法院法官伊莉莎白·希爾拒絕審查新證據，認定請求主張程序上受阻或欠缺理由；無辜計畫表示將上訴，並同時在加州最高法院挑戰2022年不予重審的裁定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge denies Scott Peterson's attempt to present new evidence in fight for freedom",
+          "publisher": "ABC7 News",
+          "url": "https://abc7news.com/post/scott-peterson-murder-case-los-angeles-innocence-project-plans-appeal-new-evidence-rejected-judge/18990780/",
+          "publishedAt": "2026-04-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "無辜計畫接手時間說法不一：ABC7（2025）稱2023年，NBC News（2024）稱2024年初，此處採NBC說法。2026年4月裁定日期依ABC7報導「週一發布命令」推定為4月27日。未找到2026年4月之後加州最高法院就此案作出裁決的可靠報導。"
+}

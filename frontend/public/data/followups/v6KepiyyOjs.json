@@ -1,0 +1,194 @@
+{
+  "id": "v6KepiyyOjs",
+  "caseName": "小倉美咲失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2022年在露營場附近山區尋獲的部分遺骨經DNA鑑定確認為小倉美咲，山梨縣警判斷其已死亡；可取得的報導未見警方公布死亡經過。母親持續就網路誹謗中傷進行訴訟。",
+  "events": [
+    {
+      "date": "2019-09-21",
+      "datePrecision": "day",
+      "title": "7歲女童於道志村露營場失蹤",
+      "detail": "就讀小學一年生的小倉美咲隨育兒社團家庭到山梨縣道志村的露營場，跟在其他孩子後方前往溪邊後下落不明，大人約下午5點報警。翌日起包括自衛隊在內約1700人投入搜索，持續約兩週仍未找到。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「母親が怪しい」「何で半笑い」7歳の娘を失った母になぜそんな言葉を⋯《山梨キャンプ場女児失踪事件》被害者家族を侮辱する「SNSの闇」（令和元年の事件）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/87475",
+          "publishedAt": "2026-04-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-10",
+      "datePrecision": "month",
+      "title": "在部落格中傷母親的男子以誹謗罪被捕",
+      "detail": "經營部落格、自稱靈媒的男子野上幸雄，因在網路上散布美咲家人涉及人口販賣等不實內容攻擊母親小倉とも子，於2020年10月以名譽毀損嫌疑被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "小倉美咲ちゃんの母を誹謗中傷した“ブログ主”初公判でも暴走、記者への「脅迫電話」音声も公開",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/20189",
+          "publishedAt": "2021-02-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-25",
+      "datePrecision": "day",
+      "title": "誹謗案在千葉地方法院首次開庭",
+      "detail": "野上幸雄在千葉地方法院首次公判中否認起訴內容，辯稱其貼文不構成誹謗，辯護人則主張貼文具公益性。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "小倉美咲ちゃんの母を誹謗中傷した“ブログ主”初公判でも暴走、記者への「脅迫電話」音声も公開",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/20189",
+          "publishedAt": "2021-02-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-10",
+      "datePrecision": "month",
+      "title": "母親出庭陳述受誹謗之苦",
+      "detail": "在中傷部落格名譽毀損案公判中，美咲的母親表示所受攻擊「痛苦到想結束生命」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「命絶つほどつらかった」 成田不明女児、小倉美咲さん母 中傷ブログ名誉毀損公判",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/838619",
+          "publishedAt": "2021-10-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-12",
+      "datePrecision": "month",
+      "title": "中傷男子名譽毀損罪成立",
+      "detail": "千葉地方法院認定在網路上誹謗美咲母親的男子有罪，指其刊登了基於臆測的文章。（可閱讀的報導內容未顯示刑度。）",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "美咲さん母名誉毀損 誹謗中傷男に有罪 千葉地裁「臆測の文章掲載」＜成田女児不明＞",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/860135",
+          "publishedAt": "2021-12-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-23",
+      "datePrecision": "day",
+      "title": "搜索志工在山路旁發現疑似人骨",
+      "detail": "一名40多歲的搜索志工在道志村山路旁發現疑似骨頭的物品，4月26日經司法解剖確認為人類頭骨的一部分，發現地點位於露營場東方約600公尺處。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【独自】小倉美咲ちゃんの母が告白「“靴”発見のニュースは私から伝えた」妹の無事を信じる“中1”姉の複雑胸中",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/23881",
+          "publishedAt": "2022-04-29",
+          "lang": "ja"
+        },
+        {
+          "title": "小倉美咲さん死亡と判断 山梨・道志村山中で発見 肩甲骨のＤＮＡ型が一致",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2022/05/15/0015301856.shtml",
+          "publishedAt": "2022-05-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-28",
+      "datePrecision": "day",
+      "title": "同一溪谷尋獲類似美咲所穿的運動鞋",
+      "detail": "搜索人員在發現頭骨的同一條溪谷中找到與美咲當時所穿相似的右腳運動鞋，鞋子已嚴重劣化。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【独自】小倉美咲ちゃんの母が告白「“靴”発見のニュースは私から伝えた」妹の無事を信じる“中1”姉の複雑胸中",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/23881",
+          "publishedAt": "2022-04-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-14",
+      "datePrecision": "day",
+      "title": "肩胛骨DNA一致，警方判斷美咲已死亡",
+      "detail": "警方後續在附近乾涸溪谷找到雙腳運動鞋及一塊肩胛骨。粒線體DNA鑑定結果「親屬關係無矛盾」，山梨縣警於5月14日宣布肩胛骨DNA型與美咲一致，判斷其已死亡。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "小倉美咲さん死亡と判断 山梨・道志村山中で発見 肩甲骨のＤＮＡ型が一致",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2022/05/15/0015301856.shtml",
+          "publishedAt": "2022-05-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023",
+      "datePrecision": "year",
+      "title": "中傷主要人物於民事訴訟期間死亡",
+      "detail": "母親對中傷核心人物提起的損害賠償訴訟尚在進行時，該男子於2023年死亡；母親其後改以具繼承權的親屬為對象繼續訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "｢母親が怪しい｣広がり続けたデマ…《キャンプ場女児行方不明》で\"犯人にされた母\"が､中傷犯死亡も訴え続けるワケ",
+          "publisher": "東洋経済オンライン（弁護士ドットコムニュース提供）",
+          "url": "https://toyokeizai.net/articles/-/942054?display=b",
+          "publishedAt": "2026-04-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-15",
+      "datePrecision": "day",
+      "title": "母親確認死訊後首次公開演講",
+      "detail": "母親小倉とも子應千葉扶輪社邀請，在千葉市演講「為了女兒拚命活下去」，這是2022年5月確認美咲死亡後她首次公開談及此事，並表示希望減少網路中傷的受害者與加害者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「同じ苦しみ減らしたい」 誹謗中傷と戦い、前向きに 小倉美咲さん母、千葉市で講演",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/1213830",
+          "publishedAt": "2024-04-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "datePrecision": "year",
+      "title": "母親在現場植樹「為過去畫下句點」",
+      "detail": "事件發生6年後的2025年，母親在現地進行植樹，作為對過去的一個段落。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "｢母親が怪しい｣広がり続けたデマ…《キャンプ場女児行方不明》で\"犯人にされた母\"が､中傷犯死亡も訴え続けるワケ",
+          "publisher": "東洋経済オンライン（弁護士ドットコムニュース提供）",
+          "url": "https://toyokeizai.net/articles/-/942054?display=b",
+          "publishedAt": "2026-04-22",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "部分報導（週刊女性PRIME 2022年4月）稱美咲失蹤時9歲，實為失蹤時7歲、報導當時約9歲。千葉日報與東洋經濟文章多為付費內容，僅依可閱讀部分撰寫；2021年12月有罪判決的刑度、2023年死亡的中傷者是否即野上幸雄，可取得資料均未說明。另有一名男子因透過Facebook寄送恐嚇訊息遭千葉縣警成田署逮捕，但未能開啟可靠來源確認細節，故未列入。未找到警方公布死因或案件終結的報導。"
+}

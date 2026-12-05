@@ -1,0 +1,105 @@
+{
+  "id": "dKjkGtismmY",
+  "caseName": "澀谷精英肢解殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "三橋歌織 2008 年被東京地方法院判處有期徒刑 15 年；影片發布後未見可靠媒體報導任何新進展。",
+  "events": [
+    {
+      "date": "2006-12-12",
+      "datePrecision": "day",
+      "title": "妻子以紅酒瓶殺夫並分屍",
+      "detail": "2006 年 12 月 12 日，三橋歌織在東京澀谷區自宅公寓，以紅酒瓶毆打熟睡中、任職外商金融公司的丈夫三橋祐輔（30 歲）致死，再用鋸子分屍；頭部被棄置於町田市公園，上半身棄於新宿車站附近路旁，下半身棄於澀谷區民宅用地。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "夫をワインボトルで殴打、左腕と右手首は家庭ゴミに…“渋谷セレブ妻”を駆り立てた“愛人との通話録音”「子どもを…」",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/48247",
+          "publishedAt": "2021-08-30",
+          "lang": "ja"
+        },
+        {
+          "title": "Wife dumps hubby's body parts",
+          "publisher": "The Namibian (Nampa-AP)",
+          "url": "https://namibian.com.na/?p=755554",
+          "publishedAt": "2007-01-12",
+          "lang": "en"
+        },
+        {
+          "title": "「セレブ妻」心神喪失で無罪濃厚 「なぜ」という疑問ネットで噴出",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2008/03/28018389.html?p=all",
+          "publishedAt": "2008-03-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007-01-10",
+      "datePrecision": "day",
+      "title": "以棄屍罪嫌逮捕三橋歌織",
+      "detail": "頭部在郊區公園被尋獲後，警方於 1 月 10 日深夜逮捕 32 歲的三橋歌織。她供認殺夫、分屍與棄屍，並聲稱長期遭丈夫身心虐待；當時僅先以棄屍罪嫌起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wife dumps hubby's body parts",
+          "publisher": "The Namibian (Nampa-AP)",
+          "url": "https://namibian.com.na/?p=755554",
+          "publishedAt": "2007-01-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-03-10",
+      "datePrecision": "day",
+      "title": "檢方鑑定醫也認定犯案時「心神喪失」",
+      "detail": "辯方主張被告長期遭丈夫家暴、犯案時患有創傷後壓力症候群，責任能力減弱或喪失；連檢方委託的精神鑑定醫在 3 月 10 日公判中也作證，認為她犯案時有意識障礙與幻覺，處於「心神喪失」狀態。檢方則堅持她具完全責任能力。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「セレブ妻」心神喪失で無罪濃厚 「なぜ」という疑問ネットで噴出",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2008/03/28018389.html?p=all",
+          "publishedAt": "2008-03-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2008-03-27",
+      "datePrecision": "day",
+      "title": "東京地院駁回檢方重新鑑定的聲請",
+      "detail": "檢方於 3 月 24 日向東京地方法院聲請重新進行精神鑑定，地院在 3 月 27 日公判中駁回，媒體當時一度報導被告很可能因心神喪失獲判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「セレブ妻」心神喪失で無罪濃厚 「なぜ」という疑問ネットで噴出",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2008/03/28018389.html?p=all",
+          "publishedAt": "2008-03-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2008-04-28",
+      "datePrecision": "day",
+      "title": "東京地方法院判處有期徒刑 15 年",
+      "detail": "東京地方法院審判長 Masaya Kawamoto認定被告犯案時雖有幻覺，仍具判斷能力，未採納心神喪失的主張，判處有期徒刑 15 年；判決也承認她的婚姻生活難以忍受，但仍須為犯行負責。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman jailed for killing, cutting up husband",
+          "publisher": "NBC News (Reuters)",
+          "url": "https://www.nbcnews.com/news/amp/wbna24344602",
+          "publishedAt": "2008-04-28",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "身分依據 cases.json 的影片描述確認：「2006年，一位資產分析師被妻子報告失聯。之後在澀谷、新宿陸續發現線索」，與三橋歌織殺夫分屍案（日媒稱「渋谷セレブ妻」事件）相符。判決結果與 J-CAST 判決前的「無罪濃厚」報導相反，法院最後未採納兩位鑑定醫的心神喪失意見。檢方求刑 20 年、被告拒絕上訴、因此判決確定等說法，只出現在無法開啟的 Japan Times 頁面（HTTP 403）與搜尋摘要，未能直接查證，故未列為事件，判決確定日期亦不明。2024-07-23 影片發布後，未找到任何可靠報導提及本案新進展（含出獄消息）。判決確定日期與是否出獄，本次未能找到可靠來源確認。"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "zm7YBj1jl4I",
+  "caseName": "阿德萊德的神秘電話案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手馬克·艾林·拉斯特已認罪殺害瑪雅·賈基奇與鈴木惠，2004年被判終身監禁不得假釋並附無限期拘禁令；他曾聲請訂定假釋門檻期，影片發布後查無可靠的新進展。",
+  "events": [
+    {
+      "date": "1999-04",
+      "datePrecision": "month",
+      "title": "瑪雅·賈基奇遇害，兇手撥打000報案",
+      "detail": "1999年4月，瑪雅·賈基奇在阿德萊德佩納姆（Payneham）遇害，遺體在一名男子撥打000緊急電話後，於舊佩納姆警察局外被發現；該名來電者後來確認就是兇手拉斯特。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial sex killer named in court",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2003-05-21/serial-sex-killer-named-in-court/1857310",
+          "publishedAt": "2003-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001",
+      "datePrecision": "year",
+      "title": "日本留學生鈴木惠遇害",
+      "detail": "日本交換學生鈴木惠在阿德萊德坎伯蘭公園（Cumberland Park）一處加油站遭拉斯特襲擊殺害，遺體被棄置於溫菲爾德（Wingfield）垃圾場，後來在該處尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Adelaide 'women-hating' killer Mark Rust seeks right to apply for parole on life sentence",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2015-01-16/case-adjourned-for-women-killer-applying-for-fixed-non-parole/6021270",
+          "publishedAt": "2015-01-16",
+          "lang": "en"
+        },
+        {
+          "title": "Serial sex killer named in court",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2003-05-21/serial-sex-killer-named-in-court/1857310",
+          "publishedAt": "2003-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-10",
+      "datePrecision": "month",
+      "title": "拉斯特因賈基奇命案被捕",
+      "detail": "警方於2001年10月以殺害賈基奇的罪嫌逮捕拉斯特。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial sex killer named in court",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2003-05-21/serial-sex-killer-named-in-court/1857310",
+          "publishedAt": "2003-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-05-21",
+      "datePrecision": "day",
+      "title": "認罪兩起謀殺，法院解除姓名禁令",
+      "detail": "拉斯特先前已認罪殺害鈴木惠，並在約三週前認罪殺害賈基奇；他再承認一項強暴罪後，南澳最高法院解除限制報導其姓名的禁令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial sex killer named in court",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2003-05-21/serial-sex-killer-named-in-court/1857310",
+          "publishedAt": "2003-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "判處終身監禁不得假釋",
+      "detail": "拉斯特因兩起謀殺被判終身監禁不得假釋，另因鈴木案前後的性犯罪加判12年；被害人支援團體表示無限期的刑期可保護社會。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rust sentence bouys victim support group",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2004-05-01/rust-sentence-bouys-victim-support-group/179100",
+          "publishedAt": "2004-05-01",
+          "lang": "en"
+        },
+        {
+          "title": "Adelaide 'women-hating' killer Mark Rust seeks right to apply for parole on life sentence",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2015-01-16/case-adjourned-for-women-killer-applying-for-fixed-non-parole/6021270",
+          "publishedAt": "2015-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-16",
+      "datePrecision": "day",
+      "title": "聲請訂定假釋門檻期，聽證延期",
+      "detail": "拉斯特向南澳最高法院聲請訂定假釋門檻期，以便日後申請假釋；因他否認報告中對獄警具攻擊性的指控，律師要求延期，法官命報告作者補充內容。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Adelaide 'women-hating' killer Mark Rust seeks right to apply for parole on life sentence",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2015-01-16/case-adjourned-for-women-killer-applying-for-fixed-non-parole/6021270",
+          "publishedAt": "2015-01-16",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片簡介（1999年4月阿德萊德警方接到兩通匿名電話，多年後錄音公開、有人認出來電者聲音，兩案因而破案）比對，判定為馬克·艾林·拉斯特殺害瑪雅·賈基奇（1999）與鈴木惠（2001）案。中繼資料標示案件狀態為partial，但兇手早已認罪定讞。來源衝突：ABC 2003年報導寫鈴木惠於「1999年8月」失蹤，但ABC 2015年報導與其他資料皆指她於2001年遇害，此處採2001年。關於錄音公開後由誰認出聲音（影片稱為兄弟姊妹，Wikipedia稱為熟人），未找到可靠媒體原文確認，故未列入。拉斯特的假釋門檻期聲請最終結果查無可靠報導；影片發布（2020-09-29）後亦未找到新進展。"
+}

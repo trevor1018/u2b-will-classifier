@@ -1,0 +1,64 @@
+{
+  "id": "rSiPt5KSHXA",
+  "caseName": "英國少女失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案即2000年里茲16歲少女Leanne Tiernan遇害案，兇手John Taylor已於2002年認罪並被判兩個無期徒刑，仍在服刑；影片發布後未找到可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2000-11-26",
+      "datePrecision": "day",
+      "title": "16歲少女於住家附近失蹤",
+      "detail": "里茲Bramley的16歲少女Leanne Tiernan在住家附近遭同區居民John Taylor擄走，當天在其住處遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Life for Leeds 'sadist' who killed teenager",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30058886.html",
+          "publishedAt": "2002-07-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-08",
+      "datePrecision": "month",
+      "title": "約九個月後尋獲遺體，展開謀殺調查",
+      "detail": "西約克郡警方在尋獲高度腐爛的遺體後展開謀殺調查，以指紋、DNA與衣物確認身分。遺體以被套與綠色垃圾袋包裹，頭部套有以狗項圈固定的塑膠袋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Leanne Tiernan (Forensic Science Service case study)",
+          "publisher": "Forensic Science Service（英國國家檔案館網頁典藏）",
+          "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20111013214334mp_/http://www.forensic.gov.uk/html/media/case-studies/f-28.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-07-08",
+      "datePrecision": "day",
+      "title": "John Taylor認罪，判處兩個無期徒刑",
+      "detail": "包裹員John Taylor在里茲刑事法院承認綁架並殺害Leanne，被判兩個無期徒刑，法官稱他是「危險的性虐待狂」。鑑識證據包括圍巾結中毛髮的粒線體DNA、與其住處相符的麻繩及地毯纖維。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Life for Leeds 'sadist' who killed teenager",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30058886.html",
+          "publishedAt": "2002-07-08",
+          "lang": "en"
+        },
+        {
+          "title": "Leanne Tiernan (Forensic Science Service case study)",
+          "publisher": "Forensic Science Service（英國國家檔案館網頁典藏）",
+          "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20111013214334mp_/http://www.forensic.gov.uk/html/media/case-studies/f-28.html",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題（離家數百米處失蹤、9個月後真相大白、2000年里茲）與Leanne Tiernan案吻合。據維基百科及其引用來源（未能開啟確認）：Taylor於2003年2月另承認1988、1989年兩起強暴案並再獲無期徒刑；2006年12月19日高等法院（R v John Taylor [2006] EWHC 2944 (QB)）將謀殺案最低刑期定為30年；2018年10月26日因1977–1987年間16項性犯罪被判終身監禁（whole life order，BBC〈Killer gets whole-life term for sex attacks〉）。2026-12-06查證時，BBC、Guardian、Telegraph、Independent、Northern Echo、Telegraph & Argus無法讀取，Yorkshire Post／Yorkshire Evening Post、The Free Library回傳403，英國國家檔案館所存HMCS判決頁回傳405，故上述事件均未列入。2021年5月影片發布後僅找到串流平台上的紀錄片集數（如2023年《Murder: Fight for the Truth》），非新聞來源，未列為事件。各來源對Taylor原判最低刑期（20、25或30年）說法不一，維基百科稱先由首席大法官Woolf定為20年、2006年改定為30年。"
+}

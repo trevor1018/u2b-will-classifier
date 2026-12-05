@@ -1,0 +1,151 @@
+{
+  "id": "CNBDDpiDxr0",
+  "caseName": "李允熙失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "李允熙至今下落不明、案件仍未破；其90歲父親因長年在網路與現場指控同系男同學為加害者，於2026年8月遭全州地檢以誹謗及違反跟蹤騷擾處罰法起訴。",
+  "events": [
+    {
+      "date": "2006-06-06",
+      "datePrecision": "day",
+      "title": "期末聚餐後返回租屋處即失蹤",
+      "detail": "全北大學獸醫系4年級學生李允熙（29歲）於2006年6月5日與教授、同學約40人聚餐，6日凌晨約2時30分返回距聚會地點約1.5公里的全州市德津區套房後失蹤。兩天後同學與警方開門進入，房內凌亂、只剩她的狗，同學在警方採證前就整理了房間。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "18년째 '미궁'…전북대 수의대생 이윤희씨 실종 사건은?",
+          "publisher": "세계일보（연합뉴스）",
+          "url": "https://www.segye.com/view/20240416517188",
+          "publishedAt": "2024-04-16",
+          "lang": "ko"
+        },
+        {
+          "title": "‘종강 파티’ 후 수의학과 여대생 실종…아버지 “살날이 얼마 없지만 꼭 찾겠다”[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/20/20240920500235",
+          "publishedAt": "2024-09-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-06-26",
+      "datePrecision": "day",
+      "title": "警方稱電腦6月4日至8日的瀏覽紀錄已被刪除",
+      "detail": "姊姊曾在電腦中發現6日凌晨2時59分至3時01分搜尋「性騷擾」「112」等紀錄，家屬於6月13日將電腦交給警方；6月26日網路搜查隊表示6月4日至8日的紀錄已遭刪除。警方後來歸因於電腦長時間開機造成cookie累積，並稱無第三人存取跡象，家屬則質疑被刪除的正是關鍵搜尋紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘종강 파티’ 후 수의학과 여대생 실종…아버지 “살날이 얼마 없지만 꼭 찾겠다”[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/20/20240920500235",
+          "publishedAt": "2024-09-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020-01",
+      "datePrecision": "month",
+      "title": "父親赴警局，員警口頭致歉",
+      "detail": "據父親說法，他於2020年1月前往警方，一名員警口頭道歉，表示當時相關人員「犯了錯」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘종강 파티’ 후 수의학과 여대생 실종…아버지 “살날이 얼마 없지만 꼭 찾겠다”[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/20/20240920500235",
+          "publishedAt": "2024-09-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-16",
+      "datePrecision": "day",
+      "title": "父母在全北警察廳前召開記者會並提告警方",
+      "detail": "父親李東世（87歲）與母親宋和子（84歲）在全北警察廳前召開記者會，批評初期偵辦疏失並呼籲民眾提供線索，同時對全北警察廳長、德津警察署長提出瀆職告訴。警方表示將對所有可能性重新檢視，由懸案專責小組重新審閱卷宗。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "18년째 '미궁'…전북대 수의대생 이윤희씨 실종 사건은?",
+          "publisher": "세계일보（연합뉴스）",
+          "url": "https://www.segye.com/view/20240416517188",
+          "publishedAt": "2024-04-16",
+          "lang": "ko"
+        },
+        {
+          "title": "‘종강 파티’ 후 수의학과 여대생 실종…아버지 “살날이 얼마 없지만 꼭 찾겠다”[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/20/20240920500235",
+          "publishedAt": "2024-09-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-04",
+      "datePrecision": "month",
+      "title": "法院對父親等人發出跟蹤騷擾暫時接近禁止令",
+      "detail": "父親與一名YouTuber自2024年起在社群媒體指稱李允熙的同系同學A為加害者，並在A上班途中設置李允熙等身立牌、到其職場一人示威。2025年4月法院下達跟蹤騷擾暫時措施，禁止兩人接近A住處、職場等100公尺內。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Unsolved for 20 Years': Father in His 90s and YouTuber Indicted for Accusing Classmate in Lee Yoon-hee Disappearance Case",
+          "publisher": "The Asia Business Daily（아시아경제）",
+          "url": "https://view.asiae.co.kr/en/article/2026081321421541002",
+          "publishedAt": "2026-08-13",
+          "lang": "en"
+        },
+        {
+          "title": "\"수의대 딸 실종, 범인은 男동기\" 90세 父, 결국 재판행... 20년 미제로 남은 '이윤희 실종사건'",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202608141048275149",
+          "publishedAt": "2026-08-14",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-08",
+      "datePrecision": "day",
+      "title": "家屬設置的等身立牌遭毀損，嫌犯為同系同學",
+      "detail": "家屬於2025年5月在全州市道路旁設置6座李允熙等身立牌，其中2座於5月8日在完山區孝子洞遭一名40多歲男子毀損，該男子坦承犯行並以毀損財物罪嫌移送檢方；據報導他是李允熙的同系同學，先前已以跟蹤騷擾罪嫌對家屬提告。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘19년 전 실종’ 이윤희씨 등신대 훼손한 40대男, ‘상상초월’ 정체",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/accident/2025/08/18/20250818500255",
+          "publishedAt": "2025-08-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "datePrecision": "day",
+      "title": "90歲父親與YouTuber遭起訴",
+      "detail": "全州地檢刑事2部以誹謗及違反跟蹤騷擾處罰法等罪嫌，不羈押起訴李允熙的父親（90歲）與YouTuber朴某（54歲），指兩人在接近禁止令後仍持續主張A是犯人。A的律師表示，A在失蹤後曾協助發傳單、幫忙尋人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Unsolved for 20 Years': Father in His 90s and YouTuber Indicted for Accusing Classmate in Lee Yoon-hee Disappearance Case",
+          "publisher": "The Asia Business Daily（아시아경제）",
+          "url": "https://view.asiae.co.kr/en/article/2026081321421541002",
+          "publishedAt": "2026-08-13",
+          "lang": "en"
+        },
+        {
+          "title": "\"수의대 딸 실종, 범인은 男동기\" 90세 父, 결국 재판행... 20년 미제로 남은 '이윤희 실종사건'",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202608141048275149",
+          "publishedAt": "2026-08-14",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片中機器擷取的資訊（韓國全州、2006年、失蹤懸案）與報導相符。瀏覽紀錄遭刪除一事，警方說法（cookie累積、無第三人存取）與家屬說法不同。2025年等身立牌毀損者的身分僅見首爾新聞單一報導，用語為「據報導是同系同學」。截至查證日未找到起訴後的審判結果。同學A為未經法院認定的嫌疑對象，報導中警方測謊結果為真實、未發現犯罪證據。"
+}

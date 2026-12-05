@@ -1,0 +1,142 @@
+{
+  "id": "rnHHmprzb7E",
+  "caseName": "普拉洞穴潛水事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩名罹難芬蘭潛水員的遺體已於2014年3月由芬蘭友人自行打撈；影片發布後，2024年該洞穴又有一名美國潛水員死亡，參與打撈的芬蘭潛水員則於2026年在馬爾地夫執行洞穴遺體打撈任務。",
+  "events": [
+    {
+      "date": "2014-02-06",
+      "datePrecision": "day",
+      "title": "芬蘭潛水員在普拉洞穴遇難，警方放棄打撈",
+      "detail": "五名芬蘭潛水員在挪威摩城（Mo i Rana）附近的普拉洞穴（Pluragrotta）潛水，兩人於約130公尺深處死亡（Jari Huotarinen與Jari Uusimäki），另三人送醫接受減壓艙治療。挪威警方於2月底認為打撈過於危險而放棄，並對洞穴實施潛水禁令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Har laget dokumentar om Plura-ulykken",
+          "publisher": "NRK",
+          "url": "https://www.nrk.no/nordland/har-laget-dokumentar-om-plura-ulykken-1.12819889",
+          "publishedAt": "2016-02-24",
+          "lang": "no"
+        },
+        {
+          "title": "2 Finns killed in Norway cave-diving accident",
+          "publisher": "KSL.com (Associated Press)",
+          "url": "https://www.ksl.com/article/28632418/2-finns-killed-in-norway-cave-diving-accident",
+          "publishedAt": "2014-02-07",
+          "lang": "en"
+        },
+        {
+          "title": "En tyst minut med 400 dykare",
+          "publisher": "Yle (Svenska Yle)",
+          "url": "https://yle.fi/a/7-758234",
+          "publishedAt": "2014-02-10",
+          "lang": "sv"
+        },
+        {
+          "title": "Norsk polis tackar finländska dykare",
+          "publisher": "Yle (Svenska Yle)",
+          "url": "https://yle.fi/a/7-775207",
+          "publishedAt": "2014-03-28",
+          "lang": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2014-03-22",
+      "datePrecision": "day",
+      "title": "芬蘭友人展開秘密打撈行動",
+      "detail": "由17人組成的芬蘭團隊違反禁令，於3月22日至26日進行打撈，24日與25日先後找到兩具遺體，累計潛水超過100小時，並將拍攝的影像交給挪威警方。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sukellusryhmä: Ruumiiden nosto kuvattiin, 110 tuntia sukellusta",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/sukellusryhma-ruumiiden-nosto-kuvattiin-110-tuntia-sukellusta/3129484",
+          "publishedAt": "2014-03-28",
+          "lang": "fi"
+        },
+        {
+          "title": "Har laget dokumentar om Plura-ulykken",
+          "publisher": "NRK",
+          "url": "https://www.nrk.no/nordland/har-laget-dokumentar-om-plura-ulykken-1.12819889",
+          "publishedAt": "2016-02-24",
+          "lang": "no"
+        }
+      ]
+    },
+    {
+      "date": "2014-03-28",
+      "datePrecision": "day",
+      "title": "挪威警方感謝芬蘭潛水員",
+      "detail": "警察首長Kristin Elnæs感謝芬蘭潛水員配合調查，表示是否追究違反禁令一事之後再考慮，目前並非重點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Norsk polis tackar finländska dykare",
+          "publisher": "Yle (Svenska Yle)",
+          "url": "https://yle.fi/a/7-775207",
+          "publishedAt": "2014-03-28",
+          "lang": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2016-02",
+      "datePrecision": "month",
+      "title": "紀錄片《Diving into the Unknown》上映",
+      "detail": "導演Juan Reina以這次打撈行動為主題拍攝紀錄片《Diving into the Unknown》，在芬蘭獲得好評，挪威NRK買下播映權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Har laget dokumentar om Plura-ulykken",
+          "publisher": "NRK",
+          "url": "https://www.nrk.no/nordland/har-laget-dokumentar-om-plura-ulykken-1.12819889",
+          "publishedAt": "2016-02-24",
+          "lang": "no"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-03",
+      "datePrecision": "day",
+      "title": "普拉洞穴再傳潛水死亡事故",
+      "detail": "一名美國籍男子在普拉洞穴潛水時於水下發作癲癇身亡，同行潛水員將他帶出，急救約一小時無效；拉納市表示不打算關閉洞穴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Dykkerulykke i Pluragrotta – én person bekreftet død",
+          "publisher": "NRK",
+          "url": "https://www.nrk.no/nordland/dykkerulykke-i-pluragrotta-i-rana-1.16829364",
+          "publishedAt": "2024-04-03",
+          "lang": "no"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-18",
+      "datePrecision": "day",
+      "title": "普拉打撈隊員赴馬爾地夫尋回遇難潛水員",
+      "detail": "曾參與2014年普拉打撈任務的芬蘭潛水員Sami Paakkarinen、Patrik Grönqvist與Jenni Westerlund，受DAN Europe調派協助馬爾地夫國防軍，於5月18日至20日在洞穴內尋獲並協助打撈四名義大利潛水員遺體。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "CCR recovery divers locate all 4 bodies in Maldives cave",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-news/health-safety/death/ccr-recovery-divers-locate-all-4-bodies-in-maldives-cave/",
+          "publishedAt": "2026-05-18",
+          "lang": "en"
+        },
+        {
+          "title": "Finnish cave-divers reach Maldives on recovery mission",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-news/health-safety/death/finnish-cave-divers-reach-maldives-on-recovery-mission/",
+          "publishedAt": "2026-05-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "事故日期來源有出入：NRK與Yle（2014-02-10）指2月6日（週四），Yle 2014-03-28報導寫2月7日，美聯社稱警方於2月7日清晨接獲通報；此處採2月6日。打撈時數MTV Uutiset標題寫110小時、內文寫101小時。Yle 2014-03-28報導稱一具遺體已出水、另一具將於週六由挪威潛水員與英國專家協助帶出，與MTV所述細節略有不同。潛水禁令於2014年3月31日解除一事僅見Wikipedia引用的Rana Blad（無法開啟），故未列入。2024年美國潛水員死亡與2026年馬爾地夫任務並非本案本身，而是同一洞穴或同一批關鍵人物的後續動態。"
+}

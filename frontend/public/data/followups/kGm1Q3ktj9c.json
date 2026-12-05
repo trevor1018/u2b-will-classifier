@@ -1,0 +1,157 @@
+{
+  "id": "kGm1Q3ktj9c",
+  "caseName": "德國最深洞穴探險被困事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "傷者已於2014年獲救；洞穴入口隨後被封閉、須申請許可才能進入。探勘團隊持續研究，2023年11月突破至新洞段，洞穴總長已超過25公里。",
+  "events": [
+    {
+      "date": "2014-06-08",
+      "datePrecision": "day",
+      "title": "探洞者在約1000公尺深處遭落石擊傷",
+      "detail": "探洞者Johann Westhauser與兩名同伴在巴伐利亞Untersberg山的Riesending洞穴（德國最深洞穴）探勘時，於聖靈降臨節期間在近1000公尺深處被落下的土石擊中頭部，造成創傷性腦損傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "German researcher hauled to surface of alpine cave",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/nearly-two-weeks-german-researcher-hauled-surface-alpine-cave",
+          "publishedAt": "2014-06-19",
+          "lang": "en"
+        },
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-19",
+      "datePrecision": "day",
+      "title": "歷時約12天的國際救援成功",
+      "detail": "來自德國、瑞士、奧地利、克羅埃西亞與義大利共728人參與救援，Westhauser於6月19日上午被拉出地表並以直升機送醫，情況穩定。救援總費用事後估計近100萬歐元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "German researcher hauled to surface of alpine cave",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/nearly-two-weeks-german-researcher-hauled-surface-alpine-cave",
+          "publishedAt": "2014-06-19",
+          "lang": "en"
+        },
+        {
+          "title": "In Höhlen verunglückt: Schwierige Rettungseinsätze",
+          "publisher": "SALZBURG24",
+          "url": "https://www.salzburg24.at/news/salzburg/grenznah/in-hoehlen-verunglueckt-schwierige-rettungseinsaetze-art-117178",
+          "publishedAt": "2016-02-28",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "洞口遭封閉，探勘改為許可制",
+      "detail": "救援後同年（2014年），所在地Bischofswiesen鎮以堅固鐵柵封閉洞口；2015年起原本不受限的進入改為每次須事先申請，並為每名參與者提供至少16萬歐元的保險證明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        },
+        {
+          "title": "In Höhlen verunglückt: Schwierige Rettungseinsätze",
+          "publisher": "SALZBURG24",
+          "url": "https://www.salzburg24.at/news/salzburg/grenznah/in-hoehlen-verunglueckt-schwierige-rettungseinsaetze-art-117178",
+          "publishedAt": "2016-02-28",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "救援遺留物清理完畢",
+      "detail": "探洞團隊與Berchtesgaden山地救援隊花了約六年清理救援遺留的物資與繩索，最後一批垃圾袋於2020年運出洞外。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-01",
+      "datePrecision": "day",
+      "title": "紀錄片《Das Riesending》院線上映",
+      "detail": "Freddie Röckenhaus執導的90分鐘紀錄片《Das Riesending – 20.000 Meter unter der Erde》在德國上映，片中由探洞團隊親自掌鏡；該片也在奧地利上映並於Arte電視台播出。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Das Riesending - 20.000 Meter unter der Erde",
+          "publisher": "FILMSTARTS",
+          "url": "https://www.filmstarts.de/kritiken/293750.html",
+          "lang": "de"
+        },
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-28",
+      "datePrecision": "day",
+      "title": "以本事件為藍本的劇情片在ARD播出",
+      "detail": "改編自真實事件的兩集電視電影《Riesending – Jede Stunde zählt》在德國公共電視Das Erste播出（12月27日起於ARD Mediathek上線）。當年的探洞者指出此為虛構作品，播出後引發爭議。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Riesending - Jede Stunde zählt (Event-Zweiteiler)",
+          "publisher": "ARD Das Erste（經Presseportal發布）",
+          "url": "https://www.presseportal.de/pm/6694/5370138",
+          "publishedAt": "2022-11-14",
+          "lang": "de"
+        },
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2023-11",
+      "datePrecision": "month",
+      "title": "探勘突破至新洞段，總長逾25公里",
+      "detail": "探勘團隊在2023年11月初突破進入一段氣流強勁的新洞段，總測量長度突破25公里，洞穴目前以25.2公里長、1149公尺深為德國最長最深洞穴；與鄰近Kolowrat洞的距離已縮短到500公尺以內。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Neues aus der Riesending-Schachthöhle im Untersberg (Die Höhle, 75. Jg., 2024)",
+          "publisher": "Die Höhle（洞穴學學術期刊；Ulrich Meyer著）",
+          "url": "https://www.lehmpfuhl.org/Forschung/Höhle2024_Meyer__Riesending.pdf",
+          "publishedAt": "2024",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片元資料將地點標為北萊茵-威斯特法倫州有誤：Riesending洞穴位於巴伐利亞邦Berchtesgaden附近的Untersberg山（Bischofswiesen鎮轄區）。各來源對救援天數記載為11至12天不等。Die Höhle學刊論文引用自作者團隊網站所存放的PDF副本。未找到關於Westhauser本人近況的可靠報導。"
+}

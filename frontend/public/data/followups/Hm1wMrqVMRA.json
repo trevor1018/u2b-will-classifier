@@ -1,0 +1,203 @@
+{
+  "id": "Hm1wMrqVMRA",
+  "caseName": "華城連環殺人案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "真兇李春在經DNA確認並自白14起殺人案，但因公訴時效屆滿無法追訴；被冤枉的尹成汝已於2020年再審獲判無罪並獲國家賠償，其他當年遭不法偵訊者的再審與國賠訴訟持續進行中。",
+  "events": [
+    {
+      "date": "1986-09-15",
+      "datePrecision": "day",
+      "title": "第一起案件發生",
+      "detail": "華城連環殺人案第一起案件於1986年9月15日在京畿道華城郡台安邑發生，至1991年4月3日共發生10起。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'살인의 추억' 용의자 특정…'화성 연쇄살인사건'은?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20190918_0000773445",
+          "publishedAt": "2019-09-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-04-02",
+      "datePrecision": "day",
+      "title": "最後一起案件公訴時效屆滿",
+      "detail": "當時殺人罪公訴時效為15年，第10起案件的時效於2006年4月2日屆滿，全案成為永久懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'살인의 추억' 용의자 특정…'화성 연쇄살인사건'은?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20190918_0000773445",
+          "publishedAt": "2019-09-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-18",
+      "datePrecision": "day",
+      "title": "警方以DNA鎖定獄中嫌犯",
+      "detail": "京畿南部地方警察廳宣布，國立科學搜查研究院比對證物DNA後，鎖定一名因其他案件服刑中的50多歲男子為有力嫌犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'살인의 추억' 용의자 특정…'화성 연쇄살인사건'은?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20190918_0000773445",
+          "publishedAt": "2019-09-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-02",
+      "datePrecision": "day",
+      "title": "李春在自白14起殺人案",
+      "detail": "因殺害小姨子在釜山監獄服無期徒刑的李春在，在警方出示第5、7、9起案件的DNA比對結果後，自白包括9起華城案在內共14起殺人及約30起性侵案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "이춘재 \"언젠가 이런 날 올줄 알았다\"..DNA 들이대자 술술 자백",
+          "publisher": "연합뉴스（Daum轉載）",
+          "url": "https://v.daum.net/v/20191002145649904",
+          "publishedAt": "2019-10-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-01",
+      "datePrecision": "day",
+      "title": "搜尋失蹤小學女童遺骸",
+      "detail": "李春在自白殺害1989年7月放學途中失蹤的華城小學女童金某，警方與國科搜約120人以透地雷達等設備在當年發現其遺物的公園展開搜索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'화성 실종 초등생' 유골 수색 8시간 만에 종료",
+          "publisher": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20191101_0000817548",
+          "publishedAt": "2019-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-02",
+      "datePrecision": "day",
+      "title": "警方公布最終調查結果",
+      "detail": "警方認定李春在於1986年9月至1991年4月間犯下14起殺人、9起強暴案，其中5起有DNA佐證；警方承認當年有非法拘禁、逼供等違法偵查並道歉，案件因時效屆滿無法處罰。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "경찰 \"이춘재 살인·강간 23건 확인…개인욕구 해소위해 범행\"(종합2보)",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20200702_0001081363",
+          "publishedAt": "2020-07-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020-11-02",
+      "datePrecision": "day",
+      "title": "李春在出庭作證並向尹成汝道歉",
+      "detail": "李春在以證人身分出席水原地方法院第8起案件再審，承認自己是真兇，並向背黑鍋坐牢20年的尹成汝公開道歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'진범' 이춘재 \"누명 쓴 분에게 사죄\"…'20년 옥고' 윤성여 \"늦었지만 고마운 일\"",
+          "publisher": "더팩트",
+          "url": "https://news.tf.co.kr/read/ogmeta/1822129.htm",
+          "publishedAt": "2020-11-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-17",
+      "datePrecision": "day",
+      "title": "尹成汝再審獲判無罪",
+      "detail": "水原地方法院刑事12部認定當年自白係警方非法拘禁與刑求所得，改判第8起案件的尹成汝無罪，審判長並代表法院向其道歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'이춘재 사건 누명' 윤성여씨 재심 무죄...재판부 사과",
+          "publisher": "뉴스토마토",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1013610",
+          "publishedAt": "2020-12-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-16",
+      "datePrecision": "day",
+      "title": "法院判國家賠償尹成汝",
+      "detail": "首爾中央地方法院認定警方非法逮捕與刑求，判國家支付尹成汝及家屬約18.7億韓元（扣除已領刑事補償金後），撫慰金核定為40億韓元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "법원 \"'이춘재 대신 옥살이' 윤성여씨, 위자료 40억원\"(종합)",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20221116_0002088607",
+          "publishedAt": "2022-11-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-01",
+      "datePrecision": "day",
+      "title": "法務部放棄上訴，國賠判決確定",
+      "detail": "法務部決定不對尹成汝案及1989年失蹤女童家屬案（判賠2.2億韓元，家屬指控警方隱匿遺物與部分遺骸）的國賠判決上訴，法務部長韓東勳代表國家道歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "법무부, '이춘재 누명' 피해자 국가배상판결 항소 포기",
+          "publisher": "뉴스토마토",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1163832",
+          "publishedAt": "2022-12-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-30",
+      "datePrecision": "day",
+      "title": "已故嫌疑人尹東日再審無罪",
+      "detail": "曾被當成第9起案件嫌犯、遭非法拘禁逼供並以其他罪名定罪的已故尹東日，經水原地方法院再審獲判無罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "이춘재 연쇄살인 용의자 몰렸던 故윤동일씨, 재심 '무죄'(종합)",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251030_0003383760",
+          "publishedAt": "2025-10-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-15",
+      "datePrecision": "day",
+      "title": "遭冤枉的洪成祿遺屬國賠僅獲部分勝訴",
+      "detail": "1987年遭警方無令狀拘禁並被迫虛假自白的已故洪成祿，其子女提起的國賠訴訟獲判每人約3857萬韓元，約為請求額的16%，遺屬表示將上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "“빨간옷 입지마” 농담 한마디에…‘살인의 추억’ 30년 누명 [사건 속으로]",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20260516502958?OutUrl=Zum",
+          "publishedAt": "2026-05-17",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "1986年第一起案件的被害人，뉴시스（Newsis）2019年9月18日報導中寫為「71歲男子」，與全案被害人皆為女性的描述矛盾，故未引用該細節。失蹤女童年齡各報導有8歲或9歲之別。2019年11月遺骸搜索的最終結果未能從已開啟來源確認。"
+}
