@@ -1,0 +1,238 @@
+{
+  "id": "XS5Gsap8ijs",
+  "caseName": "智利聖何塞礦難事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "刑事調查已於2013年8月以不起訴結案；民事方面，智利最高法院2023年7月確認國家須賠償31名礦工共12.4億智利披索。影片發布後，最年長礦工馬里奧·戈麥斯（2024年）及救援人員曼努埃爾·岡薩雷斯（2025年）、佩德羅·里韋羅（2026年）相繼辭世，國家地理紀錄影集2026年9月於Disney+上線。",
+  "events": [
+    {
+      "date": "2010-08-05",
+      "datePrecision": "day",
+      "title": "聖何塞礦坑崩塌，33名礦工受困",
+      "detail": "智利阿塔卡馬大區的聖何塞礦坑崩塌，33名礦工受困於地下約700公尺處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A los 74 años de edad muere uno de los 33 mineros rescatados de la mina San José el 2010",
+          "publisher": "Publimetro Chile",
+          "url": "https://www.publimetro.cl/noticias/2024/09/21/a-los-74-anos-de-edad-muere-uno-de-los-33-mineros-rescatados-de-la-mina-san-jose-el-2010/",
+          "publishedAt": "2024-09-21",
+          "lang": "es"
+        },
+        {
+          "title": "Fiscalía de Atacama cerró caso de los 33 mineros sin acusados",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/fiscalia-de-atacama-cerro-caso-de-los-33-mineros-sin-acusados/2013-08-01/070356.html",
+          "publishedAt": "2013-08-01",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2010-10-13",
+      "datePrecision": "day",
+      "title": "33人全數以鳳凰二號救生艙獲救",
+      "detail": "救援行動以「鳳凰二號」救生艙在不到24小時內將礦工逐一拉出地面，最後一人路易斯·烏蘇亞於當地時間21時55分出坑，多數礦工受困69天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Minuto a minuto: ¡Todos a salvo! Rescate de mineros culmina con éxito en menos de 24 horas (Finalizado)",
+          "publisher": "Emol",
+          "url": "https://www.emol.com/noticias/nacional/detalle/detallenoticias.asp?idnoticia=441043",
+          "publishedAt": "2010-10-13",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2013-08-01",
+      "datePrecision": "day",
+      "title": "檢方以不起訴結束刑事調查",
+      "detail": "阿塔卡馬區檢察署歷經三年調查後宣布結案、無人被起訴，認為證據不足以追究礦場業主Alejandro Bohn、Marcelo Kemeny及當時國家地質礦業局（Sernageomin）官員的責任；業主律師稱此證明業主未犯罪，礦工們則對司法表示失望。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fiscalía de Atacama cerró caso de los 33 mineros sin acusados",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/fiscalia-de-atacama-cerro-caso-de-los-33-mineros-sin-acusados/2013-08-01/070356.html",
+          "publishedAt": "2013-08-01",
+          "lang": "es"
+        },
+        {
+          "title": "Mineros recuerdan aniversario del accidente decepcionados de la Justicia",
+          "publisher": "Cooperativa.cl",
+          "url": "https://cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/mineros-recuerdan-aniversario-del-accidente-decepcionados-de-la-justicia/2013-08-05/144140.html",
+          "publishedAt": "2013-08-05",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-24",
+      "datePrecision": "day",
+      "title": "一審判國家賠償每人8000萬披索",
+      "detail": "聖地牙哥第九民事法院認定國家未善盡監督礦場業主之責，判決國家賠償31名提告礦工每人8000萬智利披索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ordenan indemnizar con $80 millones a 31 de los 33 mineros atrapados en la mina San José",
+          "publisher": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/ordenan-indemnizar-80-millones-pesos-33-mineros-atrapados-mina-san-jose",
+          "publishedAt": "2018-08-28",
+          "lang": "es"
+        },
+        {
+          "title": "Corte de Santiago fija en $40.000.000 la indemnización",
+          "publisher": "Poder Judicial de Chile",
+          "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/57559",
+          "publishedAt": "2021-06-11",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2021-06",
+      "datePrecision": "month",
+      "title": "上訴法院將賠償減為每人4000萬披索",
+      "detail": "聖地牙哥上訴法院第二庭（案號Rol 12.685-2018）一致維持國家「服務失職」的責任認定，但將精神損害賠償調整為每名礦工4000萬智利披索；智利司法院於2021年6月11日發布此判決新聞，早於影片發布日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Corte de Santiago fija en $40.000.000 la indemnización",
+          "publisher": "Poder Judicial de Chile",
+          "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/57559",
+          "publishedAt": "2021-06-11",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-27",
+      "datePrecision": "day",
+      "title": "最高法院確認國家賠償判決",
+      "detail": "智利最高法院第三庭駁回國家防衛委員會的上訴，認定國家地質礦業局與勞動局未盡監督之責，確認國家須賠償31名礦工共12.4億智利披索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Corte Suprema confirma fallo que ordenó al fisco indemnizar a mineros atrapados en la mina San José",
+          "publisher": "Poder Judicial de Chile",
+          "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/96134",
+          "publishedAt": "2023-07-27",
+          "lang": "es"
+        },
+        {
+          "title": "Suprema ratifica que el fisco debe entregar millonaria indemnización a 31 de los 33 mineros",
+          "publisher": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/suprema-ratifica-fisco-entregar-millonaria-indemnizacion-31-33-mineros-27-7-2023",
+          "publishedAt": "2023-07-27",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-08",
+      "datePrecision": "day",
+      "title": "礦工為前總統皮涅拉守靈",
+      "detail": "2010年主導救援的前總統皮涅拉（Sebastián Piñera）於2024年2月過世後，數名獲救礦工在國會榮譽廳為其靈柩擔任儀隊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mineros de \"Los 33\" realizaron guardia de honor a Sebastián Piñera",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/sebastian-pinera/mineros-de-los-33-realizaron-guardia-de-honor-a-sebastian-pinera/2024-02-08/170346.html",
+          "publishedAt": "2024-02-08",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-21",
+      "datePrecision": "day",
+      "title": "最年長獲救礦工馬里奧·戈麥斯辭世",
+      "detail": "33名礦工中最年長、曾寫下第一封傳回地面信件的馬里奧·戈麥斯（Mario Gómez Heredia）於74歲過世；報導指他因採礦罹患矽肺，2017年起依賴氧氣，2018年曾因矽肺與肺纖維化住院，死因當時未公布。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A los 74 años de edad muere uno de los 33 mineros rescatados de la mina San José el 2010",
+          "publisher": "Publimetro Chile",
+          "url": "https://www.publimetro.cl/noticias/2024/09/21/a-los-74-anos-de-edad-muere-uno-de-los-33-mineros-rescatados-de-la-mina-san-jose-el-2010/",
+          "publishedAt": "2024-09-21",
+          "lang": "es"
+        },
+        {
+          "title": "Murió Mario Gómez, el más longevo de los 33 mineros rescatados en 2010",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/murio-mario-gomez-el-mas-longevo-de-los-33-mineros-rescatados-en-2010/2024-09-21/104523.html",
+          "publishedAt": "2024-09-21",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-13",
+      "datePrecision": "day",
+      "title": "獲救14週年紀念，追念皮涅拉",
+      "detail": "獲救14週年當天，33人中有13名礦工出席彌撒，並安裝紀念牌與象徵第34人的智利國旗，紀念已故前總統皮涅拉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mineros de Atacama homenajearon a Sebastián Piñera a 14 años del milagroso rescate",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/mineros-de-atacama-homenajearon-a-sebastian-pinera-a-14-anos-del/2024-10-13/174201.html",
+          "publishedAt": "2024-10-13",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-06",
+      "datePrecision": "month",
+      "title": "首位下井救援人員曼努埃爾·岡薩雷斯辭世",
+      "detail": "救援行動中第一個下到礦坑、最後一個離開的Codelco救援人員Manuel González Pavez因癌症過世，享年60歲；Codelco於6月1日發表聲明悼念。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Falleció Manuel González, destacado rescatista de los 33 mineros",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/fallecio-manuel-gonzalez-destacado-rescatista-de-los-33-mineros/2025-06-01/185521.html",
+          "publishedAt": "2025-06-01",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "datePrecision": "day",
+      "title": "國家地理紀錄影集於Disney+上線",
+      "detail": "國家地理「Carrera contra el tiempo」系列推出三集紀錄影集《El rescate de los mineros chilenos》，由Blast Films製作，收錄礦工在礦坑內以手機拍攝的未公開影像及倖存者、家屬與救援人員訪談，2026年9月23日在Disney+上線。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"Carrera contra el tiempo\": El rescate de los 33 mineros llega a Disney+",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/magazine/streaming/carrera-contra-el-tiempo-el-rescate-de-los-33-mineros-llega-a-disney/2026-09-09/123150.html",
+          "publishedAt": "2026-09-09",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-10",
+      "datePrecision": "month",
+      "title": "救援人員佩德羅·里韋羅辭世",
+      "detail": "參與救援最後階段、曾下井協助礦工出坑的救援人員Pedro Rivero在阿塔卡馬區域醫院加護病房過世，報導於2026年10月4日指其「本週末」辭世，未公布死因。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murió Pedro Rivero, histórico rescatista de los 33 mineros de la mina San José",
+          "publisher": "Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/murio-pedro-rivero-historico-rescatista-de-los-33-mineros-de-la-mina/2026-10-04/171528.html",
+          "publishedAt": "2026-10-04",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "受困深度各來源多寫約700公尺（影片標題為688公尺，Disney+影集報導寫約800公尺）；受困天數有68、69、70天等不同說法（多數礦工為69天）。上訴法院判決確切日期未見於來源，司法院新聞稿發布於2021年6月11日，故該判決確定早於影片發布日（2021年6月15日），但無法給出日精度。礦場業主Compañía Minera San Esteban Primera（Alejandro Bohn、Marcelo Kemeny）方面，僅確認其於2013年刑事調查中未被起訴；公司破產、礦坑最終關閉及業主是否另遭民事求償，本次查證時相關頁面（La Tercera、BBC Mundo等）無法讀取而未能確認，未列入。曼努埃爾·岡薩雷斯與佩德羅·里韋羅的確切死亡日期報導未載明，故以月精度記錄。CNN Chile一篇報導將本案與Codelco矽肺案內容混雜，故未採用。"
+}

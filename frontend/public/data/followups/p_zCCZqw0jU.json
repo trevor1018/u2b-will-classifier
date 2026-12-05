@@ -1,0 +1,123 @@
+{
+  "id": "p_zCCZqw0jU",
+  "caseName": "愛知縣柏青哥店長夫妻案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主嫌堀慶末的死刑已於2019年定讞，目前仍未執行；影片發布後查無可靠的新進展。",
+  "events": [
+    {
+      "date": "1998-06-28",
+      "datePrecision": "day",
+      "title": "碧南市夫妻遭殺害",
+      "detail": "愛知縣碧南市一對夫妻（丈夫45歲、妻子36歲）於6月28日晚間在自宅遭三名男子勒斃，約6萬日圓現金、保險箱與手鐲等被搶走，案件此後長期未破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "闇サイト事件の受刑者ら起訴　14年前の愛知夫婦強殺で",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2404K_U2A820C1CC1000/",
+          "publishedAt": "2012-08-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-04",
+      "datePrecision": "month",
+      "title": "愛知縣警成立懸案專責小組",
+      "detail": "愛知縣警於2011年4月成立未破重大案件專責搜查小組，重新鑑定現場遺留唾液的DNA，比對到資料庫中堀慶末的DNA型別。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "闇サイト殺人の受刑者、別の夫婦殺害容疑で逮捕",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0304G_T00C12A8CC1000/",
+          "publishedAt": "2012-08-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-03",
+      "datePrecision": "day",
+      "title": "14年後三嫌犯被捕",
+      "detail": "愛知縣警以強盜殺人罪嫌逮捕堀慶末等三人；堀當時已因2007年「闇網站殺人事件」被判無期徒刑定讞。三人案發時為建築業同事，據稱與被害夫妻並不相識。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "闇サイト殺人の受刑者、別の夫婦殺害容疑で逮捕",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0304G_T00C12A8CC1000/",
+          "publishedAt": "2012-08-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-24",
+      "datePrecision": "day",
+      "title": "名古屋地檢起訴三人",
+      "detail": "名古屋地方檢察廳以強盜殺人及侵入住宅罪起訴堀慶末等三人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "闇サイト事件の受刑者ら起訴　14年前の愛知夫婦強殺で",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2404K_U2A820C1CC1000/",
+          "publishedAt": "2012-08-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-10-29",
+      "datePrecision": "day",
+      "title": "裁判員審判首次開庭，堀部分否認",
+      "detail": "名古屋地方法院裁判員審判首次開庭，堀慶末稱完全未參與殺害妻子，對丈夫則稱「沒有殺意」，部分否認起訴內容。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "愛知・碧南の強殺、一部を否認　「闇サイト事件」の被告",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXLZO93389180Z21C15A0CC0000/",
+          "publishedAt": "2015-10-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-15",
+      "datePrecision": "day",
+      "title": "一審判處堀慶末死刑",
+      "detail": "法院依檢方求刑判處堀慶末死刑，認定他為強盜目的侵入未上鎖的住宅，勒斃在家的妻子，並勒斃隔日凌晨返家的丈夫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決朗読で「主文後回し」は死刑のサイン？最後に「刑」を言い渡す理由を弁護士が解説",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1018/n_4118/",
+          "publishedAt": "2016-01-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-19",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "最高法院第二小法庭駁回堀慶末的上訴，維持一、二審死刑判決，死刑因而確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "98年愛知の夫婦強殺 死刑確定へ 闇サイト事件被告",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO47544410Z10C19A7CC1000/",
+          "publishedAt": "2019-07-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "本案即「碧南市パチンコ店長夫婦殺害事件」（1998年）。中繼資料將案發年寫為2008、類型寫為missing，皆有誤；「調查十四年」指1998年案發至2012年逮捕。被害丈夫的身分：日經2012年逮捕報導稱任職於柏青哥店，2019年報導則稱「會社役員」。一審判決日期由弁護士ドットコム報導（2016-01-02刊出，提及12月15日判決）推得為2015-12-15。據Wikipedia，兩名共犯分別於2016年被判無期徒刑定讞，但未找到可開啟的可靠原文，故未列入。2024年9月中日新聞專題曾提及本案與遺族團體，但非新進展；影片發布（2022-02-22）後未找到如執行死刑或再審等可靠新聞。"
+}

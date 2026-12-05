@@ -1,0 +1,171 @@
+{
+  "id": "rMJgkYOkgzM",
+  "caseName": "麗茲·波頓懸案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1892年波頓夫婦命案至今未破，麗茲·波頓1893年獲判無罪；影片發布後的進展主要是命案現場（民宿博物館）與其晚年住所Maplecroft相繼易主。",
+  "events": [
+    {
+      "date": "1892-08-04",
+      "datePrecision": "day",
+      "title": "波頓夫婦於福爾里弗家中遇害",
+      "detail": "Andrew與Abby Borden被發現陳屍於麻州福爾里弗的住家中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lizzie Borden acquitted of parents' murders",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1892-08-11",
+      "datePrecision": "day",
+      "title": "麗茲·波頓被捕並遭起訴",
+      "detail": "命案發生一週後，麗茲·波頓被逮捕並以謀殺罪起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lizzie Borden acquitted of parents' murders",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1893-06-05",
+      "datePrecision": "day",
+      "title": "新貝德福德開庭審理",
+      "detail": "麗茲·波頓謀殺案於麻州新貝德福德開庭。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lizzie Borden acquitted of parents' murders",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1893-06-20",
+      "datePrecision": "day",
+      "title": "陪審團判決無罪",
+      "detail": "陪審團評議約90分鐘後判麗茲·波頓無罪，命案此後始終未破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lizzie Borden acquitted of parents' murders",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1927",
+      "datePrecision": "year",
+      "title": "麗茲·波頓辭世",
+      "detail": "麗茲·波頓於福爾里弗過世，葬於父母旁；她無罪獲釋後與姊姊購入Maplecroft宅邸並住到過世。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lizzie Borden acquitted of parents' murders",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted",
+          "lang": "en"
+        },
+        {
+          "title": "Renovated Lizzie Borden house in Massachusetts on the market, again",
+          "publisher": "WJAR (via KUTV)",
+          "url": "https://kutv.com/news/nation-world/renovated-lizzie-borden-house-massachusetts-on-market-again",
+          "publishedAt": "2020-09-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-22",
+      "datePrecision": "day",
+      "title": "Maplecroft宅邸再度掛牌出售",
+      "detail": "麗茲·波頓晚年住所Maplecroft以89萬美元掛牌；屋主原計畫改為博物館兼民宿，因與市府的整修糾紛及疫情而決定出售。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Renovated Lizzie Borden house in Massachusetts on the market, again",
+          "publisher": "WJAR (via KUTV)",
+          "url": "https://kutv.com/news/nation-world/renovated-lizzie-borden-house-massachusetts-on-market-again",
+          "publishedAt": "2020-09-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-11",
+      "datePrecision": "day",
+      "title": "命案現場民宿博物館以200萬美元求售",
+      "detail": "命案發生地「Lizzie Borden Bed and Breakfast Museum」以200萬美元掛牌，屋主Donald Woods因欲退休而出售，售價含禮品店與屋內陳設。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Lizzie Borden Bed and Breakfast Museum listed for $2M",
+          "publisher": "NBC 10 News (WJAR) via KOMO News",
+          "url": "https://komonews.com/news/offbeat/lizzie-borden-bed-and-breakfast-museum-listed-for-2m",
+          "publishedAt": "2021-01-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-03",
+      "datePrecision": "month",
+      "title": "鬼屋導覽業者簽約購入命案現場",
+      "detail": "經營U.S. Ghost Adventures的Lance Zaal宣布購入命案宅邸，計畫延續民宿與導覽並加入鬼魂導覽、線上直播等內容；2021年4月報導時交易仍處於待過戶階段。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The price of murder: Lizzie Borden home sells for six times Fall River's average",
+          "publisher": "The Public's Radio",
+          "url": "https://thepublicsradio.org/article/the-price-of-murder-lizzie-borden-home-sells-for-six-times-fall-river-s-average",
+          "publishedAt": "2021-03-26",
+          "lang": "en"
+        },
+        {
+          "title": "The next owner of the Lizzie Borden house took an ax — and saw an opportunity to entertain guests",
+          "publisher": "Boston.com",
+          "url": "https://www.boston.com/buying/2021/04/15/lizzie-borden-home-sells/",
+          "publishedAt": "2021-04-15",
+          "lang": "en"
+        },
+        {
+          "title": "Massachusetts home where Lizzie Borden's parents were killed finds buyer",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/real-estate/massachusetts-home-lizzie-borden-parents-killed-buyer.amp",
+          "publishedAt": "2021-04-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-27",
+      "datePrecision": "day",
+      "title": "Maplecroft由藝術家簽約購入",
+      "detail": "藝術家兼教授Brooke Mullins Doherty一家簽約購入Maplecroft，計畫作為自宅並在尊重歷史的前提下修復；掛牌價曾由89萬降至80萬美元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Lizzie Borden's Maplecroft home in Fall River under agreement",
+          "publisher": "Fall River Reporter",
+          "url": "https://fallriverreporter.com/lizzie-bordens-maplecroft-home-in-fall-river-under-agreement/",
+          "publishedAt": "2022-05-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布後未找到與命案本身相關的新證據或官方調查進展，後續事件均為兩處相關房產易主。買家姓名報導拼法不一（Zaal／Zeal），The Public's Radio稱其來自維吉尼亞州；最終成交價與過戶日期未能從已開啟的新聞來源確認（維基百科稱2021年5月以約200萬美元成交）。麗茲遷入Maplecroft的年份，各來源有1893與1894年之別。"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "I8N_wnIzRfE",
+  "caseName": "哈維斯酒店勒索事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主謀約翰·伯吉斯（John Birges Sr.）於1996年死於獄中，共犯均已判決；案件已結，近年仍有週年回顧報導及新紀錄片（2026年於SXSW首映）。",
+  "events": [
+    {
+      "date": "1980-08-26",
+      "datePrecision": "day",
+      "title": "偽裝成電腦的炸彈被推入哈維斯酒店",
+      "detail": "一枚偽裝成IBM電腦、內含約半噸炸藥的炸彈被推進內華達州斯德特萊恩的哈維斯度假酒店二樓，並附有索討300萬美元的勒索信，酒店隨即疏散。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Memories of Harvey's bombing 45 years ago",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/memories-of-harveys-bombing-45-years-ago",
+          "publishedAt": "2025-08-27",
+          "lang": "en"
+        },
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1980-08-27",
+      "datePrecision": "day",
+      "title": "拆彈失敗，炸彈引爆",
+      "detail": "贖金交付失敗後，拆彈人員以聚能切割炸藥嘗試破壞裝置，結果於下午約3時46分引爆整枚炸彈，在酒店炸出貫穿五層樓的大洞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        },
+        {
+          "title": "Nevada: Memories of Harvey's bombing 45 years ago today",
+          "publisher": "CDC Gaming",
+          "url": "https://cdcgaming.com/brief/nevada-memories-of-harveys-bombing-45-years-ago-today/",
+          "publishedAt": "2025-08-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1981-08-15",
+      "datePrecision": "day",
+      "title": "伯吉斯父子等人被捕",
+      "detail": "聯邦大陪審團聽證後，約翰·伯吉斯與其子約翰·沃爾多·伯吉斯及女友艾拉·瓊·威廉斯同日被捕；協助運送炸彈的威利斯·布朗與泰瑞·李·霍爾於翌日被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1982-10",
+      "datePrecision": "month",
+      "title": "主謀與共犯在拉斯維加斯被判有罪",
+      "detail": "約翰·伯吉斯與泰瑞·李·霍爾在拉斯維加斯聯邦法院被判多項爆炸與勒索罪名成立；布朗認罪換取減刑，兩名兒子則獲判緩刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "內華達州法院再判伯吉斯至少20年",
+      "detail": "在道格拉斯郡的州法院審理中，除伯吉斯外其餘被告均達成認罪協議；伯吉斯被陪審團判決多項罪名成立，判處至少20年州監禁，於聯邦刑期後執行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-08-27",
+      "datePrecision": "day",
+      "title": "主謀伯吉斯死於獄中",
+      "detail": "約翰·伯吉斯因肝癌死於南內華達懲教中心醫務室，恰好是爆炸案16週年當天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30 years later | Trail of clues led authorities to Harvey's casino bombers",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/30-years-later-trail-of-clues-led-authorities-to-harveys-casino-bombers",
+          "publishedAt": "2010-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-27",
+      "datePrecision": "day",
+      "title": "45週年回顧，酒店已更名",
+      "detail": "當地媒體在45週年刊出當年員工的回憶，並提到哈維斯酒店已於2025年稍早更名為Caesars Republic。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Memories of Harvey's bombing 45 years ago",
+          "publisher": "Tahoe Daily Tribune",
+          "url": "https://www.tahoedailytribune.com/news/memories-of-harveys-bombing-45-years-ago",
+          "publishedAt": "2025-08-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "紀錄片《I Got Bombed at Harvey's》於SXSW首映",
+      "detail": "由Amy Bandlien Storkel與Bryan Storkel執導的紀錄片在2026年SXSW影展放映，透過伯吉斯之子吉姆等人的角度重述此案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "SXSW 2026 Review: There's No Clean Getaway From This Crime in the Crafty \"I Got Bombed at Harvey's\"",
+          "publisher": "The Moveable Fest",
+          "url": "https://moveablefest.com/amy-bandlien-storkel-and-bryan-storkel-i-got-bombed-at-harveys/",
+          "publishedAt": "2026-04-05",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片中的地點「斯德特萊恩」即內華達州Stateline（太浩湖畔）。炸藥重量各來源說法不一（約1000磅為主流，也有2000磅之說）。2023年另有KCRA/Very Local製作的紀錄片《Bringing Down the House》，但無法開啟可確認日期的可靠來源，故未列入。2026年紀錄片僅找到影評網站The Moveable Fest可開啟的報導，Hollywood Reporter影評無法讀取。"
+}

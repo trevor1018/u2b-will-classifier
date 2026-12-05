@@ -1,0 +1,228 @@
+{
+  "id": "QD2EBJXnKxM",
+  "caseName": "阿曼達·諾克斯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "諾克斯的謀殺罪已於2015年獲最終無罪判決；誣告Patrick Lumumba的誹謗罪經歐洲人權法院裁決後重審，仍於2025年1月由義大利最高法院確定有罪（3年刑期已以羈押期間抵銷）。唯一被定罪的兇手Rudy Guede已於2021年出獄。",
+  "events": [
+    {
+      "date": "2007-11-02",
+      "datePrecision": "day",
+      "title": "英國留學生Meredith Kercher陳屍佩魯賈住處",
+      "detail": "21歲英國交換學生Meredith Kercher被發現在與諾克斯等人合租的佩魯賈住處臥室遭刺身亡，調查人員認為她於前一晚遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox convicted of murder in Italy",
+          "publisher": "HISTORY.com (A&E Television Networks)",
+          "url": "https://www.history.com/this-day-in-history/december-4/amanda-knox-convicted-of-murder-in-italy",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-11-06",
+      "datePrecision": "day",
+      "title": "諾克斯在偵訊中指認酒吧老闆Lumumba",
+      "detail": "諾克斯在佩魯賈警察局接受偵訊時，指認她曾打工的酒吧老闆Patrick Lumumba為兇手；Lumumba遭羈押14天後被證實與案件無關而獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox è stata condannata in via definitiva per aver calunniato Patrick Lumumba",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2025/01/23/cassazione-amanda-knox-condannata-calunnie-lumumba/",
+          "publishedAt": "2025-01-23",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2009-12-04",
+      "datePrecision": "day",
+      "title": "一審判諾克斯26年、索萊奇托25年",
+      "detail": "佩魯賈法院判決諾克斯謀殺罪成立處26年徒刑，前男友Raffaele Sollecito處25年，諾克斯另被判誹謗Lumumba罪成立。Rudy Guede已於2008年10月在另案速審中被判30年（上訴後減為16年）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox convicted of murder in Italy",
+          "publisher": "HISTORY.com (A&E Television Networks)",
+          "url": "https://www.history.com/this-day-in-history/december-4/amanda-knox-convicted-of-murder-in-italy",
+          "lang": "en"
+        },
+        {
+          "title": "US citizen sentenced in Italy trial",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2009/12/5/us-citizen-sentenced-in-italy-trial",
+          "publishedAt": "2009-12-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-03",
+      "datePrecision": "day",
+      "title": "上訴審改判謀殺罪無罪，諾克斯獲釋",
+      "detail": "獨立鑑識人員批評警方對科學證據的處理後，佩魯賈上訴法院改判諾克斯與索萊奇托謀殺罪無罪，諾克斯隨即獲釋；誹謗罪則維持有罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox acquitted on murder appeal",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2011/10/03/Amanda-Knox-acquitted-on-murder-appeal/UPI-43111317627000/",
+          "publishedAt": "2011-10-03",
+          "lang": "en"
+        },
+        {
+          "title": "Knox Freed After Italian Court Clears Her Of Murder",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/us_italy_knox_kercher/24348023.html",
+          "publishedAt": "2011-10-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-01",
+      "datePrecision": "month",
+      "title": "最高法院撤銷無罪後，佛羅倫斯重審再度定罪",
+      "detail": "義大利最高法院於2013年3月撤銷無罪判決並發回重審；2014年1月佛羅倫斯法院再度判兩人有罪，諾克斯被缺席判處28年6個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox convicted of murder in Italy",
+          "publisher": "HISTORY.com (A&E Television Networks)",
+          "url": "https://www.history.com/this-day-in-history/december-4/amanda-knox-convicted-of-murder-in-italy",
+          "lang": "en"
+        },
+        {
+          "title": "Italy's top court clears Amanda Knox of murder",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2015/3/27/italys-top-court-clears-amanda-knox-of-murder",
+          "publishedAt": "2015-03-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-27",
+      "datePrecision": "day",
+      "title": "最高法院最終判決謀殺罪無罪",
+      "detail": "義大利最高法院經約十小時評議，撤銷諾克斯與索萊奇托的謀殺罪判決且不再發回重審，屬最終無罪；誹謗罪未被撤銷，但刑期已由服刑期間抵銷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Italy's top court clears Amanda Knox of murder",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2015/3/27/italys-top-court-clears-amanda-knox-of-murder",
+          "publishedAt": "2015-03-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "歐洲人權法院裁定義大利侵害諾克斯權利",
+      "detail": "歐洲人權法院裁定義大利在2007年偵訊中侵害諾克斯的權利：未告知她是嫌疑人、無律師在場，且翻譯為警方雇員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Amanda Knox è stata condannata in via definitiva per aver calunniato Patrick Lumumba",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2025/01/23/cassazione-amanda-knox-condannata-calunnie-lumumba/",
+          "publishedAt": "2025-01-23",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-23",
+      "datePrecision": "day",
+      "title": "唯一定罪兇手Rudy Guede提前出獄",
+      "detail": "維泰博監督法官將Guede的16年刑期終止日由2022年1月4日提前至2021年11月20日，Guede隨即獲釋；他仍堅稱自己無罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Kercher murderer Guede ends jail term",
+          "publisher": "ANSA",
+          "url": "https://ansa.it/english/news/general_news/2021/11/23/kercher-murderer-guede-ends-jail-term_4409cde3-8dab-4016-ab45-4488563530a9.html",
+          "publishedAt": "2021-11-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-13",
+      "datePrecision": "day",
+      "title": "最高法院撤銷誹謗罪判決並命重審",
+      "detail": "義大利最高法院依據歐洲人權法院的裁決，接受諾克斯對誹謗Lumumba罪判決的上訴，命佛羅倫斯法院重新審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Omicidio Meredith, la Cassazione accoglie il ricorso di Amanda Knox: da rifare il processo per calunnia a Lumumba",
+          "publisher": "La Nazione",
+          "url": "https://www.lanazione.it/cronaca/omicidio-meredith-la-cassazione-accoglie-il-ricorso-di-amanda-knox-da-rifare-il-processo-per-calunnia-a-lumumba-dfh2ld6a",
+          "publishedAt": "2023-10-13",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-05",
+      "datePrecision": "day",
+      "title": "佛羅倫斯重審再判誹謗罪成立",
+      "detail": "佛羅倫斯法院再度判決諾克斯誣告Lumumba的誹謗罪成立，處3年徒刑，因已由先前羈押期間抵銷而無須再入獄，並須支付Lumumba的訴訟費與損害賠償。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Amanda Knox reconvicted of slander in Italy in case linked to her quashed murder conviction",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/amanda-knox-italy-trial-slander-meredith-kercher-murder",
+          "publishedAt": "2024-06-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-23",
+      "datePrecision": "day",
+      "title": "最高法院確定誹謗罪成立",
+      "detail": "義大利最高法院維持佛羅倫斯的誹謗罪判決，全案定讞。諾克斯在X上表示自己「又一次因沒犯的罪被判有罪」，Lumumba則表示非常滿意。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Italy's highest court upholds slander conviction of Amanda Knox",
+          "publisher": "Voice of America",
+          "url": "https://www.voanews.com/a/italy-s-highest-court-upholds-slander-conviction-of-amanda-knox/7948531.html",
+          "publishedAt": "2025-01-23",
+          "lang": "en"
+        },
+        {
+          "title": "Amanda Knox è stata condannata in via definitiva per aver calunniato Patrick Lumumba",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2025/01/23/cassazione-amanda-knox-condannata-calunnie-lumumba/",
+          "publishedAt": "2025-01-23",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-20",
+      "datePrecision": "day",
+      "title": "Hulu影集《The Twisted Tale of Amanda Knox》首播",
+      "detail": "由Grace Van Patten飾演諾克斯的Hulu限定影集首播，諾克斯本人擔任執行製作人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Twisted Tale of Amanda Knox review",
+          "publisher": "TheWrap",
+          "url": "https://www.thewrap.com/the-twisted-tale-of-amanda-knox-review-hulu",
+          "publishedAt": "2025-08-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "一審判決在義大利時間12月5日凌晨宣布，美國媒體多記為12月4日。Il Post與VOA稱諾克斯羈押近四年（2007–2011）。歐洲人權法院裁決的確切日期未能在已開啟的來源中確認，僅以年份標示。Guede出獄日期ANSA記為2021年11月23日，部分資料記為11月24日。"
+}

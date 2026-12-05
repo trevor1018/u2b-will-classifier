@@ -1,0 +1,162 @@
+{
+  "id": "4G62trk3Ewc",
+  "caseName": "阿根廷塞西莉亞失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "陪審團 2025 年 11 月判定丈夫 César Sena 與其父母有罪，2026 年 2 月三人皆被判無期徒刑；被告的上訴已通過形式審查，正由查科省高等法院實質審理中。",
+  "events": [
+    {
+      "date": "2023-06-02",
+      "datePrecision": "day",
+      "title": "Cecilia 進入夫家住宅後失蹤",
+      "detail": "6 月 1 日 César Sena 到 Barranqueras 接 Cecilia Strzyzowski，兩人在旅館過夜；6 月 2 日上午監視器拍到她進入位於查科省 Resistencia、Sena 父母居住的房屋後，就再也沒有出來。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Uno por uno: todos los condenados por el femicidio de Cecilia Strzyzowski",
+          "publisher": "LA NACION",
+          "url": "https://www.lanacion.com.ar/seguridad/uno-por-uno-todos-los-condenados-por-el-femicidio-de-cecilia-strzyzowski-nid15112025/",
+          "publishedAt": "2025-11-15",
+          "lang": "es"
+        },
+        {
+          "title": "Caso Cecilia Strzyzowski: perpetua para César Sena y sus padres por el femicidio que conmocionó al país",
+          "publisher": "Chequeado（Corrientes al Día）",
+          "url": "https://chequeado.com/el-explicador/caso-cecilia-strzyzowski-perpetua-para-cesar-sena-y-sus-padres-por-el-femicidio-que-conmociono-al-pais/",
+          "publishedAt": "2026-02-10",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-09",
+      "datePrecision": "day",
+      "title": "搜索 Sena 家發現血跡，公婆被捕",
+      "detail": "警方搜索 Sena 家住宅，發現血跡等證物，當晚逮捕 Emerenciano Sena、Marcela Acuña 與 Fabiana González；César Sena 於隔天自首。燒焦的骨骸後來在 Puerto Tirol 的「Campo Rossi」與 Tragadero 河中被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Cecilia Strzyzowski: perpetua para César Sena y sus padres por el femicidio que conmocionó al país",
+          "publisher": "Chequeado（Corrientes al Día）",
+          "url": "https://chequeado.com/el-explicador/caso-cecilia-strzyzowski-perpetua-para-cesar-sena-y-sus-padres-por-el-femicidio-que-conmociono-al-pais/",
+          "publishedAt": "2026-02-10",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-22",
+      "datePrecision": "day",
+      "title": "檢方聲請七名被告羈押",
+      "detail": "檢察官 Jorge Cáceres Olivera 表示有「強烈跡象」顯示 Cecilia 在 Sena 家遇害且犯行經過策劃，並對七名在押嫌犯聲請預防性羈押，擬以陪審團審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Cecilia Strzyzowski: piden prisión preventiva para todos los imputados",
+          "publisher": "El Cronista",
+          "url": "https://www.cronista.com/informacion-gral/caso-cecilia-strzyzowski-piden-prision-preventiva-para-todos-los-imputados",
+          "publishedAt": "2023-06-22",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-04",
+      "datePrecision": "month",
+      "title": "檢方聲請移送審判",
+      "detail": "特別檢察團隊認定 César Sena 為唯一直接行兇者，其父母則協助犯行；被害人家屬律師主張兩人共同策劃並參與殺害，雙方對起訴罪名爭執至上訴審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Femicidio de Cecilia Strzyzowski: César Sena, su expareja, será el único juzgado como autor del homicidio",
+          "publisher": "Crónica",
+          "url": "https://www.cronica.com.ar/policiales/Femicidio-de-Cecilia-Strzyzowski-Cesar-Sena-su-expareja-sera-el-unico-juzgado-como-autor-del-homicidio-20241030-0125.html",
+          "publishedAt": "2024-10-30",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-10",
+      "datePrecision": "month",
+      "title": "確定交付陪審團審判",
+      "detail": "案件確定移送陪審團審判：César Sena 以加重殺人（基於配偶關係及性別暴力）被列為唯一正犯，父母為必要共犯，另有四名員工被控加重湮滅證據。Sena 家律師集體辭任一度延宕程序。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Femicidio de Cecilia Strzyzowski: César Sena, su expareja, será el único juzgado como autor del homicidio",
+          "publisher": "Crónica",
+          "url": "https://www.cronica.com.ar/policiales/Femicidio-de-Cecilia-Strzyzowski-Cesar-Sena-su-expareja-sera-el-unico-juzgado-como-autor-del-homicidio-20241030-0125.html",
+          "publishedAt": "2024-10-30",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-28",
+      "datePrecision": "day",
+      "title": "陪審團審判開庭",
+      "detail": "Cecilia Strzyzowski 命案的陪審團審判於 2025 年 10 月 28 日開庭。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Caso Cecilia Strzyzowski: perpetua para César Sena y sus padres por el femicidio que conmocionó al país",
+          "publisher": "Chequeado（Corrientes al Día）",
+          "url": "https://chequeado.com/el-explicador/caso-cecilia-strzyzowski-perpetua-para-cesar-sena-y-sus-padres-por-el-femicidio-que-conmociono-al-pais/",
+          "publishedAt": "2026-02-10",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-15",
+      "datePrecision": "day",
+      "title": "陪審團判定 Sena 一家有罪",
+      "detail": "12 人陪審團判定 César Sena 犯加重殺人罪，其父母 Emerenciano Sena 與 Marcela Acuña 為主要共犯；Gustavo Obregón、Fabiana González 犯加重湮滅證據罪，Gustavo Melgarejo 犯一般湮滅證據罪，Griselda Reynoso 獲判無罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Uno por uno: todos los condenados por el femicidio de Cecilia Strzyzowski",
+          "publisher": "LA NACION",
+          "url": "https://www.lanacion.com.ar/seguridad/uno-por-uno-todos-los-condenados-por-el-femicidio-de-cecilia-strzyzowski-nid15112025/",
+          "publishedAt": "2025-11-15",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-10",
+      "datePrecision": "day",
+      "title": "César Sena 與父母被判無期徒刑",
+      "detail": "技術法官 Dolly Fernández 判處 César Sena、Emerenciano Sena 與 Marcela Acuña 無期徒刑；Obregón 判 5 年 10 個月、González 判 5 年，Melgarejo 判 2 年 10 個月緩刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Caso Cecilia Strzyzowski: perpetua para César Sena y sus padres por el femicidio que conmocionó al país",
+          "publisher": "Chequeado（Corrientes al Día）",
+          "url": "https://chequeado.com/el-explicador/caso-cecilia-strzyzowski-perpetua-para-cesar-sena-y-sus-padres-por-el-femicidio-que-conmociono-al-pais/",
+          "publishedAt": "2026-02-10",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "datePrecision": "day",
+      "title": "上訴通過形式審查，查科高等法院實質審理中",
+      "detail": "判決一週年之際報導指出，三名被判無期徒刑者的上訴已通過查科省高等法院的形式審查，進入實質審理，尚未排定判決日期。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Caso Cecilia: a un año del veredicto, los Sena buscan revertir las tres perpetuas",
+          "publisher": "Perfil",
+          "url": "https://perfil.com/nea/caso-cecilia-a-un-ano-del-veredicto-los-sena-buscan-revertir-las-tres-perpetuas-auM5N8u7Tt1D",
+          "publishedAt": "2026-11-17",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片 metadata 將地點標為「布宜諾斯艾利斯」，實際案發地為查科省 Resistencia。部分報導寫她 6 月 1 日失蹤，La Nación 與 Chequeado 則指她 6 月 2 日進入夫家後消失。父母的身分各報導分別寫作「partícipes primarios」或「partícipes necesarios」，刑度相同。Griselda Reinoso / Reynoso 拼法不一。骨骸的 DNA 鑑定結果未能從可開啟的來源確認，故未列為事件。"
+}

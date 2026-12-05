@@ -1,0 +1,128 @@
+{
+  "id": "C3I-s6evqkw",
+  "caseName": "海上郵輪蜜月旅行新郎失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "喬治·史密斯四世推定死亡、遺體未尋獲，FBI已於2015年結案，至今無人被起訴；CBS《48 Hours》於2025年9月更新本案報導。",
+  "events": [
+    {
+      "date": "2005-07-05",
+      "datePrecision": "day",
+      "title": "新郎於蜜月郵輪上失蹤",
+      "detail": "來自康乃狄克州格林威治的喬治·史密斯四世，在皇家加勒比「海洋光輝號」於希臘與土耳其之間愛琴海航行的蜜月旅程中失蹤。鄰房乘客凌晨聽到爭吵與巨響，船方在其陽台下方的遮篷發現血跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Was a Connecticut man who disappeared during his honeymoon cruise murdered at sea?",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/murder-at-sea-the-case-of-missing-honeymooner-george-smith",
+          "publishedAt": "2015-07-04",
+          "lang": "en"
+        },
+        {
+          "title": "Disappearance Before Dawn",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/news/amp/wbna9356611",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006",
+      "datePrecision": "year",
+      "title": "遺孀與皇家加勒比達成約100萬美元和解",
+      "detail": "史密斯的妻子珍妮佛於2006年與皇家加勒比郵輪公司達成約100萬美元和解；史密斯家人對此提出異議並訴諸法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Disappearance Before Dawn",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/news/amp/wbna9356611",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-27",
+      "datePrecision": "day",
+      "title": "《郵輪安全保障法》簽署生效",
+      "detail": "歐巴馬總統簽署《郵輪船舶安全保障法》（Cruise Vessel Security and Safety Act），聯署的康州眾議員海姆斯表示他是代表史密斯家屬推動此法，家屬長期倡議加強郵輪安全規範。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "President Signs Cruise Ship Safety Bill into Law",
+          "publisher": "Office of U.S. Rep. Jim Himes",
+          "url": "https://himes.house.gov/?p=2270",
+          "publishedAt": "2010-07-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-04",
+      "datePrecision": "day",
+      "title": "家屬懸賞10萬美元",
+      "detail": "在失蹤九週年前夕，史密斯家屬提供10萬美元懸賞，徵求能導致相關人士被捕定罪的線索；CBS《48 Hours》於7月5日播出專題。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New $100K reward in case of vanished cruiseship honeymooner",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/new-100k-reward-in-case-of-george-smith-vanished-cruiseship-honeymooner/",
+          "publishedAt": "2014-07-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-01",
+      "datePrecision": "month",
+      "title": "FBI結束調查",
+      "detail": "FBI康乃狄克分部以證據不足以證明謀殺為由結束調查，並表示死亡可能是意外；家屬表示「憤怒且厭惡」，計畫尋求將案件移轉至其他司法管轄區。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FBI closes probe of vanished cruise ship honeymooner",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/fbi-closes-probe-into-vanished-cruise-ship-honeymooner/",
+          "publishedAt": "2015-01-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-12",
+      "datePrecision": "month",
+      "title": "關鍵證人格雷格·羅森伯格遭槍殺",
+      "detail": "最後與史密斯同歡、稱曾送他回艙房的四名年輕男子之一格雷格·羅森伯格，在佛州戴維（Davie）住處外遭槍殺，該案尚無人被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Was a Connecticut man who disappeared during his honeymoon cruise murdered at sea?",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/murder-at-sea-the-case-of-missing-honeymooner-george-smith",
+          "publishedAt": "2015-07-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-13",
+      "datePrecision": "day",
+      "title": "CBS《48 Hours》更新本案專題",
+      "detail": "CBS《48 Hours》於2025年9月13日更新本案報導，指出FBI仍維持結案、至今無人因史密斯失蹤被起訴，並公布線索專線。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Was a Connecticut man who disappeared during his honeymoon cruise murdered at sea?",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/murder-at-sea-the-case-of-missing-honeymooner-george-smith",
+          "publishedAt": "2025-09-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "中繼資料的地點「卡納維拉爾港」有誤：失蹤發生於地中海航程中、希臘與土耳其之間的愛琴海（皇家加勒比「海洋光輝號」）。FBI結案日期來源有出入：CBS於2015-01-07即報導結案，《48 Hours》頁面則寫2015年1月9日，故採月份精度。CBS《48 Hours》頁面原播出於2015-07-04、2025-09-13更新，羅森伯格遭槍殺一事引用的是該頁更新後內容。NBC頁面標示2005-09-16但內文提及之後的事件，故未填發布日期。2025年更新除重新整理案情外，未見實質新證據。"
+}

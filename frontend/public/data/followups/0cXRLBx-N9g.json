@@ -1,0 +1,155 @@
+{
+  "id": "0cXRLBx-N9g",
+  "caseName": "泰坦號觀光潛艇事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "美國海岸警衛隊海事調查委員會（2025年8月）與美國國家運輸安全委員會（2025年10月）皆已發布最終報告，認定OceanGate工程與安全管理缺失導致潛艇內爆，事故原本可以避免；OceanGate已停止營運。",
+  "events": [
+    {
+      "date": "2023-06-18",
+      "datePrecision": "day",
+      "title": "泰坦號下潛途中失聯",
+      "detail": "OceanGate的泰坦號潛艇載5人前往鐵達尼號殘骸，6月18日下潛途中失聯；罹難者為執行長Stockton Rush、Shahzada Dawood與Suleman Dawood父子、Hamish Harding及Paul-Henri Nargeolet。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Presumed human remains' found in wreckage of Titanic tourist sub, U.S. Coast Guard says",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/presumed-human-remains-found-in-wreckage-of-titanic-tourist-sub-u-s-coast-guard-says",
+          "lang": "en",
+          "publishedAt": "2023-06-28"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-22",
+      "datePrecision": "day",
+      "title": "鐵達尼號附近發現殘骸區",
+      "detail": "美國海岸警衛隊表示，搜救的水下載具在鐵達尼號殘骸附近發現殘骸區，艇上共有5人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Debris field found in search for missing Titan submersible, Coast Guard says",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/debris-field-found-in-search-for-missing-titan-submersible-coast-guard-says",
+          "lang": "en",
+          "publishedAt": "2023-06-22"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-28",
+      "datePrecision": "day",
+      "title": "尋獲疑似遺骸，殘骸運抵聖約翰斯",
+      "detail": "美國海岸警衛隊宣布在打撈的殘骸中尋獲「推定人類遺骸」；扭曲的潛艇殘骸同日在紐芬蘭聖約翰斯的加拿大海岸警衛隊碼頭卸下。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Presumed human remains' found in wreckage of Titanic tourist sub, U.S. Coast Guard says",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/presumed-human-remains-found-in-wreckage-of-titanic-tourist-sub-u-s-coast-guard-says",
+          "lang": "en",
+          "publishedAt": "2023-06-28"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-06",
+      "datePrecision": "day",
+      "title": "OceanGate暫停所有營運",
+      "detail": "OceanGate在官網宣布已暫停所有探勘與商業營運；美國海岸警衛隊表示泰坦號並非美國籍船舶，也從未取得其認證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Oceangate owner suspends operations",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/oceangate-owner-suspends-operations",
+          "lang": "en",
+          "publishedAt": "2023-07-06"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-10",
+      "datePrecision": "day",
+      "title": "再度打撈到殘骸與疑似遺骸",
+      "detail": "美國海岸警衛隊宣布再次打撈到泰坦號殘骸及推定人類遺骸，包括完整的鈦合金尾端蓋，並交由美國醫療人員分析。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "More presumed human remains recovered from deadly submersible implosion, Coast Guard says",
+          "publisher": "KUTV (The National Desk)",
+          "url": "https://kutv.com/news/nation-world/more-presumed-human-remains-recovered-from-deadly-submersible-implosion-coast-guard-says-oceangate-titanic-debris-found-evidence-forensic-testing-salvage-mission-marine-safety-engineers",
+          "lang": "en",
+          "publishedAt": "2023-10-10"
+        }
+      ]
+    },
+    {
+      "date": "2024-08",
+      "datePrecision": "month",
+      "title": "Nargeolet家屬求償5000萬美元",
+      "detail": "罹難者Paul-Henri Nargeolet的家屬在華盛頓州金郡對OceanGate及Rush遺產提起過失致死訴訟，求償5000萬美元，指控公司隱瞞潛艇缺陷。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Family of French explorer who died in OceanGate's Titan submarine disaster sues for $50 million",
+          "publisher": "CBS News",
+          "url": "https://cbsnews.com/news/titan-sub-titanic-oceangate-paul-henri-nargeolet-lawsuit",
+          "lang": "en",
+          "publishedAt": "2024-08-08"
+        }
+      ]
+    },
+    {
+      "date": "2024-09",
+      "datePrecision": "month",
+      "title": "海岸警衛隊舉行兩週公開聽證",
+      "detail": "海事調查委員會舉行為期兩週的公開聽證，前營運主管David Lochridge等二十多名證人作證，揭露安全疑慮遭忽視、設備問題頻傳等內容。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Titan implosion: Highlights from the Coast Guard's weekslong hearing",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/titan-implosion-coast-guard-hearing-highlights/story?id=114296878",
+          "lang": "en",
+          "publishedAt": "2024-09-28"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-05",
+      "datePrecision": "day",
+      "title": "海岸警衛隊報告：悲劇原可避免",
+      "detail": "美國海岸警衛隊海事調查委員會發布最終報告，主席Jason Neubauer表示這起事故與5條人命的損失「原本可以避免」，並指出OceanGate重利益輕安全、未嚴格測試船殼。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Titan submersible disaster that killed 5 people was 'preventable,' Coast Guard report says",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/loss-five-lives-was-preventable-according-report-titan-submersible-rcna223096",
+          "lang": "en",
+          "publishedAt": "2025-08-05"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-15",
+      "datePrecision": "day",
+      "title": "NTSB最終報告公布",
+      "detail": "美國國家運輸安全委員會發布最終報告，認定OceanGate工程流程不當，碳纖維壓力殼存在多項缺陷，先前下潛造成的分層損傷導致第88次下潛時局部挫曲而內爆。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Titan submersible was damaged in previous dives before fatal implosion, NTSB finds",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/titan-submersible-damaged-previous-dives-fatal-implosion-ntsb-report",
+          "lang": "en",
+          "publishedAt": "2025-10-16"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "事故地點位於北大西洋鐵達尼號殘骸附近、距紐芬蘭聖約翰斯約700公里的公海，並非加拿大境內。Nargeolet家屬訴訟提出日期，報導僅稱為「週二」（推算約為2024年8月6日），故以月份呈現。美國海岸警衛隊官方新聞稿頁面無法開啟，改以新聞報導為來源。"
+}

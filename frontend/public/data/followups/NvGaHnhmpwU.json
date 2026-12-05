@@ -1,0 +1,119 @@
+{
+  "id": "NvGaHnhmpwU",
+  "caseName": "弗蘭克·布拉薩偽鈔案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Frank Bourassa 以交出剩餘偽鈔換取輕判、未被引渡美國，之後轉型防偽顧問；2023年 Crave 推出其紀錄片，他本人於2024年1月病逝。",
+  "events": [
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "在魁北克農場開始印製美元偽鈔",
+      "detail": "Bourassa 於2008至2010年間在魁北克一處農場的非法印刷廠印製約1,250萬張20美元偽鈔，面額合計約2.5億美元，並以面額三成價格出售，被金氏世界紀錄列為個人最大規模偽鈔案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Largest counterfeiting operation (individual)",
+          "publisher": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/762611-largest-counterfeiting-operation-individual",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-05-23",
+      "datePrecision": "day",
+      "title": "加拿大騎警與美國特勤局搗破偽鈔集團",
+      "detail": "加拿大皇家騎警聯同美國特勤局及魁北克省警在三河市（Trois-Rivières）與德拉蒙維爾一帶搜查6處地點，拘捕4人，檢獲約94.9萬美元的20美元偽鈔；42歲的 François Bourassa 被控製造、持有及分銷偽鈔。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Counterfeiting Ring Dismantled in Trois-Rivières by the RCMP and US Secret Service",
+          "publisher": "Royal Canadian Mounted Police (via CNW Telbec)",
+          "url": "https://newswire.ca/news-releases/counterfeiting-ring-dismantled-in-trois-rivieres-by-the-rcmp-and-us-secret-service-510275221.html",
+          "publishedAt": "2012-05-24",
+          "lang": "en"
+        },
+        {
+          "title": "Largest counterfeiting operation (individual)",
+          "publisher": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/762611-largest-counterfeiting-operation-individual",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014",
+      "datePrecision": "year",
+      "title": "交出約2億美元偽鈔換取輕判",
+      "detail": "據 Bourassa 本人說法，他交出剩餘約2億美元偽鈔、印版與特殊紙張，換得加拿大不將他引渡美國，最終只坐牢約一個半月並被處小額罰款；約5,000萬美元已售出的偽鈔始終未尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How the 'world's best counterfeiter' got away with $50 million, even though he was caught",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2014/10/30/20551634/how-the-world-s-best-counterfeiter-got-away-with-50-million-even-though-he-was-caught",
+          "publishedAt": "2014-10-30",
+          "lang": "en"
+        },
+        {
+          "title": "Counterfeit Investigation: Can You Spot the Fake $20?",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/blogs/headlines/2014/05/counterfeit-investigation-can-you-spot-the-fake-20",
+          "publishedAt": "2014-05-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-22",
+      "datePrecision": "day",
+      "title": "Crave 推出紀錄片《Frank Bourassa et ses faux millions》",
+      "detail": "Bell Média 旗下 Crave 上架三集紀錄片，由 Alexis Chartrand 執導、Casadel Films 製作，由 Bourassa 本人及記者、警察與偽鈔專家講述此案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "FRANK BOURASSA ET SES FAUX MILLIONS : La fascinante histoire du maître de la contrefaçon d'argent sur Crave dès le 22 novembre",
+          "publisher": "Bell Média",
+          "url": "https://www.bellmedia.ca/fr/salle-de-presse/presse/frank-bourassa-et-ses-faux-millions-la-fascinante-histoire-du-maitre-de-la-contrefacon-dargent-sur-crave-des-le-22-novembre/",
+          "publishedAt": "2023-11-20",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2024-01",
+      "datePrecision": "month",
+      "title": "Frank Bourassa 病逝",
+      "detail": "《Le Nouvelliste》報導 Bourassa 健康多年欠佳、近月惡化，於2024年1月底的一個週二早上去世，家屬證實死訊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Fausse monnaie: Frank Bourassa est décédé",
+          "publisher": "Le Nouvelliste",
+          "url": "https://www.lenouvelliste.ca/actualites/2024/01/31/fausse-monnaie-le-criminel-frank-bourassa-est-decede-4ZP3YKBXOVCQZNZZIVX6B3FPLY/",
+          "publishedAt": "2024-01-31",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-02",
+      "datePrecision": "day",
+      "title": "Canal D 播出紀錄片致意",
+      "detail": "Bourassa 去世後，Bell Média 宣布 Canal D 自2024年2月2日起每週五晚上9點播出該紀錄片。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "FRANK BOURASSA ET SES FAUX MILLIONS : dès demain à 21 h sur Canal D",
+          "publisher": "Bell Média",
+          "url": "https://www.bellmedia.ca/fr/salle-de-presse/presse/frank-bourassa-et-ses-faux-millions-des-demain-a-21-h-sur-canal-d/",
+          "publishedAt": "2024-02-01",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片 metadata 的城市「多倫多」有誤：Bourassa 來自魁北克省三河市（Trois-Rivières），印製地點在魁北克；2008年為開始印製的年份，被捕在2012年5月。騎警新聞稿使用的名字是 François Bourassa，金氏世界紀錄所記被捕日期（2012-05-23）與之吻合。輕判協議的確切日期與罰款金額未找到法院文件或明確報導，各媒體說法不一（Deseret 引 GQ 稱1,500元，VICE 稱1,350加元），「坐牢約六週」主要源自 Bourassa 本人說法；Deseret 誤寫他於2014年被捕。死亡日期報導僅稱「週二早上」，推算應為2024年1月30日，故僅標示月份。"
+}

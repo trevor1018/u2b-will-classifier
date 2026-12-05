@@ -1,0 +1,112 @@
+{
+  "id": "9hIcHafuJOg",
+  "caseName": "戴娜·薩特菲爾德案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已破案：Jonothan C. Vick 於2006年被判謀殺、一級性侵與綁架罪成立，處無期徒刑；2009年州上訴法院維持定罪。影片發布後未找到司法上的新進展。",
+  "events": [
+    {
+      "date": "1995-07-31",
+      "datePrecision": "day",
+      "title": "美容院老闆戴娜在店內遇害",
+      "detail": "27歲、育有兩名子女的美容院老闆戴娜·薩特菲爾德在南卡羅來納州Roebuck的自家美容院遇害。一名上門推銷員事後目擊一名年輕男子從窗戶跳出，警方發現她被吊掛在熱水器上。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A Decade Passes Before Beauty Salon Owner's Killer Is Caught — Even With An Eyewitness",
+          "publisher": "Oxygen (NBCUniversal)",
+          "url": "https://oxygen.com/in-ice-cold-blood/crime-news/dana-satterfield-cold-case-solved-jonathan-vick-is-killer",
+          "publishedAt": "2021-03-21",
+          "lang": "en"
+        },
+        {
+          "title": "State v. Vick, 384 S.C. 189, 682 S.E.2d 275 (S.C. Ct. App. 2009)",
+          "publisher": "vLex（南卡羅來納州上訴法院判決全文）",
+          "url": "https://case-law.vlex.com/vid/state-v-vick-no-888865855",
+          "publishedAt": "2009-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "知情者沉默十年後出面，DNA比對吻合",
+      "detail": "Vick的高中友人David Michael Pace多年來僅匿名提供線索，2005年在與戴娜女兒偶遇後終於正式出面，指Vick案發當晚曾打算去找戴娜，並在案發數日後威脅他。警方取得Pace書面證詞與Vick的DNA，比對與強暴採證樣本吻合。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Vick, 384 S.C. 189, 682 S.E.2d 275 (S.C. Ct. App. 2009)",
+          "publisher": "vLex（南卡羅來納州上訴法院判決全文）",
+          "url": "https://case-law.vlex.com/vid/state-v-vick-no-888865855",
+          "publishedAt": "2009-06-25",
+          "lang": "en"
+        },
+        {
+          "title": "A Decade Passes Before Beauty Salon Owner's Killer Is Caught — Even With An Eyewitness",
+          "publisher": "Oxygen (NBCUniversal)",
+          "url": "https://oxygen.com/in-ice-cold-blood/crime-news/dana-satterfield-cold-case-solved-jonathan-vick-is-killer",
+          "publishedAt": "2021-03-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-11",
+      "datePrecision": "month",
+      "title": "陪審團判Vick全部罪名成立",
+      "detail": "審判於2006年11月展開，陪審團討論不到20分鐘即判定Vick謀殺、性侵與綁架罪成立。法官判處謀殺罪無期徒刑，性侵與綁架各30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A Decade Passes Before Beauty Salon Owner's Killer Is Caught — Even With An Eyewitness",
+          "publisher": "Oxygen (NBCUniversal)",
+          "url": "https://oxygen.com/in-ice-cold-blood/crime-news/dana-satterfield-cold-case-solved-jonathan-vick-is-killer",
+          "publishedAt": "2021-03-21",
+          "lang": "en"
+        },
+        {
+          "title": "State v. Vick, 384 S.C. 189, 682 S.E.2d 275 (S.C. Ct. App. 2009)",
+          "publisher": "vLex（南卡羅來納州上訴法院判決全文）",
+          "url": "https://case-law.vlex.com/vid/state-v-vick-no-888865855",
+          "publishedAt": "2009-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-25",
+      "datePrecision": "day",
+      "title": "州上訴法院維持定罪、撤銷綁架罪刑期",
+      "detail": "南卡羅來納州上訴法院就Vick的上訴作出部分維持、部分撤銷的判決；後續判例引述本案時，指其因同一被害人的謀殺與綁架不得分別處罰而撤銷綁架罪刑期。2009年9月17日駁回重審聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Vick, 384 S.C. 189, 682 S.E.2d 275 (S.C. Ct. App. 2009)",
+          "publisher": "vLex（南卡羅來納州上訴法院判決全文）",
+          "url": "https://case-law.vlex.com/vid/state-v-vick-no-888865855",
+          "publishedAt": "2009-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-21",
+      "datePrecision": "day",
+      "title": "Oxygen紀實節目《In Ice Cold Blood》專題報導本案",
+      "detail": "Oxygen刊出配合其紀實節目《In Ice Cold Blood》的專文，回顧此案如何因戴娜女兒與Pace的偶遇而在十年後破案，並提到戴娜的女兒後來成為被害人權益倡議者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A Decade Passes Before Beauty Salon Owner's Killer Is Caught — Even With An Eyewitness",
+          "publisher": "Oxygen (NBCUniversal)",
+          "url": "https://oxygen.com/in-ice-cold-blood/crime-news/dana-satterfield-cold-case-solved-jonathan-vick-is-killer",
+          "publishedAt": "2021-03-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "兇手名字在法院文件中拼作「Jonothan」，媒體多拼作「Jonathan」。影片發布後唯一可確認的後續是2021年Oxygen節目專題；未找到逮捕確切日期、假釋或再審等新進展的可靠報導。網路上「2035年前不得假釋」、在Ridgeland監獄服刑等說法僅見於低可信度網站，未採用。另有第四巡迴上訴法院2016年駁回其人身保護令上訴的紀錄，但該文件無法開啟確認，故未列入。2026年11月有報導指南卡州1996年前犯下暴力罪的受刑人可頻繁申請假釋聽證，但未見與本案相關的具體報導。"
+}

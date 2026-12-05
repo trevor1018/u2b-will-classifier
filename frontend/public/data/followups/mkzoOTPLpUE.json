@@ -1,0 +1,135 @@
+{
+  "id": "mkzoOTPLpUE",
+  "caseName": "理查德·霍格蘭失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "霍格蘭於2016年在佛州被捕，2017年認罪，服刑後回到印第安納州，2018年被法院命令支付約186萬美元子女扶養費；影片發布後查無可靠的新進展。",
+  "events": [
+    {
+      "date": "1993-02-10",
+      "datePrecision": "day",
+      "title": "霍格蘭自印第安納波利斯失蹤",
+      "detail": "理查德·霍格蘭當天打電話給妻子說身體不適要去急診，之後下落不明，沒有帶衣物或外套。他的車後來在印第安納波利斯機場被找到，但查無他搭機的紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Indianapolis man found living under dead man's identity 23 years later",
+          "publisher": "WRTV",
+          "url": "https://www.wrtv.com/news/local-news/missing-man-found-living-under-dead-mans-identity-23-years-later",
+          "publishedAt": "2016-10-29",
+          "lang": "en"
+        },
+        {
+          "title": "Decades ago he abandoned his family, assumed a new identity",
+          "publisher": "HeraldNet (The Washington Post)",
+          "url": "https://www.heraldnet.com/nation-world/decades-ago-he-abandoned-his-family-assumed-a-new-identity",
+          "publishedAt": "2018-05-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "家屬聲請宣告死亡",
+      "detail": "霍格蘭失蹤約十年後，家屬向印第安納州申請，他被依法宣告死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Decades ago he abandoned his family, assumed a new identity",
+          "publisher": "HeraldNet (The Washington Post)",
+          "url": "https://www.heraldnet.com/nation-world/decades-ago-he-abandoned-his-family-assumed-a-new-identity",
+          "publishedAt": "2018-05-31",
+          "lang": "en"
+        },
+        {
+          "title": "Florida man charged with living secret double-life for years",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/florida-man-charged-with-living-secret-double-life-for-years",
+          "publishedAt": "2016-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "死者姪子透過Ancestry.com發現異狀",
+      "detail": "1991年溺斃的漁夫泰瑞·西曼斯基的姪子在Ancestry.com查家譜時，發現叔叔在下葬後竟有結婚紀錄；家屬隔了約三年才向警方通報。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Decades ago he abandoned his family, assumed a new identity",
+          "publisher": "HeraldNet (The Washington Post)",
+          "url": "https://www.heraldnet.com/nation-world/decades-ago-he-abandoned-his-family-assumed-a-new-identity",
+          "publishedAt": "2018-05-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-07",
+      "datePrecision": "month",
+      "title": "佛州帕斯科郡警方逮捕霍格蘭",
+      "detail": "帕斯科郡警長辦公室宣布逮捕以「泰瑞·西曼斯基」身分在坦帕灣地區生活二十多年的霍格蘭，並以身分盜用罪名起訴。他冒用死者的死亡證明取得出生證明與駕照，在佛州再婚生子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Florida man charged with living secret double-life for years",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/florida-man-charged-with-living-secret-double-life-for-years",
+          "publishedAt": "2016-07-22",
+          "lang": "en"
+        },
+        {
+          "title": "Missing Indianapolis man found living under dead man's identity 23 years later",
+          "publisher": "WRTV",
+          "url": "https://www.wrtv.com/news/local-news/missing-man-found-living-under-dead-mans-identity-23-years-later",
+          "publishedAt": "2016-10-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02",
+      "datePrecision": "month",
+      "title": "霍格蘭認罪加重身分盜用罪",
+      "detail": "霍格蘭於2017年2月承認加重身分盜用罪，入監服刑近兩年後返回印第安納州。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Decades ago he abandoned his family, assumed a new identity",
+          "publisher": "HeraldNet (The Washington Post)",
+          "url": "https://www.heraldnet.com/nation-world/decades-ago-he-abandoned-his-family-assumed-a-new-identity",
+          "publishedAt": "2018-05-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-16",
+      "datePrecision": "day",
+      "title": "法院命其支付約186萬美元子女扶養費",
+      "detail": "印第安納州漢密爾頓郡法院裁定霍格蘭須向前妻及兩名兒子支付約186萬美元的扶養費；由於其資產牽涉與佛州妻子的離婚程序，家屬能否實際取得仍不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Florida Man Believed Dead Must Pay $2 Million In Child Support",
+          "publisher": "Patch",
+          "url": "https://patch.com/florida/landolakes/florida-man-believed-dead-must-pay-2-million-child-support",
+          "publishedAt": "2018-05-21",
+          "lang": "en"
+        },
+        {
+          "title": "Decades ago he abandoned his family, assumed a new identity",
+          "publisher": "HeraldNet (The Washington Post)",
+          "url": "https://www.heraldnet.com/nation-world/decades-ago-he-abandoned-his-family-assumed-a-new-identity",
+          "publishedAt": "2018-05-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片中繼資料的案發年份1998有誤，可靠報導皆指霍格蘭於1993年2月失蹤。2016年WRTV報導時他仍否認犯行（not guilty），之後於2017年2月認罪；HeraldNet轉載《華盛頓郵報》稱他服刑於聯邦監獄，未見其他來源交叉確認。影片發布（2021-03-09）後未找到可靠媒體的新報導。"
+}

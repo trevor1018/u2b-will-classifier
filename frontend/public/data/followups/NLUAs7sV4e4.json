@@ -1,0 +1,169 @@
+{
+  "id": "NLUAs7sV4e4",
+  "caseName": "加州沙漠發現人類遺骨案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "此案應為 McStay 一家四口命案：Joseph McStay 的生意夥伴 Charles「Chase」Merritt 2019年被定罪、2020年被判死刑，因加州暫停執行死刑而仍在聖地牙哥的監獄服刑，並稱正準備提出人身保護令申請；目前未見法院推翻判決的報導。",
+  "events": [
+    {
+      "date": "2010-02",
+      "datePrecision": "month",
+      "title": "McStay 一家四口最後一次被人見到",
+      "detail": "Joseph 與 Summer McStay 夫婦及兩名幼子最後一次有人見到或聯絡上是在2010年2月4日，2月15日被報失蹤；一家人住在聖地牙哥郡 Fallbrook。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'You Are a Baby Killer': Calif. Man Sentenced to Death for Killing Family of 4",
+          "publisher": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/national-international/sentencing-hearing-resumes-for-man-who-killed-mcstay-family/2295708/",
+          "publishedAt": "2020-01-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-02",
+      "datePrecision": "month",
+      "title": "家用休旅車在美墨邊境附近被尋獲",
+      "detail": "一家人失蹤四天後，他們的休旅車在靠近墨西哥邊境的聖地牙哥一處購物中心被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 Of 4 Sets Of Remains Found In Victorville Desert Identified As Joseph, Summer McStay",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/family-remains-found-in-victorville-desert-belong-to-joseph-summer-mcstay",
+          "publishedAt": "2013-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-11",
+      "datePrecision": "month",
+      "title": "機車騎士在沙漠中發現兩處淺墳",
+      "detail": "一名機車騎士在 Victorville 外的沙漠發現一個小頭骨，警方隨後在兩處淺墳中找到四具遺骸，地點位於 Quarry Road 與15號公路之間的莫哈韋沙漠西南緣。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 Of 4 Sets Of Remains Found In Victorville Desert Identified As Joseph, Summer McStay",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/family-remains-found-in-victorville-desert-belong-to-joseph-summer-mcstay",
+          "publishedAt": "2013-11-15",
+          "lang": "en"
+        },
+        {
+          "title": "Remains Of McStay Family Found, Sheriff Calls It Homicide",
+          "publisher": "KJZZ",
+          "url": "https://www.kjzz.org/2013-11-15/content-9245-remains-mcstay-family-found-sheriff-calls-it-homicide",
+          "publishedAt": "2013-11-15",
+          "lang": "en"
+        },
+        {
+          "title": "How a California family's 2010 disappearance ended with a shocking discovery",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/how-california-familys-2010-disappearance-ended-shocking-discovery/17930699/",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-11-15",
+      "datePrecision": "day",
+      "title": "確認遺骸為 McStay 夫婦，列為他殺",
+      "detail": "警方以牙科紀錄確認其中兩具遺骸為 Joseph（40歲）與 Summer McStay（43歲），另兩具相信為其兩名兒子，夫婦死因被列為他殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 Of 4 Sets Of Remains Found In Victorville Desert Identified As Joseph, Summer McStay",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/family-remains-found-in-victorville-desert-belong-to-joseph-summer-mcstay",
+          "publishedAt": "2013-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-11-05",
+      "datePrecision": "day",
+      "title": "生意夥伴 Chase Merritt 被捕",
+      "detail": "聖伯納迪諾郡警長部門逮捕 Joseph McStay 的生意夥伴 Charles「Chase」Merritt，檢方提出四項謀殺罪；警方指一家人在 Fallbrook 住處遭鈍器擊殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheriff announces arrest in McStay family homicides",
+          "publisher": "San Bernardino County",
+          "url": "https://main.sbcounty.gov/2014/11/07/sheriff-announces-arrest-in-mcstay-family-homicides/",
+          "publishedAt": "2014-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-06-10",
+      "datePrecision": "day",
+      "title": "陪審團裁定四項謀殺罪成立",
+      "detail": "陪審團裁定 Merritt 四項謀殺罪成立，其後建議對殺害 Summer 及兩名幼子判處死刑、對殺害 Joseph 判處終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'You Are a Baby Killer': Calif. Man Sentenced to Death for Killing Family of 4",
+          "publisher": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/national-international/sentencing-hearing-resumes-for-man-who-killed-mcstay-family/2295708/",
+          "publishedAt": "2020-01-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-01-21",
+      "datePrecision": "day",
+      "title": "Merritt 被判死刑",
+      "detail": "法官駁回辯方減刑動議，依陪審團建議就三名被害人判處 Merritt 死刑，殺害 Joseph McStay 部分判終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'You Are a Baby Killer': Calif. Man Sentenced to Death for Killing Family of 4",
+          "publisher": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/national-international/sentencing-hearing-resumes-for-man-who-killed-mcstay-family/2295708/",
+          "publishedAt": "2020-01-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-03",
+      "datePrecision": "day",
+      "title": "ABC《20/20》專題播出，Merritt 稱將申請人身保護令",
+      "detail": "ABC《20/20》播出〈What Happened to the McStays?〉。Merritt 在聖地牙哥的監獄受訪，堅稱無辜，表示正準備提出人身保護令申請，指控檢方失當、司法錯誤及律師辯護無效等；由於加州暫停執行死刑，他將繼續服刑而不會被處決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "How a California family's 2010 disappearance ended with a shocking discovery",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/how-california-familys-2010-disappearance-ended-shocking-discovery/17930699/",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "ABC News 推出同名真實犯罪 Podcast",
+      "detail": "ABC News 推出由 Ashan Singh 主持的 Podcast《What Happened to the McStays?》，回顧2010年一家人失蹤案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New podcast looks at 2010 disappearance of McStay family",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/video/135544757/",
+          "publishedAt": "2026-08-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "身分判定：cases.json 的影片說明提到機車騎士在加州沙漠公路旁小路發現兩個土坑、內有無法辨認的人類骸骨，與 CBS Los Angeles、KJZZ 及 ABC7 報導的 McStay 案（2013年11月機車騎士在 Victorville 附近莫哈韋沙漠發現、兩處淺墳共四具遺骸）吻合，因此認定為此案。metadata 的案發年份1981年有誤，實際為2010年失蹤、2013年尋獲遺骸。CBS 報導對淺墳數量前後寫法不一（一處／兩處），但警長在 KJZZ 引述中明確表示是兩處。ABC7 2025年報導稱 Merritt「2019年被判死刑」，實際為2019年定罪、2020年1月判刑。截至查證日，未找到可靠報導指出加州最高法院已就其自動上訴或人身保護令申請作出裁決。"
+}
