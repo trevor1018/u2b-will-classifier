@@ -1,5 +1,8 @@
+import { useEffect, useState } from "react";
 import { Github, Search, SlidersHorizontal, X, Youtube } from "lucide-react";
 import { activeFilterCount, useFilteredCases, useStore } from "../lib/store";
+
+const SEARCH_DEBOUNCE_MS = 150;
 
 /** Condensed top bar: brand + result count, search, filter-panel toggle and
  *  outbound links. One row from `md` up (incl. landscape phones); portrait
@@ -13,6 +16,17 @@ export function Header() {
   const panelOpen = useStore((s) => s.filterPanelOpen);
   const setPanelOpen = useStore((s) => s.setFilterPanelOpen);
   const nActive = useStore(activeFilterCount);
+
+  // The box updates on every keystroke; the filter (and the map redraw it
+  // triggers) only runs once typing pauses, which keeps typing responsive on
+  // slow phones.
+  const [draft, setDraft] = useState(searchText);
+  useEffect(() => setDraft(searchText), [searchText]);
+  useEffect(() => {
+    if (draft === searchText) return;
+    const t = window.setTimeout(() => setSearchText(draft), SEARCH_DEBOUNCE_MS);
+    return () => window.clearTimeout(t);
+  }, [draft, searchText, setSearchText]);
 
   return (
     <header className="z-30 flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2 border-b border-ink-700/60 bg-ink-950/95 px-3 py-2 backdrop-blur">
@@ -42,15 +56,21 @@ export function Header() {
           <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-gray-500" />
           <input
             type="search"
-            value={searchText}
-            onChange={(e) => setSearchText(e.target.value)}
-            placeholder="搜尋標題、案件名、國家、城市…"
+            value={draft}
+            onChange={(e) => setDraft(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") setSearchText(draft);
+            }}
+            placeholder="搜尋標題、案件名、國家、城市、類型…"
             aria-label="搜尋案件"
             className="w-full rounded-md border border-ink-700 bg-ink-900 py-1.5 pl-8 pr-8 text-sm placeholder:text-gray-500 focus:border-accent-neon focus:outline-none [&::-webkit-search-cancel-button]:hidden"
           />
-          {searchText && (
+          {draft && (
             <button
-              onClick={() => setSearchText("")}
+              onClick={() => {
+                setDraft("");
+                setSearchText("");
+              }}
               aria-label="清除搜尋"
               className="absolute right-1.5 top-1/2 -translate-y-1/2 rounded p-0.5 text-gray-500 hover:text-gray-200"
             >

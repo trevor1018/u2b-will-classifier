@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Sparkles, SlidersHorizontal, X } from "lucide-react";
 import { activeFilterCount, applyFilters, caseCountries, DESKTOP_QUERY, useStore } from "../lib/store";
 import { useMediaQuery } from "../lib/useMediaQuery";
@@ -86,6 +86,8 @@ function FilterContent() {
   const statuses = useStore((s) => s.statuses);
   const country = useStore((s) => s.country);
   const yearRange = useStore((s) => s.yearRange);
+  const includeUndated = useStore((s) => s.includeUndated);
+  const setIncludeUndated = useStore((s) => s.setIncludeUndated);
   const searchText = useStore((s) => s.searchText);
   const onlyFollowups = useStore((s) => s.onlyFollowups);
   const followupCaseIds = useStore((s) => s.followupCaseIds);
@@ -130,6 +132,7 @@ function FilterContent() {
       statuses,
       country,
       yearRange,
+      includeUndated,
       searchText,
       onlyFollowups,
       followupCaseIds,
@@ -139,11 +142,20 @@ function FilterContent() {
       types: countBy(applyFilters(inputs, "caseType"), (c) => [c.caseType]),
       statuses: countBy(applyFilters(inputs, "status"), (c) => [c.status]),
       countries: countBy(applyFilters(inputs, "country"), caseCountries),
+      undated: applyFilters(inputs, "year").filter((c) => c.crimeYear == null).length,
       active: activeFilterCount(inputs) > 0 || searchText.trim() !== "",
     };
-  }, [cases, caseTypes, statuses, country, yearRange, searchText, onlyFollowups, followupCaseIds]);
-
-  const [yLow, yHigh] = yearRange ?? [stats.minYear, stats.maxYear];
+  }, [
+    cases,
+    caseTypes,
+    statuses,
+    country,
+    yearRange,
+    includeUndated,
+    searchText,
+    onlyFollowups,
+    followupCaseIds,
+  ]);
 
   return (
     <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain px-4 py-3">
@@ -187,27 +199,24 @@ function FilterContent() {
       </Section>
 
       <Section label="YEAR" title="案發年份">
-        <input
-          type="number"
-          inputMode="numeric"
-          aria-label="起始年份"
-          value={yLow}
-          min={stats.minYear}
-          max={yHigh}
-          onChange={(e) => setYearRange([Number(e.target.value), yHigh])}
-          className="w-20 rounded border border-ink-700 bg-ink-950 px-2 py-1 text-center text-xs"
+        <YearRangeInputs
+          range={yearRange}
+          minYear={stats.minYear}
+          maxYear={stats.maxYear}
+          onChange={setYearRange}
         />
-        <span className="text-xs text-gray-500">—</span>
-        <input
-          type="number"
-          inputMode="numeric"
-          aria-label="結束年份"
-          value={yHigh}
-          min={yLow}
-          max={stats.maxYear}
-          onChange={(e) => setYearRange([yLow, Number(e.target.value)])}
-          className="w-20 rounded border border-ink-700 bg-ink-950 px-2 py-1 text-center text-xs"
-        />
+        {yearRange && (
+          <label className="flex w-full cursor-pointer items-center gap-1.5 text-xs text-gray-400">
+            <input
+              type="checkbox"
+              checked={includeUndated}
+              onChange={(e) => setIncludeUndated(e.target.checked)}
+              className="accent-accent-neon"
+            />
+            含年份不詳
+            <span className="font-mono text-[10px] opacity-70">({facets.undated})</span>
+          </label>
+        )}
       </Section>
 
       {/* Single select; click again to clear. Selecting also flies the map
@@ -246,6 +255,97 @@ function FilterContent() {
         。所有案件資料為頻道介紹過之公開內容；本站僅彙整 metadata + 縮圖 + 連回原影片，未重製內容、非營利。
       </p>
     </div>
+  );
+}
+
+/** Parse a year box. Returns null for empty or non-numeric input. */
+function parseYear(text: string): number | null {
+  const t = text.trim();
+  if (!/^\d+$/.test(t)) return null;
+  return Number(t);
+}
+
+/** Normalise a [low, high] pair: clamp to the data's bounds and swap the
+ *  ends if they arrive inverted. */
+function normaliseRange(low: number, high: number, min: number, max: number): [number, number] {
+  const clamp = (y: number) => Math.min(max, Math.max(min, y));
+  const a = clamp(low);
+  const b = clamp(high);
+  return a <= b ? [a, b] : [b, a];
+}
+
+/** Two year boxes backed by local drafts, so the user can type freely
+ *  (empty, half-typed "19", out-of-range) without the filter jumping. A draft
+ *  is applied as soon as it forms a valid in-range, non-inverted pair; on
+ *  blur/Enter it is clamped and swapped into shape, or reverted to the last
+ *  valid value when empty. */
+function YearRangeInputs({
+  range,
+  minYear,
+  maxYear,
+  onChange,
+}: {
+  range: [number, number] | null;
+  minYear: number;
+  maxYear: number;
+  onChange: (r: [number, number]) => void;
+}) {
+  const [low, high] = range ?? [minYear, maxYear];
+  const [draft, setDraft] = useState<[string, string]>([String(low), String(high)]);
+
+  // Re-sync when the committed range changes from outside (clear filters,
+  // normalisation on blur, new data bounds).
+  useEffect(() => {
+    setDraft([String(low), String(high)]);
+  }, [low, high]);
+
+  const edit = (i: 0 | 1, text: string) => {
+    const next: [string, string] = i === 0 ? [text, draft[1]] : [draft[0], text];
+    setDraft(next);
+    const y = parseYear(text);
+    if (y === null || y < minYear || y > maxYear) return;
+    const pair: [number, number] = i === 0 ? [y, high] : [low, y];
+    if (pair[0] <= pair[1]) onChange(pair);
+  };
+
+  const commit = () => {
+    const a = parseYear(draft[0]) ?? low;
+    const b = parseYear(draft[1]) ?? high;
+    const pair = normaliseRange(a, b, minYear, maxYear);
+    if (pair[0] !== low || pair[1] !== high || range === null) {
+      // Leaving both boxes at the full span is not a filter.
+      if (range === null && pair[0] === minYear && pair[1] === maxYear) {
+        setDraft([String(low), String(high)]);
+        return;
+      }
+      onChange(pair);
+    }
+    setDraft([String(pair[0]), String(pair[1])]);
+  };
+
+  const box = (i: 0 | 1, label: string) => (
+    <input
+      type="number"
+      inputMode="numeric"
+      aria-label={label}
+      value={draft[i]}
+      min={minYear}
+      max={maxYear}
+      onChange={(e) => edit(i, e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") commit();
+      }}
+      className="w-20 rounded border border-ink-700 bg-ink-950 px-2 py-1 text-center text-xs"
+    />
+  );
+
+  return (
+    <>
+      {box(0, "起始年份")}
+      <span className="text-xs text-gray-500">—</span>
+      {box(1, "結束年份")}
+    </>
   );
 }
 
@@ -292,7 +392,7 @@ function Chip({
       style={style}
       className={`flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium transition hover:brightness-125 ${
         color ? "" : neutral
-      } ${count === 0 && !active ? "opacity-35" : ""}`}
+      } ${count === 0 && !active ? "opacity-60" : ""}`}
     >
       {icon}
       {label}
