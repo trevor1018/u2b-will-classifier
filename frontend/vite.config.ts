@@ -11,12 +11,9 @@ export default defineConfig(({ command }) => ({
     chunkSizeWarningLimit: 1500,
     rollupOptions: {
       output: {
-        // Split heavy viz libs so initial paint downloads less JS up-front.
-        // (Cytoscape and vis-timeline were dropped along with the Network /
-        // per-case Timeline views.)
+        // Keep the map library in its own long-cacheable chunk.
         manualChunks: {
-          echarts: ["echarts", "echarts-for-react"],
-          leaflet: ["leaflet", "react-leaflet"],
+          leaflet: ["leaflet", "leaflet.markercluster"],
         },
       },
     },

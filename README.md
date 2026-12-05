@@ -1,6 +1,6 @@
 # u2b-will-classifier 🔍
 
-> 非官方粉絲專案 — 把 YouTube 頻道 [X調查](https://www.youtube.com/@xdiaocha) 介紹過的所有案件，做成多維度互動資料視覺化儀表板。
+> 非官方粉絲專案 — 把 YouTube 頻道 [X調查](https://www.youtube.com/@xdiaocha) 介紹過的所有案件，做成一頁式互動世界地圖。
 
 致敬 X調查 主持人 **Will**（純巧合：作者也叫 Will）。本專案僅展示影片**標題、縮圖與 metadata** 並導回原影片，屬合理使用範圍，**絕無重製內容、非營利**。
 
@@ -8,16 +8,18 @@
 
 ## ✨ Features
 
-| 視圖 | 用什麼 | 看什麼 |
-|---|---|---|
-| 🗺 **案件地圖** | Leaflet + CARTO Dark 底圖 | 每案件 = 一個圓點。**顏色** = 類型，**大小** = 觀看數 |
-| 📅 **雙軌時間軸** | vis-timeline | 上軌「案件壽命」（發生年→破案年的長條）；下軌「影片發布」 |
-| 🎯 **類型 × 狀態 Sunburst** | ECharts | 內圈 = 案件類型，外圈 = 破案狀態。點一下會 toggle 該分類過濾器 |
-| 💎 **觀眾熱度氣泡圖** | ECharts | X = 發布日，Y = 觀看數（log 軸），氣泡大小 = 按讚數，顏色 = 類型 |
-| 🕸 **案件關聯網路圖** | Cytoscape (cose layout) | 邊 = 同國家 ∧ 同類型 ∧ 同年代（≤5 年）。聚類自然浮現 |
+📱 **一頁式版面**：桌機、手機（含橫向）都固定在一個畫面內，整頁不會上下左右捲動；只有篩選清單、案件抽屜這類長內容在面板內自行捲動
 
-🔗 **Cross-filter 全聯動**：篩選器、Sunburst、地圖任一互動 → 其他四圖同步更新
-🔍 **案件詳情抽屜**：點任何元素 → 右側 drawer 嵌入 YouTube 播放器 + 全 metadata
+🗺 **案件世界地圖**（Leaflet + Esri Dark Gray 底圖）：佔滿畫面。每案件 = 一個圓點，**顏色** = 類型，**大小** = 觀看數；同一地點的案件自動分群（數字泡泡），點一下放大；多集案件合併成一個點
+
+🎛 **篩選器**：關鍵字搜尋 + 案件類型 / 破案狀態 / 案發年份 / 國家。每個選項旁顯示「套用其他條件後還有幾件」；選國家時地圖會飛過去
+- 桌機：左側可收合的側欄（按「篩選」開關）
+- 手機：「篩選」按鈕叫出底部抽屜，Esc 或點背景關閉
+
+🔗 **Cross-filter 聯動**：篩選條件即時反映在地圖與頁首「顯示 N / 總數 件」
+
+🔍 **案件詳情抽屜**：點地圖上的案件 → 嵌入 YouTube 播放器 + 全 metadata（桌機為右側面板，手機為全螢幕）；多集案件可切換集數
+
 🌒 **Dark Theme**：「案件偵探板」氛圍，Noto Sans TC + JetBrains Mono
 
 ---
@@ -31,9 +33,7 @@
         ┌─────────▼─────────┐
         │  React + Vite +   │
         │  TS + Tailwind    │
-        │  ECharts/Leaflet/ │
-        │  vis-timeline/    │
-        │  Cytoscape +      │
+        │  Leaflet +        │
         │  Zustand          │
         └─────────▲─────────┘
                   │ fetch /data/cases.json
@@ -83,20 +83,17 @@ u2b-will-classifier/
 │   │   ├── lib/
 │   │   │   ├── types.ts           CaseRecord schema + 類型/狀態色票
 │   │   │   ├── store.ts           Zustand cross-filter store
+│   │   │   ├── useMediaQuery.ts   桌機 / 手機版面切換
 │   │   │   └── dataLoader.ts      fetch /data/cases.json
 │   │   ├── components/
-│   │   │   ├── Header.tsx
-│   │   │   ├── FilterBar.tsx
+│   │   │   ├── Header.tsx         搜尋 + 篩選開關 + 案件數
+│   │   │   ├── FilterPanel.tsx    桌機側欄 / 手機底部抽屜
 │   │   │   └── CaseDetailDrawer.tsx (YouTube embed)
 │   │   ├── views/
-│   │   │   ├── MapView.tsx        Leaflet
-│   │   │   ├── SunburstView.tsx   ECharts
-│   │   │   ├── TimelineView.tsx   vis-timeline (雙軌)
-│   │   │   ├── BubbleView.tsx     ECharts scatter (log Y)
-│   │   │   └── NetworkView.tsx    Cytoscape (cose layout)
-│   │   ├── App.tsx
+│   │   │   └── MapView.tsx        Leaflet + markercluster
+│   │   ├── App.tsx                一頁式版面
 │   │   ├── main.tsx
-│   │   └── index.css              dark theme + Leaflet/vis tweaks
+│   │   └── index.css              dark theme + 不捲動的頁面 + Leaflet tweaks
 │   ├── public/data/cases.json     → mock 或真實資料（gitignored 不適用）
 │   ├── vite.config.ts             base + manual chunks
 │   ├── tailwind.config.js
@@ -159,7 +156,7 @@ LLM 從標題（已含【標籤】+ 案件正式名稱）+ 描述 抽出來。Ha
 ## 📜 Credits / 授權
 
 - **資料來源**：YouTube 頻道 [X調查](https://www.youtube.com/@xdiaocha) — by Will
-- **底圖**：CARTO Dark Matter (free tier) + OpenStreetMap
+- **底圖**：Esri World Dark Gray Base + OpenStreetMap
 - **字型**：Noto Sans TC, JetBrains Mono (Google Fonts)
 - **Icons**：Lucide
 - **本專案**：MIT License；對 X調查影片內容**不主張任何權利**，僅引用標題、縮圖與引導性 metadata（合理使用 / 致敬）
