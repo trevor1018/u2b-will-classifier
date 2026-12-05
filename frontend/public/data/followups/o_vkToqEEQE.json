@@ -1,0 +1,128 @@
+{
+  "id": "o_vkToqEEQE",
+  "caseName": "梅特蘭深夜失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Brianna Maitland 至今仍下落不明，佛蒙特州警方稱此案為「未破案件而非懸案」，FBI 懸賞4萬美元徵求線索，尚無嫌犯被公開指認。",
+  "events": [
+    {
+      "date": "2004-03-19",
+      "datePrecision": "day",
+      "title": "17歲少女下班後失蹤",
+      "detail": "17歲的 Brianna Maitland 當晚約11時20分離開佛蒙特州蒙哥馬利鎮 Black Lantern Inn 餐廳的工作崗位後失蹤；她當天剛參加完GED考試。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 years after Brianna Maitland's disappearance, investigators hope reward money will bring new clues",
+          "publisher": "VTDigger",
+          "url": "https://vtdigger.org/2024/03/19/20-years-after-brianna-maitlands-disappearance-investigators-hope-reward-money-will-bring-new-clues/",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        },
+        {
+          "title": "VSP offers $40K reward to help find Brianna Maitland 20 years after disappearance",
+          "publisher": "Vermont Public",
+          "url": "https://www.vermontpublic.org/local-news/2024-03-19/vsp-offers-40k-reward-to-help-find-brianna-maitland-20-years-after-disappearance",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-03-20",
+      "datePrecision": "day",
+      "title": "汽車在廢棄農舍旁被發現",
+      "detail": "隔日，她母親的1985年 Oldsmobile 被發現倒車撞靠在距餐廳約一英里的廢棄建物旁。因當時尚無人報案，警方未視為可疑而將車拖走；她四天後才被報失蹤，警方約三個月後才認定可能涉及犯罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 years after Brianna Maitland's disappearance, investigators hope reward money will bring new clues",
+          "publisher": "VTDigger",
+          "url": "https://vtdigger.org/2024/03/19/20-years-after-brianna-maitlands-disappearance-investigators-hope-reward-money-will-bring-new-clues/",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        },
+        {
+          "title": "VSP offers $40K reward to help find Brianna Maitland 20 years after disappearance",
+          "publisher": "Vermont Public",
+          "url": "https://www.vermontpublic.org/local-news/2024-03-19/vsp-offers-40k-reward-to-help-find-brianna-maitland-20-years-after-disappearance",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "調查排除連環殺手 Israel Keyes",
+      "detail": "2012年調查人員曾調查連環殺手 Israel Keyes 是否涉案，最終予以排除。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 years after Brianna Maitland's disappearance, investigators hope reward money will bring new clues",
+          "publisher": "VTDigger",
+          "url": "https://vtdigger.org/2024/03/19/20-years-after-brianna-maitlands-disappearance-investigators-hope-reward-money-will-bring-new-clues/",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-29",
+      "datePrecision": "day",
+      "title": "警方與德州DNA機構合作",
+      "detail": "佛蒙特州警方宣布與一家德州公司合作進行新的DNA分析，期望產生新線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Can DNA analysis shed new light on Vermont cold case?",
+          "publisher": "WCAX",
+          "url": "https://www.wcax.com/2020/09/29/can-dna-analysis-shed-new-light-on-vermont-cold-case/",
+          "publishedAt": "2020-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-18",
+      "datePrecision": "day",
+      "title": "警方宣布查出現場DNA來源",
+      "detail": "警方表示2020年秋將樣本送往德州 Othram 實驗室進行先進定序，在棄車附近地面物品上取得的DNA與11名關係人比對均不符，後經尋找可能來源者取得相符樣本；警方強調這並不代表已鎖定嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "DNA identified in search for Brianna Maitland, 17-year-old Vermont girl who went missing in 2004",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/brianna-maitland-missing-since-2004-dna-identified-vermont-state-police/",
+          "publishedAt": "2022-03-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-19",
+      "datePrecision": "day",
+      "title": "20週年：FBI 懸賞4萬美元",
+      "detail": "失蹤20週年記者會上，FBI 宣布提供最高4萬美元懸賞，徵求有助尋回她的線索；警方表示DNA來源經查證後已被排除，未帶出嫌犯，並強調「這不是懸案，是未破案件」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "20 years after Brianna Maitland's disappearance, investigators hope reward money will bring new clues",
+          "publisher": "VTDigger",
+          "url": "https://vtdigger.org/2024/03/19/20-years-after-brianna-maitlands-disappearance-investigators-hope-reward-money-will-bring-new-clues/",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        },
+        {
+          "title": "VSP offers $40K reward to help find Brianna Maitland 20 years after disappearance",
+          "publisher": "Vermont Public",
+          "url": "https://www.vermontpublic.org/local-news/2024-03-19/vsp-offers-40k-reward-to-help-find-brianna-maitland-20-years-after-disappearance",
+          "publishedAt": "2024-03-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "「梅特蘭」即 Brianna Maitland，案發地為佛蒙特州蒙哥馬利鎮（非阿拉巴馬州蒙哥馬利市）。WCAX 2025年3月（21週年）與2026年3月（22週年）報導均稱案件未破、無新進展，故未另列事件。WCAX 2020年報導未點名實驗室名稱，Othram 之名出自 CBS 2022年報導。各報導對棄車地點有廢棄穀倉、農舍、建物等不同描述。FBI 官方懸賞新聞稿網頁無法開啟，改用 VTDigger 與 Vermont Public。"
+}

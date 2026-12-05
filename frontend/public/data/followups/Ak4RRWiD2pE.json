@@ -1,0 +1,193 @@
+{
+  "id": "Ak4RRWiD2pE",
+  "caseName": "宮崎知子誘拐殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2024-11-27",
+  "currentStatus": "宮崎知子的死刑已於1998年確定，至今未執行；她的第五次再審請求於2024年11月遭最高法院駁回，未查得其後的新報導。",
+  "events": [
+    {
+      "date": "1980",
+      "datePrecision": "year",
+      "title": "富山、長野兩名女性接連遭綁架殺害",
+      "detail": "1980年，富山縣一名18歲高三女生與長野市一名20歲女性上班族先後失蹤並被發現遭殺害，綁匪曾打電話向上班族家屬索取贖金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2度目の再審請求も棄却　富山・長野の連続誘拐殺人",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0705O_Y3A300C1CC0000/",
+          "publishedAt": "2013-03-08",
+          "lang": "ja"
+        },
+        {
+          "title": "宮崎死刑囚が再び再審請求　長野・富山連続誘拐殺人",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2600T_W1A121C1CC0000/",
+          "publishedAt": "2011-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1980-03-30",
+      "datePrecision": "day",
+      "title": "宮崎知子與熟人男子被捕",
+      "detail": "在富山市經營禮品銷售公司的宮崎知子（時年34歲）與一名熟人男子被捕。審判中該男子獲判無罪，法院認定宮崎為單獨犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        },
+        {
+          "title": "宮崎死刑囚が再び再審請求　長野・富山連続誘拐殺人",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2600T_W1A121C1CC0000/",
+          "publishedAt": "2011-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1998-09-04",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑確定",
+      "detail": "最高法院駁回宮崎知子的上訴，以擄人勒贖及殺人等罪判處的死刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        },
+        {
+          "title": "3度目の再審請求認めず　連続誘拐殺人で富山地裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXLASDG02H68_S5A400C1000000/",
+          "publishedAt": "2015-04-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-07",
+      "datePrecision": "month",
+      "title": "第一次再審請求確定遭駁回",
+      "detail": "宮崎於2003年向富山地方法院首次聲請再審，2007年遭駁回、2008年名古屋高院金澤支部駁回即時抗告，2011年7月最高法院駁回特別抗告。同年8月她再提出第二次再審請求。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "宮崎死刑囚が再び再審請求　長野・富山連続誘拐殺人",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2600T_W1A121C1CC0000/",
+          "publishedAt": "2011-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-02-25",
+      "datePrecision": "day",
+      "title": "第二次再審請求遭駁回",
+      "detail": "富山地方法院以缺乏足以推翻確定判決的新證據為由，駁回第二次再審請求，辯方提出即時抗告；最高法院其後於2014年3月駁回特別抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2度目の再審請求も棄却　富山・長野の連続誘拐殺人",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0705O_Y3A300C1CC0000/",
+          "publishedAt": "2013-03-08",
+          "lang": "ja"
+        },
+        {
+          "title": "3度目の再審請求認めず　連続誘拐殺人で富山地裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXLASDG02H68_S5A400C1000000/",
+          "publishedAt": "2015-04-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-30",
+      "datePrecision": "day",
+      "title": "第三次再審請求遭駁回",
+      "detail": "辯方主張獲判無罪的熟人男子涉案，但富山地方法院認為沒有足以重啟審判的新證據而駁回請求。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3度目の再審請求認めず　連続誘拐殺人で富山地裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXLASDG02H68_S5A400C1000000/",
+          "publishedAt": "2015-04-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-03-23",
+      "datePrecision": "day",
+      "title": "第四次再審請求遭駁回",
+      "detail": "宮崎於2016年2月提出第四次再審請求，富山地方法院於2017年3月駁回，2018年3月名古屋高院金澤支部亦駁回即時抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-01",
+      "datePrecision": "month",
+      "title": "第五次再審請求遭地院駁回",
+      "detail": "富山地方法院駁回宮崎的第五次再審請求，辯方提出即時抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023",
+      "datePrecision": "year",
+      "title": "高院駁回第五次再審即時抗告",
+      "detail": "名古屋高等法院金澤支部駁回宮崎就第五次再審請求提出的即時抗告，辯方隨即向最高法院提出特別抗告。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-27",
+      "datePrecision": "day",
+      "title": "最高法院駁回第五次再審特別抗告",
+      "detail": "最高法院第一小法庭駁回宮崎的特別抗告，第五次再審請求確定遭駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "女性死刑確定者",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/female/",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "本案一般稱「富山・長野連續女性誘拐殺人事件」，案發地為富山縣與長野縣，資料列中的「宮崎縣」係因犯人姓氏誤植。影片發布（2022-11-01）後的兩項進展（2023年高院駁回、2024年最高法院駁回）僅能由死刑資訊整理網站CrimeInfo證實（來源品質弱：CrimeInfo並非新聞機構或官方來源，但其記載明確具體，故保留）；2026-12再次以日文、英文搜尋日經、時事、北日本新聞、KNB等，仍未找到可開啟的新聞或法院來源。北日本放送（KNB）曾報導金澤支部駁回即時抗告，但網頁回傳403無法開啟，搜尋摘要稱駁回時間為「9月26日」，與CrimeInfo記載的2023年8月不一致，因此高院駁回一事日期僅標至年份。第五次再審請求在地院遭駁回的時間，也有資料稱為2020年（CrimeInfo記為2021年1月）。未查得死刑執行或本人死亡的可靠報導。 statusAsOf取最後一筆可確認進展2024-11-27；以日文搜尋2025至2026年消息未找到新報導，CrimeInfo頁面（版權標示至2026年）亦未列出更新的進展，但該頁未標示更新日期。"
+}

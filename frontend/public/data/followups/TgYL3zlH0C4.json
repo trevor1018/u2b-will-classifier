@@ -1,0 +1,144 @@
+{
+  "id": "TgYL3zlH0C4",
+  "caseName": "羅伯特·王謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-09-01",
+  "currentStatus": "羅伯特·王命案至今無人因謀殺被起訴，仍屬懸案；2026年其遺產方就2011年和解款項向普萊斯與扎博斯基提起追討欠款的申訴，法院審理結果尚未查得可靠報導。",
+  "events": [
+    {
+      "date": "2006-08-02",
+      "datePrecision": "day",
+      "title": "羅伯特·王於友人住處遇刺身亡",
+      "detail": "自由亞洲電台法律總顧問、32歲律師羅伯特·王（Robert Wone）在華盛頓特區杜邦圓環附近 Swann Street 友人喬瑟夫·普萊斯（Joseph Price）、維克多·扎博斯基（Victor Zaborsky）與狄倫·沃德（Dylan Ward）同住的住宅留宿時，胸部遭刺三刀身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Who Killed Robert Wone?' Is a Baffling Murder Mystery Doc",
+          "publisher": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/who-killed-robert-wone-is-a-baffling-murder-mystery-doc?via=twitter_page",
+          "publishedAt": "2023-03-21",
+          "lang": "en"
+        },
+        {
+          "title": "Settlement reached in Robert Wone civil case",
+          "publisher": "Washington Blade",
+          "url": "https://washingtonblade.com/2011/08/03/settlement-reached-in-robert-wone-civil-case",
+          "publishedAt": "2011-08-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "三名屋主被控妨礙司法",
+      "detail": "普萊斯、扎博斯基與沃德被捕，被控妨礙司法、共謀妨礙司法及竄改證據，但未被控謀殺。警方宣誓書指控三人竄改犯罪現場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Who killed Robert Wone? Unsolved 2006 murder of DC lawyer still baffles",
+          "publisher": "NextShark（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/killed-robert-wone-unsolved-2006-191116111.html",
+          "publishedAt": "2023-05-04",
+          "lang": "en"
+        },
+        {
+          "title": "Wone Widow Files Suit",
+          "publisher": "Metro Weekly",
+          "url": "https://www.metroweekly.com/2008/12/wone-widow-files-suit/",
+          "publishedAt": "2008-12-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-11-25",
+      "datePrecision": "day",
+      "title": "遺孀提起2000萬美元民事訴訟",
+      "detail": "羅伯特·王家屬在華盛頓特區高等法院對三名屋主提起2000萬美元民事訴訟，指控過失致死、過失、毀損證據及共謀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wone Widow Files Suit",
+          "publisher": "Metro Weekly",
+          "url": "https://www.metroweekly.com/2008/12/wone-widow-files-suit/",
+          "publishedAt": "2008-12-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-06-29",
+      "datePrecision": "day",
+      "title": "三人妨礙司法案獲判無罪",
+      "detail": "華盛頓特區高等法院法官琳恩·萊博維茨（Lynn Leibovitz）在法官審判中判三人妨礙司法及共謀罪名不成立，普萊斯竄改證據罪亦不成立。法官表示不相信是外人闖入行兇，但認定檢方未能證明三人參與掩蓋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-Arent Fox Partner Acquitted in Obstruction Case Over Claimed Cover-Up in Lawyer's Murder",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/ex-arent_fox_partner_acquitted_in_obstruction_case_over_lawyers_murder",
+          "publishedAt": "2010-06-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-08-03",
+      "datePrecision": "day",
+      "title": "民事訴訟庭外和解",
+      "detail": "遺孀凱西·王（Kathy Wone）宣布與三人達成金額未公開的和解，部分款項支付予羅伯特·王紀念信託，用於獎學金與免費法律服務等用途。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Settlement reached in Robert Wone civil case",
+          "publisher": "Washington Blade",
+          "url": "https://washingtonblade.com/2011/08/03/settlement-reached-in-robert-wone-civil-case",
+          "publishedAt": "2011-08-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-07",
+      "datePrecision": "day",
+      "title": "Peacock 推出紀錄片《Who Killed Robert Wone?》",
+      "detail": "由 Jared P. Scott 執導的兩集紀錄片在 Peacock 上線，重新檢視此案；報導指出命案至今仍未破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Who killed Robert Wone? Unsolved 2006 murder of DC lawyer still baffles",
+          "publisher": "NextShark（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/killed-robert-wone-unsolved-2006-191116111.html",
+          "publishedAt": "2023-05-04",
+          "lang": "en"
+        },
+        {
+          "title": "'Who Killed Robert Wone?' Is a Baffling Murder Mystery Doc",
+          "publisher": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/who-killed-robert-wone-is-a-baffling-murder-mystery-doc?via=twitter_page",
+          "publishedAt": "2023-03-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "datePrecision": "month",
+      "title": "遺產方追討未付和解款",
+      "detail": "羅伯特·王遺產方向華盛頓特區高等法院提出申訴，指普萊斯與扎博斯基多年來未按2011年和解協議按月付款；截至5月29日，普萊斯被指欠款56,893.75美元、扎博斯基欠款31,753.75美元（含費用與利息）。沃德未被列入申訴，法院排定於9月22日舉行遠端排程會議。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Gay men linked to 2006 Wone murder failing to make lawsuit settlement payment",
+          "publisher": "Washington Blade",
+          "url": "https://www.washingtonblade.com/2026/09/01/gay-men-linked-to-2006-wone-murder-failing-to-make-lawsuit-settlement-payment/",
+          "publishedAt": "2026-09-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "2008年起訴的確切日期未能由已開啟的來源確認，故僅標示年份。和解金額各來源說法不一：Washington Blade 稱普萊斯同意支付8萬美元、扎博斯基6.6萬美元；據搜尋結果，Washingtonian 與《華盛頓郵報》稱普萊斯8.55萬美元、扎博斯基6萬或6.6萬美元（兩者網頁均回傳403，未能開啟核實）。2026年5月追討申訴事件原引用Watermark Out News轉載頁，已改引Washington Blade原文。原有「2026年9月法院裁定扎博斯基須支付22,245美元、普萊斯庭期改至11月30日」一事，唯一可開啟的來源是內容聚合站DNYUZ轉載的《華盛頓郵報》2026-09-28報導，郵報原文回傳403無法開啟，亦未找到其他可靠媒體報導，因來源不可靠已刪除該事件。 statusAsOf 取最新可開啟的可靠報導日期2026-09-01；9月22日排程會議及其後的審理結果未能由可靠來源確認。"
+}

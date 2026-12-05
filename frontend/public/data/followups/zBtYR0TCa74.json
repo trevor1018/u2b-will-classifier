@@ -1,0 +1,161 @@
+{
+  "id": "zBtYR0TCa74",
+  "caseName": "奧斯汀酸奶店案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "警方已以DNA與彈道證據認定已故連環殺手 Robert Eugene Brashers 為兇嫌，原被控四人已獲法院宣告無罪，奧斯汀市議會於2026年5月通過3,500萬美元和解，2026年11月起進入法院程序以完成最終付款。",
+  "events": [
+    {
+      "date": "1991-12-06",
+      "datePrecision": "day",
+      "title": "優格店大火中發現四名少女遇害",
+      "detail": "1991年12月6日，奧斯汀 West Anderson Lane 一家 I Can't Believe It's Yogurt 店發生火災，消防員在店內發現四名少女 Amy Ayers、Eliza Thomas 及 Jennifer、Sarah Harbison 姐妹遭綑綁、塞口並中槍身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Significant Breakthrough Made in 1991 I Can't Believe It's Yogurt Murders",
+          "publisher": "Austin Police Department",
+          "url": "https://www.austintexas.gov/news/significant-breakthrough-made-1991-i-cant-believe-its-yogurt-murders",
+          "publishedAt": "2025-09-29",
+          "lang": "en"
+        },
+        {
+          "title": "The Yogurt Shop Murders: Key moments in the Austin, Texas, investigation",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/the-yogurt-shop-murders",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-10",
+      "datePrecision": "month",
+      "title": "警方逮捕四名青年",
+      "detail": "1999年10月，奧斯汀警方宣布逮捕 Maurice Pierce、Forrest Welborn、Robert Springsteen 與 Michael Scott 四人。Scott 與 Springsteen 在長時間偵訊後認罪，兩人事後均稱自白遭脅迫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Yogurt Shop Murders: Key moments in the Austin, Texas, investigation",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/the-yogurt-shop-murders",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "Springsteen 與 Scott 的指控被撤銷",
+      "detail": "兩人依自白被定罪後，上訴法院於2000年代中期推翻判決；新的Y-STR DNA檢驗顯示四人均與現場DNA不符，法官於2009年撤銷對 Springsteen 與 Scott 的指控。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Texas judge declares yogurt shop murder suspects innocent after 34 years",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/texas-judge-declares-yogurt-shop-murder-suspects-innocent-34-years.print",
+          "publishedAt": "2026-02-19",
+          "lang": "en"
+        },
+        {
+          "title": "The Yogurt Shop Murders: Key moments in the Austin, Texas, investigation",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/the-yogurt-shop-murders",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-29",
+      "datePrecision": "day",
+      "title": "警方宣布DNA指向已故連環殺手 Brashers",
+      "detail": "奧斯汀警方宣布，性侵採證樣本的Y-STR DNA與南卡羅來納州1990年命案中 Robert Eugene Brashers 的DNA相符；現場一枚.380彈殼也經彈道資料庫連結到1998年肯塔基州命案。Brashers 已於1999年在密蘇里州自殺，警方表示調查仍持續。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Significant Breakthrough Made in 1991 I Can't Believe It's Yogurt Murders",
+          "publisher": "Austin Police Department",
+          "url": "https://www.austintexas.gov/news/significant-breakthrough-made-1991-i-cant-believe-its-yogurt-murders",
+          "publishedAt": "2025-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "datePrecision": "day",
+      "title": "法官宣告原被控四人無罪",
+      "detail": "德州地方法官 Dayna Blazey 正式宣告 Springsteen、Scott、Welborn 與 Pierce 四人無罪；Pierce 已於2010年在與警方衝突中身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Texas judge declares yogurt shop murder suspects innocent after 34 years",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/texas-judge-declares-yogurt-shop-murder-suspects-innocent-34-years.print",
+          "publishedAt": "2026-02-19",
+          "lang": "en"
+        },
+        {
+          "title": "The Yogurt Shop Murders: Key moments in the Austin, Texas, investigation",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/the-yogurt-shop-murders",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-12",
+      "datePrecision": "day",
+      "title": "奧斯汀市與四人達成3,500萬美元和解",
+      "detail": "奧斯汀市經理宣布與 Springsteen、Scott、Welborn 及 Pierce 家屬達成3,500萬美元暫定和解，奧斯汀警局並同意禁止在無監護下偵訊未成年嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Austin agrees to pay $35 million to men exonerated in yogurt shop murders case",
+          "publisher": "KUT",
+          "url": "https://www.kut.org/crime-justice/2026-05-12/austin-tx-yogurt-shop-murders-exonerated-suspects-35-million-settlement",
+          "publishedAt": "2026-05-12",
+          "lang": "en"
+        },
+        {
+          "title": "The Yogurt Shop Murders: Key moments in the Austin, Texas, investigation",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/the-yogurt-shop-murders",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "datePrecision": "day",
+      "title": "市議會通過和解、市長公開道歉",
+      "detail": "奧斯汀市議會正式批准3,500萬美元和解，首期45萬美元由責任準備基金支付，其餘以發行債券支應；市長 Kirk Watson 向四人及其家屬道歉，稱這是「可怕的錯誤」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Austin City Council approves $35M settlement in Yogurt Shop Murders case, mayor apologizes",
+          "publisher": "CBS Austin",
+          "url": "https://cbsaustin.com/news/local/austin-city-council-approves-35m-settlement-in-yogurt-shop-murders-case-mayor-apologizes",
+          "publishedAt": "2026-05-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11",
+      "datePrecision": "month",
+      "title": "為完成賠償提起程序性訴訟",
+      "detail": "四人就憲法權利遭侵害提起訴訟，市府表示此為和解程序的一部分、屬程序性質，希望在未來數月內完成最終付款。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cleared Yogurt Shop Murder suspects one step closer to payout",
+          "publisher": "KXAN",
+          "url": "https://www.kxan.com/news/crime/cleared-yogurt-shop-murder-suspects-one-step-closer-to-payout/amp/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "KXAN 2026年11月報導頁面僅顯示「3 weeks ago」，無確切日期，故事件日期以月份表示；KXAN 非 amp 網址回傳403，故引用 amp 版。各來源對 Springsteen 與 Scott 的定罪年份說法不一（KUT 稱1999年、APD 新聞稿稱2000年），故未在事件中寫明定罪年份。CBS 稱2008年DNA檢驗後撤案，Fox News 稱2009年撤銷指控，此處採2009年。受害者 Amy Ayers 家屬於2026年7月 CrimeCon 表示仍認為案件未真正解決（A&E 網站報導），因來源性質未列為事件。"
+}

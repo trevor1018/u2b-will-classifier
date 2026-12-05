@@ -1,0 +1,125 @@
+{
+  "id": "0MPd56JcD6s",
+  "caseName": "松澤佳代事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "松澤佳代命案至今未破，紐西蘭警方仍以「Operation Net」懸案持續接受線報，影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1998-09-11",
+      "datePrecision": "day",
+      "title": "抵達奧克蘭後失蹤",
+      "detail": "29歲的日本山形縣女子松澤佳代飛抵奧克蘭並入住市中心背包客旅館，下午外出遊覽後再未返回。最後影像為當天下午3時32分在皇后街紐西蘭銀行（BNZ）大樓外的監視器畫面。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kayo Matsuzawa - 1998",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/stolenwanted/coldcase/2019/kayo-matsuzawa-1998",
+          "lang": "en"
+        },
+        {
+          "title": "24 years of torture: The cold case murder of Japanese tourist Kayo Matsuzawa",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/24-years-of-torture-the-cold-case-murder-of-japanese-tourist-kayo-matsuzawa/S7SNMUEBZZKGR3I6WK2KR2FWXU",
+          "publishedAt": "2022-10-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-09-22",
+      "datePrecision": "day",
+      "title": "遺體在皇后街大樓儲物間尋獲",
+      "detail": "保全技術人員在皇后街 Centrecourt 大樓樓梯間旁上鎖的小儲物間內發現她赤裸且已腐爛的遺體，推估已在該處約11天；因腐爛嚴重，死因始終無法確定。她的護照在附近公共垃圾桶被尋獲，衣物與首飾至今未找到。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "24 years of torture: The cold case murder of Japanese tourist Kayo Matsuzawa",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/24-years-of-torture-the-cold-case-murder-of-japanese-tourist-kayo-matsuzawa/S7SNMUEBZZKGR3I6WK2KR2FWXU",
+          "publishedAt": "2022-10-15",
+          "lang": "en"
+        },
+        {
+          "title": "Kayo Matsuzawa - 1998",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/stolenwanted/coldcase/2019/kayo-matsuzawa-1998",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-10-02",
+      "datePrecision": "day",
+      "title": "警方懸賞7.5萬紐元",
+      "detail": "紐西蘭警方就此案（Operation Net）懸賞7萬5千紐元，徵求能導致逮捕兇手的線索，並表示提供線索導致定罪者可考慮豁免起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Reward Posted in 'Cold Case' Murder Enquiry",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/news/release/3401",
+          "publishedAt": "2007-10-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-12",
+      "datePrecision": "day",
+      "title": "指甲下發現不明男性DNA",
+      "detail": "TVNZ 節目《Cold Case》披露，警方以 Y-STR 檢測在她指甲下發現1998年時遺漏的不明男性DNA；警方認為她可能在當天下午被搭訕的男子盯上，飲料或遭下藥。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold Case: Police find new leads under murder victim Kayo Matsuzawa's fingernails",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/cold-case-police-find-new-leads-under-murder-victim-kayo-matsuzawas-fingernails/KXRMOYO6WDHNDLGR65M5HYM3R4",
+          "publishedAt": "2018-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Kayo Matsuzawa - 1998",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/stolenwanted/coldcase/2019/kayo-matsuzawa-1998",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-13",
+      "datePrecision": "day",
+      "title": "節目播出後出現新嫌疑人",
+      "detail": "節目播出後，另一警區向奧克蘭警方提報一名嫌疑人；銀行紀錄顯示此人於1998年9月11日在附近 BNZ 提款機使用過銀行卡。警方未公開其身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police have new suspect in Japanese tourist's cold case murder",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/police-have-new-suspect-in-japanese-tourists-cold-case-murder/OTQQPAGRE7CKLCUIA2NK4CVO2U",
+          "publishedAt": "2018-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-15",
+      "datePrecision": "day",
+      "title": "24週年：警方仍盼關鍵證人現身",
+      "detail": "負責此案的探長 Scott Beard 表示警方仍會追查零星線報，破案可能需要關鍵證人或兇手本人出面；2018年經提款紀錄鎖定的男子仍是關係人之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "24 years of torture: The cold case murder of Japanese tourist Kayo Matsuzawa",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/24-years-of-torture-the-cold-case-murder-of-japanese-tourist-kayo-matsuzawa/S7SNMUEBZZKGR3I6WK2KR2FWXU",
+          "publishedAt": "2022-10-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "以英文及日文搜尋2023年1月影片發布後的報導，未找到逮捕、起訴或新證據等可靠消息。旅館名稱各來源不一（警方稱 Fort Street 背包客旅館，NZ Herald 稱 Queen Street Backpackers）；發現遺體的地點亦有「消防警報櫃」「儲物間」「公用櫃」等不同描述。"
+}

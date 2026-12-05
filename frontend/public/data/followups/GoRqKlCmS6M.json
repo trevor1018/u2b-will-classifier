@@ -1,0 +1,113 @@
+{
+  "id": "GoRqKlCmS6M",
+  "caseName": "北海道城丸君事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告女性的殺人罪無罪判決已於2002年經札幌高等法院維持，城丸君的死因與案件真相至今未明。",
+  "events": [
+    {
+      "date": "1984-01-10",
+      "datePrecision": "day",
+      "title": "9歲男童接電話後失蹤",
+      "detail": "札幌市一名9歲小學四年級男童（城丸君）上午9時35分左右接到電話後匆忙出門，追出的哥哥在途中跟丟，此後下落不明；警方以可能遭綁架偵辦，數日後公開調查，但始終未接到勒贖電話。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1988-06-19",
+      "datePrecision": "day",
+      "title": "納屋中發現人骨",
+      "detail": "在北海道一處被告女性婚後住處的南側納屋內，偶然發現裝在塑膠袋中的骨骸，警方其後在周邊發現大量骨片，並蒐集證據指向為該男童遺骨。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1988-08-04",
+      "datePrecision": "day",
+      "title": "女性接受測謊與偵訊",
+      "detail": "被告女性赴警署接受測謊與任意偵訊，曾作出暗示與男童失蹤有關的供述，之後即拒絕一切偵訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1998-11-15",
+      "datePrecision": "day",
+      "title": "以殺人罪嫌逮捕",
+      "detail": "北海道警持續鑑定人骨身分，於1998年11月15日以殺人罪嫌逮捕該女性，並於同年12月7日起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2001",
+      "datePrecision": "year",
+      "title": "札幌地方法院判決無罪",
+      "detail": "一審認定骨骸為男童所有、男童之死係由被告某種行為造成，且其以重大犯罪致男童死亡的嫌疑濃厚；但因死因不明、無法認定實行行為及殺人動機，對殺意仍存合理懷疑，判決無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2002-03-19",
+      "datePrecision": "day",
+      "title": "札幌高等法院駁回檢方上訴",
+      "detail": "札幌高等法院認為證據對殺意可作多重解釋，維持一審判斷，駁回檢方上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "判決　平成14年3月19日　札幌高等裁判所　平成13年（う）第119号 殺人被告事件",
+          "publisher": "裁判所（札幌高等裁判所）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-4863.pdf",
+          "publishedAt": "2002-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "裁判例結果詳細　平成13(う)119　殺人被告事件",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/hanrei/4863/detail4/index.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "判決書已匿名化，未出現當事人姓名；依案發日期、地點、被害人年齡與案情經過，可確認為城丸君事件。一審判決日（據日文維基百科所引報紙為2001年5月30日）、檢方未再上訴致無罪於2002年確定、以及女性獲刑事補償約928萬日圓等事項，因Japan Times等報導頁面無法開啟，未能直接核實，故未列為事件。以日文與英文搜尋2022年3月影片發布後至2026年的報導，未找到可靠的後續發展。TSV將本案標為「失蹤」，實際為以殺人罪起訴、最終無罪的案件。"
+}

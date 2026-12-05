@@ -1,0 +1,111 @@
+{
+  "id": "_Ddj1cJ4STM",
+  "caseName": "谷歌工程師殺妻案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-10-22",
+  "currentStatus": "被告陳立人已於2026年10月提出「無罪」及「因精神失常無罪」雙重答辯，法院將安排兩名獨立醫師進行精神鑑定，案件仍在聖塔克拉拉縣高等法院審理中、尚無判決。",
+  "events": [
+    {
+      "date": "2024-01-16",
+      "datePrecision": "day",
+      "title": "妻子陳屍家中，丈夫被捕並遭起訴",
+      "detail": "加州聖塔克拉拉市一名友人報案後，警方在陳立人與妻子于軒一的住宅臥室發現于軒一頭部遭重擊身亡，陳立人右手腫脹、衣服沾血，當場被捕；兩人均為 Google 軟體工程師。聖塔克拉拉縣檢方隨後以一級謀殺罪起訴，並指控其手段極其殘忍、利用信任地位，若罪成可能面臨終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Google中國工程師涉嫌殺妻　被捕時右手腫脹發紫衣服沾血",
+          "publisher": "自由亞洲電台（RFA）粵語部",
+          "url": "https://www.rfa.org/cantonese/news/us-google-01192024030643.html",
+          "publishedAt": "2024-01-19",
+          "lang": "zh"
+        },
+        {
+          "title": "Google engineer allegedly slain by husband identified in court documents",
+          "publisher": "KRON4",
+          "url": "https://www.kron4.com/news/bay-area/google-engineer-allegedly-slain-by-husband-identified-in-court-documents/amp/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-19",
+      "datePrecision": "day",
+      "title": "出庭後聆訊延期",
+      "detail": "陳立人身穿囚服出庭，辯方要求延期以等待報告，聆訊未有實質進展，改期至2024年6月7日。他於同年2月9日首次出庭時曾戴著頭盔。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Google華裔工程師命案｜疑兇陳立人神情輕鬆 延至6月再開庭",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/realtime-world/3337333/Google華裔工程師命案疑兇陳立人神情輕鬆-延至6月再開庭",
+          "publishedAt": "2024-04-21",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-25",
+      "datePrecision": "day",
+      "title": "預審：法官裁定證據足以進入審判",
+      "detail": "預審中檢方播放屋內監視器畫面，顯示陳立人手部腫脹、一度持電鋸與刀抵住自己頸部；法官裁定檢方證據足以支持謀殺指控，案件移交審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "谷歌工程师杀妻案最新进展：被告以精神病为由申请无罪辩护",
+          "publisher": "界面新聞",
+          "url": "https://m.jiemian.com/article/15211633.html",
+          "publishedAt": "2026-10-20",
+          "lang": "zh"
+        },
+        {
+          "title": "Google中國工程師殺妻案　陳立人以「精神失常」為由進行無罪抗辯",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/熱爆話題/60402349/google中國工程師殺妻案-陳立人以-精神失常-為由進行無罪抗辯",
+          "publishedAt": "2026-10-22",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "datePrecision": "day",
+      "title": "辯方提出精神失常無罪抗辯",
+      "detail": "陳立人再度出庭，律師正式以案發時精神失常為由提出無罪抗辯（NGRI）。法官提醒，即使因精神失常獲判無罪，仍可能被送往州立精神醫療機構長期治療，甚至終身；陳立人透過翻譯表示理解。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Google中國工程師殺妻案　陳立人以「精神失常」為由進行無罪抗辯",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/熱爆話題/60402349/google中國工程師殺妻案-陳立人以-精神失常-為由進行無罪抗辯",
+          "publishedAt": "2026-10-22",
+          "lang": "zh"
+        },
+        {
+          "title": "谷歌工程师杀妻案最新进展：被告以精神病为由申请无罪辩护",
+          "publisher": "界面新聞",
+          "url": "https://m.jiemian.com/article/15211633.html",
+          "publishedAt": "2026-10-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "datePrecision": "day",
+      "title": "檢方說明精神鑑定與兩階段審判",
+      "detail": "檢察官表示陳立人已作出「無罪」與「因精神失常無罪」雙重答辯，法院將指派兩名獨立醫師依加州法律標準評估，可能需時數月；審判預料分為定罪與精神狀態兩階段，下次開庭暫定11月18日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "谷歌工程师杀妻案被告人提出“因精神错乱无罪”抗辩，检察官：相关评估或需数月",
+          "publisher": "界面新聞",
+          "url": "https://m.jiemian.com/article/15219239.html",
+          "publishedAt": "2026-10-21",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "被害人姓名在英文法院文件中為 Xuanyi Yu（于軒一）。界面新聞一篇報導稱陪審團審判已於2026年10月12日開始，但另一篇界面報導及香港01均稱10月的庭期是為陪審團審判做準備、法院尚未就精神狀態或最終罪名作出裁決，兩者說法不一。未能找到2026年11月18日庭期結果的可靠報導。界面新聞兩篇報導頁面未明示發布日期，publishedAt 依內文推定。 statusAsOf 取最新可確認報導日期2026-10-22；搜尋11月18日庭期結果未找到報導，無法確認此後沒有新進展。"
+}

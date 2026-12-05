@@ -1,0 +1,55 @@
+{
+  "id": "zfySwW7uWK4",
+  "caseName": "加茂前雪失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "加茂前雪至今仍下落不明，三重縣警四日市北警察署仍在官網公開徵求線索。",
+  "events": [
+    {
+      "date": "1991-03-15",
+      "datePrecision": "day",
+      "title": "八歲女童加茂前雪離家後失蹤",
+      "detail": "三重縣警公布，1982年5月9日出生、當時8歲的加茂前雪於1991年3月15日下午2時30分左右從三重縣四日市市的自家外出後下落不明；失蹤時穿著淺藍色圓點長袖上衣、淺褐色裙子與黑色塑膠鞋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ゆきちゃんを捜しています",
+          "publisher": "三重県警察",
+          "url": "https://www.police.pref.mie.jp/provide_info/yuki_help.html",
+          "publishedAt": "2012-11-09",
+          "lang": "ja"
+        },
+        {
+          "title": "ゆきちゃんを捜しています（情報提供のお願い）",
+          "publisher": "三重県警察",
+          "url": "https://www.police.pref.mie.jp/provide_info/detail.php?no=68",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-11-09",
+      "datePrecision": "day",
+      "title": "三重縣警官網刊登協尋",
+      "detail": "三重縣警在官網刊登「ゆきちゃんを捜しています」協尋頁面，請民眾向四日市北警察署或附近派出所提供任何線索；該頁面至2026年12月仍在線。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ゆきちゃんを捜しています",
+          "publisher": "三重県警察",
+          "url": "https://www.police.pref.mie.jp/provide_info/yuki_help.html",
+          "publishedAt": "2012-11-09",
+          "lang": "ja"
+        },
+        {
+          "title": "ゆきちゃんを捜しています（情報提供のお願い）",
+          "publisher": "三重県警察",
+          "url": "https://www.police.pref.mie.jp/provide_info/detail.php?no=68",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV城市「加茂」有誤，失蹤地為三重縣四日市市（部落格稱為富田地區，未經可靠來源確認）。案件最著名的「ミユキ カアイソウ」怪信（約1994年寄達）、2003年可疑電話及2006年追訴時效等細節，搜尋結果只見於部落格與彙整網站，找不到可開啟的新聞機構或官方來源，因此未列入。以日文、英文、中文搜尋2019年11月影片發布後的發展，未找到任何可靠新聞或官方新資訊。"
+}

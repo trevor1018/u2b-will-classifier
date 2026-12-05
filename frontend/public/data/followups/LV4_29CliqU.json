@@ -1,0 +1,142 @@
+{
+  "id": "LV4_29CliqU",
+  "caseName": "北海道酒吧牆中藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-04",
+  "currentStatus": "札幌地方法院裁判員審判已於2026年12月4日結審，檢方求處拘禁刑20年，被告松倉俊彥承認棄屍但否認殺人，預定12月11日宣判。",
+  "events": [
+    {
+      "date": "2025-12-31",
+      "datePrecision": "day",
+      "title": "看護師工藤日菜野遇害（起訴內容）",
+      "detail": "依起訴內容，經營酒吧的松倉俊彥於2025年12月31日在北海道日高町看護師工藤日菜野（28歲）家中以繩索勒頸將她殺害；兩人據報為婚外交往關係。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "壁に女性遺体、殺人罪否認 札幌地裁初公判で男",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2062028",
+          "publishedAt": "2026-11-26",
+          "lang": "ja"
+        },
+        {
+          "title": "壁に女性遺体、拘禁２０年求刑 北海道の男、殺害は否認",
+          "publisher": "中日新聞",
+          "url": "https://www.chunichi.co.jp/article/1348772",
+          "publishedAt": "2026-12-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-01",
+      "datePrecision": "day",
+      "title": "家屬報案失聯，遺體被移入店內牆中",
+      "detail": "工藤自12月31日傍晚起與家人失聯，祖母於1月1日向警方報案。依起訴內容，松倉於同日開車將遺體運到自己經營的店內，放入牆內空間並以木板封住。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日本北海道餐厅老板“墙壁藏女尸”后照常营业 客人在尸体旁吃饭",
+          "publisher": "香港01",
+          "url": "https://global.hk01.com/即时国际/60311698/日本北海道餐厅老板-墙壁藏女尸-后照常营业-客人在尸体旁吃饭",
+          "publishedAt": "2026-01-11",
+          "lang": "zh"
+        },
+        {
+          "title": "壁に女性遺体、殺人罪否認 札幌地裁初公判で男",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2062028",
+          "publishedAt": "2026-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-10",
+      "datePrecision": "day",
+      "title": "牆內發現遺體，店主被捕",
+      "detail": "警方自1月3日起約談松倉，他於1月10日供出藏屍地點，警方在店內牆壁夾層發現女性遺體，松倉以棄屍嫌疑被捕並於11日移送檢方；報導指他在藏屍期間仍照常營業。遺體其後確認為工藤日菜野，解剖顯示死因為遭繩狀物勒頸窒息。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日本北海道餐厅老板“墙壁藏女尸”后照常营业 客人在尸体旁吃饭",
+          "publisher": "香港01",
+          "url": "https://global.hk01.com/即时国际/60311698/日本北海道餐厅老板-墙壁藏女尸-后照常营业-客人在尸体旁吃饭",
+          "publishedAt": "2026-01-11",
+          "lang": "zh"
+        },
+        {
+          "title": "北海道酒吧驚悚命案！28歲正妹護理師死因曝光 熟識老闆承認「店內封屍」",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20260113edi083",
+          "publishedAt": "2026-01-13",
+          "lang": "zh"
+        },
+        {
+          "title": "北海道餐廳驚傳「女屍封牆」照常營業！49歲老闆坦承犯案",
+          "publisher": "聯合報",
+          "url": "https://udn.com/news/story/6809/9259765",
+          "publishedAt": "2026-01-12",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "datePrecision": "day",
+      "title": "札幌地院首次公判，被告否認殺人",
+      "detail": "松倉以殺人及棄屍罪受審，札幌地方法院裁判員審判首次開庭；他承認棄屍，但表示「沒有殺人」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "壁に女性遺体、殺人罪否認 札幌地裁初公判で男",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2062028",
+          "publishedAt": "2026-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "datePrecision": "day",
+      "title": "被告出庭主張死者自殺並首度道歉",
+      "detail": "松倉在被告人質問中主張工藤自己將繩索套在脖子上，他離開後返回才發現她已死亡，因害怕被懷疑而藏屍；他首次向死者及遺屬道歉，但仍否認殺人。檢方則主張動機為感情糾紛。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【日高町女性バーの壁の中に遺棄裁判】被告「殺人はしていない」自死主張、殺人罪改めて否認 被告人質問",
+          "publisher": "HTB北海道ニュース",
+          "url": "https://www.htb.co.jp/news/archives_40698.html",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        },
+        {
+          "title": "「工藤さんと遺族に申し訳ない」壁の中に遺体を遺棄したとされる被告がはじめて謝罪 殺人は否認",
+          "publisher": "HTB北海道ニュース",
+          "url": "https://www.htb.co.jp/news/archives_40709.html",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "title": "檢方求處拘禁刑20年，審理結束",
+      "detail": "檢方指松倉事先備妥繩索、有計畫且殺意堅決，並稱其偵查中已承認殺害，求處拘禁刑20年；辯方主張不能排除死者在被告短暫離開時自殺，殺人罪應判無罪。審理當日結束，預定12月11日宣判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "壁に女性遺体、拘禁２０年求刑 北海道の男、殺害は否認",
+          "publisher": "中日新聞",
+          "url": "https://www.chunichi.co.jp/article/1348772",
+          "publishedAt": "2026-12-04",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "判決預定2026-12-11，研究時尚未宣判。livedoor曾有2026-01-30「以殺人嫌疑再逮捕」標題，但正文已被刪除且無法找到原始報導，未列入；起訴日期亦未查到。松倉年齡被捕時報導為49歲、公判時為50歲。各報導對店鋪稱呼為酒吧或餐飲店不一。12月3日法院採用被告偵查中自白筆錄一事僅見於Yahoo轉載的STV報導，未列入。逮捕時的日方一手報導（道新、HBC等）多無法開啟，逮捕階段改用鏡週刊（引述北海道新聞）、香港01、聯合報（引述FNN）。"
+}

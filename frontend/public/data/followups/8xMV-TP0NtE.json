@@ -1,0 +1,252 @@
+{
+  "id": "8xMV-TP0NtE",
+  "caseName": "墨西哥德班妮失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "案件由墨西哥聯邦檢察署（FGR）接手偵辦但至今無人因殺害德班妮被逮捕或起訴，FGR 亦未正式將其定性為殺害女性罪，家屬仍持續要求真相。",
+  "events": [
+    {
+      "date": "2022-04-09",
+      "datePrecision": "day",
+      "title": "德班妮離開派對後失蹤",
+      "detail": "18歲法律系學生 Debanhi Escobar 凌晨離開新萊昂州埃斯科韋多的派對，搭乘叫車離開後未返家；司機在蒙特雷—新拉雷多公路旁拍下的照片成為她生前最後影像。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        },
+        {
+          "title": "Mexican police find body of missing 18-year-old law student Debanhi Escobar in motel water tank",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/mexico-debanhi-escobar-body-found-motel-water-tank/",
+          "publishedAt": "2022-04-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-21",
+      "datePrecision": "day",
+      "title": "汽車旅館蓄水池中尋獲遺體",
+      "detail": "失蹤13天後，因員工察覺異味，警方在 Motel Nueva Castilla 的地下蓄水池中尋獲她的遺體，地點靠近她最後被拍到之處；該處先前已被搜索多次。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mexican police find body of missing 18-year-old law student Debanhi Escobar in motel water tank",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/mexico-debanhi-escobar-body-found-motel-water-tank/",
+          "publishedAt": "2022-04-24",
+          "lang": "en"
+        },
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-28",
+      "datePrecision": "day",
+      "title": "州檢察署撤換失蹤與綁架專責檢察官",
+      "detail": "因搜救疏失引發輿論憤怒，新萊昂州檢察署撤換失蹤人口與反綁架兩個專責檢察單位的主管。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-19",
+      "datePrecision": "day",
+      "title": "第三次驗屍：死因為窒息",
+      "detail": "遺體於7月1日開棺後進行第三次鑑定，結果認定死因為口鼻遭阻塞導致窒息，但未說明遭何物阻塞，與州檢察署最初「頭部重擊」的說法矛盾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Law student whose body was found in motel water tank was suffocated, Mexican authorities say",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/debanhi-escobar-law-student-body-motel-water-tank-suffocated-mexico-third-autopsy",
+          "publishedAt": "2022-07-19",
+          "lang": "en"
+        },
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-29",
+      "datePrecision": "day",
+      "title": "聯邦檢察署接手調查",
+      "detail": "在家屬要求下，聯邦公共安全副部長宣布由 FGR 接手本案卷宗；家屬指州檢察署偵辦四個月毫無成果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Papá de Debanhi Escobar tiene confianza en que ahora sí saldrá la verdad y se hará justicia",
+          "publisher": "Publimetro México",
+          "url": "https://www.publimetro.com.mx/nuevo-leon/2022/09/29/papa-de-debanhi-escobar-tiene-confianza-en-que-ahora-si-saldra-la-verdad-y-se-hara-justicia",
+          "publishedAt": "2022-09-29",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-10",
+      "datePrecision": "day",
+      "title": "兩名汽車旅館員工被起訴",
+      "detail": "新萊昂州法院以涉嫌偽證與掩護罪名，裁定兩名汽車旅館員工進入審判程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-04",
+      "datePrecision": "day",
+      "title": "ViX 紀錄片首播",
+      "detail": "N+Docs 製作的紀錄片《#TODAS Debanhi: una historia de redes》於 ViX 平台上線，首集同時在 Canal de las Estrellas 播出；家屬未參與此片。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Estrenarán el 4 de marzo documental sobre Debanhi Escobar",
+          "publisher": "Publimetro México",
+          "url": "https://www.publimetro.com.mx/nuevo-leon/2025/02/25/estrenaran-el-4-de-marzo-documental-sobre-debanhi-escobar/",
+          "publishedAt": "2025-02-25",
+          "lang": "es"
+        },
+        {
+          "title": "HBO Max estrenará documental sobre Debanhi Escobar en septiembre, con la participación de la familia de la joven",
+          "publisher": "El Imparcial",
+          "url": "https://www.elimparcial.com/espectaculos/2025/09/01/hbo-max-estrenara-documental-sobre-debanhi-escobar-en-septiembre-con-la-participacion-de-la-familia-de-la-joven/",
+          "publishedAt": "2025-09-01",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-23",
+      "datePrecision": "day",
+      "title": "家屬聘請第四位鑑定專家",
+      "detail": "父母 Mario Escobar 與 Dolores Bazaldúa 宣布將聘請第四位鑑定專家重新檢視州與聯邦的鑑定報告；報導指 FGR 仍拒絕將本案正式定性為殺害女性罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Caso Debanhi Escobar: Sus padres contratarán nuevo perito para investigar su feminicidio",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/6/23/caso-debanhi-escobar-sus-padres-contrataran-nuevo-perito-para-investigar-su-feminicidio-698440.html",
+          "publishedAt": "2025-06-23",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-15",
+      "datePrecision": "day",
+      "title": "法院解除汽車旅館封鎖",
+      "detail": "法官依業主提出的保護令（amparo）下令解除 Motel Nueva Castilla 的扣押，該處不再有警方看守，現場出現整修人員；FGR 則下令維持蓄水池等相關區域的封鎖。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Quitan Custodia en Motel Nueva Castilla Donde Hallaron Cuerpo de Debanhi Escobar, en Nuevo León",
+          "publisher": "N+",
+          "url": "https://www.nmas.com.mx/nuevo-leon/seguridad/desaparecidos/quitan-custodia-en-motel-nueva-castilla-donde-encontraron-cuerpo-de-debanhi-escobar-en-escobedo-nuevo-leon/",
+          "publishedAt": "2025-07-15",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-18",
+      "datePrecision": "day",
+      "title": "HBO Max 紀錄影集上線",
+      "detail": "家屬參與製作的四集紀錄影集《Debanhi, ¿Quién mató a nuestra hija?》於 HBO Max 上線。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "HBO Max estrenará documental sobre Debanhi Escobar en septiembre, con la participación de la familia de la joven",
+          "publisher": "El Imparcial",
+          "url": "https://www.elimparcial.com/espectaculos/2025/09/01/hbo-max-estrenara-documental-sobre-debanhi-escobar-en-septiembre-con-la-participacion-de-la-familia-de-la-joven/",
+          "publishedAt": "2025-09-01",
+          "lang": "es"
+        },
+        {
+          "title": "Cronología del feminicidio de Debanhi Escobar y todo lo que sabemos",
+          "publisher": "MVS Noticias",
+          "url": "https://mvsnoticias.com/nuevo-leon/2025/10/14/cronologia-del-feminicidio-de-debanhi-escobar-todo-lo-que-sabemos-715457.html",
+          "publishedAt": "2025-10-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-20",
+      "datePrecision": "day",
+      "title": "同一汽車旅館再發現男性遺體",
+      "detail": "網路創作者在已廢棄的 Motel Nueva Castilla 房間內發現一具高度腐爛的男性遺體；新萊昂州檢察署表示死者為無家可歸者，驗屍死因為急性心肌梗塞，視為非暴力死亡。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cuerpo hallado en Motel Nueva Castilla es de un hombre en situación de calle",
+          "publisher": "Excélsior",
+          "url": "https://www.excelsior.com.mx/nacional/cuerpo-motel-nueva-castilla-caso-debanhi-escobar-causa-muerte",
+          "publishedAt": "2026-07-22",
+          "lang": "es"
+        },
+        {
+          "title": "Padre de Debanhi pide investigar si hallazgo de cuerpo en Motel Nueva Castilla está ligado al caso",
+          "publisher": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/estados/2026/07/21/padre-de-debanhi-pide-investigar-si-hallazgo-de-cuerpo-en-motel-nueva-castilla-esta-ligado-al-caso/",
+          "publishedAt": "2026-07-21",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "datePrecision": "day",
+      "title": "家屬要求 FGR 查明是否與本案相關",
+      "detail": "德班妮父親表示將要求 FGR 把此發現納入德班妮案調查，並批評法院解除汽車旅館封鎖可能危及證據；家屬聲明強調不由家屬判斷兩事件是否相關，但要求在查明前不排除任何假設。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Padre de Debanhi pide investigar si hallazgo de cuerpo en Motel Nueva Castilla está ligado al caso",
+          "publisher": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/estados/2026/07/21/padre-de-debanhi-pide-investigar-si-hallazgo-de-cuerpo-en-motel-nueva-castilla-esta-ligado-al-caso/",
+          "publishedAt": "2026-07-21",
+          "lang": "es"
+        },
+        {
+          "title": "Padres de Debanhi reaccionan a nuevo hallazgo de cuerpo en Motel Nueva Castilla: ¿qué dijeron?",
+          "publisher": "POSTA México",
+          "url": "https://www.posta.com.mx/nuevo-leon/padres-de-debanhi-hablan-tras-nuevo-hallazgo-de-cuerpo-en-motel-nueva-castilla/vl2234830",
+          "publishedAt": "2026-07-22",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 記載城市為墨西哥城，實際案發地為新萊昂州蒙特雷都會區的埃斯科韋多（Escobedo）。各報導對遺體尋獲日期有4月21日深夜與4月22日兩種說法，此處採 CBS 與 MVS 的4月21日。2026年1月 Récord 報導父母致函新任聯邦總檢察長 Ernestina Godoy 要求依國際標準調查，但該網頁無法開啟，未列為事件。POSTA 為地方數位媒體，僅作為家屬聲明的補充來源。截至2026年7月的報導，仍無人因德班妮之死被起訴。"
+}

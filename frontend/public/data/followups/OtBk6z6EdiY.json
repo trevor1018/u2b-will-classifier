@@ -1,0 +1,96 @@
+{
+  "id": "OtBk6z6EdiY",
+  "caseName": "咕嚕洞災難",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2005年猶他州普若佛Y山「咕嚕洞」（Gollum's Cave）四人溺斃事故後洞口當天即以石塊與混凝土封閉，此後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2005-08-18",
+      "datePrecision": "day",
+      "title": "五人深夜探洞，四人溺斃",
+      "detail": "五名年輕人約凌晨3點進入普若佛市Y山上的洞穴（當地人稱咕嚕洞，他們自己戲稱為「死亡洞」）。不會游泳的 Joseph Ferguson 留在積水通道口等候，久候未見同伴返回，於6時25分報警；Scott McDonald（28歲）、Blake Donner（24歲）、Jennifer Galbraith（21歲）與 Ariel Singer（18歲）的遺體後來在浸水的隧道中尋獲，州法醫初步判定死因為溺斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Four die in Y mountain cave",
+          "publisher": "The Daily Universe (BYU)",
+          "url": "https://universe.byu.edu/2005/08/26/four-die-in-y-mountain-cave/",
+          "publishedAt": "2005-08-19",
+          "lang": "en"
+        },
+        {
+          "title": "4 drown in cave",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2005/8/23/19908025/4-drown-in-cave/",
+          "publishedAt": "2005-08-23",
+          "lang": "en"
+        },
+        {
+          "title": "Utah's caves remain open one year after Provo tragedy",
+          "publisher": "Daily Herald (Associated Press)",
+          "url": "https://www.heraldextra.com/news/2006/aug/13/utahs-caves-remain-open-one-year-after-provo-tragedy/",
+          "publishedAt": "2006-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-08-18",
+      "datePrecision": "day",
+      "title": "洞口當天以混凝土封死",
+      "detail": "事發當天下午，工人用石塊及新灌的混凝土封閉洞口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "4 drown in cave",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2005/8/23/19908025/4-drown-in-cave/",
+          "publishedAt": "2005-08-23",
+          "lang": "en"
+        },
+        {
+          "title": "Utah's caves remain open one year after Provo tragedy",
+          "publisher": "Daily Herald (Associated Press)",
+          "url": "https://www.heraldextra.com/news/2006/aug/13/utahs-caves-remain-open-one-year-after-provo-tragedy/",
+          "publishedAt": "2006-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-05",
+      "datePrecision": "month",
+      "title": "普若佛事故後加強洞穴管制",
+      "detail": "此事故引起全國關注，官員承諾封閉危險洞穴；2006年5月猶他郡另一熱門洞穴 Nutty Putty Cave 加裝了閘門，部分洞穴改由當地洞穴協會管理，只開放給有經驗領隊帶領的團體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Utah's caves remain open one year after Provo tragedy",
+          "publisher": "Daily Herald (Associated Press)",
+          "url": "https://www.heraldextra.com/news/2006/aug/13/utahs-caves-remain-open-one-year-after-provo-tragedy/",
+          "publishedAt": "2006-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-08-13",
+      "datePrecision": "day",
+      "title": "週年報導：多數洞穴仍開放",
+      "detail": "美聯社在事故一週年報導指出，咕嚕洞在一天內封閉，但州官員傾向以規範而非全面封洞來減少冒險行為，土地管理局也加強洞穴與廢礦的安全宣導。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Utah's caves remain open one year after Provo tragedy",
+          "publisher": "Daily Herald (Associated Press)",
+          "url": "https://www.heraldextra.com/news/2006/aug/13/utahs-caves-remain-open-one-year-after-provo-tragedy/",
+          "publishedAt": "2006-08-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "清單記載地點為肯塔基州，但依影片描述（五名年輕人深夜上山探洞）及「咕嚕」為魔戒角色 Gollum 的台灣譯名，判定實際事件為猶他州普若佛 Y 山的 Gollum's Cave 事故，非肯塔基州。BYU Daily Universe 網頁日期為2005-08-26，但註明刊於8月19日紙本。部分網路資料把生還者 Joseph Ferguson 誤列為罹難者，可靠報導中罹難者為上述四人。影片發布（2023-10-03）後，包括2025年二十週年在內，均未找到可靠的新報導。"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "xCGDDg9-w60",
+  "caseName": "女店員午休時失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手 Troy James O'Meara 已於2021年3月認罪並被判20年徒刑（2022年7月起可申請假釋），此後未見假釋或其他新發展的報導。",
+  "events": [
+    {
+      "date": "1983-12-13",
+      "datePrecision": "day",
+      "title": "女店員午休時失蹤，三天後尋獲遺體",
+      "detail": "21歲的 Linda Reed 在黃金海岸 Broadbeach 的 Pacific Fair 購物中心任職，午休時失蹤，此後再未被見到生還。三天後，她的遺體在 Gaven 的灌木林中被發現，遭綑綁、塞口，陳屍處靠近她的 Mazda 轎車。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Career criminal admits murdering, raping young woman 37 years ago",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/08/career-criminal-admits-murdering-raping-young-woman-37-years-ago",
+          "publishedAt": "2021-03-08",
+          "lang": "en"
+        },
+        {
+          "title": "Double-murderer pleads guilty, eligible for parole next year",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/17/double-murderer-pleads-guilty-eligible-for-parole-next-year",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Troy O'Meara sentenced to 20 years in jail for rape and murder of Gold Coast woman Linda Reed",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2021-03-17/gold-coast-rape-murder-linda-reed-troy-meara-court/100014642",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Arrest made over one of the Gold Coast's longest-running cold cases",
+          "publisher": "4BC",
+          "url": "https://www.4bc.com.au/?p=76744",
+          "publishedAt": "2018-08-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "懸案因線報重啟調查",
+      "detail": "警方於2009年接獲線報後重啟此案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest made over one of the Gold Coast's longest-running cold cases",
+          "publisher": "4BC",
+          "url": "https://www.4bc.com.au/?p=76744",
+          "publishedAt": "2018-08-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-22",
+      "datePrecision": "day",
+      "title": "51歲男子被捕並被控謀殺",
+      "detail": "昆士蘭懸案兇殺組逮捕51歲的 Troy James O'Meara，控以謀殺 Linda Reed。警方指他案發時為17歲的流浪青少年，犯行屬隨機作案；2015年送往紐西蘭實驗室的DNA檢驗提供了關鍵證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest made over one of the Gold Coast's longest-running cold cases",
+          "publisher": "4BC",
+          "url": "https://www.4bc.com.au/?p=76744",
+          "publishedAt": "2018-08-22",
+          "lang": "en"
+        },
+        {
+          "title": "Double-murderer pleads guilty, eligible for parole next year",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/17/double-murderer-pleads-guilty-eligible-for-parole-next-year",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Career criminal admits murdering, raping young woman 37 years ago",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/08/career-criminal-admits-murdering-raping-young-woman-37-years-ago",
+          "publishedAt": "2021-03-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-08",
+      "datePrecision": "day",
+      "title": "兇手在最高法院認罪",
+      "detail": "O'Meara 在昆士蘭最高法院承認強姦並謀殺 Linda Reed。他在1985年7月另殺害了22歲的 Vanessa O'Brien，並已因該案被判無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Career criminal admits murdering, raping young woman 37 years ago",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/08/career-criminal-admits-murdering-raping-young-woman-37-years-ago",
+          "publishedAt": "2021-03-08",
+          "lang": "en"
+        },
+        {
+          "title": "Troy O'Meara sentenced to 20 years in jail for rape and murder of Gold Coast woman Linda Reed",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2021-03-17/gold-coast-rape-murder-linda-reed-troy-meara-court/100014642",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-17",
+      "datePrecision": "day",
+      "title": "判處20年徒刑",
+      "detail": "法官 Glenn Martin 判處 O'Meara 20年徒刑，並裁定他可於2022年7月起申請假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Troy O'Meara sentenced to 20 years in jail for rape and murder of Gold Coast woman Linda Reed",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2021-03-17/gold-coast-rape-murder-linda-reed-troy-meara-court/100014642",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Double-murderer pleads guilty, eligible for parole next year",
+          "publisher": "InDaily Qld",
+          "url": "https://www.indailyqld.com.au/news/archive/2021/03/17/double-murderer-pleads-guilty-eligible-for-parole-next-year",
+          "publishedAt": "2021-03-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV 記載案發年份為1984年，但所有報導均指失蹤日為1983年12月13日；影片標題「37年後真相揭開」與2021年3月認罪相符。遺體發現日僅知為失蹤三天後，故併入失蹤事件。來源對 O'Meara 因 O'Brien 案服刑的描述不一致（ABC 稱服無期徒刑，InDaily 3月8日報導稱服刑13年）。另有1986年曾有他人被起訴後獲判無罪的說法，未能以可開啟的來源確認，未列入。以英文搜尋 O'Meara 假釋相關報導，未找到影片發布（2021-08-24）後的任何發展。"
+}

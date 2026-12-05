@@ -1,0 +1,144 @@
+{
+  "id": "b_XS8EhmSK4",
+  "caseName": "馬略卡島水下洞穴被困事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2022-12-18",
+  "currentStatus": "受困約60小時的洞穴潛水員Xisco Gràcia已於2017年獲救，此後持續從事洞穴潛水與探勘，2022年曾參與另一起馬略卡洞穴潛水員受困事件的通報與救援規劃。",
+  "events": [
+    {
+      "date": "2017-04-15",
+      "datePrecision": "day",
+      "title": "兩名潛水員在水下洞穴迷途",
+      "detail": "洞穴潛水員Xisco Gràcia與同伴Guillem Mascaró在馬略卡島馬納科爾（Manacor）的Pirata-Pont-Piqueta洞穴系統進行勘查，在約40公尺深、距入口約900公尺處尋找斷裂的導引繩時氣瓶空氣耗盡。Mascaró帶著剩餘氣瓶返回求援，Gràcia則留在洞內的氣室等待。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cave-diver survives 60 hours in air-pocket",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-diving/cave-diver-survives-60-hours-in-air-pocket/",
+          "publishedAt": "2017-04-20",
+          "lang": "en"
+        },
+        {
+          "title": "La historia del buzo rescatado Xisco Gràcia, amigo de Calleja, llega a la BBC",
+          "publisher": "eldiario.es",
+          "url": "https://www.eldiario.es/vertele/noticias/historia-xisco-gracia-calleja-bbc_1_7488059.html",
+          "publishedAt": "2017-07-19",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2017-04-16",
+      "datePrecision": "day",
+      "title": "緊急單位啟動搜救",
+      "detail": "同伴帶著補給返回時找不到Gràcia，巴利阿里群島緊急服務於週日上午啟動搜救程序，並動用鑽孔機日夜嘗試打通通往洞穴的通道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "¡El espeleobuceador Xisco Gràcia está vivo!",
+          "publisher": "Periódico de Ibiza y Formentera",
+          "url": "https://www.periodicodeibiza.es/noticias/baleares/2017/04/17/261740/xisco-gracia-esta-vivo.html",
+          "publishedAt": "2017-04-17",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2017-04-17",
+      "datePrecision": "day",
+      "title": "受困約60小時後尋獲生還",
+      "detail": "4月17日下午，救援潛水員在距洞口約800公尺處找到仍然存活的Gràcia，由西班牙國民警衛隊特種潛水隊（GEAS）執行最後撤出，他當晚自行步出洞穴並送醫，身體狀況良好。他在黑暗、缺糧且二氧化碳偏高的氣室中受困約60小時，曾出現幻覺與失溫風險。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "¡El espeleobuceador Xisco Gràcia está vivo!",
+          "publisher": "Periódico de Ibiza y Formentera",
+          "url": "https://www.periodicodeibiza.es/noticias/baleares/2017/04/17/261740/xisco-gracia-esta-vivo.html",
+          "publishedAt": "2017-04-17",
+          "lang": "es"
+        },
+        {
+          "title": "La historia del buzo rescatado Xisco Gràcia, amigo de Calleja, llega a la BBC",
+          "publisher": "eldiario.es",
+          "url": "https://www.eldiario.es/vertele/noticias/historia-xisco-gracia-calleja-bbc_1_7488059.html",
+          "publishedAt": "2017-07-19",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2017-05",
+      "datePrecision": "month",
+      "title": "重返潛水並回到受困洞穴",
+      "detail": "獲救約一個月後，Gràcia恢復洞穴潛水，並重新造訪受困的洞穴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La historia del buzo rescatado Xisco Gràcia, amigo de Calleja, llega a la BBC",
+          "publisher": "eldiario.es",
+          "url": "https://www.eldiario.es/vertele/noticias/historia-xisco-gracia-calleja-bbc_1_7488059.html",
+          "publishedAt": "2017-07-19",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-07",
+      "datePrecision": "day",
+      "title": "事發三年後受訪回顧",
+      "detail": "Gràcia在馬略卡地方電視節目受訪時表示，三年前在Sa Piqueta洞穴的經歷讓他如同「重生」，並稱看到眾多人投入救援是整段經歷中最美好的部分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Xisco Gràcia: \"En la cueva de Sa Piqueta, hace tres años, resucité\"",
+          "publisher": "Fibwi Diario",
+          "url": "https://fibwidiario.com/2020/03/07/xisco-gracia-en-la-cueva-de-sa-piqueta-hace-tres-anos-resucite/",
+          "publishedAt": "2020-03-07",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-30",
+      "datePrecision": "day",
+      "title": "Gràcia同行潛水員受困另一洞穴獲救",
+      "detail": "Gràcia與同伴在馬納科爾的Sa Gleda（Gleda-Camp des Pou）洞穴潛水時，因沉積物揚起而與潛水員Miquel Perelló失散，Gràcia出洞後報警並協助規劃救援。Perelló在氣室中等待約7小時後被巴利阿里洞穴協會的潛水員找到並平安出洞。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Las siete horas de angustia que el buzo Miquel Perelló estuvo esperando en una cámara de aire a sus rescatadores",
+          "publisher": "eldiario.es",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/siete-horas-angustia-buzo-miquel-perello-estuvo-esperando-camara-aire-rescatadores_1_9670720.html",
+          "publishedAt": "2022-11-01",
+          "lang": "es"
+        },
+        {
+          "title": "\"What took you so long?\": Rescue of cave diver in Mallorca",
+          "publisher": "Majorca Daily Bulletin",
+          "url": "https://majorcadailybulletin.com/news/local/2022/11/01/107417/mallorca-emergencies-rescue-cave-diver-mallorca.html",
+          "publishedAt": "2022-11-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-18",
+      "datePrecision": "day",
+      "title": "持續從事洞穴探勘",
+      "detail": "梅諾卡島媒體專訪指出，已退休的生物教師Gràcia從事洞穴潛水28年，仍每週在馬略卡潛水一至兩次，並在梅諾卡的環境研討會上發表探勘成果；報導稱2017年事故是他最受關注的意外。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Xisco Gràcia: «Menorca debería divulgar más su riqueza subterránea»",
+          "publisher": "Menorca Info（Diario Menorca）",
+          "url": "https://www.menorca.info/menorca/local/2022/12/18/1848603/xisco-gracia-menorca-deberia-divulgar-mas-riqueza-subterranea.html",
+          "publishedAt": "2022-12-18",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "本片未點名當事人，依影片說明（地中海島嶼、兩名潛水愛好者、找不到導引繩而受困）及2017年報導比對，判斷為Xisco Gràcia於馬略卡Sa Piqueta（Pirata-Pont-Piqueta）洞穴受困事件。各報導對當事人年齡（54或55歲）、受困時數（約48至60小時）、受困位置距洞口距離（800至900公尺以上）說法不一。影片發布後的兩則事件屬當事人的後續動態，並非本案本身的新發展。 statusAsOf取最新可確認報導日期2022-12-18；以西班牙文搜尋2023年後的消息未發現新報導，但無法完全確認此後至今沒有其他動態。"
+}

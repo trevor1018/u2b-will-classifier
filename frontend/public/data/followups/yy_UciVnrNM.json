@@ -1,0 +1,185 @@
+{
+  "id": "yy_UciVnrNM",
+  "caseName": "首爾酒店連環案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告金素英（김소영）一審於2026年8月被判無期徒刑，檢辯雙方均已上訴，首爾高等法院二審審理中，預定12月9日進行被告訊問後結辯。",
+  "events": [
+    {
+      "date": "2025-12-14",
+      "datePrecision": "day",
+      "title": "首名男子喝下摻藥飲料昏迷",
+      "detail": "京畿道南楊州一家咖啡廳內，一名男子喝下嫌犯給的摻藥飲料後昏迷兩天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강북 모텔 연쇄 살인' 20대 송치...\"챗GPT로 사망 위험 인지\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202602201635109353",
+          "publishedAt": "2026-02-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-28",
+      "datePrecision": "day",
+      "title": "首爾江北區汽車旅館首名死者",
+      "detail": "一名男子在首爾江北區汽車旅館與嫌犯同處後，喝下摻有苯二氮平類安眠藥的解酒飲料死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강북 모텔 연쇄 살인' 20대 송치...\"챗GPT로 사망 위험 인지\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202602201635109353",
+          "publishedAt": "2026-02-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-09",
+      "datePrecision": "day",
+      "title": "第二名死者出現，嫌犯翌日被捕",
+      "detail": "又一名男子在江北區汽車旅館喝下摻藥飲料死亡。警方於2月10日以傷害致死嫌疑緊急逮捕20多歲的金姓女子，她供稱將自己的處方安眠藥摻入解酒飲料。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강북 모텔 연쇄 살인' 20대 송치...\"챗GPT로 사망 위험 인지\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202602201635109353",
+          "publishedAt": "2026-02-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "datePrecision": "day",
+      "title": "改以殺人罪移送檢方",
+      "detail": "江北警察署將嫌犯羈押移送檢方，並將罪名由傷害致死改為殺人。警方查出她在第一起案件後曾多次詢問ChatGPT大量安眠藥與酒併用是否致命，據此認定她知悉死亡風險。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강북 모텔 연쇄 살인' 20대 송치...\"챗GPT로 사망 위험 인지\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202602201635109353",
+          "publishedAt": "2026-02-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-10",
+      "datePrecision": "day",
+      "title": "公開身分後遭羈押起訴",
+      "detail": "首爾北部地檢於3月9日公開嫌犯姓名金素英、年齡20歲及照片，翌日以殺人、特殊傷害及違反毒品管理法等罪嫌羈押起訴。檢方指她假裝創傷後壓力症候群取得安眠藥並事先磨粉準備，透過AI確認過量可能致死後，對後續被害人的劑量幾乎加倍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'연쇄살인' 김소영, 구속기소…\"수면제 거짓 처방, 사망 알고도 범행\"(종합)",
+          "publisher": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20260310_0003542849",
+          "publishedAt": "2026-03-10",
+          "lang": "ko"
+        },
+        {
+          "title": "[속보] 검찰, 강북 모텔 연쇄살인 피의자 신상 공개…20세 김소영",
+          "publisher": "한국경제",
+          "url": "https://www.hankyung.com/article/202603098456Y",
+          "publishedAt": "2026-03-09",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-30",
+      "datePrecision": "day",
+      "title": "追加起訴其他被害人案",
+      "detail": "首爾北部地檢就她以類似手法傷害其他男子的部分，追加以特殊傷害及違反毒品管理法起訴並併案審理。同時報導指出，她已向首爾行政法院提起撤銷身分公開決定的訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "[단독] '약물 살인' 김소영, 신상공개 취소 소송",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20260430516707",
+          "publishedAt": "2026-04-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "datePrecision": "day",
+      "title": "檢方求處死刑",
+      "detail": "首爾北部地方法院結審時，檢方以她在偵查期間仍持續犯案、毫無悔意為由求處死刑及30年電子腳鐐。金素英在最後陳述中稱因曾遭性侵而恐懼，並無殺人計畫，被害人家屬律師則駁斥此說法。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "김소영 \"따뜻한 밥이 큰 행복, 죄책감 죽을 듯이 밀려와\"…사형 구형",
+          "publisher": "아이뉴스24",
+          "url": "https://inews24.com/view/1996006",
+          "publishedAt": "2026-08-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "首爾北部地方法院刑事合議14部判處金素英無期徒刑，並命令配戴位置追蹤電子裝置30年；六名被害人中有一人的特殊傷害部分獲判無罪。法院以她透過ChatGPT等確認藥物致死條件為據，認定具有殺人的未必故意，但認為死刑應屬極例外的刑罰而未採納。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'강북 모텔 살인' 김소영, 무기징역 선고 [세상&]",
+          "publisher": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10854376",
+          "publishedAt": "2026-08-27",
+          "lang": "ko"
+        },
+        {
+          "title": "'강북 모텔 연쇄살인' 김소영·검찰 쌍방 항소…2심 예상 쟁점은",
+          "publisher": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=385786",
+          "publishedAt": "2026-09-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "datePrecision": "day",
+      "title": "檢辯雙方提起上訴",
+      "detail": "金素英在宣判隔日（8月28日）提起上訴，首爾北部地檢則於9月2日以事實誤認、法律適用錯誤及量刑不當為由上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'강북 모텔 연쇄살인' 김소영·검찰 쌍방 항소…2심 예상 쟁점은",
+          "publisher": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=385786",
+          "publishedAt": "2026-09-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "datePrecision": "day",
+      "title": "二審首次開庭，被告否認殺意",
+      "detail": "首爾高等法院刑事7部開庭審理上訴案，辯方主張被告沒有殺人故意並要求縮短電子監控期間。法院表示下次庭期將訊問被告後結束辯論，並訂於12月9日開庭。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "[법조브리핑] '강북 모텔 연쇄살인' 김소영, 2심서 살인 고의 부인 外",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20261021526173",
+          "publishedAt": "2026-10-22",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "本案在韓國通稱「江北汽車旅館連續殺人案」（강북 모텔 연쇄살인 사건）。各報導對被害人數的計算不一：起訴時為3名男子（2死1昏迷），4月追加起訴另3人後一審判決稱被害人共6名。被告就身分公開決定提起的行政訴訟於2026年3月提出（與影片同月，未列為事件），報導預估將因公開期間已結束而被駁回，未查得結果。截至2026年12月6日，二審尚未宣判。"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "f5de5eqg7JM",
+  "caseName": "河邊車禍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "馬克·卡佛（Mark Carver）的謀殺罪名已於2022年撤銷，他於2025年8月對芒特霍利市及多名前調查人員提起聯邦民權訴訟；北卡大學夏洛特分校學生艾拉·雅莫連科命案至今未找到其他嫌犯。",
+  "events": [
+    {
+      "date": "2008-05-05",
+      "datePrecision": "day",
+      "title": "大學生陳屍卡托巴河畔",
+      "detail": "20歲的北卡羅來納大學夏洛特分校學生艾拉·雅莫連科（Ira Yarmolenko）被發現陳屍於加斯頓郡卡托巴河堤岸，遭勒斃；當天在附近釣魚的馬克·卡佛與表親 Neal Cassada 隨即成為調查對象。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wrongfully convicted Gaston County man files lawsuit against law enforcement, DNA analysts",
+          "publisher": "WCNC",
+          "url": "https://www.wcnc.com/article/news/local/wrongfully-convicted-man-files-lawsuit-against-law-enforcement/275-2bac683c-b6f3-4610-9164-95db366886da",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "Charge against man once accused of killing UNC Charlotte student dismissed",
+          "publisher": "WBTV",
+          "url": "https://www.wbtv.com/2022/08/12/charges-against-man-once-accused-killing-unc-charlotte-student-dismissed/?outputType=amp",
+          "publishedAt": "2022-08-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-10-10",
+      "datePrecision": "day",
+      "title": "共同被告表親開庭前過世",
+      "detail": "卡佛的表親 Neal Cassada 在預定受審的前一天過世。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-03",
+      "datePrecision": "month",
+      "title": "卡佛被判一級謀殺罪",
+      "detail": "卡佛被判一級謀殺罪，主要證據為州調查局分析所稱被害人車上的DNA；他在獄中服刑超過八年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "Wrongfully convicted Gaston County man files lawsuit against law enforcement, DNA analysts",
+          "publisher": "WCNC",
+          "url": "https://www.wcnc.com/article/news/local/wrongfully-convicted-man-files-lawsuit-against-law-enforcement/275-2bac683c-b6f3-4610-9164-95db366886da",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-06-11",
+      "datePrecision": "day",
+      "title": "獲准重審並交保出獄",
+      "detail": "法官以辯護律師失職及DNA新證據為由裁定重審，卡佛於6月11日交保出獄，之後戴電子腳鐐約三年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man imprisoned for 10 years in killing of UNCC student released",
+          "publisher": "WBTV",
+          "url": "https://www.wbtv.com/2019/06/11/man-imprisoned-years-killing-unc-charlotte-student-released/",
+          "publishedAt": "2019-06-11",
+          "lang": "en"
+        },
+        {
+          "title": "Charge against man once accused of killing UNC Charlotte student dismissed",
+          "publisher": "WBTV",
+          "url": "https://www.wbtv.com/2022/08/12/charges-against-man-once-accused-killing-unc-charlotte-student-dismissed/?outputType=amp",
+          "publishedAt": "2022-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-12",
+      "datePrecision": "day",
+      "title": "謀殺罪名正式撤銷",
+      "detail": "新任加斯頓郡地檢署檢察官 Travis Page 撤銷對卡佛的謀殺起訴，表示證據已不足以支持指控；辯護律師指出原本定罪所用的DNA證據在新的聯邦DNA檢驗標準下已失去可信度。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Charge against man once accused of killing UNC Charlotte student dismissed",
+          "publisher": "WBTV",
+          "url": "https://www.wbtv.com/2022/08/12/charges-against-man-once-accused-killing-unc-charlotte-student-dismissed/?outputType=amp",
+          "publishedAt": "2022-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-08",
+      "datePrecision": "day",
+      "title": "卡佛提起聯邦民權訴訟",
+      "detail": "卡佛向北卡東區聯邦地方法院起訴芒特霍利市、州調查局DNA分析人員及多名前警探等8名被告，提出11項民權主張，指控對方捏造DNA證據、隱匿有利證據並以脅迫方式偵訊，請求損害賠償。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Wrongfully convicted Gaston County man files lawsuit against law enforcement, DNA analysts",
+          "publisher": "WCNC",
+          "url": "https://www.wcnc.com/article/news/local/wrongfully-convicted-man-files-lawsuit-against-law-enforcement/275-2bac683c-b6f3-4610-9164-95db366886da",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "Gaston County man sues over allegedly 'fabricated' DNA evidence",
+          "publisher": "The Gaston Gazette (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/mark-carver-wrongfully-convicted-gaston-090615598.html",
+          "publishedAt": "2025-08-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "被害人名字各報導拼法不同（Ira／Irina Yarmolenko）。2019年重審裁定日 WBTV 連結報導為6月5日。OpenNorthCarolina（AI生成的市議會紀錄摘要網站）稱芒特霍利市議會曾在不公開會議中核准100萬美元和解（最後討論日2026-08-10），但找不到正式新聞或市府會議紀錄可證實，故未列入事件。Law360 另有報導稱被告方聲請駁回訴訟，因付費牆無法閱讀，未列入。"
+}
