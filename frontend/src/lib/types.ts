@@ -123,7 +123,7 @@ export const CASE_TYPE_LABEL: Record<CaseType, string> = {
 export const CASE_TYPE_COLOR: Record<CaseType, string> = {
   murder: "#f87171",
   missing: "#fbbf24",
-  serial: "#dc2626",
+  serial: "#ef4444",
   cult: "#a855f7",
   fraud: "#f59e0b",
   robbery: "#84cc16",
@@ -150,5 +150,5 @@ export const STATUS_COLOR: Record<CaseStatus, string> = {
   partial: "#fbbf24",
   exonerated: "#22d3ee",
   ongoing: "#60a5fa",
-  unknown: "#6b7280",
+  unknown: "#9ca3af",
 };
