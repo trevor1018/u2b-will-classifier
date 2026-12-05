@@ -6,6 +6,7 @@ import { useStore, useFilteredCases } from "../lib/store";
 import { CASE_TYPE_COLOR, CASE_TYPE_LABEL, STATUS_LABEL } from "../lib/types";
 import type { CaseRecord, CasePoint } from "../lib/types";
 import { COUNTRY_GEO } from "../lib/countryGeo";
+import type { FollowupIndex } from "../lib/followups";
 
 // Expand a case into one or more (lat, lon, label, key) entries that the map
 // will draw as separate markers. Multi-incident / compilation cases (e.g. a
@@ -134,6 +135,8 @@ export function MapView() {
   // position stays stable regardless of which others are currently visible.
   const allCases = useStore((s) => s.cases);
   const country = useStore((s) => s.country);
+  const followupCaseIds = useStore((s) => s.followupCaseIds);
+  const followupIndex = useStore((s) => s.followupIndex);
   const focus = useStore((s) => s.focusCase);
   const focusRef = useRef(focus);
   focusRef.current = focus;
@@ -259,12 +262,15 @@ export function MapView() {
           const radius = c.memberOnly
             ? 4
             : 1.5 + Math.log10(Math.max(1, c.viewCount)) * 0.8;
+          // Cases with researched developments after the video get a white
+          // ring (fill keeps the case-type colour).
+          const hasFollowup = followupCaseIds.has(c.id);
           const m = L.circleMarker(pos, {
-            radius,
-            color,
+            radius: hasFollowup ? Math.max(radius, 4) : radius,
+            color: hasFollowup ? "#f8fafc" : color,
             fillColor: color,
             fillOpacity: c.memberOnly ? 0 : 0.6,
-            weight: c.memberOnly ? 1.5 : 1,
+            weight: hasFollowup ? 2 : c.memberOnly ? 1.5 : 1,
             dashArray: c.memberOnly ? "2,2" : undefined,
           });
           const tooltipCity = p.city ?? c.city ?? "?";
@@ -276,13 +282,18 @@ export function MapView() {
             epCount > 1
               ? `<div style="font-size:11px;color:#38bdf8;">📑 多集案件 · 共 ${epCount} 集</div>`
               : "";
+          const nAfter = followupAfterCount(c, followupIndex, allCases);
+          const followupBadge =
+            nAfter > 0
+              ? `<div style="font-size:11px;color:#f8fafc;">✦ 影片後有 ${nAfter} 則後續進展</div>`
+              : "";
           m.bindTooltip(
             () =>
               `<div style="font-size:11px;color:#a3e635;text-transform:uppercase;letter-spacing:.05em;">
                   ${CASE_TYPE_LABEL[c.caseType]} · ${STATUS_LABEL[c.status]}${memberBadge}
                 </div>
                 <div style="font-size:12px;font-weight:700;color:#f3f4f6;">${escapeHtml(c.caseName)}</div>
-                <div style="font-size:11px;color:#9ca3af;">${escapeHtml(tooltipCity)} · ${c.crimeYear ?? "?"}</div>${episodeBadge}`,
+                <div style="font-size:11px;color:#9ca3af;">${escapeHtml(tooltipCity)} · ${c.crimeYear ?? "?"}</div>${episodeBadge}${followupBadge}`,
             { direction: "top", offset: [0, -2], opacity: 0.95, sticky: true },
           );
           m.on("click", () => focusRef.current(c.id));
@@ -348,6 +359,21 @@ export function MapView() {
       </button>
     </div>
   );
+}
+
+/** Post-video event count for a marker. A multi-part case's marker stands for
+ *  every episode; episodes of one case are usually researched with the same
+ *  timeline, so take the largest count rather than double-counting. */
+function followupAfterCount(
+  c: CaseRecord,
+  index: FollowupIndex | null,
+  allCases: CaseRecord[],
+): number {
+  if (!index) return 0;
+  if (!c.episodeGroup) return index[c.id]?.afterVideo ?? 0;
+  return allCases
+    .filter((x) => x.episodeGroup === c.episodeGroup)
+    .reduce((n, x) => Math.max(n, index[x.id]?.afterVideo ?? 0), 0);
 }
 
 function escapeHtml(s: string): string {

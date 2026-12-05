@@ -20,6 +20,8 @@
 
 🔍 **案件詳情抽屜**：點地圖上的案件 → 嵌入 YouTube 播放器 + 全 metadata（桌機為右側面板，手機為全螢幕）；多集案件可切換集數
 
+🕰 **後續追蹤時間軸**：抽屜內顯示案件「目前狀態」+ 依時間排序的關鍵事件，每則附出處連結（新聞 / 官方資料）。影片發布之後的事件標上「影片後」並以藍色強調，時間軸上會標出影片發布的位置；播放器在抽屜頂端固定，可以邊看影片邊讀後續。地圖上有後續進展的案件以白色外圈標示，篩選器另有「有後續進展」開關
+
 🌒 **Dark Theme**：「案件偵探板」氛圍，Noto Sans TC + JetBrains Mono
 
 ---
@@ -84,23 +86,27 @@ u2b-will-classifier/
 │   │   │   ├── types.ts           CaseRecord schema + 類型/狀態色票
 │   │   │   ├── store.ts           Zustand cross-filter store
 │   │   │   ├── useMediaQuery.ts   桌機 / 手機版面切換
+│   │   │   ├── followups.ts       後續追蹤資料：型別、lazy 載入、索引
 │   │   │   └── dataLoader.ts      fetch /data/cases.json
 │   │   ├── components/
 │   │   │   ├── Header.tsx         搜尋 + 篩選開關 + 案件數
 │   │   │   ├── FilterPanel.tsx    桌機側欄 / 手機底部抽屜
-│   │   │   └── CaseDetailDrawer.tsx (YouTube embed)
+│   │   │   ├── CaseDetailDrawer.tsx (YouTube embed)
+│   │   │   └── FollowupTimeline.tsx 抽屜內的「後續追蹤」時間軸
 │   │   ├── views/
 │   │   │   └── MapView.tsx        Leaflet + markercluster
 │   │   ├── App.tsx                一頁式版面
 │   │   ├── main.tsx
 │   │   └── index.css              dark theme + 不捲動的頁面 + Leaflet tweaks
 │   ├── public/data/cases.json     → mock 或真實資料（gitignored 不適用）
+│   ├── public/data/followups/     → 每案一個 <videoId>.json 後續追蹤檔
 │   ├── vite.config.ts             base + manual chunks
 │   ├── tailwind.config.js
 │   └── package.json
 ├── scripts/
 │   ├── refresh.py                 主管線
 │   ├── generate_mock_data.py      34 筆假資料（無 API key 時 fallback）
+│   ├── build_followup_index.mjs   產生 followups/index.json（npm dev/build 自動執行）
 │   └── requirements.txt
 ├── .env.example
 ├── .gitignore
@@ -141,6 +147,16 @@ interface CaseRecord {
 ```
 
 LLM 從標題（已含【標籤】+ 案件正式名稱）+ 描述 抽出來。Haiku 4.5 約 $0.05 / 100 集。
+
+## 🕰 後續追蹤資料 (`followups/<videoId>.json`)
+
+每個案件的後續追蹤是獨立檔案 `frontend/public/data/followups/<videoId>.json`（不放進 `cases.json`，因為每週的 refresh 會重寫它）。欄位見 `frontend/src/lib/followups.ts`：`currentStatus`、`statusAsOf`、依日期排序的 `events[]`（`date` + `datePrecision`、`title`、`detail`、`afterVideo`、至少一個 `sources[]` 出處），以及 `noFollowupFound`（影片發布後找不到可靠後續報導時為 `true`）。`notes` 是研究備註，前端不會顯示。
+
+- 沒有檔案 = 尚未整理，抽屜顯示「後續追蹤整理中」
+- 抽屜打開時才 lazy 載入該案的檔案
+- 多集案件若只有其中一集有檔案，其他集共用同一份時間軸
+
+`followups/index.json` 是由 `scripts/build_followup_index.mjs` 從所有個案檔產生的摘要（每案的影片後事件數），供地圖白圈標示與「有後續進展」篩選使用。它是衍生資料、已 gitignore，`npm run dev` / `npm run build` 前會自動重新產生（`predev` / `prebuild`），新增個案檔後不需要手動更新；要單獨產生可在 repo 根目錄執行 `node scripts/build_followup_index.mjs`。
 
 ---
 

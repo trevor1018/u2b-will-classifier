@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Search } from "lucide-react";
 import { useStore } from "./lib/store";
 import { loadCases } from "./lib/dataLoader";
+import { loadFollowupIndex } from "./lib/followups";
 import { Header } from "./components/Header";
 import { FilterPanel } from "./components/FilterPanel";
 import { CaseDetailDrawer } from "./components/CaseDetailDrawer";
@@ -19,10 +20,14 @@ function App() {
 
   useEffect(() => {
     setLoading(true);
-    loadCases()
-      .then(setData)
+    // The follow-up index is tiny and never rejects; loading it alongside the
+    // cases lets the map draw its 「有後續進展」 highlight on first paint.
+    Promise.all([loadCases(), loadFollowupIndex()])
+      .then(([payload, index]) => setData(payload, index))
       .catch((err) => setError(err.message ?? String(err)));
   }, [setData, setLoading, setError]);
+
+  useCaseDeepLink(!loading && !error);
 
   return (
     <div className="flex h-full w-full flex-col overflow-hidden bg-ink-950 text-gray-100">
@@ -47,6 +52,32 @@ function App() {
       <CaseDetailDrawer />
     </div>
   );
+}
+
+/** `#case=<videoId>` opens that case's drawer, and the hash follows the
+ *  drawer as cases are opened/closed, so a case can be shared or bookmarked. */
+function useCaseDeepLink(ready: boolean) {
+  useEffect(() => {
+    if (!ready) return;
+    const { focusCase } = useStore.getState();
+    const fromHash = () => {
+      const id = new URLSearchParams(window.location.hash.slice(1)).get("case");
+      const { cases, focusedCaseId } = useStore.getState();
+      if (id !== focusedCaseId && (id === null || cases.some((c) => c.id === id))) focusCase(id);
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    const unsubscribe = useStore.subscribe((s, prev) => {
+      if (s.focusedCaseId === prev.focusedCaseId) return;
+      const { pathname, search } = window.location;
+      const hash = s.focusedCaseId ? `#case=${encodeURIComponent(s.focusedCaseId)}` : "";
+      window.history.replaceState(window.history.state, "", pathname + search + hash);
+    });
+    return () => {
+      window.removeEventListener("hashchange", fromHash);
+      unsubscribe();
+    };
+  }, [ready]);
 }
 
 export default App;
