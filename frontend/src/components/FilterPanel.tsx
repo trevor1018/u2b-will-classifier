@@ -1,6 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
-import { Sparkles, SlidersHorizontal, X } from "lucide-react";
-import { activeFilterCount, applyFilters, caseCountries, DESKTOP_QUERY, useStore } from "../lib/store";
+import { ChevronDown, ChevronUp, Sparkles, SlidersHorizontal, X } from "lucide-react";
+import {
+  activeFilterCount,
+  applyFilters,
+  caseCountries,
+  DESKTOP_QUERY,
+  useFilteredCases,
+  useStore,
+} from "../lib/store";
 import { useMediaQuery } from "../lib/useMediaQuery";
 import type { CaseRecord, CaseStatus, CaseType } from "../lib/types";
 import {
@@ -68,10 +75,30 @@ export function FilterPanel() {
           </button>
         </div>
         <FilterContent />
+        <ShowResultsFooter onClose={() => setOpen(false)} />
       </div>
     </div>
   );
 }
+
+/** Mobile-only footer pinned under the scrolling sheet body: shows the live
+ *  result count and closes the sheet so the user sees the filtered map. */
+function ShowResultsFooter({ onClose }: { onClose: () => void }) {
+  const shown = useFilteredCases().length;
+  return (
+    <div className="shrink-0 border-t border-ink-700/60 px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+      <button
+        onClick={onClose}
+        className="w-full rounded-md bg-accent-neon py-2.5 text-sm font-bold text-ink-950 hover:brightness-110"
+      >
+        顯示 {shown} 件
+      </button>
+    </div>
+  );
+}
+
+/** How many country chips to show before the "更多" expander. */
+const COUNTRY_PREVIEW = 12;
 
 /** Count how many cases fall in each bucket. */
 function countBy<K>(cases: CaseRecord[], keys: (c: CaseRecord) => Iterable<K>): Map<K, number> {
@@ -97,6 +124,7 @@ function FilterContent() {
   const toggleCountry = useStore((s) => s.toggleCountry);
   const setYearRange = useStore((s) => s.setYearRange);
   const clearFilters = useStore((s) => s.clearFilters);
+  const [showAllCountries, setShowAllCountries] = useState(false);
 
   // Chip order and year bounds come from the full dataset so they stay put
   // while the user filters.
@@ -156,6 +184,17 @@ function FilterContent() {
     onlyFollowups,
     followupCaseIds,
   ]);
+
+  // Countries are already sorted by total count; show the busiest few and
+  // tuck the long tail (不明, 海上, 南極 …) behind an expander. A selected
+  // country from the tail stays visible while collapsed.
+  const topCountries = stats.countries.slice(0, COUNTRY_PREVIEW);
+  const hiddenCountryCount = stats.countries.length - topCountries.length;
+  const visibleCountries = showAllCountries
+    ? stats.countries
+    : country !== null && stats.countries.includes(country) && !topCountries.includes(country)
+      ? [...topCountries, country]
+      : topCountries;
 
   return (
     <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain px-4 py-3">
@@ -222,7 +261,7 @@ function FilterContent() {
       {/* Single select; click again to clear. Selecting also flies the map
           to that country. */}
       <Section label="COUNTRY" title="國家／地區">
-        {stats.countries.map((c) => (
+        {visibleCountries.map((c) => (
           <Chip
             key={c}
             label={c}
@@ -231,6 +270,23 @@ function FilterContent() {
             onClick={() => toggleCountry(c)}
           />
         ))}
+        {hiddenCountryCount > 0 && (
+          <button
+            onClick={() => setShowAllCountries((v) => !v)}
+            aria-expanded={showAllCountries}
+            className="flex items-center gap-0.5 rounded-md px-2 py-1 text-xs text-accent-neon hover:bg-ink-700"
+          >
+            {showAllCountries ? (
+              <>
+                收合 <ChevronUp className="h-3 w-3" />
+              </>
+            ) : (
+              <>
+                更多 ({hiddenCountryCount}) <ChevronDown className="h-3 w-3" />
+              </>
+            )}
+          </button>
+        )}
       </Section>
 
       {facets.active && (
