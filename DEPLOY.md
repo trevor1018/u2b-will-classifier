@@ -85,9 +85,13 @@ git push
 | `--limit N` | 只處理前 N 部影片（測試 LLM 用） |
 | `--skip-classify` | 抓 YouTube metadata 但不跑 LLM 分類 |
 | `--no-cache` | 忽略 `scripts/.cache/` 重新抓 |
+| `--no-mock` | 缺 `YOUTUBE_API_KEY` 時直接 exit 2，不 fallback 假資料（CI 環境自動啟用） |
+| `--allow-shrink` | 略過安全檢查（筆數掉到前次 95% 以下、或超過 10 筆失去座標時拒寫），例如搭配 `--limit` 測試 |
 
 ### 如果沒設 keys？
-`refresh.py` 偵測到 `YOUTUBE_API_KEY` 為空時會自動 fallback 跑 `generate_mock_data.py`，產生 34 筆假資料。前端照常運作。
+`refresh.py` 偵測到 `YOUTUBE_API_KEY` 為空、且還沒有真實的 `cases.json` 時，會 fallback 跑 `generate_mock_data.py`，產生 34 筆假資料，前端照常運作。已有真實資料時會拒絕覆蓋（exit 2，可用 `--allow-shrink` 強制）；CI 環境（`CI` 環境變數）一律不 fallback，直接 exit 2。
+
+Exit code：`0` 成功、`2` 缺 YouTube key（未寫檔）、`3` LLM 致命錯誤如額度用完（已寫入分類成功的部分，下次補跑）、`4` 安全檢查拒寫。
 
 ---
 

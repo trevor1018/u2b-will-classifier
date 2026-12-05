@@ -43,9 +43,17 @@ jobs:
         #                      python scripts/extract_years_websearch.py
         # Manual pins + years survive because the cache is derived from the
         # committed cases.json.
+        # Exit codes: 2 = YOUTUBE_API_KEY missing (CI never falls back to mock
+        # data; nothing written), 3 = fatal LLM error such as exhausted credit
+        # (partial cases.json written), 4 = sanity guard refused the write.
+        # Any of these turns the run red, and Deploy only chains on success.
         run: python scripts/refresh.py
 
       - name: Commit and push if changed
+        # Still commit after a red refresh step: on exit 3 the classified part
+        # is worth keeping (unclassified rows are retried next week); on 2/4
+        # nothing was written, so this is a no-op.
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
