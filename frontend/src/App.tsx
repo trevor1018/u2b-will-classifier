@@ -57,17 +57,8 @@ function App() {
 /** History-state marker for the entry pushed when the drawer opens. */
 const DRAWER_ENTRY = "u2bCaseDrawer";
 
-/** The case id named by the URL hash: `#case=<videoId>` (also accepts
- *  `#/case/<videoId>`), or null. */
+/** The case id named by the URL hash `#case=<videoId>`, or null. */
 function caseIdFromHash(hash: string): string | null {
-  const path = /^#\/case\/([^/?#]+)/.exec(hash);
-  if (path) {
-    try {
-      return decodeURIComponent(path[1]);
-    } catch {
-      return null;
-    }
-  }
   return new URLSearchParams(hash.slice(1)).get("case");
 }
 
