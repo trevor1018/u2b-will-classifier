@@ -1,0 +1,139 @@
+{
+  "id": "WqQI9leFI6g",
+  "caseName": "東京JR池袋站事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "肇事者飯塚幸三被判禁錮5年定讞後入監，民事判決命其與保險公司賠償約1億4000萬日圓；飯塚於2024年10月26日在服刑期間死亡，案件刑事與民事程序均已終結。",
+  "events": [
+    {
+      "date": "2019-04-19",
+      "datePrecision": "day",
+      "title": "池袋暴走事故發生",
+      "detail": "2019年4月19日中午，時年87歲的前通產省工業技術院院長飯塚幸三駕車在東京豐島區池袋暴衝，撞擊騎腳踏車過馬路的母女，松永真菜（31歲）與3歲女兒莉子身亡，另有9人輕重傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "池袋暴走 ９０歳・飯塚幸三被告に禁錮５年判決　東京地裁 無罪主張退ける",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2021/09/03/0014647334.shtml",
+          "publishedAt": "2021-09-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-02",
+      "datePrecision": "day",
+      "title": "東京地方法院判處禁錮5年",
+      "detail": "東京地方法院認定飯塚將油門誤當煞車踩踏約10秒、最高時速約96公里，駁回其「車輛異常」的無罪主張，判處禁錮5年實刑（檢方求刑7年）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "池袋暴走 ９０歳・飯塚幸三被告に禁錮５年判決　東京地裁 無罪主張退ける",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2021/09/03/0014647334.shtml",
+          "publishedAt": "2021-09-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-17",
+      "datePrecision": "day",
+      "title": "雙方未上訴，判決定讞",
+      "detail": "被告與檢方均未上訴，禁錮5年判決於2021年9月17日確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "池袋暴走事故　飯塚元被告が刑務所へ　初めて過失認め「刑に服したい」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2021/10/13/0014756407.shtml",
+          "publishedAt": "2021-10-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-12",
+      "datePrecision": "day",
+      "title": "飯塚幸三收監",
+      "detail": "時年90歲的飯塚被收容於東京拘置所，準備移送服刑，報導指其首度承認過失並表示願意服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "池袋暴走事故　飯塚元被告が刑務所へ　初めて過失認め「刑に服したい」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2021/10/13/0014756407.shtml",
+          "publishedAt": "2021-10-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-27",
+      "datePrecision": "day",
+      "title": "民事訴訟判賠約1億4000萬日圓",
+      "detail": "遺族向飯塚及其保險公司請求約1億7000萬日圓，東京地方法院判決被告方須賠償約1億4000萬日圓。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "池袋暴走の飯塚氏に約1億4000万円賠償命令　遺族「持病ある高齢者の運転、考える機会に」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_16682/",
+          "publishedAt": "2023-10-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-07",
+      "datePrecision": "day",
+      "title": "遺族公開飯塚透過「心情傳達制度」的回覆",
+      "detail": "遺族松永拓也於2024年3月透過刑務所的心情等傳達制度向飯塚提問，4月7日公開其書面回覆：飯塚表示避免事故的關鍵是不開車，並同意與松永會面。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "池袋暴走事故、飯塚幸三受刑者が「『申し訳ない』と述べた」　松永拓也さん明かした回答に驚きの声",
+          "publisher": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2024/04/08481151.html?p=all",
+          "publishedAt": "2024-04-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-05",
+      "datePrecision": "month",
+      "title": "遺族與飯塚在獄中會面",
+      "detail": "松永拓也於2024年5月與服刑中的飯塚會面，飯塚表達對事故的悔意，並表示高齡者應更早繳回駕照。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「託された後悔を伝えていく」池袋暴走事故で妻子を亡くした松永さん、沖縄で講演　飯塚受刑者が死亡",
+          "publisher": "琉球新報",
+          "url": "https://ryukyushimpo.jp/national/entry-3684388.html",
+          "publishedAt": "2024-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-26",
+      "datePrecision": "day",
+      "title": "飯塚幸三於服刑中死亡",
+      "detail": "飯塚幸三於2024年10月26日在服刑期間死亡，享年93歲；松永於約一個月後由檢方告知，並於11月25日在沖繩演講時公開此事。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「託された後悔を伝えていく」池袋暴走事故で妻子を亡くした松永さん、沖縄で講演　飯塚受刑者が死亡",
+          "publisher": "琉球新報",
+          "url": "https://ryukyushimpo.jp/national/entry-3684388.html",
+          "publishedAt": "2024-11-26",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題稱「JR池袋站事件」，實際為2019年4月19日發生於池袋（東池袋）的高齡駕駛暴衝事故（池袋暴走事故），並非JR車站內事件。死傷人數各報導說法略有不同（2死9傷，或含飯塚夫婦合計12人死傷）。飯塚死亡日期係遺族轉述檢方告知內容。"
+}

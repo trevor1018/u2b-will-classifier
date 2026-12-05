@@ -1,0 +1,176 @@
+{
+  "id": "hzR6ZXWstiM",
+  "caseName": "愛達荷大學謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "布萊恩·科伯格（Bryan Kohberger）2025年7月認罪並被判四個連續終身監禁不得假釋；2026年7月他提出定罪後救濟聲請、要求撤回認罪，法官已訂出程序時程，相關狀況會議排在2027年6月。",
+  "events": [
+    {
+      "date": "2022-11-13",
+      "datePrecision": "day",
+      "title": "愛達荷大學四名學生在租屋處遇害",
+      "detail": "Kaylee Goncalves、Madison Mogen、Xana Kernodle 與 Ethan Chapin 四名學生於凌晨在愛達荷州莫斯科市、鄰近愛達荷大學校園的租屋處遭刺殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in University of Idaho quadruple homicide",
+          "publisher": "Boston.com (Associated Press)",
+          "url": "https://www.boston.com/news/national-news/2022/12/30/university-of-idaho-quadruple-homicide-suspect-bryan-kohberger-arrested/",
+          "publishedAt": "2022-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "datePrecision": "day",
+      "title": "嫌犯在賓州被捕",
+      "detail": "華盛頓州立大學犯罪學博士生科伯格在賓州 Chestnuthill 鎮被捕，被控四項一級謀殺及一項入室竊盜罪；調查人員表示 DNA 證據是鎖定他的關鍵。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in University of Idaho quadruple homicide",
+          "publisher": "Boston.com (Associated Press)",
+          "url": "https://www.boston.com/news/national-news/2022/12/30/university-of-idaho-quadruple-homicide-suspect-bryan-kohberger-arrested/",
+          "publishedAt": "2022-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-22",
+      "datePrecision": "day",
+      "title": "大陪審團起訴，法官代為登記無罪答辯",
+      "detail": "大陪審團於前一週起訴科伯格四項一級謀殺及一項入室竊盜罪；提審時他保持沉默，法官代其登記無罪答辯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge enters not guilty pleas on behalf of Bryan Kohberger, suspect in Idaho murders",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/idaho-murders-suspect-bryan-kohberger-arraignment-update-moscow",
+          "publishedAt": "2023-05-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-28",
+      "datePrecision": "day",
+      "title": "案發房屋被拆除",
+      "detail": "愛達荷大學拆除案發的 King Road 房屋，部分受害者家屬（Goncalves 與 Kernodle 家）曾要求等審判後再拆；檢方表示已完成證物所需的測量。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "University of Idaho demolishes house where 4 students were slain",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/university-idaho-begins-demolishing-house-4-students-murdered-pleas-fa-rcna131428",
+          "publishedAt": "2023-12-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-12",
+      "datePrecision": "day",
+      "title": "審判移往博伊西（Ada 郡）並更換法官",
+      "detail": "因媒體關注、場地與安全等考量，審判由案發地 Latah 郡移至 Ada 郡，改由法官 Steven Hippler 審理，科伯格移交 Ada 郡羈押；檢方當時尋求死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Kohberger trial moving to Ada County, change of judge ordered",
+          "publisher": "Boise State Public Radio",
+          "url": "https://www.boisestatepublicradio.org/law-justice/2024-09-12/university-idaho-kohberger-murder-trial-ada-county",
+          "publishedAt": "2024-09-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-02",
+      "datePrecision": "day",
+      "title": "認罪協議：承認犯行以避免死刑",
+      "detail": "科伯格在博伊西法庭承認殺害四人並認罪，協議內容為四個終身監禁且放棄上訴，檢方不再求處死刑；原定8月開審的審判因此取消。Goncalves 家反對此協議，Chapin 家則表示支持。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger pleads guilty to murder after admitting to brutal stabbing deaths of 4 Idaho students",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/bryan-kohberger-pleads-guilty-to-murder-after-admitting-to-brutal-stabbing-deaths-of-4-idaho-students",
+          "publishedAt": "2025-07-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "datePrecision": "day",
+      "title": "判處四個連續終身監禁不得假釋",
+      "detail": "法官 Steven Hippler 判處科伯格四個連續的終身監禁不得假釋，入室竊盜罪另判10年，並須向每名受害者家屬支付罰款與民事賠償。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger sentenced to 4 life terms in prison without parole for Idaho murders",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/bryan-kohberger-sentence-idaho-murders",
+          "publishedAt": "2025-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "datePrecision": "day",
+      "title": "科伯格聲請撤回認罪",
+      "detail": "科伯格在 Ada 郡地方法院自行提出定罪後救濟聲請，要求撤回認罪並接受審判，聲稱認罪是基於「虛假承諾」與錯誤資訊；愛達荷州檢察長表示將全力應對。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger trying to challenge conviction in University of Idaho murders: Court documents",
+          "publisher": "ABC7 News (ABC News)",
+          "url": "https://abc7news.com/story/bryan-kohberger-trying-challenge-conviction-university-idaho-murders-court-documents/19586067/",
+          "publishedAt": "2026-07-27",
+          "lang": "en"
+        },
+        {
+          "title": "Bryan Kohberger reportedly files to take back his guilty plea in Idaho murders",
+          "publisher": "Hawaii News Now (CNN Newsource)",
+          "url": "https://www.hawaiinewsnow.com/2026/07/27/bryan-kohberger-reportedly-files-take-back-his-guilty-plea-idaho-murders/",
+          "publishedAt": "2026-07-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "datePrecision": "day",
+      "title": "法官訂出撤回認罪聲請的審理時程",
+      "detail": "法官 Hippler 發出書面命令，要求雙方於2027年2月初前揭露證人與專家，並將狀況會議訂於2027年6月（部分媒體報導另排定6月17日證據聽證）；科伯格已獲指派新律師 Greg Rauch。他在聲請中稱辯護律師以改善監禁條件、警告死刑等方式施壓他認罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A June date on the calendar, but no hearing yet for Bryan Kohberger's plea challenge",
+          "publisher": "MyNorthwest (Associated Press)",
+          "url": "https://mynorthwest.com/national/a-june-date-on-the-calendar-but-no-hearing-yet-for-bryan-kohbergers-plea-challenge/4269716",
+          "publishedAt": "2026-08-26",
+          "lang": "en"
+        },
+        {
+          "title": "Bryan Kohberger granted new hearing in bid to take back guilty plea in Idaho murders: Court filings",
+          "publisher": "Good Morning America (ABC News)",
+          "url": "https://www.goodmorningamerica.com/news/story/bryan-kohberger-granted-new-hearing-bid-back-guilty-135982835",
+          "publishedAt": "2026-08-26",
+          "lang": "en"
+        },
+        {
+          "title": "Idaho judge grants Bryan Kohberger two hearings next year as admitted killer seeks to withdraw guilty plea",
+          "publisher": "KTVU FOX 2",
+          "url": "https://www.ktvu.com/news/idaho-judge-grants-bryan-kohberger-two-hearings-next-year-admitted-killer-seeks-withdraw-guilty-plea",
+          "publishedAt": "2026-08-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "關於2026年8月26日的命令，ABC News 與 FOX 系電視台（KTVU）報導稱法官已排定2027年6月3日狀況會議及6月17日證據聽證；美聯社則稱法官尚未准許聽證，只訂定2027年6月的狀況會議、視情況決定是否舉行證據聽證。兩者說法不一，時間軸以較保守的方式描述。截至研究日未找到該聲請的後續裁決。"
+}

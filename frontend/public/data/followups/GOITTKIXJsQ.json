@@ -1,0 +1,202 @@
+{
+  "id": "GOITTKIXJsQ",
+  "caseName": "戈亞尼亞核污染事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "事故造成4人死亡、249人嚴重污染，廢料永久封存於阿巴迪亞-迪戈亞斯；2026年Netflix影集再度引發關注，戈亞斯州議會通過受害者年金調漲約70%，戈亞尼亞市議會亦通過設立銫-137博物館暨紀念館。",
+  "events": [
+    {
+      "date": "1987-09-13",
+      "datePrecision": "day",
+      "title": "廢棄放射治療機遭拾荒者取走拆解",
+      "detail": "拾荒者從戈亞尼亞已停業的戈亞斯放射治療研究所取走一台廢棄的放射治療設備，賣給廢品回收場拆解，導致93克氯化銫-137外洩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1987-09-28",
+      "datePrecision": "day",
+      "title": "回收場老闆之妻送檢，污染被發現",
+      "detail": "廢品回收場老闆的妻子將部分機件帶到衛生監督單位，放射性污染才被確認。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1987-10-23",
+      "datePrecision": "day",
+      "title": "女童萊德·達斯內維斯死亡",
+      "detail": "回收場老闆的姪女萊德·達斯內維斯因輻射傷害死亡；事故共造成4人死亡、249人經診斷有顯著污染，超過11萬人接受檢查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        },
+        {
+          "title": "Césio-137: 38 anos do acidente de Goiânia e decisões do STJ em defesa das vítimas",
+          "publisher": "Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/cesio-137-38-anos-do-acidente-de-goiania-e-decisoes-do-stj-em-defesa-das-vitimas-745110/",
+          "publishedAt": "2025-09-13",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1992-07-29",
+      "datePrecision": "day",
+      "title": "研究所相關人員被判過失致死罪",
+      "detail": "聯邦檢察署1987年起訴五名與該研究所相關人士；1992年其中四人被判過失致死，處三年拘役並易科社區服務，第五人於1995年上訴審中被定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1996-12-24",
+      "datePrecision": "day",
+      "title": "聯邦第9.425號法律設立受害者特別年金",
+      "detail": "巴西聯邦政府頒布第9.425/96號法律，為銫-137事故受害者提供特別年金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1997-06-05",
+      "datePrecision": "day",
+      "title": "阿巴迪亞-迪戈亞斯永久廢料庫啟用",
+      "detail": "存放事故放射性廢料的永久處置場所在距戈亞尼亞約20公里的阿巴迪亞-迪戈亞斯落成，由中西部區域核子科學中心（CRCN-CO）管理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Linha do tempo — Césio 137",
+          "publisher": "Ministério Público Federal",
+          "url": "https://www.mpf.mp.br/atuacao/grandes-casos/casos-historicos/cesio-137/linha-do-tempo",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-13",
+      "datePrecision": "day",
+      "title": "事故38週年，受害者仍在爭取賠償",
+      "detail": "38週年報導指出，巴西高等法院（STJ）曾承認受污染房產遭間接徵收並判令賠償，但許多受害者至今仍未獲得適當補償。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Césio-137: 38 anos do acidente de Goiânia e decisões do STJ em defesa das vítimas",
+          "publisher": "Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/cesio-137-38-anos-do-acidente-de-goiania-e-decisoes-do-stj-em-defesa-das-vitimas-745110/",
+          "publishedAt": "2025-09-13",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "datePrecision": "day",
+      "title": "州長提案將受害者年金調漲約70%",
+      "detail": "戈亞斯州受害者年金自2018年起未曾調整（每月954或1,908雷亞爾）；州長卡亞多宣布向州議會提交法案，擬調漲69.92%。此前2023年的類似法案曾遭其否決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Césio-137: pensões das vítimas estão sem reajuste há 7 anos",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/cesio-137-pensoes-das-vitimas-estao-sem-reajuste-ha-7-anos",
+          "publishedAt": "2026-03-18",
+          "lang": "pt"
+        },
+        {
+          "title": "Caiado reajusta em 70% pensões para as vítimas do césio-137 e beneficia 603 vítimas",
+          "publisher": "Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/caiado-reajusta-em-70-pensoes-para-as-vitimas-do-cesio-137-e-beneficia-603-vitimas-805198/",
+          "publishedAt": "2026-03-17",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "datePrecision": "day",
+      "title": "Netflix迷你影集《Emergência Radioativa》上線",
+      "detail": "以戈亞尼亞銫-137事故為題材的Netflix迷你影集《Emergência Radioativa》上線，由古斯塔沃·利普茲坦創作、費南多·科因布拉執導。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Emergência Radioativa",
+          "publisher": "Rolling Stone Brasil",
+          "url": "https://rollingstone.com.br/tv/quando-estreia-emergencia-radioativa/",
+          "publishedAt": "2026-02-04",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-26",
+      "datePrecision": "day",
+      "title": "戈亞斯州議會通過年金調漲案",
+      "detail": "在Netflix影集引發關注後，戈亞斯州議會通過受害者年金調漲案：直接接觸或受照超過100雷德者由1,908調至3,242雷亞爾，其餘由954調至1,621雷亞爾，約603人受惠，送州長簽署。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Após série da Netflix, Goiás aprova aumento de pensões a vítimas do Césio-137",
+          "publisher": "O Liberal",
+          "url": "https://www.oliberal.com/brasil/apos-serie-da-netflix-goias-aprova-aumento-de-pensoes-a-vitimas-do-cesio-137-1.1103109",
+          "publishedAt": "2026-03-28",
+          "lang": "pt"
+        },
+        {
+          "title": "Césio-137: deputados de Goiás aprovam aumento de pensão às vítimas de acidente radioativo",
+          "publisher": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/cesio-137-deputados-de-goias-aprovam-aumento-de-pensao-as-vitimas-de-acidente-radioativo",
+          "publishedAt": "2026-04-01",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "戈亞尼亞市議會通過設立銫-137博物館暨紀念館",
+      "detail": "戈亞尼亞市議會一致通過設立「銫-137博物館暨紀念館」法案，送市長簽署；選址未定，選項之一是當年處理放射性物質的機場區舊廢品回收場。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Câmara de Goiânia aprova criação do Museu e Memorial do Césio-137",
+          "publisher": "O Hoje",
+          "url": "https://ohoje.com/2026/08/17/camara-de-goiania-aprova-criacao-do-museu-e-memorial-do-cesio-137/",
+          "publishedAt": "2026-08-17",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "年金調漲案於2026年3月26日經州議會通過後送州長簽署；有報導稱已簽署生效，另有報導提及州長否決，未能取得可開啟的可靠來源確認最終簽署日期，故未列入。博物館法案報導僅稱「上週」通過，故以月份精度記錄。"
+}

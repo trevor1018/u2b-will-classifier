@@ -1,0 +1,105 @@
+{
+  "id": "pFx-t-47kUM",
+  "caseName": "港大木箱藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "張祺忠2024年上訴得直、謀殺罪定罪被撤銷；2025年11月4日重審時獲控方接納以減責神志失常為由承認誤殺，改判監禁7年4個月。",
+  "events": [
+    {
+      "date": "2018-08-17",
+      "datePrecision": "day",
+      "title": "港大副教授在宿舍勒死妻子",
+      "detail": "港大機械工程系副教授張祺忠與妻子陳慧文於2018年8月17日凌晨在偉倫堂住所發生爭執後，以電線勒死妻子，再將遺體藏於木箱內移離宿舍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "University of Hong Kong professor arrested on suspicion of murder after wife's body found in suitcase at office",
+          "publisher": "Hong Kong Free Press",
+          "url": "https://hongkongfp.com/2018/08/29/university-hong-kong-professor-arrested-suspicion-murder-wifes-body-found-suitcase-office/",
+          "publishedAt": "2018-08-29",
+          "lang": "en"
+        },
+        {
+          "title": "張祺忠殺妻准認誤殺　專家形容：張是長期受妻心理虐待的受害者",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/60291329/張祺忠殺妻准認誤殺-專家形容-張是長期受妻心理虐待的受害者",
+          "publishedAt": "2025-11-04",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-28",
+      "datePrecision": "day",
+      "title": "辦公室木箱內尋獲遺體，張祺忠被捕",
+      "detail": "張祺忠於8月27日報稱妻子失蹤，警方從閉路電視發現妻子未曾離開宿舍、而張曾搬走一個大木箱，翌日在其位於黃克競樓的辦公室木箱內行李箱中尋獲遺體，並以涉嫌謀殺拘捕張。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "University of Hong Kong professor arrested on suspicion of murder after wife's body found in suitcase at office",
+          "publisher": "Hong Kong Free Press",
+          "url": "https://hongkongfp.com/2018/08/29/university-hong-kong-professor-arrested-suspicion-murder-wifes-body-found-suitcase-office/",
+          "publishedAt": "2018-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-03",
+      "datePrecision": "day",
+      "title": "陪審團裁定謀殺罪成，判終身監禁",
+      "detail": "高等法院陪審團以5比2大比數裁定張祺忠謀殺罪成（張只承認誤殺，控方不接納），法官彭寶琴於2020年12月3日依例判處終身監禁；他另承認阻止合法埋葬屍體罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Academic Cheung Kie-chung gets life for wife's murder",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/160230/Academic-Cheung-Kie-chung-gets-life-for-wifes-murder",
+          "publishedAt": "2020-12-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-02",
+      "datePrecision": "day",
+      "title": "上訴得直，謀殺罪定罪撤銷並發還重審",
+      "detail": "上訴庭三名法官裁定張祺忠上訴得直，指原審法官就減責神志失常及臨床心理學家證供的引導可能令陪審團混淆，撤銷謀殺罪定罪，發還原訟庭由另一法官重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【香港法庭】港大前副教授張祺忠殺妻案上訴得直撤銷定罪發還重審",
+          "publisher": "自由亞洲電台粵語部",
+          "url": "https://www.rfa.org/cantonese/news/htm/hk-court-cheung-02022024031203.html",
+          "publishedAt": "2024-02-02",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-04",
+      "datePrecision": "day",
+      "title": "重審准認誤殺，改判監禁7年4個月",
+      "detail": "控方參考兩名精神科醫生診斷後，接納張祺忠以減責神志失常為由承認誤殺。法官以11年為起點、扣減三分之一，判囚7年4個月，與阻止合法埋葬罪的28個月同期執行；法庭接納其案發時患抑鬱症、判斷與自控力嚴重受損。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "張祺忠殺妻准認誤殺　專家形容：張是長期受妻心理虐待的受害者",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/60291329/張祺忠殺妻准認誤殺-專家形容-張是長期受妻心理虐待的受害者",
+          "publishedAt": "2025-11-04",
+          "lang": "zh"
+        },
+        {
+          "title": "Court of Appeal reduces murder conviction of former HKU professor to manslaughter",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/315899/Court-of-Appeal-reduces-murder-conviction-of-former-HKU-professor-to-manslaughter",
+          "publishedAt": "2025-11-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片於2024-10-08發布時，上訴庭已撤銷謀殺定罪並下令重審。2025年11月判刑由哪一級法院作出，報導說法不一：香港01稱為高等法院法官張慧玲判刑，The Standard標題則寫上訴庭；此處依香港01記述。死者年齡各報導記為52或53歲。考慮羈押期，張祺忠可能已服刑期滿或接近獲釋，但未找到可靠報導證實其獲釋日期。"
+}

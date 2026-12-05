@@ -1,0 +1,167 @@
+{
+  "id": "xpglYyLQH3Y",
+  "caseName": "錫特卡鎮少女失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2020-09-05",
+  "currentStatus": "2020年8月阿拉斯加州警方透過遺傳族譜學與DNA比對確認已故的Steve Branch為兇手，因嫌犯已自殺、無法起訴，案件以「例外結案」方式終結；影片發布後的進展尚待完整查證。",
+  "events": [
+    {
+      "date": "1996-05-04",
+      "datePrecision": "day",
+      "title": "17歲少女傑西卡・巴根深夜步行回家途中失蹤",
+      "detail": "Jessica Baggen在17歲生日當晚凌晨從姊姊住處步行回家，途中失蹤，家人向錫特卡警方報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-05-06",
+      "datePrecision": "day",
+      "title": "遺體在倒木下被尋獲",
+      "detail": "搜救人員在前謝爾頓・傑克遜學院校園附近樹林的倒木下方尋獲她的遺體，驗屍顯示她遭性侵後窒息死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Alaska cold case closed after investigators tie DNA to murder suspect",
+          "publisher": "Alaska's News Source (KTUU)",
+          "url": "https://www.alaskasnewssource.com/2020/08/12/cold-case-closed-after-investigators-tie-dna-of-suspect-to-murder-of-a-17-year-old-in-sitka/?outputType=amp",
+          "publishedAt": "2020-08-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-05-15",
+      "datePrecision": "day",
+      "title": "男子Richard Bingham在受迫自白後被控謀殺",
+      "detail": "案發約10天後，警方在取得一份後來被認為是受迫的自白後，逮捕Richard Bingham並以謀殺罪起訴，但並無物證將他與案件連結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "23 years ago, the state of Alaska tried the wrong man for the murder of a Sitka teenager. Now police say they've found the real killer. Why wasn't he a suspect all along?",
+          "publisher": "Anchorage Daily News",
+          "url": "https://www.adn.com/alaska-news/crime-courts/2020/09/05/23-years-ago-the-state-of-alaska-tried-the-wrong-man-for-the-murder-of-a-sitka-teenager-now-police-say-theyve-found-the-real-killer-why-wasnt-he-a-suspect-all-along/",
+          "publishedAt": "2020-09-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997",
+      "datePrecision": "year",
+      "title": "Bingham經陪審團審理獲判無罪",
+      "detail": "Bingham在朱諾受審10天，陪審團約兩小時評議後判他無罪，他已在獄中度過13個月；同年Steve Branch在另一宗性侵案中也獲判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "23 years ago, the state of Alaska tried the wrong man for the murder of a Sitka teenager. Now police say they've found the real killer. Why wasn't he a suspect all along?",
+          "publisher": "Anchorage Daily News",
+          "url": "https://www.adn.com/alaska-news/crime-courts/2020/09/05/23-years-ago-the-state-of-alaska-tried-the-wrong-man-for-the-murder-of-a-sitka-teenager-now-police-say-theyve-found-the-real-killer-why-wasnt-he-a-suspect-all-along/",
+          "publishedAt": "2020-09-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-02",
+      "datePrecision": "month",
+      "title": "嫌犯DNA上傳公開族譜資料庫",
+      "detail": "州警懸案小組與錫特卡警方自2018年9月起採用遺傳族譜學，2019年2月將案發現場的DNA資料上傳至公開族譜資料庫，經族譜學家建立家族樹後，於2019年底鎖定Steve Branch。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Alaska cold case closed after investigators tie DNA to murder suspect",
+          "publisher": "Alaska's News Source (KTUU)",
+          "url": "https://www.alaskasnewssource.com/2020/08/12/cold-case-closed-after-investigators-tie-dna-of-suspect-to-murder-of-a-17-year-old-in-sitka/?outputType=amp",
+          "publishedAt": "2020-08-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-05",
+      "datePrecision": "month",
+      "title": "親屬DNA比對指向Branch",
+      "detail": "錫特卡警方取得Branch一名親屬丟棄的DNA樣本，2020年5月的親緣分析顯示Branch極可能就是被害人衣物與身上嫌犯DNA的來源。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-08-03",
+      "datePrecision": "day",
+      "title": "Branch拒絕提供DNA後自殺",
+      "detail": "州警前往阿肯色州奧斯汀訪談66歲的Steve Branch，他否認涉案並拒絕自願提供DNA；警員離開約半小時後他開槍自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Alaska cold case closed after investigators tie DNA to murder suspect",
+          "publisher": "Alaska's News Source (KTUU)",
+          "url": "https://www.alaskasnewssource.com/2020/08/12/cold-case-closed-after-investigators-tie-dna-of-suspect-to-murder-of-a-17-year-old-in-sitka/?outputType=amp",
+          "publishedAt": "2020-08-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-08-11",
+      "datePrecision": "day",
+      "title": "警方宣布DNA吻合、懸案告破",
+      "detail": "依搜索令取得的Branch驗屍DNA與現場嫌犯DNA吻合，阿拉斯加州警與錫特卡警方於8月11日召開記者會宣布案件告破；這是阿拉斯加最早以遺傳族譜學破獲的懸案之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA links man who killed himself last week to Alaska teen's 1996 murder",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/amp/news/jessica-baggen-cold-case-dna-links-arkansas-man-teen-death",
+          "publishedAt": "2020-08-12",
+          "lang": "en"
+        },
+        {
+          "title": "Alaska cold case closed after investigators tie DNA to murder suspect",
+          "publisher": "Alaska's News Source (KTUU)",
+          "url": "https://www.alaskasnewssource.com/2020/08/12/cold-case-closed-after-investigators-tie-dna-of-suspect-to-murder-of-a-17-year-old-in-sitka/?outputType=amp",
+          "publishedAt": "2020-08-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的crimeYear（2000）有誤：案件發生於1996年5月。影片（2021-01-05）發布時案件已告破，搜尋2021年以後的新聞未找到可靠的新進展（如Bingham求償、紀念活動等）；後期新聞檢索尚未完全窮盡。Branch年齡多數報導為66歲，少數寫67歲。"
+}

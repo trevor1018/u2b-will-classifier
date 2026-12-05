@@ -1,0 +1,133 @@
+{
+  "id": "2zZxN3-QUz8",
+  "caseName": "凱悅酒店坍塌事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1981年堪薩斯城凱悅酒店空中走廊坍塌造成114人死亡，事故原因早已由美國國家標準局查明為吊桿連接設計變更導致承載不足；2015年起設有空中走廊紀念廣場，每年7月17日仍有紀念報導，影片發布後未見新的重大進展。",
+  "events": [
+    {
+      "date": "1981-07-17",
+      "datePrecision": "day",
+      "title": "茶舞會中兩座空中走廊坍塌",
+      "detail": "約2,000人聚集在開幕約一年的凱悅酒店大廳參加茶舞會，晚間7點過後，懸吊在中庭的四樓與二樓空中走廊相繼墜落至大廳舞池，造成114人死亡、200多人受傷，是美國史上最致命的結構坍塌事故之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Three Decades On, A Memorial For The Victims Of The Hyatt Disaster",
+          "publisher": "KCUR",
+          "url": "https://www.kcur.org/post/three-decades-memorial-victims-hyatt-disaster",
+          "publishedAt": "2015-11-12",
+          "lang": "en"
+        },
+        {
+          "title": "This Day in History: The Hyatt Regency Hotel's skywalk collapses",
+          "publisher": "KCTV5",
+          "url": "https://www.kctv5.com/2026/07/17/this-day-history-hyatt-regency-hotels-skywalk-collapsed-killing-114-people/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1981-07-21",
+      "datePrecision": "day",
+      "title": "美國國家標準局介入調查",
+      "detail": "美國國家標準局（NBS，今NIST）受託調查最可能的坍塌原因，研究人員於7月21日抵達堪薩斯城進行現場勘查與取樣。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Walkway Collapse Kansas City Missouri 1981",
+          "publisher": "National Institute of Standards and Technology (NIST)",
+          "url": "https://www.nist.gov/node/1093256",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1982-05",
+      "datePrecision": "month",
+      "title": "官方調查報告指出吊桿連接承載不足",
+      "detail": "NBS發布調查報告（BSS 143），認定最可能原因是箱形梁與吊桿連接處承載力不足：二樓走廊被改為懸吊在四樓走廊下方，使四樓連接處承受加倍負載，其強度不到堪薩斯城建築法規要求的三分之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Investigation of the Kansas City Hyatt Regency Walkways Collapse (NBS BSS 143)",
+          "publisher": "National Institute of Standards and Technology (NIST)",
+          "url": "https://www.nist.gov/publications/investigation-kansas-city-hyatt-regency-walkways-collapse-nbs-bss-143",
+          "publishedAt": "1982-05",
+          "lang": "en"
+        },
+        {
+          "title": "Walkway Collapse Kansas City Missouri 1981",
+          "publisher": "National Institute of Standards and Technology (NIST)",
+          "url": "https://www.nist.gov/node/1093256",
+          "lang": "en"
+        },
+        {
+          "title": "Remembering Kansas City's deadliest disaster: The Hyatt Regency collapse 45 years ago",
+          "publisher": "KY3 / KCTV",
+          "url": "https://www.ky3.com/2026/07/17/remembering-kansas-citys-deadliest-disaster-hyatt-regency-collapse-45-years-ago/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-12",
+      "datePrecision": "day",
+      "title": "空中走廊紀念廣場落成",
+      "detail": "罹難者家屬經約十年募款，在22街與Gillham路交口的山坡上建成空中走廊紀念廣場（Skywalk Memorial Plaza），以藝術家Rita Blitt的雙人舞蹈雕塑「Sending Love」為主體，基座刻有114名罹難者姓名；揭幕儀式上家屬逐一唸出罹難者名字。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Three Decades On, A Memorial For The Victims Of The Hyatt Disaster",
+          "publisher": "KCUR",
+          "url": "https://www.kcur.org/post/three-decades-memorial-victims-hyatt-disaster",
+          "publishedAt": "2015-11-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-17",
+      "datePrecision": "day",
+      "title": "40週年紀念活動",
+      "detail": "家屬、親友與當年的救援人員在紀念廣場舉行40週年追思並放飛白鴿；同年佛州瑟夫賽德公寓倒塌，當年救援人員表示堪薩斯城的經驗影響了後來的救災作業。報導亦指出，簽核走廊設計的工程公司事後失去執照，酒店業主共賠償罹難者家屬1.4億美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "40 Years Later, Kansas Citians Mourn Lives Lost In The Hyatt Skywalk Collapse",
+          "publisher": "KCUR",
+          "url": "https://www.kcur.org/news/2021-07-17/40-years-later-kansas-citians-mourn-lives-lost-in-the-hyatt-skywalk-collapse",
+          "publishedAt": "2021-07-17",
+          "lang": "en"
+        },
+        {
+          "title": "One Of The Deadliest U.S. Accidental Structural Collapses Happened 40 Years Ago Today",
+          "publisher": "NPR (via KUNC)",
+          "url": "https://www.kunc.org/npr-news/2021-07-17/one-of-the-deadliest-u-s-accidental-structural-collapses-happened-40-years-ago-today",
+          "publishedAt": "2021-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "datePrecision": "day",
+      "title": "45週年回顧",
+      "detail": "45週年當天媒體回顧事故，指出堪薩斯城此後要求建築許可附工程師簽證的結構計算書，並對構件連接進行第三方現場檢驗，消防局也因此調整訓練與作業方式。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering Kansas City's deadliest disaster: The Hyatt Regency collapse 45 years ago",
+          "publisher": "KY3 / KCTV",
+          "url": "https://www.ky3.com/2026/07/17/remembering-kansas-citys-deadliest-disaster-hyatt-regency-collapse-45-years-ago/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2026-10-30，查得的最新可靠報導為2026年7月的45週年回顧，影片發布後未找到新進展。傷亡數字各來源不一：媒體多報114死、200餘傷（KCTV5為216傷），NIST頁面則寫113死、186傷。工程公司失去執照與1.4億美元賠償僅見於NPR報導且未註明年份，尚未另找來源確認具體日期與相關工程師姓名。"
+}

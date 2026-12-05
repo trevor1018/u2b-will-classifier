@@ -1,0 +1,114 @@
+{
+  "id": "O0gqf2DcX3s",
+  "caseName": "瓦伊昂大壩災難",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "災難刑事責任已於1971年終審定讞；近年審判檔案列入聯合國教科文組織世界記憶名錄、60週年總統致詞，2026年則因壩下新建水力發電廠計畫在當地引發爭議。",
+  "events": [
+    {
+      "date": "1963-10-09",
+      "datePrecision": "day",
+      "title": "托克山崩塌引發巨浪，隆加羅內被毀",
+      "detail": "1963年10月9日晚間，托克山（Monte Toc）大規模山崩滑入瓦伊昂水庫，激起的巨浪摧毀湖畔的埃爾托和卡索，並越過大壩沖毀下游的隆加羅內。官方死亡人數為1,910人，其中487人未滿15歲；災前曾有多次警告未受重視。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": ">>>ANSA/Italy marks 60th anniversary of Vajont dam disaster",
+          "publisher": "ANSA",
+          "url": "https://ansa.it/english/newswire/english_service/2023/10/09/ansaitaly-marks-60th-anniversary-of-vajont-dam-disaster_b9ea777a-4a4f-4f07-a877-f5b9dc1af01f.html",
+          "publishedAt": "2023-10-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971-03-25",
+      "datePrecision": "day",
+      "title": "最高法院確認兩名責任人有罪",
+      "detail": "審判因擔心民怨而移至拉奎拉進行，原有11人被起訴，其中3人在開審前死亡。義大利最高法院在追訴時效屆滿前約兩週確認判決：工程師比亞代內（Nino Alberico Biadene）判刑5年、公共工程部的森西多尼（Francesco Sensidoni）判刑3年8個月，兩人均獲減免3年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Il conto dei disastri in Italia e la giustizia",
+          "publisher": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/cronaca/inchieste/il-conto-dei-disastri-in-italia-la-guerra-di-sarno-ix9u4ty0",
+          "publishedAt": "2026-02-21",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-18",
+      "datePrecision": "day",
+      "title": "瓦伊昂審判檔案列入世界記憶名錄",
+      "detail": "保存於貝盧諾國家檔案館的瓦伊昂審判檔案獲聯合國教科文組織列入「世界記憶」國際名錄；這批檔案原存拉奎拉，2009年地震後於2010年移往貝盧諾並開始數位化。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Vajont archive is a \"Memory of the World\"",
+          "publisher": "Fondazione Dolomiti UNESCO",
+          "url": "https://dolomitiunesco.info/en/activities/vajont-archive-memory-of-the-world",
+          "publishedAt": "2023-06-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-09",
+      "datePrecision": "day",
+      "title": "60週年紀念，馬塔雷拉總統到場致意",
+      "detail": "義大利總統馬塔雷拉出席60週年紀念活動，表示這場悲劇源於「嚴重的人為責任」與事前已被揭露的錯誤決策，「共和國沒有遺忘」；總理梅洛尼也表示這是一場「本可且本應避免」的悲劇。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": ">>>ANSA/Italy marks 60th anniversary of Vajont dam disaster",
+          "publisher": "ANSA",
+          "url": "https://ansa.it/english/newswire/english_service/2023/10/09/ansaitaly-marks-60th-anniversary-of-vajont-dam-disaster_b9ea777a-4a4f-4f07-a877-f5b9dc1af01f.html",
+          "publishedAt": "2023-10-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07",
+      "datePrecision": "month",
+      "title": "參議院委員會刪除紀念法中的「疏忽」一詞",
+      "detail": "義大利參議院憲法事務委員會一致通過，將瓦伊昂紀念相關法律中的「incuria（疏忽）」一詞刪除，被視為承認災難源於責任而非單純疏忽；修正案尚需眾議院最終通過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Vajont, primo atto contro l'indifferenza: il Senato elimina la parola \"incuria\" dalla legge in memoria della catastrofe",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2024/07/21/vajont-primo-atto-contro-lindifferenza-il-senato-elimina-la-parola-incuria-dalla-legge-in-memoria-della-catastrofe/7628964/",
+          "publishedAt": "2024-07-21",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-10",
+      "datePrecision": "month",
+      "title": "壩下水力發電廠計畫引發爭議",
+      "detail": "Welly Red公司提議在大壩下方、埃爾托-卡索境內興建小型水力發電廠，利用山崩後殘存湖泊的排水發電；大區於2026年6月決定免除完整環評。埃爾托-卡索鎮長基於經濟理由支持，隆加羅內鎮長則稱大壩是「應被尊重的神聖之地」，紀念團體提起異議。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Tornare a sfruttare l'acqua del Vajont è una mancanza di rispetto?",
+          "publisher": "Il Post",
+          "url": "https://ilpost.it/2026/10/02/centrale-idroelettrica-vajont-disastro",
+          "publishedAt": "2026-10-02",
+          "lang": "it"
+        },
+        {
+          "title": "Vajont, 63 anni dopo il disastro: la memoria della tragedia incontra la nuova centralina. L'acqua torna a far paura",
+          "publisher": "Il Nord Est",
+          "url": "https://www.ilnordest.it/cronaca/vajont-63-anni-dopo-il-disastro-la-memoria-della-tragedia-incontra-la-nuova-centralina-lacqua-torna-a-far-paura-ptmf231e",
+          "publishedAt": "2026-10-09",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "死亡人數各來源不一：官方多記為1,910人，Quotidiano Nazionale引義大利民防部門數字為1,917人，亦有報導稱「近2,000人」。最高法院終審日期多數來源為1971年3月25日，個別來源寫3月24日。2024年刪除「incuria」一詞的修正案，未找到眾議院最終通過或公布於政府公報的可靠報導。發電廠爭議中，Il Post稱只有紀念協會提起上訴，Il Nord Est則稱有四個單位宣布向地區行政法院（TAR）上訴，兩者說法不一。"
+}

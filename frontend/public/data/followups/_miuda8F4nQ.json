@@ -1,0 +1,140 @@
+{
+  "id": "_miuda8F4nQ",
+  "caseName": "八王子超市女店員殺害案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "八王子超市「ナンペイ」強盜殺人案至今仍未破案，追訴時效已於2010年廢除。警視廳在2026年7月首度公開案發後的賣場照片，並在31週年時再度呼籲民眾提供線索，懸賞金最高600萬日圓。",
+  "events": [
+    {
+      "date": "1995-07-30",
+      "datePrecision": "day",
+      "title": "超市二樓辦公室三名女性員工遭槍殺",
+      "detail": "1995年7月30日晚間約9時15分，東京都八王子市「スーパーナンペイ大和田店」二樓辦公室內，兩名打工的高中女生（17歲、16歲）與一名47歲兼職女員工遭人以手槍射擊頭部等處身亡，犯人逃逸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大和田町スーパー事務所内けん銃使用強盗殺人事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_10/hachioji.html",
+          "lang": "ja"
+        },
+        {
+          "title": "八王子のスーパー３人射殺３１年　警視庁、情報提供求める",
+          "publisher": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2019633",
+          "publishedAt": "2026-07-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-09",
+      "datePrecision": "month",
+      "title": "警視廳赴中國大連訊問日籍死刑犯",
+      "detail": "一名因走私毒品在中國被判死刑的日本人暗示知道本案內情，警視廳依日中刑事司法互助條約於2009年9月前往大連訊問。該死刑犯否認親自涉案，但供稱其中國籍同夥「K」知情，調查方向轉向中國人犯罪集團。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "犯人逮捕へ向けて捜査はどこまで迫り、何が壁だったのか…「八王子スーパー強盗殺人事件」発生から30年後の“新証言”",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/82702",
+          "publishedAt": "2025-10-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "修法廢除殺人罪追訴時效，本案持續偵辦",
+      "detail": "2010年日本修法廢除殺人等重罪的公訴時效，原本即將屆滿時效的本案因此得以繼續偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「誰も犯人の顔を見ていない」スーパーで働くパート女性と女子高生の頭部を拳銃で撃って殺害、逃走…“未解決事件”を追う（平成7年）",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/82476",
+          "publishedAt": "2025-10-04",
+          "lang": "ja"
+        },
+        {
+          "title": "犯人逮捕へ向けて捜査はどこまで迫り、何が壁だったのか…「八王子スーパー強盗殺人事件」発生から30年後の“新証言”",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/82702",
+          "publishedAt": "2025-10-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10",
+      "datePrecision": "month",
+      "title": "案發30年，NHK「未解決事件」專題報導並披露新證言",
+      "detail": "NHK新系列「未解決事件」File.01以本案為題於2025年10月播出。採訪團隊取得曾遭警視廳多次約談的中國籍男子、熟識「K」的人物以及前毒品販子等人的證言，但仍未出現可確認犯人的新事證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「誰も犯人の顔を見ていない」スーパーで働くパート女性と女子高生の頭部を拳銃で撃って殺害、逃走…“未解決事件”を追う（平成7年）",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/82476",
+          "publishedAt": "2025-10-04",
+          "lang": "ja"
+        },
+        {
+          "title": "犯人逮捕へ向けて捜査はどこまで迫り、何が壁だったのか…「八王子スーパー強盗殺人事件」発生から30年後の“新証言”",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/82702",
+          "publishedAt": "2025-10-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "datePrecision": "day",
+      "title": "警視廳首度公開案發後賣場照片",
+      "detail": "警視廳首次公開三張案發後拍攝的店內賣場照片（不含行兇的二樓辦公室），希望喚起當年顧客的記憶，並重新設計約1萬張懸賞海報。搜查一課長表示將「不放棄、持續偵辦」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "3人射殺後の店内写真公開 警視庁幹部「諦めず捜査」",
+          "publisher": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2016461",
+          "publishedAt": "2026-07-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-30",
+      "datePrecision": "day",
+      "title": "案發31週年，警方於八王子站呼籲提供線索",
+      "detail": "案件未破屆滿31年，八王子署員在JR八王子站發放印有現場照片的面紙徵求線索。警視廳懸賞金（警察廳與民間協助會合計最高600萬日圓）期限延至2027年7月29日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "八王子のスーパー３人射殺３１年　警視庁、情報提供求める",
+          "publisher": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2019633",
+          "publishedAt": "2026-07-30",
+          "lang": "ja"
+        },
+        {
+          "title": "八王子スーパー強盗殺人事件31年 警視庁が情報提供呼びかけ",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/na-k10015190611000",
+          "publishedAt": "2026-07-30",
+          "lang": "ja"
+        },
+        {
+          "title": "大和田町スーパー事務所内けん銃使用強盗殺人事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_10/hachioji.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "文春報導指大連訊問為2009年9月，部分二手資料寫作2008年，本檔依文春。部分網路資料提及現場菸蒂DNA及指紋等鑑識線索，但僅見於非可靠來源或已刪除的轉載頁，未納入。中國籍男子「K」僅為媒體與前偵查人員所述的調查對象，從未遭起訴。"
+}

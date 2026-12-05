@@ -1,0 +1,112 @@
+{
+  "id": "Y_boClivZWg",
+  "caseName": "薩莫頓海灘的神秘男子",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "遺體已於2021年開棺取樣，阿德萊德大學教授Derek Abbott於2022年依DNA族譜比對認定死者為墨爾本工程師Carl「Charles」Webb，但截至2026年7月南澳警方仍未向驗屍官提交報告，身分尚未獲官方確認，死因亦仍不明。",
+  "events": [
+    {
+      "date": "1948-12-01",
+      "datePrecision": "day",
+      "title": "阿德萊德薩莫頓海灘發現無名男屍",
+      "detail": "一名身分不明男子陳屍於南澳阿德萊德的薩莫頓海灘，查不出死因。其口袋中有一張印著波斯文「tamám shud」（意為「結束」）的紙片，後來找到的書末頁還有一段至今未破解的密碼。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Somerton Man exhumed in bid to end decades-old mystery",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/archive/2021/05/19/somerton-man-exhumation-bid-to-end-decades-old-mystery",
+          "publishedAt": "2021-05-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-19",
+      "datePrecision": "day",
+      "title": "南澳警方開棺挖出遺體進行DNA鑑定",
+      "detail": "經南澳司法部長Vickie Chapman批准，南澳警方於阿德萊德West Terrace公墓挖出遺體，移交南澳法醫科學中心進行DNA等鑑定，盼查明身分。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Somerton Man exhumed in bid to end decades-old mystery",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/archive/2021/05/19/somerton-man-exhumation-bid-to-end-decades-old-mystery",
+          "publishedAt": "2021-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Tamám Shud: Police Approve Exhumation Of Unknown Man's Body To Help Solve 70-Year-Old Mystery",
+          "publisher": "IFLScience",
+          "url": "https://www.iflscience.com/editors-blog/tamm-shud-police-approve-exhumation-of-unknown-mans-body-to-help-solve-70yearold-mystery/",
+          "publishedAt": "2021-05-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-26",
+      "datePrecision": "day",
+      "title": "研究者以DNA族譜認定死者為Carl「Charles」Webb",
+      "detail": "阿德萊德大學教授Derek Abbott與美國鑑識族譜學家Colleen Fitzpatrick宣布，以死者毛髮DNA建構族譜，認定其為1905年生於維多利亞州Footscray的電機工程師Carl「Charles」Webb。Webb於1947年與妻子分居，是家族中唯一沒有死亡紀錄的人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Somerton Man identified as Melbourne electrical engineer, researcher says",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2022-07-26/somerton-man-identified-melbourne-born-engineer-researcher-says/101272182",
+          "publishedAt": "2022-07-26",
+          "lang": "en"
+        },
+        {
+          "title": "Somerton Man's identity revealed, professor says",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/archive/2022/07/27/somerton-mans-identity-revealed-professor-says",
+          "publishedAt": "2022-07-27",
+          "lang": "en"
+        },
+        {
+          "title": "Identity mystery of Australia's 'Somerton Man' solved with DNA after 74 years",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2022/07/27/Identity-mystery-of-Australias-Somerton-Man-solved-with-DNA-after-74-years/6121658939367/",
+          "publishedAt": "2022-07-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-21",
+      "datePrecision": "day",
+      "title": "Webb家族照片與離婚文件曝光，警方仍未證實",
+      "detail": "ABC披露Webb家族相簿中1920年代的照片，以及其妻Dorothy於1951年以遺棄為由訴請離婚的文件。南澳警方表示尚未證實研究者的認定，仍在調查中，身分將由驗屍官在進一步DNA工作後裁定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Somerton Man Charles Webb's true identity revealed in family photographs and divorce papers",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2022-11-21/somerton-manfamily-photographs-revealed-/101643524",
+          "publishedAt": "2022-11-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-06",
+      "datePrecision": "day",
+      "title": "開棺五年後警方仍未向驗屍官提交報告",
+      "detail": "ABC報導，南澳警方至今仍未將調查結果交給驗屍官，僅稱調查「複雜且持續進行中」。Abbott表示警方告知報告即將完成，驗屍官預計年底前公布結論；驗屍官收到報告後將決定是否召開死因審訊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "SA Police report to coroner into Somerton Man case complete 'very soon'",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302",
+          "publishedAt": "2026-07-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Webb的身分認定來自民間研究者，截至查證時（2026-12）未找到南澳警方或驗屍官正式確認的報導。Abbott的信心程度在不同報導中寫作99.9%或99.99%。ABC（2026）稱開棺於2019年獲准、屬「Operation Persevere」計畫；InDaily（2021）則稱司法部長於開棺前一個月簽准，計畫名稱寫作「Operation Preserve」，兩者說法略有出入。"
+}

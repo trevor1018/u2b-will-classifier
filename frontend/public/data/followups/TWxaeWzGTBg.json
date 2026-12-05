@@ -1,0 +1,201 @@
+{
+  "id": "TWxaeWzGTBg",
+  "caseName": "男子沙洞探險被困案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "佛洛伊德·柯林斯（Floyd Collins）1925 年受困沙洞身亡，遺體歷經展示、遭竊等波折後於 1989 年安葬於猛瑪洞浸信會教堂墓園；2025 年百週年有國家公園紀念導覽與百老匯音樂劇重演。",
+  "events": [
+    {
+      "date": "1925-01-30",
+      "datePrecision": "day",
+      "title": "柯林斯受困沙洞",
+      "detail": "洞穴探險家佛洛伊德·柯林斯在肯塔基州沙洞（Sand Cave）尋找可開發為觀光洞穴的通道，返回途中腳踝被一塊約 27 磅的落石卡住，受困於地底約 55 至 60 英尺處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragedy at Sand Cave",
+          "publisher": "National Park Service (Mammoth Cave National Park)",
+          "url": "https://www.nps.gov/articles/000/tragedy-at-sand-cave.htm",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1925-02-02",
+      "datePrecision": "day",
+      "title": "記者米勒入洞採訪",
+      "detail": "《路易斯維爾信使日報》記者威廉·「斯基茨」·米勒抵達現場並爬入洞中與柯林斯對話，其報導後來獲得普立茲獎；救援行動成為全美矚目的新聞事件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragedy at Sand Cave",
+          "publisher": "National Park Service (Mammoth Cave National Park)",
+          "url": "https://www.nps.gov/articles/000/tragedy-at-sand-cave.htm",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1925-02-16",
+      "datePrecision": "day",
+      "title": "救援豎井打通，柯林斯已死亡",
+      "detail": "救援人員自 2 月 5 日起開挖豎井，最終打通至柯林斯所在處時發現他已死亡，推定死於失溫；救援隊隨後撤離，遺體暫留洞中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragedy at Sand Cave",
+          "publisher": "National Park Service (Mammoth Cave National Park)",
+          "url": "https://www.nps.gov/articles/000/tragedy-at-sand-cave.htm",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "Cave Explorer's Body Reinterred 5th Time",
+          "publisher": "Deseret News (AP)",
+          "url": "https://www.deseret.com/1989/3/25/18800013/cave-explorer-s-body-reinterred-5th-time/",
+          "publishedAt": "1989-03-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1925-04",
+      "datePrecision": "month",
+      "title": "遺體取出並安葬",
+      "detail": "4 月 17 日礦工重新挖開豎井取出遺體，4 月 26 日安葬於家族墓地，以石筍作為墓碑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The 1925 Cave Rescue That Captivated the Nation",
+          "publisher": "Mental Floss",
+          "url": "https://www.mentalfloss.com/history/1925-cave-rescue-that-captivated-the-united-states-floyd-collins",
+          "publishedAt": "2025-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1926",
+      "datePrecision": "year",
+      "title": "國會授權設立猛瑪洞國家公園",
+      "detail": "救援失敗約一年後，美國國會授權將猛瑪洞設為國家公園，柯林斯之死被視為推動因素之一；國家公園於 1941 年正式成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A cave explorer's tragic death 100 years ago led to the creation of a national park",
+          "publisher": "NPR (via WLRN)",
+          "url": "https://www.wlrn.org/2025-02-17/a-cave-explorers-tragic-death-100-years-ago-led-to-the-creation-of-a-national-park",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        },
+        {
+          "title": "Tragedy at Sand Cave",
+          "publisher": "National Park Service (Mammoth Cave National Park)",
+          "url": "https://www.nps.gov/articles/000/tragedy-at-sand-cave.htm",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1927",
+      "datePrecision": "year",
+      "title": "遺體被移至水晶洞展示",
+      "detail": "柯林斯家族將水晶洞（Crystal Cave）出售，新業主將柯林斯遺體挖出，以玻璃棺在洞內展示招攬遊客；1929 年遺體一度遭竊，後尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The 1925 Cave Rescue That Captivated the Nation",
+          "publisher": "Mental Floss",
+          "url": "https://www.mentalfloss.com/history/1925-cave-rescue-that-captivated-the-united-states-floyd-collins",
+          "publishedAt": "2025-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-03-24",
+      "datePrecision": "day",
+      "title": "遺體第五度下葬",
+      "detail": "經家屬與國家公園管理局安排，柯林斯遺體在去世 64 年後重新安葬於猛瑪洞浸信會教堂墓園，這是他第五次被安葬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cave Explorer's Body Reinterred 5th Time",
+          "publisher": "Deseret News (AP)",
+          "url": "https://www.deseret.com/1989/3/25/18800013/cave-explorer-s-body-reinterred-5th-time/",
+          "publishedAt": "1989-03-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02",
+      "datePrecision": "month",
+      "title": "百週年紀念導覽",
+      "detail": "猛瑪洞國家公園為紀念事件 100 週年，於 2025 年 2 月舉辦「Floyd Collins History Tour」，以抽籤售票，行程包括柯林斯家族舊址、沙洞觀景點、其墓地所在教堂，以及自 1961 年起未對公眾開放的水晶洞。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mammoth Cave National Park to honor Floyd Collins' legacy with special history tour in 2025",
+          "publisher": "National Park Service (Mammoth Cave National Park)",
+          "url": "https://home.nps.gov/maca/learn/news/mammoth-cave-national-park-to-honor-floyd-collins-legacy-with-special-history-tour-in-2025.htm",
+          "publishedAt": "2024-11-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-17",
+      "datePrecision": "day",
+      "title": "NPR 百年回顧報導",
+      "detail": "NPR《All Things Considered》播出百週年專題，回顧救援經過與其促成國家公園設立的影響，並指出沙洞現已完全封閉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A cave explorer's tragic death 100 years ago led to the creation of a national park",
+          "publisher": "NPR (via WLRN)",
+          "url": "https://www.wlrn.org/2025-02-17/a-cave-explorers-tragic-death-100-years-ago-led-to-the-creation-of-a-national-park",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-21",
+      "datePrecision": "day",
+      "title": "音樂劇《Floyd Collins》百老匯首演",
+      "detail": "林肯中心劇院於維維安·博蒙特劇院推出以此事件改編的音樂劇《Floyd Collins》（Adam Guettel 作詞曲、Tina Landau 編劇導演），由 Jeremy Jordan 主演，於 4 月 21 日正式開演並獲得評論。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Broadway review: Floyd Collins, starring Jeremy Jordan",
+          "publisher": "Time Out New York",
+          "url": "https://www.timeout.com/newyork/theater/floyd-collins-broadway-musical-review-jeremy-jordan-lizzy-mcalpine",
+          "publishedAt": "2025-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-01",
+      "datePrecision": "day",
+      "title": "音樂劇獲六項東尼獎提名",
+      "detail": "《Floyd Collins》獲第 78 屆東尼獎六項提名，包括最佳重演音樂劇及 Jeremy Jordan 的音樂劇最佳男主角。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "2025 Tony Award Nominations: Buena Vista Social Club, Death Becomes Her, Maybe Happy Ending Lead the Pack",
+          "publisher": "Playbill",
+          "url": "https://playbill.com/article/tony-nominations-2025",
+          "publishedAt": "2025-05-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "死亡日期來源說法不一：國家公園管理局人物頁標示約 1925 年 2 月 13 日，其文章時間線記載 2 月 16 日發現已死亡，美聯社 1989 年報導稱死於 2 月 16 日，NPR 則稱救援人員於 2 月 17 日（第 17 天）抵達、他可能已死亡數日。受困深度各來源亦有 55 至 60 英尺之差。遺體安葬次數有「四次」「五次」不同算法。影片後無案件本身的新調查進展，後續主要為百週年紀念活動與文藝作品。"
+}

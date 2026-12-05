@@ -1,0 +1,121 @@
+{
+  "id": "MziAGWkk_64",
+  "caseName": "釜山犯罪學教授殺人案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前電腦犯罪研究專家、國立大學教授姜某殺妻案已於2012年7月由大法院確定：姜某有期徒刑22年、共犯情婦崔某5年；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2011-04-02",
+      "datePrecision": "day",
+      "title": "教授在海雲臺飯店停車場勒死妻子並棄屍洛東江",
+      "detail": "慶南地區國立大學電腦工學系教授、曾任韓國電腦犯罪研究學會會長的姜某，與正在打離婚官司的妻子朴某見面後，在釜山海雲臺一家飯店停車場的車內將她勒死，與情婦崔某把屍體裝進包內，從乙淑島大橋丟入洛東江。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "국립대 교수, ‘내연녀’ 대리운전기사와 짜고 재력가 아내 살해[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/plan/2023/04/21/20230421500196",
+          "publishedAt": "2023-04",
+          "lang": "ko"
+        },
+        {
+          "title": "Ex-professor convicted of killing wife",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20120720/ex-professor-convicted-of-killing-wife",
+          "publishedAt": "2012-07-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-04-05",
+      "datePrecision": "day",
+      "title": "家屬報案失蹤，警方轉為公開偵查",
+      "detail": "被害人弟弟向釜山北部警察署報案失蹤。姜某否認當晚見過妻子；警方約兩週後轉為公開偵查，在運屍車輛驗出被害人血跡，並在姜某電腦中發現搜尋「無屍體殺人」的紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "국립대 교수, ‘내연녀’ 대리운전기사와 짜고 재력가 아내 살해[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/plan/2023/04/21/20230421500196",
+          "publishedAt": "2023-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2011-05-21",
+      "datePrecision": "day",
+      "title": "乙淑島附近發現屍袋，教授被緊急逮捕",
+      "detail": "失蹤約50天後，高中生在乙淑島大橋附近洛東江發現纏著鐵鍊的屍袋；警方以殺人嫌疑緊急逮捕姜某，復原的KakaoTalk訊息成為關鍵證據，曾逃往海外的崔某回國後姜某認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "국립대 교수, ‘내연녀’ 대리운전기사와 짜고 재력가 아내 살해[전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/plan/2023/04/21/20230421500196",
+          "publishedAt": "2023-04",
+          "lang": "ko"
+        },
+        {
+          "title": "아내살해 교수에 유기징역 사상 최고형",
+          "publisher": "서울신문（연합뉴스）",
+          "url": "https://m.seoul.co.kr/news/2011/11/01/20111101800041",
+          "publishedAt": "2011-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-01",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑30年，創當時有期徒刑最高紀錄",
+      "detail": "釜山地方法院以殺人及棄屍罪判處姜某有期徒刑30年（檢方求處無期徒刑）、崔某10年；法院認為其精心策劃、偽造不在場證明並刪除訊息湮滅證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "아내살해 교수에 유기징역 사상 최고형",
+          "publisher": "서울신문（연합뉴스）",
+          "url": "https://m.seoul.co.kr/news/2011/11/01/20111101800041",
+          "publishedAt": "2011-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2012-04",
+      "datePrecision": "month",
+      "title": "釜山高等法院二審減為22年",
+      "detail": "釜山高等法院以姜某無前科、原判過重為由，將其刑期由30年減為22年；崔某由10年減為5年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "High court reduces jail term for wife killer professor to 22 years",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20120420/high-court-reduces-jail-term-for-wife-killer-professor-to-22-years",
+          "publishedAt": "2012-04-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-07",
+      "datePrecision": "month",
+      "title": "大法院維持二審判決，刑期確定",
+      "detail": "大法院維持二審判決，姜某有期徒刑22年、崔某有期徒刑5年確定；崔某僅被認定為殺人幫助與藏匿屍體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-professor convicted of killing wife",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20120720/ex-professor-convicted-of-killing-wife",
+          "publishedAt": "2012-07-20",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片稱「犯罪學教授」，實際為國立大學電腦工學系教授、曾任韓國電腦犯罪研究學會會長及檢方網路犯罪偵查諮詢委員（Korea Times 稱 computer criminology professor）。2023年首爾新聞回顧文章稱大法院將刑期減為22年與5年，但2012年 Korea Times 報導顯示減刑發生在釜山高等法院二審，大法院僅維持原判，本時間軸採後者。另 Korea Times 稱姜某自行報案失蹤，首爾新聞則稱由被害人弟弟報案，此處採首爾新聞說法。影片發布（2026-04-28）後未找到新的可靠報導。"
+}

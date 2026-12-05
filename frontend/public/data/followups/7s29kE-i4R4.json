@@ -1,0 +1,89 @@
+{
+  "id": "7s29kE-i4R4",
+  "caseName": "甲府市縱火事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "遠藤裕喜於2024年2月撤回上訴，死刑判決確定，為日本首位被判死刑確定的「特定少年」；截至查證時未見執行或再審相關的可靠報導。",
+  "events": [
+    {
+      "date": "2021-10-12",
+      "datePrecision": "day",
+      "title": "甲府市民宅夫婦遭殺害並遭縱火",
+      "detail": "2021年10月12日凌晨，甲府市一處民宅內55歲男性上班族與50歲妻子遭刀刺失血身亡，住宅遭縱火全毀；家中十多歲的次女也遭襲擊受傷。當時19歲的少年其後到遠離甲府的町內駐在所自首，被山梨縣警以傷害罪嫌逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "甲府の住宅放火、逮捕の１９歳少年が逃走中に残した血痕は５０代夫妻襲撃時の負傷か？小川氏が推測",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202110/sp/0014758106.shtml?pg=amp",
+          "publishedAt": "2021-10-13",
+          "lang": "ja"
+        },
+        {
+          "title": "甲府・夫婦殺害の「特定少年」、実名報道が多数　顔写真、ネット対応は",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202204/sp/0015219948.shtml?pg=amp",
+          "publishedAt": "2022-04-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-08",
+      "datePrecision": "day",
+      "title": "以「特定少年」身分起訴並首度公布實名",
+      "detail": "甲府地檢以殺人、縱火等罪起訴當時19歲的被告，並依2022年4月1日施行的修正《少年法》公布其實名，為全國首例；受訪的10家媒體中有9家採實名報導。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "甲府・夫婦殺害の「特定少年」、実名報道が多数　顔写真、ネット対応は",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202204/sp/0015219948.shtml?pg=amp",
+          "publishedAt": "2022-04-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-18",
+      "datePrecision": "day",
+      "title": "甲府地方法院判處死刑",
+      "detail": "甲府地方法院判處遠藤裕喜死刑，法院先宣讀判決理由、後宣讀主文，認定犯行時年齡並非迴避死刑的決定性理由。這是「特定少年」首次被判死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "＜成人未満・第6部　紙と命－実名報道と極刑＞判決の日　残された「痛み」どう書く　被告自ら死刑希望、地元紙の葛藤",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202402/0017355044.shtml",
+          "publishedAt": "2024-02-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-02",
+      "datePrecision": "month",
+      "title": "被告撤回上訴，死刑確定",
+      "detail": "辯護人曾提出上訴，但遠藤裕喜本人撤回上訴，死刑判決於2024年2月確定，成為首位死刑確定的「特定少年」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "甲府の殺人放火、死刑確定　当時19歳、控訴取り下げ　特定少年初",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/1314348",
+          "publishedAt": "2024-02-02",
+          "lang": "ja"
+        },
+        {
+          "title": "＜成人未満・第6部　紙と命－実名報道と極刑＞判決の日　残された「痛み」どう書く　被告自ら死刑希望、地元紙の葛藤",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202402/0017355044.shtml",
+          "publishedAt": "2024-02-22",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2024-03-19，此時死刑已確定。以日文、英文搜尋2024年3月以後的消息（執行、再審請求、遺族動態等），未找到可靠的新進展報導。日本確定死刑囚原則上無法與外界會面，相關報導本就稀少。部分新聞頁面（時事通信、Japan Times）無法開啟，故未引用。"
+}

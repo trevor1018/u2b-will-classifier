@@ -1,0 +1,153 @@
+{
+  "id": "FwnYkDYHEkA",
+  "caseName": "希臘別墅命案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫巴比斯．阿納格諾斯托普洛斯（Babis Anagnostopoulos）一審、二審均被判無期徒刑定讞於上訴審，目前在馬蘭德里諾監獄服刑；2025年10月其律師宣布將對上訴判決提出撤銷（翻案）申請，至今未見結果報導。",
+  "events": [
+    {
+      "date": "2021-05-11",
+      "datePrecision": "day",
+      "title": "卡洛琳．克勞奇於雅典格利卡內拉住宅遇害",
+      "detail": "20歲英國籍女子卡洛琳．克勞奇（Caroline Crouch）被發現陳屍於雅典近郊格利卡內拉（Glyka Nera）的住處，丈夫聲稱遭入室搶匪綑綁、妻子被搶匪殺害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Greek pilot confesses to killing British wife, say police, weeks after he blamed robbers",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2021/06/18/greek-pilot-confesses-to-killing-british-wife-say-police-weeks-after-he-blamed-robbers",
+          "publishedAt": "2021-06-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-17",
+      "datePrecision": "day",
+      "title": "丈夫被帶回偵訊後認罪",
+      "detail": "案發五週多後，警方將身為直升機駕駛的丈夫帶回偵訊，他承認犯案。警方指出其手機在他自稱昏迷遭綁期間仍在使用，鑑識資料與其說法不符。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Greek pilot confesses to killing British wife, say police, weeks after he blamed robbers",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2021/06/18/greek-pilot-confesses-to-killing-british-wife-say-police-weeks-after-he-blamed-robbers",
+          "publishedAt": "2021-06-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-16",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "雅典法院認定阿納格諾斯托普洛斯謀殺妻子罪成，判處無期徒刑，另因殺死家中寵物狗等罪加判徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Greek helicopter pilot given life sentence for murdering British wife",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2022/05/17/greek-helicopter-pilot-given-life-sentence-for-murdering-british-wife",
+          "publishedAt": "2022-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03",
+      "datePrecision": "month",
+      "title": "法院駁回凶手父母爭取孫女監護權",
+      "detail": "雅典法院駁回阿納格諾斯托普洛斯父母對孫女莉迪亞的監護請求，莉迪亞將在菲律賓與外祖母、阿姨同住，祖父母每週僅能以視訊聯繫一小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "«Όχι» στους γονείς του Μπάμπη Αναγνωστόπουλου για την επιμέλεια της μικρής Λυδίας",
+          "publisher": "Dnews",
+          "url": "https://www.dnews.gr/eidhseis/ellada/421861/oxi-stous-goneis-tou-bampi-anagnostopoulou-gia-tin-epimeleia-tis-mikris-lydias",
+          "publishedAt": "2023-03-12",
+          "lang": "el"
+        }
+      ]
+    },
+    {
+      "date": "2023-06",
+      "datePrecision": "month",
+      "title": "上訴審開庭，法院不准撤回上訴",
+      "detail": "被告在上訴審期間表示要撤回上訴，但雅典混合陪審上訴法院裁定此階段不得撤回，上訴審理繼續進行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Μπάμπης Αναγνωστόπουλος: Το δικαστήριο απέρριψε την παραίτησή του από την έφεση",
+          "publisher": "CNN Greece",
+          "url": "https://www.cnn.gr/ellada/story/368044/bampis-anagnostopoulos-to-dikastirio-aperripse-tin-paraitisi-tou-apo-tin-efesi",
+          "publishedAt": "2023-06-14",
+          "lang": "el"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-29",
+      "datePrecision": "day",
+      "title": "上訴法院維持無期徒刑",
+      "detail": "雅典混合陪審上訴法院一致認定其謀殺罪成立，維持無期徒刑加11年半徒刑及2萬1千歐元罰金，並駁回其請求的減刑情節；宣判時被告缺席。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ομόφωνα ένοχος και στο Εφετείο ο Μπάμπης Αναγνωστόπουλος για τη δολοφονία της Καρολάιν",
+          "publisher": "SKAI",
+          "url": "https://www.skai.gr/news/greece/egklima-sta-glyka-nera-enoxos-kai-sto-efeteio-o-mpampis-anagnostopoulos",
+          "publishedAt": "2023-09-29",
+          "lang": "el"
+        },
+        {
+          "title": "Appeals Court upheld life sentence for Caroline ‘s murderer",
+          "publisher": "KeepTalkingGreece",
+          "url": "https://www.keeptalkinggreece.com/2023/09/29/caroline-crouch-murderer-court-appeals-sentence-upheld/",
+          "publishedAt": "2023-09-29",
+          "lang": "en"
+        },
+        {
+          "title": "Caroline Crouch's killer husband loses bid for freedom as he's told he will stay behind bars until 2048",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/caroline-crouch-killer-loses-appeal/",
+          "publishedAt": "2023-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-31",
+      "datePrecision": "day",
+      "title": "在獄中參加希臘大學入學考試",
+      "detail": "阿納格諾斯托普洛斯在馬蘭德里諾監獄內參加全國大學入學考試（Panhellenic），報導指他以心理學與社會學系為目標。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Μπάμπης Αναγνωστόπουλος: Δίνει πανελλαδικές εξετάσεις - Σε ποια σχολή θέλει να περάσει",
+          "publisher": "Parapolitika",
+          "url": "https://www.parapolitika.gr/ellada/article/1401669/babis-anagnostopoulos-dinei-panelladikes-exetaseis-se-poia-sholi-thelei-na-perasei/",
+          "publishedAt": "2024-06-01",
+          "lang": "el"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-01",
+      "datePrecision": "day",
+      "title": "律師宣布對上訴判決提出撤銷申請",
+      "detail": "其律師表示將對上訴法院判決提出申請，主張被告在缺席情況下被移送監獄、未能於庭上陳述；律師也稱女兒已被帶往菲律賓、他與女兒無聯繫。至2026年12月未見申請結果的報導。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Babis Anagnostopoulos submits an appeal against the Court of Appeals decision on the murder of Caroline in Glyka Nera",
+          "publisher": "Proto Thema",
+          "url": "https://en.protothema.gr/2025/10/01/babis-anagnostopoulos-submits-an-appeal-against-the-court-of-appeals-decision-on-the-murder-of-caroline-in-glyka-nera",
+          "publishedAt": "2025-10-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "媒體對刑期描述不一：希臘媒體報導為無期徒刑加11年半，部分英國媒體稱「27年」或「關到2048年」。2023年6月被告曾欲撤回上訴（部分英文媒體報導為「放棄上訴」），但法院不准，9月上訴判決仍維持原判。2025年10月提出的撤銷（αναίρεση）申請結果未能查得。"
+}
