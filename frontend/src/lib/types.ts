@@ -88,7 +88,7 @@ export interface CaseRecord {
   episodeLabel?: string;
   /** Sort order within the group (0 = 上集). */
   episodeIndex?: number;
-  /** Optional case milestones — for swimlane drilldown */
+  /** Optional case milestones (not rendered by the UI yet) */
   milestones?: Array<{ date: string; event: string }>;
 }
 
