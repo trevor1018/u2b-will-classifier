@@ -11,8 +11,9 @@ Each file holds the researched follow-up timeline for one case and is named
   - every event has >= 1 source, every source URL is https
   - afterVideo agrees with the case's publishedAt in cases.json (an event
     whose date range straddles the publish date may be either value)
-  - noFollowupFound agrees with the events: true means no afterVideo events,
-    false means at least one
+  - noFollowupFound agrees with the events: true (the post-video search was
+    completed and found nothing) requires no afterVideo events; false with no
+    afterVideo events means the post-video search is still incomplete
 
 Usage:
   python scripts/validate_followups.py            # validate every file
@@ -174,8 +175,6 @@ def validate(path, cases_by_id):
     nff = doc.get("noFollowupFound")
     if nff is True and after_count:
         errors.append(f"noFollowupFound is true but {after_count} event(s) have afterVideo true")
-    if nff is False and not after_count:
-        errors.append("noFollowupFound is false but no event has afterVideo true")
     return errors
 
 
