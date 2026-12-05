@@ -1,0 +1,273 @@
+import { useEffect, useMemo } from "react";
+import { SlidersHorizontal, X } from "lucide-react";
+import { activeFilterCount, applyFilters, caseCountries, DESKTOP_QUERY, useStore } from "../lib/store";
+import { useMediaQuery } from "../lib/useMediaQuery";
+import type { CaseRecord, CaseStatus, CaseType } from "../lib/types";
+import {
+  CASE_TYPE_COLOR,
+  CASE_TYPE_LABEL,
+  STATUS_COLOR,
+  STATUS_LABEL,
+} from "../lib/types";
+
+/** Filter controls. Desktop (≥ lg): a collapsible sidebar beside the map.
+ *  Mobile: a bottom sheet over the map. Either way only the panel body
+ *  scrolls — the page itself never does. */
+export function FilterPanel() {
+  const isDesktop = useMediaQuery(DESKTOP_QUERY);
+  const open = useStore((s) => s.filterPanelOpen);
+  const setOpen = useStore((s) => s.setFilterPanelOpen);
+
+  // Crossing the breakpoint resets the panel to that layout's default:
+  // sidebar shown on desktop, sheet hidden on mobile.
+  useEffect(() => {
+    setOpen(isDesktop);
+  }, [isDesktop, setOpen]);
+
+  // Esc closes the mobile sheet.
+  useEffect(() => {
+    if (isDesktop || !open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isDesktop, open, setOpen]);
+
+  if (!open) return null;
+
+  if (isDesktop) {
+    return (
+      <aside
+        id="filter-panel"
+        aria-label="篩選條件"
+        className="flex w-80 shrink-0 flex-col border-r border-ink-700/60 bg-ink-900"
+      >
+        <FilterContent />
+      </aside>
+    );
+  }
+
+  return (
+    <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-label="篩選條件">
+      <div className="absolute inset-0 bg-black/60" onClick={() => setOpen(false)} />
+      <div
+        id="filter-panel"
+        className="absolute inset-x-0 bottom-0 flex max-h-[75dvh] flex-col rounded-t-xl border-t border-ink-700 bg-ink-900 shadow-2xl"
+      >
+        <div className="flex shrink-0 items-center justify-between border-b border-ink-700/60 px-4 py-2">
+          <span className="flex items-center gap-2 text-sm font-bold">
+            <SlidersHorizontal className="h-4 w-4 text-accent-neon" /> 篩選條件
+          </span>
+          <button
+            onClick={() => setOpen(false)}
+            aria-label="關閉篩選"
+            className="rounded-md p-1 text-gray-400 hover:bg-ink-700 hover:text-gray-100"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
+        <FilterContent />
+      </div>
+    </div>
+  );
+}
+
+/** Count how many cases fall in each bucket. */
+function countBy<K>(cases: CaseRecord[], keys: (c: CaseRecord) => Iterable<K>): Map<K, number> {
+  const m = new Map<K, number>();
+  for (const c of cases) for (const k of keys(c)) m.set(k, (m.get(k) ?? 0) + 1);
+  return m;
+}
+
+function FilterContent() {
+  const cases = useStore((s) => s.cases);
+  const caseTypes = useStore((s) => s.caseTypes);
+  const statuses = useStore((s) => s.statuses);
+  const country = useStore((s) => s.country);
+  const yearRange = useStore((s) => s.yearRange);
+  const searchText = useStore((s) => s.searchText);
+  const toggleCaseType = useStore((s) => s.toggleCaseType);
+  const toggleStatus = useStore((s) => s.toggleStatus);
+  const toggleCountry = useStore((s) => s.toggleCountry);
+  const setYearRange = useStore((s) => s.setYearRange);
+  const clearFilters = useStore((s) => s.clearFilters);
+
+  // Chip order and year bounds come from the full dataset so they stay put
+  // while the user filters.
+  const stats = useMemo(() => {
+    const typeTotals = countBy(cases, (c) => [c.caseType]);
+    const statusTotals = countBy(cases, (c) => [c.status]);
+    const countryTotals = countBy(cases, caseCountries);
+    const byCount = <K,>(m: Map<K, number>) =>
+      Array.from(m.keys()).sort((a, b) => (m.get(b) ?? 0) - (m.get(a) ?? 0));
+    let minY = Infinity;
+    let maxY = -Infinity;
+    for (const c of cases) {
+      if (c.crimeYear) {
+        minY = Math.min(minY, c.crimeYear);
+        maxY = Math.max(maxY, c.crimeYear);
+      }
+    }
+    return {
+      types: byCount(typeTotals),
+      statuses: byCount(statusTotals),
+      countries: byCount(countryTotals),
+      minYear: isFinite(minY) ? minY : 1900,
+      maxYear: isFinite(maxY) ? maxY : new Date().getFullYear(),
+    };
+  }, [cases]);
+
+  // Faceted counts: for each chip, how many cases would match given every
+  // *other* active filter. Keeps the cross-filter readable at a glance.
+  const facets = useMemo(() => {
+    const inputs = { cases, caseTypes, statuses, country, yearRange, searchText };
+    return {
+      types: countBy(applyFilters(inputs, "caseType"), (c) => [c.caseType]),
+      statuses: countBy(applyFilters(inputs, "status"), (c) => [c.status]),
+      countries: countBy(applyFilters(inputs, "country"), caseCountries),
+      active: activeFilterCount(inputs) > 0 || searchText.trim() !== "",
+    };
+  }, [cases, caseTypes, statuses, country, yearRange, searchText]);
+
+  const [yLow, yHigh] = yearRange ?? [stats.minYear, stats.maxYear];
+
+  return (
+    <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain px-4 py-3">
+      <Section label="TYPE" title="案件類型">
+        {stats.types.map((t: CaseType) => (
+          <Chip
+            key={t}
+            label={CASE_TYPE_LABEL[t]}
+            color={CASE_TYPE_COLOR[t]}
+            count={facets.types.get(t) ?? 0}
+            active={caseTypes.has(t)}
+            onClick={() => toggleCaseType(t)}
+          />
+        ))}
+      </Section>
+
+      <Section label="STATUS" title="破案狀態">
+        {stats.statuses.map((s: CaseStatus) => (
+          <Chip
+            key={s}
+            label={STATUS_LABEL[s]}
+            color={STATUS_COLOR[s]}
+            count={facets.statuses.get(s) ?? 0}
+            active={statuses.has(s)}
+            onClick={() => toggleStatus(s)}
+          />
+        ))}
+      </Section>
+
+      <Section label="YEAR" title="案發年份">
+        <input
+          type="number"
+          inputMode="numeric"
+          aria-label="起始年份"
+          value={yLow}
+          min={stats.minYear}
+          max={yHigh}
+          onChange={(e) => setYearRange([Number(e.target.value), yHigh])}
+          className="w-20 rounded border border-ink-700 bg-ink-950 px-2 py-1 text-center text-xs"
+        />
+        <span className="text-xs text-gray-500">—</span>
+        <input
+          type="number"
+          inputMode="numeric"
+          aria-label="結束年份"
+          value={yHigh}
+          min={yLow}
+          max={stats.maxYear}
+          onChange={(e) => setYearRange([yLow, Number(e.target.value)])}
+          className="w-20 rounded border border-ink-700 bg-ink-950 px-2 py-1 text-center text-xs"
+        />
+      </Section>
+
+      {/* Single select; click again to clear. Selecting also flies the map
+          to that country. */}
+      <Section label="COUNTRY" title="國家／地區">
+        {stats.countries.map((c) => (
+          <Chip
+            key={c}
+            label={c}
+            count={facets.countries.get(c) ?? 0}
+            active={country === c}
+            onClick={() => toggleCountry(c)}
+          />
+        ))}
+      </Section>
+
+      {facets.active && (
+        <button
+          onClick={clearFilters}
+          className="flex w-full items-center justify-center gap-1 rounded-md border border-ink-700 py-1.5 text-xs text-gray-400 hover:border-accent-danger hover:text-accent-danger"
+        >
+          <X className="h-3 w-3" /> 清除全部篩選
+        </button>
+      )}
+
+      <p className="border-t border-ink-700/60 pt-3 text-[11px] leading-relaxed text-gray-500">
+        非官方粉絲專案 · 致敬{" "}
+        <a
+          href="https://www.youtube.com/@xdiaocha"
+          target="_blank"
+          rel="noreferrer"
+          className="text-accent-neon hover:underline"
+        >
+          X調查 (Will)
+        </a>
+        。所有案件資料為頻道介紹過之公開內容；本站僅彙整 metadata + 縮圖 + 連回原影片，未重製內容、非營利。
+      </p>
+    </div>
+  );
+}
+
+function Section({ label, title, children }: { label: string; title: string; children: React.ReactNode }) {
+  return (
+    <section>
+      <h3 className="mb-1.5 flex items-baseline gap-2">
+        <span className="evidence-tag">{label}</span>
+        <span className="text-xs text-gray-400">{title}</span>
+      </h3>
+      <div className="flex flex-wrap items-center gap-1.5">{children}</div>
+    </section>
+  );
+}
+
+function Chip({
+  label,
+  color,
+  count,
+  active,
+  onClick,
+}: {
+  label: string;
+  /** Category colour; omitted for neutral (country) chips. */
+  color?: string;
+  count: number;
+  active: boolean;
+  onClick: () => void;
+}) {
+  const style = color
+    ? active
+      ? { backgroundColor: color, borderColor: color, color: "#0b1018" }
+      : { borderColor: color + "55", color }
+    : undefined;
+  const neutral = active
+    ? "border-accent-neon bg-accent-neon/15 text-accent-neon"
+    : "border-ink-700 text-gray-400 hover:border-gray-500 hover:text-gray-200";
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={active}
+      style={style}
+      className={`flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium transition hover:brightness-125 ${
+        color ? "" : neutral
+      } ${count === 0 && !active ? "opacity-35" : ""}`}
+    >
+      {label}
+      <span className="font-mono text-[10px] opacity-70">{count}</span>
+    </button>
+  );
+}

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from "react";
 import L from "leaflet";
 import "leaflet.markercluster";
-import { Globe2 } from "lucide-react";
+import { Globe2, SearchX } from "lucide-react";
 import { useStore, useFilteredCases } from "../lib/store";
 import { CASE_TYPE_COLOR, CASE_TYPE_LABEL, STATUS_LABEL } from "../lib/types";
 import type { CaseRecord, CasePoint } from "../lib/types";
@@ -108,6 +108,15 @@ function buildDisplayCoords(
   return out;
 }
 
+const WORLD_CENTER: L.LatLngTuple = [20, 0];
+
+/** Zoom that shows (most of) the world in this container: at z2 the world is
+ *  1024px wide, which crops the Americas and Asia off a portrait phone, so
+ *  narrow maps use z1 (512px). */
+function worldZoom(el: HTMLElement): number {
+  return el.clientWidth < 640 ? 1 : 2;
+}
+
 // Strategy stack (top = applied first):
 //
 //  1. Imperative Leaflet, not 400+ react-leaflet components
@@ -155,9 +164,9 @@ export function MapView() {
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
     const map = L.map(containerRef.current, {
-      center: [20, 0],
-      zoom: 2,
-      minZoom: 2,
+      center: WORLD_CENTER,
+      zoom: worldZoom(containerRef.current),
+      minZoom: 1,
       worldCopyJump: false,
       maxBounds: L.latLngBounds([-85, -210], [85, 210]),
       maxBoundsViscosity: 1.0,
@@ -205,8 +214,13 @@ export function MapView() {
     mapRef.current = map;
     clusterRef.current = cluster;
 
-    setTimeout(() => map.invalidateSize(), 100);
+    // The map fills whatever the layout leaves it; re-measure whenever that
+    // changes (filter sidebar toggled, orientation change, header wrapping…),
+    // not only on window resize.
+    const ro = new ResizeObserver(() => map.invalidateSize());
+    ro.observe(containerRef.current);
     return () => {
+      ro.disconnect();
       map.remove();
       mapRef.current = null;
       clusterRef.current = null;
@@ -298,7 +312,7 @@ export function MapView() {
     if (!map) return;
 
     if (!country) {
-      map.flyTo([20, 0], 2, { duration: 0.6 });
+      map.flyTo(WORLD_CENTER, worldZoom(map.getContainer()), { duration: 0.6 });
       return;
     }
     const geo = COUNTRY_GEO[country];
@@ -308,12 +322,22 @@ export function MapView() {
   }, [country]);
 
   const resetView = () => {
-    mapRef.current?.flyTo([20, 0], 2, { duration: 0.6 });
+    const map = mapRef.current;
+    map?.flyTo(WORLD_CENTER, worldZoom(map.getContainer()), { duration: 0.6 });
   };
 
   return (
-    <div className="relative">
-      <div ref={containerRef} className="h-[480px]" />
+    // `isolate` keeps Leaflet's internal z-indexes (panes 400, controls 1000)
+    // inside this box so page overlays (filter sheet, drawer) stack above.
+    <div className="relative isolate min-w-0 flex-1">
+      <div ref={containerRef} className="absolute inset-0" />
+      {cases.length === 0 && (
+        <div className="pointer-events-none absolute inset-x-0 top-6 z-[500] flex justify-center px-4">
+          <div className="flex items-center gap-2 rounded-md border border-ink-700 bg-ink-900/95 px-4 py-2 text-sm text-gray-300 shadow-lg">
+            <SearchX className="h-4 w-4 text-accent-danger" /> 沒有符合條件的案件
+          </div>
+        </div>
+      )}
       <button
         type="button"
         onClick={resetView}

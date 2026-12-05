@@ -21,7 +21,8 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
   render(): ReactNode {
     if (this.state.error) {
       return (
-        <div className="min-h-screen bg-ink-950 p-6 text-gray-100">
+        // The page never scrolls (see index.css), so the error view scrolls itself.
+        <div className="h-full overflow-auto bg-ink-950 p-6 text-gray-100">
           <div className="mx-auto max-w-3xl">
             <h1 className="mb-2 text-lg font-bold text-accent-danger">
               ⚠ 案件分類器當機了

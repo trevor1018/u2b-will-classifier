@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+/* One-page app: the document is pinned to the viewport and never scrolls in
+   either direction. Inner panels (filter list, case drawer) scroll on their
+   own. 100% first as a fallback for browsers without dynamic viewport units;
+   100dvh tracks mobile browser chrome so nothing hides under the URL bar. */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+body {
+  position: fixed;
+  inset: 0;
+}
+
 /* Leaflet 暗黑底圖補強 */
 .leaflet-container {
   background: #06080d;
@@ -22,6 +40,11 @@
 .leaflet-control-attribution {
   background: rgba(11, 16, 24, 0.8) !important;
   color: #9ca3af !important;
+}
+@media (max-width: 639px) {
+  .leaflet-control-attribution {
+    font-size: 9px;
+  }
 }
 .leaflet-control-attribution a {
   color: #60a5fa !important;
@@ -87,41 +110,6 @@
   background: transparent !important;
 }
 
-/* vis-timeline 暗黑主題 */
-.vis-timeline {
-  border: none !important;
-  background: transparent;
-  font-family: "Noto Sans TC", system-ui, sans-serif;
-  color: #d1d5db;
-}
-.vis-panel.vis-center,
-.vis-panel.vis-left,
-.vis-panel.vis-right,
-.vis-panel.vis-top,
-.vis-panel.vis-bottom {
-  border-color: #1f2937 !important;
-}
-.vis-time-axis .vis-text {
-  color: #9ca3af !important;
-}
-.vis-time-axis .vis-grid {
-  border-color: #1f2937 !important;
-}
-.vis-item {
-  border-radius: 4px !important;
-  border-color: rgba(163, 230, 53, 0.4) !important;
-  background: rgba(163, 230, 53, 0.18) !important;
-  color: #f3f4f6 !important;
-}
-.vis-item.vis-selected {
-  border-color: #a3e635 !important;
-  background: rgba(163, 230, 53, 0.35) !important;
-  box-shadow: 0 0 0 2px rgba(163, 230, 53, 0.3);
-}
-.vis-current-time {
-  background-color: #f87171 !important;
-}
-
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -138,20 +126,9 @@
   background: #374151;
 }
 
-/* 「檔案夾」案件卡片風格 */
-.case-card {
-  position: relative;
-  background: linear-gradient(180deg, #111827 0%, #0b1018 100%);
-  border: 1px solid #1f2937;
-  border-radius: 8px;
-  transition: all 0.2s;
-}
-.case-card:hover {
-  border-color: #a3e635;
-  box-shadow: 0 0 0 1px rgba(163, 230, 53, 0.2), 0 8px 30px rgba(0, 0, 0, 0.4);
-}
 .evidence-tag {
-  font-family: "JetBrains Mono", monospace;
+  /* Noto Sans TC covers CJK glyphs the mono face lacks (e.g. 件). */
+  font-family: "JetBrains Mono", "Noto Sans TC", monospace;
   font-size: 10px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
