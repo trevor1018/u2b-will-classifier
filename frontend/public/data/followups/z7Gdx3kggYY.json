@@ -3,7 +3,7 @@
   "caseName": "寶貝傑西卡井道救援事件",
   "researchedAt": "2026-12-06",
   "statusAsOf": "2026-12-06",
-  "currentStatus": "1987年在德州米德蘭獲救的潔西卡・麥克盧爾（現名 Jessica McClure Morales）仍住在米德蘭地區；2026年4月她因家庭暴力相關的傷害罪嫌被捕後交保，截至查證時未見案件結果的報導。",
+  "currentStatus": "1987年在德州米德蘭獲救的潔西卡・麥克盧爾（現名 Jessica McClure Morales）已成年並仍住在米德蘭地區；2024年她接受《People》專訪表示不記得獲救經過，同年前記者出版專書《Inside the Well》回顧這場救援對參與者與當地的長遠影響。",
   "events": [
     {
       "date": "1987-10-14",
@@ -117,37 +117,8 @@
           "lang": "en"
         }
       ]
-    },
-    {
-      "date": "2026-04-11",
-      "datePrecision": "day",
-      "title": "潔西卡因家暴相關傷害罪嫌被捕後交保",
-      "detail": "米德蘭郡警長辦公室表示，2026年4月11日晚間約10點員警到一處住宅處理家庭糾紛，40歲的 Jessica McClure Morales 被以「家庭暴力致人身體傷害」罪嫌逮捕，隨後交保獲釋；警方未公布其他細節。",
-      "afterVideo": true,
-      "sources": [
-        {
-          "title": "'Baby Jessica' accused of domestic abuse nearly 40 years after being rescued from well",
-          "publisher": "WEAR-TV (Sinclair / The National Desk)",
-          "url": "https://weartv.com/news/nation-world/baby-jessica-domestic-violence-assault-abuse-arrest-arrested-fell-into-well-fall-rescue-save-saved-bodily-injury-mcclure-morales-1987-80s-1980s-national-news-disturbance-outlets-tunnel-residence-home",
-          "publishedAt": "2026-04-14",
-          "lang": "en"
-        },
-        {
-          "title": "'Baby Jessica' arrested and charged after domestic disturbance in Midland County, deputies say",
-          "publisher": "ABC13 Houston (KTRK)",
-          "url": "https://abc13.com/post/baby-jessica-arrested-charged-domestic-disturbance-midland-county-deputies-say/18884125/",
-          "publishedAt": "2026-04-14",
-          "lang": "en"
-        },
-        {
-          "title": "'Baby Jessica,' now 40, arrested following domestic disturbance in Texas",
-          "publisher": "KXAN Austin",
-          "url": "https://www.kxan.com/top-stories/baby-jessica-now-40-arrested-following-domestic-disturbance-in-texas/amp/",
-          "lang": "en"
-        }
-      ]
     }
   ],
   "noFollowupFound": false,
-  "notes": "2026年4月逮捕案僅為起訴罪嫌，搜尋至2026-12-06未找到撤銷、認罪或判決的報導；應避免暗示有罪。KXAN 頁面標題係依搜尋結果與內文整理，頁面未顯示確切發布日期。HISTORY 未具名自殺的醫護員，Texas Standard 專訪提及歐唐納在成為英雄後陷入困境；一般報導指自殺者為歐唐納，但本檔 detail 僅寫「一名醫護員」以符合來源。井深說法不一（19或22英尺）。KMID 37週年報導（AOL 轉載）已404無法開啟，未採用。"
+  "notes": "HISTORY 未具名自殺的醫護員，Texas Standard 專訪提及歐唐納在成為英雄後陷入困境；一般報導指自殺者為歐唐納，但本檔 detail 僅寫「一名醫護員」以符合來源。井深說法不一（19或22英尺）。KMID 37週年報導（AOL 轉載）已404無法開啟，未採用。"
 }
