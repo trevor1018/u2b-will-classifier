@@ -54,27 +54,73 @@ function App() {
   );
 }
 
+/** History-state marker for the entry pushed when the drawer opens. */
+const DRAWER_ENTRY = "u2bCaseDrawer";
+
+/** The case id named by the URL hash: `#case=<videoId>` (also accepts
+ *  `#/case/<videoId>`), or null. */
+function caseIdFromHash(hash: string): string | null {
+  const path = /^#\/case\/([^/?#]+)/.exec(hash);
+  if (path) {
+    try {
+      return decodeURIComponent(path[1]);
+    } catch {
+      return null;
+    }
+  }
+  return new URLSearchParams(hash.slice(1)).get("case");
+}
+
+function isDrawerEntry(state: unknown): boolean {
+  return typeof state === "object" && state !== null && DRAWER_ENTRY in state;
+}
+
 /** `#case=<videoId>` opens that case's drawer, and the hash follows the
- *  drawer as cases are opened/closed, so a case can be shared or bookmarked. */
+ *  drawer, so a case can be shared or bookmarked. Opening the drawer pushes
+ *  a history entry, so the browser's (or Android's) back button closes the
+ *  drawer instead of leaving the site; closing it any other way pops that
+ *  entry again so the history does not fill up with drawer visits. */
 function useCaseDeepLink(ready: boolean) {
   useEffect(() => {
     if (!ready) return;
     const { focusCase } = useStore.getState();
+    const urlFor = (hash: string) => window.location.pathname + window.location.search + hash;
     const fromHash = () => {
-      const id = new URLSearchParams(window.location.hash.slice(1)).get("case");
+      const id = caseIdFromHash(window.location.hash);
       const { cases, focusedCaseId } = useStore.getState();
       if (id !== focusedCaseId && (id === null || cases.some((c) => c.id === id))) focusCase(id);
     };
+
+    // Landing on a shared link: put a case-less entry underneath the case
+    // entry, so back closes the drawer and stays on the map.
+    const landing = caseIdFromHash(window.location.hash);
+    if (landing && !isDrawerEntry(window.history.state) && useStore.getState().cases.some((c) => c.id === landing)) {
+      const hash = `#case=${encodeURIComponent(landing)}`;
+      window.history.replaceState(null, "", urlFor(""));
+      window.history.pushState({ [DRAWER_ENTRY]: true }, "", urlFor(hash));
+    }
     fromHash();
+    // Traversing between entries that differ only in the hash fires
+    // hashchange; popstate covers the rest.
     window.addEventListener("hashchange", fromHash);
+    window.addEventListener("popstate", fromHash);
+
     const unsubscribe = useStore.subscribe((s, prev) => {
       if (s.focusedCaseId === prev.focusedCaseId) return;
-      const { pathname, search } = window.location;
       const hash = s.focusedCaseId ? `#case=${encodeURIComponent(s.focusedCaseId)}` : "";
-      window.history.replaceState(window.history.state, "", pathname + search + hash);
+      // Already there: the change came from the URL (back/forward, typed hash).
+      if (caseIdFromHash(window.location.hash) === s.focusedCaseId) return;
+      if (!prev.focusedCaseId) {
+        window.history.pushState({ [DRAWER_ENTRY]: true }, "", urlFor(hash));
+      } else if (!s.focusedCaseId && isDrawerEntry(window.history.state)) {
+        window.history.back();
+      } else {
+        window.history.replaceState(window.history.state, "", urlFor(hash));
+      }
     });
     return () => {
       window.removeEventListener("hashchange", fromHash);
+      window.removeEventListener("popstate", fromHash);
       unsubscribe();
     };
   }, [ready]);

@@ -1,6 +1,7 @@
-import { useEffect, useRef } from "react";
-import { ExternalLink, Sparkles, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ExternalLink, Play, Sparkles, X } from "lucide-react";
 import { useStore } from "../lib/store";
+import { cleanDescription } from "../lib/description";
 import { FollowupTimeline } from "./FollowupTimeline";
 import {
   CASE_TYPE_COLOR,
@@ -18,22 +19,71 @@ export function CaseDetailDrawer() {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<HTMLDivElement>(null);
   const followupRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
 
   const c = focusedCaseId ? cases.find((x) => x.id === focusedCaseId) : null;
+  const open = c != null;
 
-  // Esc closes the drawer.
+  // Modal focus: move focus into the drawer when it opens, and give it back
+  // to whatever had it (e.g. the map or a search result) when it closes.
+  // Switching cases/episodes keeps the drawer open, so this runs once per open.
   useEffect(() => {
-    if (!focusedCaseId) return;
+    if (!open) return;
+    const previous = document.activeElement;
+    closeRef.current?.focus();
+    return () => {
+      if (previous instanceof HTMLElement && previous !== document.body && previous.isConnected) {
+        previous.focus();
+      }
+    };
+  }, [open]);
+
+  // Esc closes the drawer; Tab/Shift+Tab cycle within it, and focus that
+  // lands outside it anyway (e.g. after the focused episode button
+  // re-renders away) is pulled back in.
+  useEffect(() => {
+    if (!open) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") focus(null);
+      if (e.key === "Escape") {
+        focus(null);
+        return;
+      }
+      const dialog = dialogRef.current;
+      if (e.key !== "Tab" || !dialog) return;
+      const items = focusableIn(dialog);
+      if (items.length === 0) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      if (!dialog.contains(active)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      } else if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    const onFocusIn = (e: FocusEvent) => {
+      const dialog = dialogRef.current;
+      if (dialog && e.target instanceof Node && !dialog.contains(e.target)) {
+        closeRef.current?.focus();
+      }
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [focusedCaseId, focus]);
+    document.addEventListener("focusin", onFocusIn);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("focusin", onFocusIn);
+    };
+  }, [open, focus]);
 
   if (!c) return null;
 
-  const ytEmbed = `https://www.youtube.com/embed/${c.id}`;
+  const description = cleanDescription(c.description);
 
   // Sibling episodes of the same multi-part case (上/下集), ordered 上→下.
   const siblings = c.episodeGroup
@@ -79,6 +129,7 @@ export function CaseDetailDrawer() {
       onClick={() => focus(null)}
     >
       <aside
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="case-drawer-title"
@@ -87,12 +138,16 @@ export function CaseDetailDrawer() {
       >
         <div className="flex shrink-0 items-start justify-between gap-3 border-b border-ink-700/60 px-4 py-3 sm:px-5">
           <div className="min-w-0">
-            <span className="evidence-tag">CASE FILE · {c.id}</span>
+            <span className="evidence-tag">
+              {/* YouTube IDs are case-sensitive: keep the tag's uppercase off them. */}
+              CASE FILE · <span className="normal-case">{c.id}</span>
+            </span>
             <h2 id="case-drawer-title" className="mt-1 text-lg font-bold leading-tight">
               {c.caseName}
             </h2>
           </div>
           <button
+            ref={closeRef}
             onClick={() => focus(null)}
             aria-label="關閉案件"
             className="shrink-0 rounded-md p-1 text-gray-400 hover:bg-ink-700 hover:text-gray-100"
@@ -175,12 +230,7 @@ export function CaseDetailDrawer() {
             className="z-10 -mx-4 bg-ink-900 px-4 pb-3 sm:-mx-5 sm:px-5 [@media(min-height:560px)]:sticky [@media(min-height:560px)]:top-0"
           >
             <div className="aspect-video overflow-hidden rounded-md border border-ink-700 bg-black">
-              <iframe
-                src={ytEmbed}
-                className="h-full w-full"
-                allowFullScreen
-                title={c.caseName}
-              />
+              <VideoFacade key={c.id} videoId={c.id} title={c.caseName} />
             </div>
           </div>
 
@@ -193,8 +243,14 @@ export function CaseDetailDrawer() {
             <Row label="結案年份" value={c.resolveYear?.toString() ?? "—"} />
             <Row label="國家" value={c.country ?? "—"} />
             <Row label="城市" value={c.city ?? "—"} />
-            <Row label="觀看數" value={c.viewCount.toLocaleString()} />
-            <Row label="按讚數" value={c.likeCount.toLocaleString()} />
+            {/* YouTube reports no view/like counts for members-only uploads
+                (they come back as 0), so leave them out rather than show 0. */}
+            {!c.memberOnly && (
+              <>
+                <Row label="觀看數" value={c.viewCount.toLocaleString()} />
+                <Row label="按讚數" value={c.likeCount.toLocaleString()} />
+              </>
+            )}
             <Row label="留言數" value={c.commentCount.toLocaleString()} />
             <Row
               label="發布"
@@ -202,9 +258,9 @@ export function CaseDetailDrawer() {
             />
           </dl>
 
-          {c.description && (
+          {description && (
             <p className="mt-4 break-words rounded-md border border-ink-700 bg-ink-950 p-3 text-xs leading-relaxed text-gray-400">
-              {c.description}
+              {description}
             </p>
           )}
 
@@ -219,6 +275,62 @@ export function CaseDetailDrawer() {
         </div>
       </aside>
     </div>
+  );
+}
+
+/** A click-to-load YouTube player: shows the thumbnail until the user asks
+ *  to play, so opening a case loads no YouTube scripts or cookies. The
+ *  player itself comes from youtube-nocookie.com. */
+function VideoFacade({ videoId, title }: { videoId: string; title: string }) {
+  const [playing, setPlaying] = useState(false);
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+
+  // The play button unmounts on click; hand focus to the player instead of
+  // dropping it on <body>.
+  useEffect(() => {
+    if (playing) iframeRef.current?.focus();
+  }, [playing]);
+
+  if (playing) {
+    return (
+      <iframe
+        ref={iframeRef}
+        src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1`}
+        className="h-full w-full"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowFullScreen
+        title={title}
+      />
+    );
+  }
+  return (
+    <button
+      type="button"
+      onClick={() => setPlaying(true)}
+      aria-label={`播放影片：${title}`}
+      className="group relative block h-full w-full"
+    >
+      <img
+        src={`https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`}
+        alt=""
+        className="h-full w-full object-cover opacity-80 transition group-hover:opacity-100"
+      />
+      <span className="absolute inset-0 flex items-center justify-center">
+        <span className="flex h-12 w-16 items-center justify-center rounded-xl bg-red-600/90 shadow-lg transition group-hover:bg-red-600 group-focus-visible:ring-2 group-focus-visible:ring-white">
+          <Play className="h-6 w-6 fill-white text-white" />
+        </span>
+      </span>
+    </button>
+  );
+}
+
+/** Keyboard-focusable elements inside `root`, in DOM order, skipping
+ *  hidden ones. */
+function focusableIn(root: HTMLElement): HTMLElement[] {
+  const selector =
+    'a[href], button:not([disabled]), iframe, input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  return Array.from(root.querySelectorAll<HTMLElement>(selector)).filter(
+    (el) => el.getClientRects().length > 0,
   );
 }
 
