@@ -1,0 +1,356 @@
+{
+  "OUmFmt9X9rc": {
+    "lat": 21.87,
+    "lon": -78.49,
+    "city": "加勒比海 (郵輪墜海合集)",
+    "country": "海上",
+    "points": [
+      {
+        "lat": 21.87,
+        "lon": -78.49,
+        "city": "加勒比海",
+        "label": "邁阿密 → 牙買加 中點"
+      },
+      {
+        "lat": 44.47,
+        "lon": 14.38,
+        "city": "亞得里亞海",
+        "label": "克羅地亞 → 威尼斯 中點"
+      },
+      {
+        "lat": 25.19,
+        "lon": -88.5,
+        "city": "墨西哥灣",
+        "label": "紐奧良 → 科蘇梅爾 中點"
+      }
+    ],
+    "_why": "compilation of 3 cruise overboard stories; anchor at route 1 (Miami → Jamaica) midpoint; points kept so moving lat/lon stays consistent with the multi-pin list",
+    "_src": "manual_pins.py (user-provided)"
+  },
+  "tDOeZnQkg3E": {
+    "lat": 39.321,
+    "lon": -111.094,
+    "city": "猶他州",
+    "country": "美國",
+    "_why": "LLM hallucinated 肯塔基州; Nutty Putty Cave is in Utah County, Utah (state centroid)",
+    "_src": "manual_pins.py"
+  },
+  "cTVWfoHGT7M": {
+    "lat": 41.4137,
+    "lon": -73.3037,
+    "city": "紐敦 (Newtown, CT)",
+    "country": "美國",
+    "_why": "Helle Crafts (Pan Am) 1986 woodchipper murder; refine 康乃狄克州 → Newtown, CT",
+    "_src": "manual_pins.py"
+  },
+  "QPWmMHorrcc": {
+    "lat": -37.8,
+    "lon": 174.9,
+    "city": "普克卡瓦",
+    "country": "紐西蘭",
+    "_why": "普克卡瓦血屋案（上）pinned to Finland; Pukekawa is in Waikato, NZ (Crewe murders); match （下）episode qTPxc7JdSVA",
+    "_src": "manual_pins.py"
+  },
+  "0as9lkl6cHw": {
+    "lat": 42.66,
+    "lon": -123.93,
+    "city": "奧勒岡州 (Bear Camp Road, 羅格河峽谷)",
+    "country": "美國",
+    "_why": "James Kim family 2006 stranded off Bear Camp Road, Rogue River Canyon, SW Oregon — not California",
+    "_src": "manual_pins.py"
+  },
+  "gi2NvbCke3Q": {
+    "lat": 34.9486,
+    "lon": 135.6996,
+    "city": "京都府向日市 (Muko)",
+    "country": "日本",
+    "_why": "Chisako Kakehi: 4th husband died, arrest and trial in Muko, Kyoto",
+    "_src": "manual_pins.py"
+  },
+  "f6dY8aq2ra0": {
+    "lat": 22.311,
+    "lon": 114.17,
+    "city": "香港油麻地 (華德大廈)",
+    "country": "香港",
+    "_why": "彭楚盈白骨案 remains found at 華德大廈, Yau Ma Tei; country 香港 per dataset convention (manual_pins.py had 中國)",
+    "_src": "manual_pins.py"
+  },
+  "E8R85Gtwwj0": {
+    "lat": -37.8,
+    "lon": 174.9,
+    "city": "普克卡瓦",
+    "country": "紐西蘭",
+    "crimeYear": 1970,
+    "_why": "普克卡瓦血屋案（中）had the same Finland geo bug and no year; align with （上）/（下）(1970 Crewe murders)",
+    "_src": "manual_pins.py"
+  },
+  "G7vfmJzdpKE": {
+    "city": "費耶特維爾 (西維吉尼亞州)",
+    "lat": 38.05,
+    "lon": -81.1,
+    "crimeYear": 1945,
+    "_why": "city 索德 is the family surname, Nominatim geocoded it to Yamanashi JP; fire was Christmas Eve 1945 in Fayetteville, WV",
+    "_src": "https://en.wikipedia.org/wiki/Sodder_children_disappearance"
+  },
+  "1OUSrs_hJLw": {
+    "lat": 35.6985,
+    "lon": 139.7737,
+    "_why": "lat typo 35.0985 put the pin in the sea off Miura; Akihabara is 35.6985",
+    "_src": "audit D1"
+  },
+  "ukgIh11A_8A": {
+    "lat": 35.6985,
+    "lon": 139.7714,
+    "_why": "lat typo 35.0985 put the pin in the sea; Akihabara is 35.6985",
+    "_src": "https://en.wikipedia.org/wiki/Akihabara_massacre"
+  },
+  "NsVvB-SnKuI": {
+    "lat": 35.1674,
+    "lon": 136.8909,
+    "_why": "lon 136.5092 is in Mie; align with twin episode vB7l5A9KOMw in Nishi-ku, Nagoya",
+    "_src": "audit D1"
+  },
+  "vB7l5A9KOMw": {
+    "crimeYear": 1999,
+    "status": "solved",
+    "resolveYear": 2025,
+    "_why": "1999 Nishi-ku housewife murder; suspect arrested Oct 2025 (same facts as twin NsVvB-SnKuI)",
+    "_src": "audit D1"
+  },
+  "zINR4g-MQ8k": {
+    "lat": 20.381,
+    "lon": 99.868,
+    "_why": "pin was in Laos; Tham Luang cave is in Mae Sai, Chiang Rai",
+    "_src": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue"
+  },
+  "mBmDLXgUyDc": {
+    "lat": 12.52,
+    "lon": -70.03,
+    "_why": "pin was on Curaçao; Natalee Holloway vanished in Oranjestad/Palm Beach area, Aruba",
+    "_src": "https://en.wikipedia.org/wiki/Disappearance_of_Natalee_Holloway"
+  },
+  "PG9ZryU9AOc": {
+    "lat": 18.92,
+    "lon": 102.45,
+    "_why": "pin was on the Vietnam border; Vang Vieng is in Vientiane Province",
+    "_src": "https://en.wikipedia.org/wiki/Vang_Vieng"
+  },
+  "4z_5mtheoHQ": {
+    "city": "賽宋奔省隆鎮縣",
+    "lat": 19.1,
+    "lon": 102.9,
+    "_why": "pin was in Thailand; May 2026 flooded gold-prospecting cave is in Longcheng district, Xaisomboun province (~120 km north of Vientiane)",
+    "_src": "https://www.aljazeera.com/news/2026/5/27/rescue-teams-find-five-of-seven-trapped-in-laos-cave"
+  },
+  "X5EfeTQ_jMc": {
+    "lat": -33.009,
+    "lon": -58.517,
+    "_why": "pin was in Uruguay; Nahir Galarza case is in Gualeguaychú, Entre Ríos",
+    "_src": "https://en.wikipedia.org/wiki/Gualeguaych%C3%BA"
+  },
+  "1uuBR3uoZW8": {
+    "lat": 22.141,
+    "lon": 113.562,
+    "_why": "pin was on Lantau, HK; MGM Cotai is on Cotai, Macau",
+    "_src": "https://en.wikipedia.org/wiki/MGM_Cotai"
+  },
+  "1T4wXm-ysqU": {
+    "country": "印尼",
+    "city": "東加里曼丹省布桑 (Busang)",
+    "lat": 1.0,
+    "lon": 116.0,
+    "_why": "country 印度 was wrong; Bre-X Busang deposit is in East Kalimantan, Indonesia (approximate site)",
+    "_src": "https://en.wikipedia.org/wiki/Bre-X"
+  },
+  "W5vgC846t8o": {
+    "city": "北帕默斯頓",
+    "lat": -40.356,
+    "lon": 175.611,
+    "crimeYear": 2000,
+    "resolveYear": 2002,
+    "status": "solved",
+    "_why": "city 倫迪 is the surname; Christine & Amber Lundy murdered 2000 in Palmerston North; Mark Lundy convicted 2002 (retrial 2015)",
+    "_src": "https://en.wikipedia.org/wiki/Murders_of_Christine_and_Amber_Lundy"
+  },
+  "zfySwW7uWK4": {
+    "city": "三重縣四日市",
+    "lat": 34.965,
+    "lon": 136.624,
+    "_why": "city 加茂 is the surname; Yuki Kamomae disappeared 1991 in Yokkaichi, Mie",
+    "_src": "audit D1"
+  },
+  "ULW4xp5nPIk": {
+    "city": "巴金加拉 (西澳)",
+    "lat": -30.39,
+    "lon": 115.5,
+    "crimeYear": 1999,
+    "_why": "Hayley Dodd vanished 1999 near Badgingarra, WA — not Sydney",
+    "_src": "https://en.wikipedia.org/wiki/Murder_of_Hayley_Dodd"
+  },
+  "ivi4_THZbmk": {
+    "city": "布里傑-蒂頓國家森林 (懷俄明州)",
+    "lat": 43.78,
+    "lon": -110.52,
+    "caseType": "murder",
+    "_why": "remains found at Spread Creek, Bridger-Teton NF, WY; ruled homicide",
+    "_src": "https://en.wikipedia.org/wiki/Killing_of_Gabby_Petito"
+  },
+  "n1BSu5QaPOw": {
+    "city": "旁遮普邦賈格拉翁",
+    "lat": 30.79,
+    "lon": 75.47,
+    "_why": "Jassi Sidhu was killed near Jagraon, Ludhiana district, Punjab",
+    "_src": "https://en.wikipedia.org/wiki/Murder_of_Jaswinder_Kaur_Sidhu"
+  },
+  "V7SC77z21wk": {
+    "city": "愛媛縣松山市",
+    "lat": 33.839,
+    "lon": 132.766,
+    "crimeYear": 1982,
+    "resolveYear": 1997,
+    "_why": "Kazuko Fukuda killed a coworker in Matsuyama 1982; arrested 1997 just before the statute of limitations",
+    "_src": "https://en.wikipedia.org/wiki/Kazuko_Fukuda"
+  },
+  "x7rF3AWgAi4": {
+    "city": "拉克羅斯 (威斯康辛州)",
+    "lat": 43.8,
+    "lon": -91.24,
+    "_why": "city 不詳 geocoded to Arlington, VA; pin at La Crosse, WI, the center of the Midwest river-drowning theory",
+    "_src": "https://en.wikipedia.org/wiki/Smiley_face_murder_theory"
+  },
+  "k3DZRI1EnOY": {
+    "city": "東京都千代田區丸之內",
+    "lat": 35.681,
+    "lon": 139.765,
+    "crimeYear": 1974,
+    "_why": "`日本全國` geocoded to Hokkaido; series began with the Aug 1974 Mitsubishi Heavy Industries bombing in Marunouchi",
+    "_src": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries_bombing"
+  },
+  "CbLoNnd1ZdU": {
+    "city": "東京都狛江市",
+    "lat": 35.634,
+    "lon": 139.578,
+    "_why": "`全國多地` geocoded to Okayama; the Jan 2023 Komae robbery-murder is the case's centerpiece",
+    "_src": "audit D1"
+  },
+  "z0mPG9wLBts": {
+    "city": "貝蘭格魯州立森林 (新南威爾斯州)",
+    "lat": -34.53,
+    "lon": 150.25,
+    "_why": "pin was a WA desert centroid; Ivan Milat's victims were found in Belanglo State Forest, NSW",
+    "_src": "https://en.wikipedia.org/wiki/Backpacker_murders"
+  },
+  "T-Bmtg4OAtA": {
+    "lat": 47.54,
+    "lon": 7.572,
+    "_why": "pin was in Germany; the 2024 case is in Binningen, Basel-Landschaft",
+    "_src": "https://en.wikipedia.org/wiki/Binningen"
+  },
+  "ZPg3qhEbugA": {
+    "city": "珍島郡外海",
+    "lat": 34.218,
+    "lon": 125.95,
+    "_why": "pin was open sea mid-route; Sewol sank off Byeongpungdo, Jindo County",
+    "_src": "https://en.wikipedia.org/wiki/Sinking_of_MV_Sewol"
+  },
+  "Z-v4_q3eZDg": {
+    "city": "西人群島赫馬島 (Heimaey)",
+    "lat": 63.44,
+    "lon": -20.27,
+    "_why": "Iceland centroid; Guðlaugur Friðþórsson swam ashore to Heimaey (1984)",
+    "_src": "https://en.wikipedia.org/wiki/Gu%C3%B0laugur_Fri%C3%B0%C3%BE%C3%B3rsson"
+  },
+  "fyMeNvvh4xw": {
+    "city": "靜岡縣寸又峽溫泉",
+    "lat": 35.16,
+    "lon": 138.13,
+    "crimeYear": 1968,
+    "resolveYear": 1968,
+    "caseType": "kidnap",
+    "_why": "Kim Hiro shot two men in Shimizu then held hostages at Fujimiya ryokan, Sumatakyō onsen, Feb 1968; arrested on day 5",
+    "_src": "https://bunshun.jp/articles/-/87073"
+  },
+  "RUfduOxfHSo": {
+    "country": "香港",
+    "_why": "dataset convention: Hong Kong cases use country 香港",
+    "_src": "audit D1"
+  },
+  "IbYyME59eBU": {
+    "country": "香港",
+    "_why": "dataset convention: Hong Kong cases use country 香港",
+    "_src": "audit D1"
+  },
+  "TPoPKhQZW0M": {
+    "country": "香港",
+    "city": "香港銅鑼灣伊利莎伯大廈",
+    "lat": 22.28,
+    "lon": 114.1836,
+    "_why": "country 香港 per convention; de-stack from HK centroid to Elizabeth House, 250-254 Gloucester Rd, Causeway Bay",
+    "_src": "https://property.jll.com.hk/en/office-lease/hong-kong/causeway-bay/elizabeth-house-hkg-p-0004xs"
+  },
+  "Bwk-nlhJjM0": {
+    "country": "香港",
+    "city": "香港尖沙咀加連威老道",
+    "lat": 22.2988,
+    "lon": 114.1747,
+    "_why": "country 香港 per convention; de-stack to 31 Granville Road, Tsim Sha Tsui",
+    "_src": "https://en.wikipedia.org/wiki/Hello_Kitty_murder"
+  },
+  "kULbR_a_h1U": {
+    "country": "澳門",
+    "crimeYear": 1985,
+    "_why": "Macau is its own country bucket; Eight Immortals Restaurant murders were in 1985",
+    "_src": "https://en.wikipedia.org/wiki/Eight_Immortals_Restaurant_murders"
+  },
+  "stu-8LBsHDw": {
+    "city": "香港九龍灣德福花園",
+    "lat": 22.3225,
+    "lon": 114.2135,
+    "_why": "de-stack from HK centroid to Telford Gardens, Kowloon Bay",
+    "_src": "audit D1"
+  },
+  "Hq9Q0FHDNvs": {
+    "city": "香港鰂魚涌康怡花園",
+    "lat": 22.2848,
+    "lon": 114.2163,
+    "_why": "de-stack from HK centroid to Kornhill, Quarry Bay",
+    "_src": "audit D1"
+  },
+  "pFx-t-47kUM": {
+    "city": "香港大學 (薄扶林)",
+    "lat": 22.283,
+    "lon": 114.1371,
+    "_why": "de-stack from HK centroid to the University of Hong Kong",
+    "_src": "audit D1"
+  },
+  "PMN35ipl0hw": {
+    "city": "香港鎖羅盆村",
+    "lat": 22.5397,
+    "lon": 114.2483,
+    "_why": "de-stack from HK centroid to So Lo Pun village, Plover Cove Country Park",
+    "_src": "https://en.wikipedia.org/wiki/So_Lo_Pun"
+  },
+  "2nDjLgYzEak": {
+    "city": "香港中環",
+    "lat": 22.282,
+    "lon": 114.158,
+    "crimeYear": 1983,
+    "_why": "de-stack to Central; Carrian Group collapsed in 1983",
+    "_src": "https://en.wikipedia.org/wiki/Carrian_Group"
+  },
+  "Ba2H3So_8x8": {
+    "country": "中國",
+    "city": "中山市五桂山",
+    "lat": 22.45,
+    "lon": 113.45,
+    "_why": "crime took place at Wuguishan, Zhongshan, Guangdong — not Hong Kong",
+    "_src": "audit D1"
+  },
+  "iSENv0Ln-FA": {
+    "crimeYear": 1988,
+    "resolveYear": null,
+    "status": "cold",
+    "_why": "1988 Nagoya pregnant-woman murder; statute expired 2003, never solved",
+    "_src": "https://ja.wikipedia.org/wiki/名古屋妊婦切り裂き殺人事件"
+  }
+}

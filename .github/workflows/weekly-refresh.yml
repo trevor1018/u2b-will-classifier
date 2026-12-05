@@ -41,8 +41,9 @@ jobs:
         # run on-demand only:  python scripts/refresh.py --refine-geo
         #                      python scripts/refresh.py --web-search-geo
         #                      python scripts/extract_years_websearch.py
-        # Manual pins + years survive because the cache is derived from the
-        # committed cases.json.
+        # Hand-verified corrections in scripts/overrides.json are re-applied
+        # at the end of every build; other fixes survive because the cache
+        # is derived from the committed cases.json.
         # Exit codes: 2 = YOUTUBE_API_KEY missing (CI never falls back to mock
         # data; nothing written), 3 = fatal LLM error such as exhausted credit
         # (partial cases.json written), 4 = sanity guard refused the write.

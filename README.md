@@ -71,6 +71,10 @@ pip install -r scripts/requirements.txt
 copy .env.example .env       # 填入 YOUTUBE_API_KEY + ANTHROPIC_API_KEY
 python scripts/refresh.py    # 全頻道完整 refresh
 # 想快速測試只跑前 5 部：python scripts/refresh.py --limit 5
+
+# 3. 人工校正資料（不需 API key、不連網）：編輯 scripts/overrides.json 後
+python scripts/apply_overrides.py          # 寫回 cases.json
+python scripts/apply_overrides.py --check  # 未同步時 exit 1
 ```
 
 ---
@@ -105,6 +109,9 @@ u2b-will-classifier/
 │   └── package.json
 ├── scripts/
 │   ├── refresh.py                 主管線
+│   ├── overrides.json             人工校正（以 video id 為鍵，每次 build 最後套用）
+│   ├── overrides.py               overrides 驗證 + 套用
+│   ├── apply_overrides.py         離線套用到 cases.json（--check 檢查是否已同步）
 │   ├── generate_mock_data.py      34 筆假資料（無 API key 時 fallback）
 │   ├── build_followup_index.mjs   產生 followups/index.json（npm dev/build 自動執行）
 │   └── requirements.txt
