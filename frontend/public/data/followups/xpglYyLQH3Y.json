@@ -2,8 +2,8 @@
   "id": "xpglYyLQH3Y",
   "caseName": "錫特卡鎮少女失蹤案",
   "researchedAt": "2026-12-06",
-  "statusAsOf": "2026-12-06",
-  "currentStatus": "2020年8月阿拉斯加州警方透過遺傳族譜學與DNA比對確認已故的Steve Branch為兇手，因嫌犯已自殺、無法起訴，案件以「例外結案」方式終結；影片發布後未找到新的可靠進展報導。",
+  "statusAsOf": "2020-09-05",
+  "currentStatus": "2020年8月阿拉斯加州警方透過遺傳族譜學與DNA比對確認已故的Steve Branch為兇手，因嫌犯已自殺、無法起訴，案件以「例外結案」方式終結；影片發布後的進展尚待完整查證。",
   "events": [
     {
       "date": "1996-05-04",
@@ -162,6 +162,6 @@
       ]
     }
   ],
-  "noFollowupFound": true,
+  "noFollowupFound": false,
   "notes": "TSV的crimeYear（2000）有誤：案件發生於1996年5月。影片（2021-01-05）發布時案件已告破，搜尋2021年以後的新聞未找到可靠的新進展（如Bingham求償、紀念活動等）；後期新聞檢索尚未完全窮盡。Branch年齡多數報導為66歲，少數寫67歲。"
 }
