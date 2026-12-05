@@ -1,0 +1,107 @@
+{
+  "id": "Vm2tiUIUbWY",
+  "caseName": "佛羅里達州水下洞穴失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Ben McDaniel 於2010年在 Vortex Spring 洞穴潛水後失蹤，至今未尋獲遺體或任何下落線索；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2010-08-18",
+      "datePrecision": "day",
+      "title": "潛入 Vortex Spring 洞穴後失蹤",
+      "detail": "30歲的 Ben McDaniel 於傍晚潛入佛州 Ponce de Leon 附近的 Vortex Spring，目擊者看見他朝洞穴入口游去，此後再也沒有出現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beyond the last restriction",
+          "publisher": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/archive/2011/04/17/beyond-the-last-restriction/",
+          "publishedAt": "2011-04-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-08-20",
+      "datePrecision": "day",
+      "title": "員工報警，警方展開搜索",
+      "detail": "Vortex Spring 員工發現其小貨車仍停在停車場而報警；Holmes 郡警方將現場視為犯罪現場處理，尋獲他的皮夾與詳細的潛水日誌，搜救潛水員在洞內找到兩支屬於他的減壓氣瓶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beyond the last restriction",
+          "publisher": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/archive/2011/04/17/beyond-the-last-restriction/",
+          "publishedAt": "2011-04-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-08-23",
+      "datePrecision": "day",
+      "title": "頂尖搜救潛水員深入洞穴仍無所獲",
+      "detail": "搜救潛水員 Edd Sorenson 深入洞穴約1,700呎、超過已測繪地圖盡頭約200呎，未發現任何刮痕、遺留氣瓶或遺體跡象，多名潛水員因此認為他並不在洞內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beyond the last restriction",
+          "publisher": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/archive/2011/04/17/beyond-the-last-restriction/",
+          "publishedAt": "2011-04-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-12",
+      "datePrecision": "month",
+      "title": "Vortex Spring 業主死亡",
+      "detail": "曾向警方提供可疑男子線索的 Vortex Spring 業主 Lowell Kelly，在泉區派對飲酒後跌倒撞傷頭部，數日後死亡，警方表示仍在調查其死因。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parents of lost diver pin hopes for closure on team of dogs",
+          "publisher": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/features/humaninterest/parents-of-lost-diver-pin-hopes-for-closure-on-team-of-dogs/1221502/",
+          "publishedAt": "2012-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-03-17",
+      "datePrecision": "day",
+      "title": "另一名潛水員在同一洞穴喪生",
+      "detail": "來自密西西比州 Biloxi 的潛水員 Larry Higginbotham 在 Vortex Spring 潛水後未返回，遺體於隔日由志願洞穴潛水員尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Another Tragedy at Florida's Vortex Spring",
+          "publisher": "Caving News",
+          "url": "https://cavingnews.com/20120320-another-tragedy-at-floridas-vortex-spring-cave-diving",
+          "publishedAt": "2012-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-03-23",
+      "datePrecision": "day",
+      "title": "家屬安排搜屍犬最後一次搜索",
+      "detail": "McDaniel 夫婦已將懸賞金提高至3萬美元並聘請私家偵探，仍無有用線索；他們請來佛州與路易斯安那州的搜屍犬隊搜索泉區與周邊，犬隻均未有反應，領隊認為他不在洞內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parents of lost diver pin hopes for closure on team of dogs",
+          "publisher": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/features/humaninterest/parents-of-lost-diver-pin-hopes-for-closure-on-team-of-dogs/1221502/",
+          "publishedAt": "2012-03-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Wikipedia 提到家屬於2012年4月撤回懸賞、佛州於2013年核發死亡證明，但所引用的 Commercial Appeal 等原始報導只有 web.archive.org 存檔，無法開啟查證，因此未列入。關於他是否具洞穴潛水資格、如何通過洞內鐵門，各方說法不一（Tampa Bay Times 指皮夾內有潛水證照）。Higginbotham 是否是為了尋找 McDaniel 而潛水，只見於 Wikipedia，已開啟的來源並未提及。2024–2025年雖有 LADbible、All That's Interesting 等重述文章，但沒有新事實，不列為後續進展。"
+}

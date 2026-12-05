@@ -1,0 +1,208 @@
+{
+  "id": "QPWmMHorrcc",
+  "caseName": "普克卡瓦血屋案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "克魯夫婦（Harvey and Jeannette Crewe）命案至今未破，曾兩度被判有罪的亞瑟·艾倫·湯瑪斯已獲特赦；警方表示檔案未結但無積極偵辦，2023年出版的新書提出車軸證據的新疑點。",
+  "events": [
+    {
+      "date": "1970-06-17",
+      "datePrecision": "day",
+      "title": "克魯夫婦在普克卡瓦農舍遭槍殺",
+      "detail": "哈維與珍妮特·克魯當天下午2點半最後一次在 Bombay 的牲畜拍賣會被目擊，警方推估兩人於晚間7點至9點半間在自家客廳遭槍殺，遺體被丟入懷卡托河。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970-06-22",
+      "datePrecision": "day",
+      "title": "岳父發現血跡與獨留嬰兒床的外孫女",
+      "detail": "珍妮特的父親 Lenard Demler 進屋發現血跡，以及18個月大的外孫女 Rochelle 獨自在嬰兒床中存活，約1小時20分後才報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970-09-16",
+      "datePrecision": "day",
+      "title": "哈維遺體綁著車軸在河中尋獲",
+      "detail": "珍妮特遺體先前已在懷卡托河被發現，以床罩包裹並綁銅線；哈維遺體則於9月16日尋獲，身上綁著一支車軸，此車軸日後成為指控湯瑪斯的關鍵物證之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971",
+      "datePrecision": "year",
+      "title": "農民亞瑟·艾倫·湯瑪斯首度被判謀殺罪",
+      "detail": "當地農民亞瑟·艾倫·湯瑪斯在1971年的審判中被判有罪，1973年重審再度被判有罪，前後服刑九年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "Crewe murders: Arthur Allan Thomas campaigner Pat Vesey dies aged 97",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-murders-arthur-allan-thomas-campaigner-pat-vesey-dies-aged-97/26NDDSR45JANTDKS2MWBJJ4L5U/",
+          "publishedAt": "2026-04-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1979-12-17",
+      "datePrecision": "day",
+      "title": "湯瑪斯獲皇家特赦出獄",
+      "detail": "御用大律師 Adams-Smith 的調查報告認定檢方案情未達排除合理懷疑的程度，司法部長 McLay 建議特赦，總理 Muldoon 於內閣會後宣布，湯瑪斯隨即獲釋返家。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Crewe murders: The dramatic path to Arthur Allan Thomas's pardon",
+          "publisher": "New Zealand Listener / NZ Herald",
+          "url": "https://www.nzherald.co.nz/the-listener/crime/the-crewe-murders-the-dramatic-path-to-arthur-allan-thomass-pardon/7IYESKMUFZHC7KVBGZNOKN6HW4",
+          "publishedAt": "2023-12-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1980",
+      "datePrecision": "year",
+      "title": "皇家調查委員會認定警方栽贓證據",
+      "detail": "1980年皇家調查委員會認定警探栽贓彈殼證據，湯瑪斯獲賠償95萬紐元，但從未獲得正式道歉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hung jury, no verdict in Arthur Allan Thomas historical sex abuse trial",
+          "publisher": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/star-news/star-national/hung-jury-no-verdict-arthur-allan-thomas-historical-sex-abuse-trial",
+          "publishedAt": "2021-06-28",
+          "lang": "en"
+        },
+        {
+          "title": "The Crewe murders: The dramatic path to Arthur Allan Thomas's pardon",
+          "publisher": "New Zealand Listener / NZ Herald",
+          "url": "https://www.nzherald.co.nz/the-listener/crime/the-crewe-murders-the-dramatic-path-to-arthur-allan-thomass-pardon/7IYESKMUFZHC7KVBGZNOKN6HW4",
+          "publishedAt": "2023-12-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07",
+      "datePrecision": "month",
+      "title": "警方複查報告公布",
+      "detail": "因遺孤 Rochelle Crewe 於2010年向警方反映，警方展開複查，2014年7月公布報告：未發現指向特定人士的新證據，排除 Demler 涉案，並承認當年警員捏造對湯瑪斯不利的證據；警方決定不重啟偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-12",
+      "datePrecision": "day",
+      "title": "命案50週年，警方表示檔案未結但無積極偵辦",
+      "detail": "50週年之際，警方偵查總監 Dave Lynch 表示案件檔案未結案、但目前沒有積極偵辦，仍歡迎重大可信的新資訊；湯瑪斯之弟 Des Thomas 持續要求重新調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4/",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-28",
+      "datePrecision": "day",
+      "title": "湯瑪斯另案性侵審判陪審團未能達成裁決",
+      "detail": "83歲的湯瑪斯在 Manukau 地方法院受審，被控一項強姦及四項猥褻罪（他否認全部指控），陪審團無法達成任何裁決而遭解散。此案與克魯命案無關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas rape trial: Jury discharged, unable to reach verdicts",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/445679/arthur-allan-thomas-rape-trial-jury-discharged-unable-to-reach-verdicts",
+          "publishedAt": "2021-06-28",
+          "lang": "en"
+        },
+        {
+          "title": "Hung jury, no verdict in Arthur Allan Thomas historical sex abuse trial",
+          "publisher": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/star-news/star-national/hung-jury-no-verdict-arthur-allan-thomas-historical-sex-abuse-trial",
+          "publishedAt": "2021-06-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-04",
+      "datePrecision": "day",
+      "title": "新書揭露車軸證據新疑點與新證人",
+      "detail": "記者 Kirsty Johnston 與 James Hollings 出版《The Crewe Murders》，依檔案館零件手冊指出綁在哈維遺體上的車軸序號屬於1929年 Nash 420，「很可能」並非來自湯瑪斯的拖車，並主張輪轂遭人栽贓；當年16歲的 Ross Eyre 也首度公開表示命案後曾看到克魯家的車駛過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Crewe Murders: New evidence in book on New Zealand's most infamous cold case",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/the-crewe-murders-new-evidence-in-book-on-new-zealands-most-infamous-cold-case/7GIVS5BS3BD25DFMX42W3RA4QA/",
+          "publishedAt": "2023-11-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-28",
+      "datePrecision": "day",
+      "title": "為湯瑪斯奔走的運動領袖 Pat Vesey 辭世",
+      "detail": "創立「Arthur Thomas 重審委員會」、推動湯瑪斯重審與特赦的 Pat Vesey 以97歲辭世。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crewe murders: Arthur Allan Thomas campaigner Pat Vesey dies aged 97",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crewe-murders-arthur-allan-thomas-campaigner-pat-vesey-dies-aged-97/26NDDSR45JANTDKS2MWBJJ4L5U/",
+          "publishedAt": "2026-04-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Pat Vesey 死亡日期係依2026-04-29報導所稱「昨天」推算。據維基百科與 Stuff 標題，湯瑪斯性侵案於2022年9月因其健康狀況停止起訴、不再重審，但未能開啟可靠報導全文確認，故未列為事件。Newsroom 2025-01-22 克魯表親投書因網站429錯誤無法開啟，未引用。1980年賠償金額另有報導稱委員會建議逾100萬紐元，此處採多數報導的95萬紐元。珍妮特遺體尋獲的確切日期未能由已開啟的來源確認。"
+}

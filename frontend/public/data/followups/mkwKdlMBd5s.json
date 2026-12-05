@@ -1,0 +1,128 @@
+{
+  "id": "mkwKdlMBd5s",
+  "caseName": "堅果油灰洞探險卡住事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "約翰·瓊斯（John Jones）遺體仍留在2009年封閉的堅果油灰洞內，洞穴永久封存作為其安息之地；2025年9月一款VR遊戲推出依實測地圖重建的虛擬洞穴，實體洞穴未重新開放。",
+  "events": [
+    {
+      "date": "2009-11-24",
+      "datePrecision": "day",
+      "title": "探洞者頭下腳上卡在狹窄通道",
+      "detail": "26歲醫學生約翰·瓊斯與家人朋友進入猶他郡堅果油灰洞，誤入名為「Ed's Push」的狹窄L形通道，頭下腳上卡在地下約100英尺處，當晚深夜報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Mormon dad will remain in sealed Utah County cave",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2009/11/27/20377511/body-of-mormon-dad-will-remain-in-sealed-utah-county-cave/",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        },
+        {
+          "title": "Officials halt efforts to remove body from cave",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/8820090/officials-halt-efforts-to-remove-body-from-cave",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-11-25",
+      "datePrecision": "day",
+      "title": "營救約27小時後不治",
+      "detail": "超過100名志工展開約27小時營救，但受限於通道狹窄無法將他救出；瓊斯在營救中失去意識，於11月25日深夜死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Mormon dad will remain in sealed Utah County cave",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2009/11/27/20377511/body-of-mormon-dad-will-remain-in-sealed-utah-county-cave/",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        },
+        {
+          "title": "Officials halt efforts to remove body from cave",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/8820090/officials-halt-efforts-to-remove-body-from-cave",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-11-27",
+      "datePrecision": "day",
+      "title": "官方宣布不取出遺體並永久封洞",
+      "detail": "猶他郡警長辦公室與家屬、洞穴專家及州政府商議後，宣布因取出遺體風險過高，將把洞穴連同遺體永久封閉；其兄表示John會希望保護未來探洞者的安全，家屬考慮在洞口設置紀念碑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Mormon dad will remain in sealed Utah County cave",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2009/11/27/20377511/body-of-mormon-dad-will-remain-in-sealed-utah-county-cave/",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        },
+        {
+          "title": "Officials halt efforts to remove body from cave",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/8820090/officials-halt-efforts-to-remove-body-from-cave",
+          "publishedAt": "2009-11-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-12-02",
+      "datePrecision": "day",
+      "title": "以炸藥與水泥封洞，引發探洞者不滿",
+      "detail": "封洞工程以炸藥炸塌洞內通道並以水泥封住洞口；擁有土地的州信託土地管理局稱這是相關機關的共識決定，但部分探洞者批評決定倉促、未徵詢他們的意見。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Utah cavers angry over closure of Nutty Putty cave",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/8892976/utah-cavers-angry-over-closure-of-nutty-putty-cave",
+          "publishedAt": "2009-12-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-09",
+      "datePrecision": "month",
+      "title": "改編電影《The Last Descent》上映",
+      "detail": "猶他導演Isaac Halasima執導、以瓊斯遭遇為本的電影《The Last Descent》於2016年9月上映。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Powerful 'The Last Descent' searches for hope in the 2009 Nutty Putty Cave tragedy",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2016/9/15/20596199/powerful-the-last-descent-searches-for-hope-in-the-2009-nutty-putty-cave-tragedy",
+          "publishedAt": "2016-09-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09",
+      "datePrecision": "month",
+      "title": "VR遊戲推出堅果油灰洞虛擬重建",
+      "detail": "波蘭工作室3R Games在VR遊戲《Cave Crave》推出免費的堅果油灰洞更新，依當年參與營救的探洞者Brandon Kowallis協助繪製、2024年公開的地圖重建約1,400英尺通道；瓊斯受困處被封住、不呈現遺體，開發者表示不藉此營利。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "You can explore Nutty Putty Cave again — but only in virtual reality",
+          "publisher": "The Salt Lake Tribune",
+          "url": "https://www.sltrib.com/news/environment/2025/09/27/utahs-sealed-nutty-putty-cave/",
+          "publishedAt": "2025-09-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "通道名稱報導不一：KSL稱「Ed's Push」，部分報導稱「Bob's Push」（KSL指後者為官方最初誤報）或「Birth Canal」附近分支。營救時長各報導記為27或28小時。2024年11月《Salt Lake Tribune》15週年專訪營救者Brandon Kowallis屬回顧報導，未列為後續事件。"
+}

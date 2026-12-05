@@ -1,0 +1,66 @@
+{
+  "id": "coKjPtTscEY",
+  "caseName": "肯尼·維奇失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "肯尼·維奇（Kenny Veach）自2014年11月在內華達州Sheep Range健行失蹤後至今未被尋獲，亦未發現所謂「M洞穴」，案件仍未解。",
+  "events": [
+    {
+      "date": "2014-11-10",
+      "datePrecision": "day",
+      "title": "維奇獨自前往山區健行後失蹤",
+      "detail": "47歲的維奇告訴家人要到山區健行、兩天後回來，此後音訊全無；他平時習慣獨自走非步道路線。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing hker search",
+          "publisher": "KSNV News 3 Las Vegas",
+          "url": "https://news3lv.com/archive/missing-hker-search",
+          "publishedAt": "2014-11-22",
+          "lang": "en"
+        },
+        {
+          "title": "Cell phone of missing hiker found near abandoned mine shaft",
+          "publisher": "KSNV News 3 Las Vegas",
+          "url": "https://news3lv.com/archive/cell-phone-of-missing-hiker-found-near-abandoned-mine-shaft",
+          "publishedAt": "2014-11-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-11-22",
+      "datePrecision": "day",
+      "title": "搜救隊在廢棄礦井旁尋獲其手機",
+      "detail": "拉斯維加斯警方展開失蹤人口搜查，紅岩搜救隊數十名志工在Sheep Mountains峽谷內一處垂直廢棄礦井附近找到他的手機，但之後再找不到其他蹤跡；搜救指揮官表示這不代表他就在礦井中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cell phone of missing hiker found near abandoned mine shaft",
+          "publisher": "KSNV News 3 Las Vegas",
+          "url": "https://news3lv.com/archive/cell-phone-of-missing-hiker-found-near-abandoned-mine-shaft",
+          "publishedAt": "2014-11-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-04",
+      "datePrecision": "month",
+      "title": "紅岩搜救隊仍持續搜尋",
+      "detail": "紅岩搜救隊表示志工近期仍出動搜尋維奇，並稱此案是該隊手上最久的懸案之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Efforts to find the missing: Red Rock SAR working on more than a dozen cold cases",
+          "publisher": "KSNV News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/efforts-to-find-the-missing-red-rock-sar-working-on-more-than-a-dozen-cold-cases",
+          "publishedAt": "2019-04-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件資料列的犯罪年份2009有誤，維奇實際於2014年11月失蹤。影片發布（2021-04-13）後只找到重述性質的報導與節目，例如2021年HLN《Real Life Nightmare》與2025年LADbible重提女友疑似留言的自殺推測，皆無新證據或新搜尋結果，故未列為後續事件。他先前發布「M Cave Hike」影片等細節只見於Wikipedia、All That's Interesting等非一手來源；Nevada Magazine 2019年專文因網站轉址無法開啟，均未引用。"
+}

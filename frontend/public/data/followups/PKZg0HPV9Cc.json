@@ -1,0 +1,162 @@
+{
+  "id": "PKZg0HPV9Cc",
+  "caseName": "巴拿馬雨林失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "荷蘭女子克里斯．克雷默斯（Kris Kremers）與莉桑．弗倫（Lisanne Froon）2014年在巴拿馬博克特失蹤後僅尋獲部分遺骸；家屬委託的鑑識團隊認為墜崖意外最可能，但官方從未正式判定死因，巴拿馬調查於2015年結束後未再重啟，至今仍有他殺說與意外說之爭。",
+  "events": [
+    {
+      "date": "2014-04-01",
+      "datePrecision": "day",
+      "title": "兩名荷蘭女子在博克特健行後失蹤",
+      "detail": "3月底赴巴拿馬學西班牙語的克里斯與莉桑，4月1日從博克特出發，未帶嚮導走上El Pianista步道，此後未再返回；隔天預約的導遊通報兩人失約。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Van vermissing naar zoekactie tot vondst",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2001275-van-vermissing-naar-zoekactie-tot-vondst",
+          "publishedAt": "2014-10-29",
+          "lang": "nl"
+        },
+        {
+          "title": "Kris Kremers y Lisanne Froon: ¿Asesinadas o fatal accidente? Se cumplen 10 años de la desaparición de las holandesas en Chiriquí",
+          "publisher": "TVN Noticias",
+          "url": "https://www.tvn-2.com/entretenimiento/asesinadas-fatal-accidente-cumplen-10_1_2126119.html",
+          "publishedAt": "2024-04-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2014-04-08",
+      "datePrecision": "day",
+      "title": "相機留下最後一批夜間照片",
+      "detail": "事後尋獲的手機顯示失蹤當天下午起多次嘗試撥打112與911，77次撥打911僅一次接通約兩秒；相機中4月8日夜間拍攝的照片顯示兩人當時可能仍在雨林中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kris Kremers y Lisanne Froon: ¿Asesinadas o fatal accidente? Se cumplen 10 años de la desaparición de las holandesas en Chiriquí",
+          "publisher": "TVN Noticias",
+          "url": "https://www.tvn-2.com/entretenimiento/asesinadas-fatal-accidente-cumplen-10_1_2126119.html",
+          "publishedAt": "2024-04-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-14",
+      "datePrecision": "day",
+      "title": "原住民婦女在河邊尋獲兩人背包",
+      "detail": "博克特北方Culebra河附近的稻田中發現一只背包，內有兩支手機、保險卡、數位相機與83美元等物品，調查團隊確認屬於兩人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Van vermissing naar zoekactie tot vondst",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2001275-van-vermissing-naar-zoekactie-tot-vondst",
+          "publishedAt": "2014-10-29",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-22",
+      "datePrecision": "day",
+      "title": "DNA證實尋獲遺骸屬於莉桑",
+      "detail": "6月19日起的定點搜索找到女性骨盆骨與一隻鞋，6月22日DNA鑑定確認為莉桑．弗倫的遺骸，之後也尋獲克里斯的骨骸；8至9月又陸續發現兩人更多遺骸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Van vermissing naar zoekactie tot vondst",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2001275-van-vermissing-naar-zoekactie-tot-vondst",
+          "publishedAt": "2014-10-29",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2014-10-31",
+      "datePrecision": "day",
+      "title": "莉桑在荷蘭阿默斯福特下葬",
+      "detail": "莉桑的遺骸於9月底交還家屬，10月31日在家鄉阿默斯福特安葬；荷蘭鑑識研究所（NFI）的鑑定結果當時未公開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Van vermissing naar zoekactie tot vondst",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2001275-van-vermissing-naar-zoekactie-tot-vondst",
+          "publishedAt": "2014-10-29",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-04",
+      "datePrecision": "day",
+      "title": "家屬委託的鑑識團隊認定墜落意外最可能",
+      "detail": "應家屬要求赴巴拿馬勘查的荷蘭鑑識團隊認為，兩人在陡坡旁窄徑失足墜落、落入河中是最可能的情境，迷路或他殺的可能性極低；但專家也承認無法完全確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Hopelijk draagt conclusie bij aan verwerking'",
+          "publisher": "NOS",
+          "url": "https://nos.nl/l/2022721",
+          "publishedAt": "2015-03-04",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2016-04-05",
+      "datePrecision": "day",
+      "title": "紀錄片披露搜救隊曾距兩人僅數百公尺",
+      "detail": "莉桑父親在紀錄片《Break Free》中表示，失蹤初期搜救隊曾在距兩人僅數百公尺處折返；NFI發現莉桑左腳有生前鈍力造成的多處骨折，支持墜落說，巴拿馬方面另發現骨膜炎跡象，可能代表她受傷後又存活數日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Reddingsteam was dicht bij vermiste Kris en Lisanne in Panama'",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2097323",
+          "publishedAt": "2016-04-05",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-08",
+      "datePrecision": "day",
+      "title": "改編迷你影集與紀錄片計畫宣布",
+      "detail": "製作公司Stepping Stone取得荷蘭作家Marja West與Jürgen Snoeren所著《Perdidas en la Selva》（荷文版《Verloren in de jungle》）的國際改編權，計畫在荷蘭與巴拿馬拍攝劇情迷你影集與紀錄片，目標於2024年4月失蹤十週年時推出，播出平台尚未確定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Miniserie sobre la desaparición de las holandesas en Boquete estrena en abril de 2024",
+          "publisher": "Panamá América",
+          "url": "https://www.panamaamerica.com.pa/sociedad/miniserie-sobre-la-desaparicion-de-las-holandesas-en-boquete-estrena-en-abril-de-2024",
+          "publishedAt": "2022-06-08",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-02",
+      "datePrecision": "day",
+      "title": "失蹤十週年，案件仍無定論",
+      "detail": "巴拿馬TVN回顧指出，官方調查已於2015年結束且未重啟，至今仍無正式的他殺或意外結論；報導也提到載兩人前往步道的計程車司機2015年溺斃、2021年流出克里斯短褲在河中被發現的照片，以及2022年播客主張兩人遭當地人殺害等未經證實的說法。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Kris Kremers y Lisanne Froon: ¿Asesinadas o fatal accidente? Se cumplen 10 años de la desaparición de las holandesas en Chiriquí",
+          "publisher": "TVN Noticias",
+          "url": "https://www.tvn-2.com/entretenimiento/asesinadas-fatal-accidente-cumplen-10_1_2126119.html",
+          "publishedAt": "2024-04-02",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布後未見巴拿馬或荷蘭官方重啟調查、新鑑識結果等可靠報導；後續僅有書籍、改編計畫與週年回顧。2022年宣布的迷你影集是否已實際推出，未能以可靠來源確認。荷蘭書籍《Verloren in de jungle》（2021年出版，前巴拿馬檢察官Betzaida Pitti據稱為共同作者）只找到書店頁面與部落格資料，未找到可靠新聞來源確認出版日期，故未單列為事件。各方對死因仍有分歧：家屬委託的鑑識團隊傾向意外，但部分研究者與播客主張他殺，官方則未正式判定死因。"
+}

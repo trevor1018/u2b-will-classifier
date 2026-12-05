@@ -1,0 +1,185 @@
+{
+  "id": "-TdC-4vE-zE",
+  "caseName": "藍可兒案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "洛杉磯郡驗屍官於2013年判定藍可兒（Elisa Lam）死於意外溺水、躁鬱症為重要相關因素，案件已結案；家屬對飯店的過失訴訟於2015年遭駁回。影片發布後無新的官方調查，後續主要是Netflix紀錄片與塞西爾飯店改建為平價住宅、待售等發展。",
+  "events": [
+    {
+      "date": "2013-01-31",
+      "datePrecision": "day",
+      "title": "藍可兒最後一次在塞西爾飯店被目擊",
+      "detail": "21歲的加拿大溫哥華學生藍可兒於1月26日獨自抵達洛杉磯，1月31日最後一次被人在洛杉磯市中心Skid Row附近的塞西爾飯店大廳看見，之後失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "LAPD Hoping New Video Will Lead To Missing Canadian Woman",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/lapd-hoping-new-video-will-lead-to-missing-canadian-woman/",
+          "publishedAt": "2013-02-13",
+          "lang": "en"
+        },
+        {
+          "title": "Elisa Lam Update: Woman found in L.A. hotel's water tank accidentally drowned, authorities say",
+          "publisher": "CBS News",
+          "url": "https://cbsnews.com/news/elisa-lam-update-woman-found-in-la-hotels-water-tank-accidentally-drowned-authorities-say",
+          "publishedAt": "2013-06-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-02-13",
+      "datePrecision": "day",
+      "title": "洛杉磯警方公布電梯監視器影片",
+      "detail": "洛杉磯警察局公布藍可兒在飯店電梯內舉止怪異、反覆進出電梯的監視器影片與照片，希望民眾協助尋人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "LAPD Hoping New Video Will Lead To Missing Canadian Woman",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/lapd-hoping-new-video-will-lead-to-missing-canadian-woman/",
+          "publishedAt": "2013-02-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-02-19",
+      "datePrecision": "day",
+      "title": "遺體在飯店屋頂水塔中被發現",
+      "detail": "房客反映水壓不足後，飯店人員在屋頂水塔內發現藍可兒的遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elisa Lam Update: Woman found in L.A. hotel's water tank accidentally drowned, authorities say",
+          "publisher": "CBS News",
+          "url": "https://cbsnews.com/news/elisa-lam-update-woman-found-in-la-hotels-water-tank-accidentally-drowned-authorities-say",
+          "publishedAt": "2013-06-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-20",
+      "datePrecision": "day",
+      "title": "驗屍官判定為意外溺水",
+      "detail": "洛杉磯郡驗屍官辦公室宣布藍可兒死因為意外溺水，遺體無外力創傷跡象，並指出她患有躁鬱症；警方與驗屍官辦公室於2013年結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Questions Remain 3 Years After Woman's Body Was Found Inside LA Hotel's Rooftop Water Tank",
+          "publisher": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/questions-remain-3-years-after-womans-body-was-found-inside-la-hotels-rooftop-water-tank",
+          "publishedAt": "2016-10-31",
+          "lang": "en"
+        },
+        {
+          "title": "Elisa Lam Update: Woman found in L.A. hotel's water tank accidentally drowned, authorities say",
+          "publisher": "CBS News",
+          "url": "https://cbsnews.com/news/elisa-lam-update-woman-found-in-la-hotels-water-tank-accidentally-drowned-authorities-say",
+          "publishedAt": "2013-06-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-09",
+      "datePrecision": "month",
+      "title": "父母對飯店提起過失訴訟",
+      "detail": "藍可兒的父母向洛杉磯高等法院控告塞西爾飯店，主張飯店未盡檢查與防範危險的義務。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Negligence Lawsuit Dismissed After Downtown LA Hotel Water Tank Death",
+          "publisher": "NBC Los Angeles",
+          "url": "https://nbclosangeles.com/news/elisa-lam-hotel-downtown-la-lawsuit-negligence-dismissed-parents/125395",
+          "publishedAt": "2015-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-14",
+      "datePrecision": "day",
+      "title": "法院駁回家屬的過失訴訟",
+      "detail": "洛杉磯高等法院法官Howard Halm認定死亡發生在房客不得進入的區域（須攀上平台、3公尺梯子並掀起水塔蓋），飯店無從預見，因此駁回訴訟。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Negligence Lawsuit Dismissed After Downtown LA Hotel Water Tank Death",
+          "publisher": "NBC Los Angeles",
+          "url": "https://nbclosangeles.com/news/elisa-lam-hotel-downtown-la-lawsuit-negligence-dismissed-parents/125395",
+          "publishedAt": "2015-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02",
+      "datePrecision": "month",
+      "title": "Netflix推出紀錄片《犯罪現場：賽西爾飯店失蹤事件》",
+      "detail": "導演喬．柏林格（Joe Berlinger）的四集紀錄影集在Netflix上架，重新檢視藍可兒之死與飯店歷史；評論指出該片否定鬧鬼與陰謀論，呈現的是精神疾病危機與制度忽視的悲劇。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crime Scene: The Vanishing At The Cecil Hotel (review)",
+          "publisher": "The A.V. Club",
+          "url": "https://www.avclub.com/crime-scene-the-vanishing-at-the-cecil-hotel-chases-th-1846233898",
+          "publishedAt": "2021-02-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-14",
+      "datePrecision": "day",
+      "title": "塞西爾飯店改建為600戶平價住宅重新開幕",
+      "detail": "Skid Row Housing Trust為塞西爾飯店舉行剪綵，宣布改建為600戶供無家者與低收入者居住的平價住宅；報導提及該建築因2013年藍可兒之死與2021年Netflix紀錄片而聲名大噪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cecil Hotel reopening affordable housing",
+          "publisher": "Spectrum News 1 (City News Service)",
+          "url": "https://spectrumnews1.com/ca/la-east/housing/2021/12/14/cecil-hotel-reopening-affordable-housing",
+          "publishedAt": "2021-12-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-28",
+      "datePrecision": "day",
+      "title": "改建後入住率偏低",
+      "detail": "LAist報導，重新開幕七個多月後，600戶中僅約73戶有人入住，原因包括部分房間仍在整修、住房補助券額度與轉介不足等。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "After Reopening For LA's Unhoused, The Infamous Cecil Hotel Remains Mostly Empty",
+          "publisher": "LAist",
+          "url": "https://laist.com/news/housing-homelessness/cecil-hotel-update-los-angeles-homeless-affordable-housing",
+          "publishedAt": "2022-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-12",
+      "datePrecision": "day",
+      "title": "塞西爾飯店掛牌出售",
+      "detail": "持有塞西爾飯店的投資集團將這棟600戶的百年建築掛牌出售，未公開售價，並希望買家保留平價住宅用途。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cecil Hotel in downtown LA, infamous for its dark history, is up for sale",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/cecil-hotel-downtown-la-up-for-sale-infamous/14516882",
+          "publishedAt": "2024-03-12",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布後未見任何重啟調查或新證據的可靠報導，後續均屬紀錄片與飯店建築的發展。來源差異：CBS Los Angeles 2016年報導稱藍可兒於1月26日「被通報失蹤」，但2013年CBS報導指1月26日是她抵達洛杉磯的日期、最後目擊為1月31日，本檔採後者。前副驗屍官John Hiserodt曾公開主張死亡方式應列為「無法確定」（CBS Los Angeles，2016-10-31），與官方意外溺水結論不同。Netflix紀錄片確切上架日（一般記載為2021-02-10）未在所開啟的新聞來源中明載，故以月份精度標示。LAPD官方新聞稿頁面（lapdonline.org）回傳403無法開啟。"
+}

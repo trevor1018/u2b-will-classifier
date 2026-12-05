@@ -1,0 +1,229 @@
+{
+  "id": "DKnengFKzD4",
+  "caseName": "東京世田谷事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "仍未破案：警視廳成城署特別搜查本部持續偵辦，懸賞金最高2,000萬日圓；現場住宅依遺屬意願保存，2026年5月兩名闖入現場行竊的越南籍男子被捕，但與命案本身無關。",
+  "events": [
+    {
+      "date": "2000-12-30",
+      "datePrecision": "day",
+      "title": "世田谷區上祖師谷一家四口遇害",
+      "detail": "12月30日深夜至31日凌晨，世田谷區上祖師谷三丁目的宮澤一家四口（夫妻與8歲女兒、6歲兒子）遇害，31日案發。兇手在現場留下指紋、血跡、刀具、運動衫、鞋印等大量遺留物，血型為A型、手部受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上祖師谷三丁目一家4人強盗殺人事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_11-20/seijo.html",
+          "publishedAt": null,
+          "lang": "ja"
+        },
+        {
+          "title": "世田谷一家4人強盗殺人事件",
+          "publisher": "世田谷区",
+          "url": "https://www.city.setagaya.lg.jp/02045/505.html",
+          "publishedAt": "2025-12-16",
+          "lang": "ja"
+        },
+        {
+          "title": "元署長が世田谷一家墓参り　４人殺害事件から２５年",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20251230CO0032/",
+          "publishedAt": "2025-12-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-03",
+      "datePrecision": "month",
+      "title": "警視廳向遺屬提出拆除現場住宅",
+      "detail": "警視廳以已完成蒐證並以3D影像記錄屋內狀況、房屋老化有倒塌危險為由，向遺屬提議拆除現場住宅。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "世田谷一家殺害事件の現場住宅、取り壊しを協議",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXMZO52201380V11C19A1CE0000/",
+          "publishedAt": "2019-11-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-06",
+      "datePrecision": "month",
+      "title": "東京都加入拆除協議，遺屬心情複雜",
+      "detail": "擁有土地的東京都加入協議；遺屬入江杏表示「案件未解決就拆除現場，心情複雜」，尚未決定是否同意。其後拆除計畫因遺屬擔心案件被淡忘而暫停。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "世田谷一家殺害事件の現場住宅、取り壊しを協議",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXMZO52201380V11C19A1CE0000/",
+          "publishedAt": "2019-11-15",
+          "lang": "ja"
+        },
+        {
+          "title": "世田谷一家殺害事件発生から22年 事件現場の今",
+          "publisher": "弁護士JPニュース",
+          "url": "https://www.ben54.jp/news/281",
+          "publishedAt": "2022-12-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-02",
+      "datePrecision": "month",
+      "title": "現場24小時警戒撤除",
+      "detail": "完成蒐證後，警方於2020年2月撤除現場的全天候警戒；房屋改由東京都持有，以每年續約方式暫緩拆除，遺屬與都方持續協商。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "世田谷一家殺害事件発生から22年 事件現場の今",
+          "publisher": "弁護士JPニュース",
+          "url": "https://www.ben54.jp/news/281",
+          "publishedAt": "2022-12-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-12",
+      "datePrecision": "month",
+      "title": "案發22年，警方發傳單呼籲提供線索",
+      "detail": "累計投入偵查人力約29萬人次，懸賞金2,000萬日圓；警方於12月發放傳單與口罩呼籲民眾提供情報，遺屬在附近公園舉辦聚會。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "世田谷一家殺害事件発生から22年 事件現場の今",
+          "publisher": "弁護士JPニュース",
+          "url": "https://www.ben54.jp/news/281",
+          "publishedAt": "2022-12-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-10",
+      "datePrecision": "month",
+      "title": "高中生闖入現場住宅試膽",
+      "detail": "約10名高中生以試膽為目的闖入保存中的現場住宅，事後表示對案件不太了解；此前2020年也曾發生圍籬遭塗鴉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "“世田谷一家殺人事件”の現場に何者かが侵入 捜査を指揮した元成城警察署長「本当に残念で致し方ない」と胸中吐露",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/10217253",
+          "publishedAt": "2025-12-30",
+          "lang": "ja"
+        },
+        {
+          "title": "世田谷事件の住宅に侵入形跡　窓ガラス割れ、警視庁捜査",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/1937432",
+          "publishedAt": "2025-12-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-13",
+      "datePrecision": "day",
+      "title": "現場住宅窗戶遭打破、發現入侵痕跡",
+      "detail": "巡視員警發現一樓玄關旁窗玻璃破裂、屋內有鞋印且大門鎖被打開，成城署以侵入住宅罪嫌偵辦。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "世田谷事件の住宅に侵入形跡　窓ガラス割れ、警視庁捜査",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/1937432",
+          "publishedAt": "2025-12-17",
+          "lang": "ja"
+        },
+        {
+          "title": "“世田谷一家殺人事件”の現場に何者かが侵入 捜査を指揮した元成城警察署長「本当に残念で致し方ない」と胸中吐露",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/10217253",
+          "publishedAt": "2025-12-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-16",
+      "datePrecision": "day",
+      "title": "警視廳公告新一期懸賞，最高2,000萬日圓",
+      "detail": "警視廳公告懸賞期間為2025年12月16日至2026年12月15日，最高2,000萬日圓（警方捜查特別報獎金上限300萬、民間協力團體上限1,700萬），並持續公布運動衫、韓國製Slazenger鞋等遺留物請民眾提供線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "上祖師谷三丁目一家4人強盗殺人事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_11-20/seijo.html",
+          "publishedAt": null,
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-29",
+      "datePrecision": "day",
+      "title": "案發25年仍未破案，追查運動衫與鞋",
+      "detail": "共同社報導，現場運動衫2000年8至12月於全國41家店售出130件，僅查明12件購買者；鞋子為日本未正式販售的韓國製27.5公分Slazenger，警方認為流通管道窄、較有機會鎖定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "多くの物証残るも姿見えぬ犯人　世田谷一家殺害２５年",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20251229CO0069/",
+          "publishedAt": "2025-12-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-30",
+      "datePrecision": "day",
+      "title": "前成城署長掃墓致歉，累計動員約29.8萬人次",
+      "detail": "前成城警察署長土田猛到埼玉縣新座市的宮澤家墓前祭拜並為未能破案致歉；警視廳累計動員約29萬8,300人次警力。高齡94歲的祖母節子因2025年名古屋主婦命案於26年後逮捕嫌犯，表示仍相信本案有破案可能。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "元署長が世田谷一家墓参り　４人殺害事件から２５年",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20251230CO0032/",
+          "publishedAt": "2025-12-30",
+          "lang": "ja"
+        },
+        {
+          "title": "Ex-Police Official Apologizes over Setagaya Murder 25 Years Ago",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2025/12/30/ex-police-official-apologizes-over-setagaya-murder-25-years-ago/",
+          "publishedAt": "2025-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-14",
+      "datePrecision": "day",
+      "title": "兩名越南籍男子因侵入現場行竊未遂被捕",
+      "detail": "警視廳以侵入住宅及竊盜未遂罪嫌逮捕兩名越南籍建築工人，兩人承認犯行、稱收入不穩，且不知該處為命案現場；警方認為兩人於2023年9月中旬至2025年12月中旬間侵入。此案與2000年命案本身無關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "2 Vietnamese Arrested for Entering Setagaya Family Murder Site",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2026/05/14/2-vietnamese-arrested-for-entering-setagaya-family-murder-site/",
+          "publishedAt": "2026-05-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "2020年12月產經新聞曾獨家報導搜查本部著手以DNA推估兇手容貌，但未能開啟產經原文（僅見二手轉述），故未列入。警視廳網頁的懸賞期間（2025-12-16至2026-12-15）與頁面更新日期記載不一致。高中生闖入一事：ABEMA稱2023年10月約10人，共同社稱2023年有高中生進入用地。被害人姓名讀音在不同英文報導中拼法略有出入。"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "dXIdHNdxPdw",
+  "caseName": "1982年暴風雪夜晚便車失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手艾倫·李·菲利普斯（Alan Lee Phillips）2022年被定罪並判兩個連續執行的無期徒刑，2023年2月在獄中死亡，案件已結。",
+  "events": [
+    {
+      "date": "1982-01-06",
+      "datePrecision": "day",
+      "title": "兩名搭便車女子於布雷肯里奇附近失蹤",
+      "detail": "21歲的安妮特·施尼（Annette Schnee）與29歲的芭芭拉「波比·喬」·奧伯霍爾策（Barbara \"Bobbie Jo\" Oberholtzer）在科羅拉多州布雷肯里奇外搭便車時先後失蹤，兩人互不相識。當晚菲利普斯因卡車困在Guanella Pass暴風雪中而獲救，當地報紙同週曾刊出他獲救的報導與照片。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man gets life in killings of 2 Colorado women in 1982",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/national/2022/11/07/man-gets-life-in-killings-of-2-colorado-women-in-1982/",
+          "publishedAt": "2022-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "How a pair of orange socks connected two Colorado cold case murders committed on the same day in 1982",
+          "publisher": "CBS News 48 Hours",
+          "url": "https://www.cbsnews.com/news/annette-schnee-bobbie-jo-oberholtzer-colorado-murders-orange-socks-connected-1982-cold-cases/",
+          "publishedAt": "2023-08-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1982-01-07",
+      "datePrecision": "day",
+      "title": "奧伯霍爾策遺體於胡西爾山口尋獲",
+      "detail": "奧伯霍爾策的遺體於隔天在Hoosier Pass的雪堆中被發現，她遭槍擊身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man gets life in killings of 2 Colorado women in 1982",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/national/2022/11/07/man-gets-life-in-killings-of-2-colorado-women-in-1982/",
+          "publishedAt": "2022-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1982-07-03",
+      "datePrecision": "day",
+      "title": "施尼遺體在帕克郡溪流中被發現",
+      "detail": "約半年後，一名釣魚男孩在帕克郡費爾普萊附近的Sacramento Creek發現施尼的遺體，她同樣遭槍殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How a pair of orange socks connected two Colorado cold case murders committed on the same day in 1982",
+          "publisher": "CBS News 48 Hours",
+          "url": "https://www.cbsnews.com/news/annette-schnee-bobbie-jo-oberholtzer-colorado-murders-orange-socks-connected-1982-cold-cases/",
+          "publishedAt": "2023-08-26",
+          "lang": "en"
+        },
+        {
+          "title": "Man gets life in killings of 2 Colorado women in 1982",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/national/2022/11/07/man-gets-life-in-killings-of-2-colorado-women-in-1982/",
+          "publishedAt": "2022-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01",
+      "datePrecision": "month",
+      "title": "遺傳系譜鎖定菲利普斯",
+      "detail": "調查人員2020年初將奧伯霍爾策手套上血跡的未知男性DNA送交遺傳系譜公司，2021年1月9日系譜學家提出包括艾倫·菲利普斯在內的可能人選；警方隨後跟監並自其丟棄的物品取得DNA比對。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How a pair of orange socks connected two Colorado cold case murders committed on the same day in 1982",
+          "publisher": "CBS News 48 Hours",
+          "url": "https://www.cbsnews.com/news/annette-schnee-bobbie-jo-oberholtzer-colorado-murders-orange-socks-connected-1982-cold-cases/",
+          "publishedAt": "2023-08-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-24",
+      "datePrecision": "day",
+      "title": "菲利普斯於杜蒙特被捕",
+      "detail": "時年70歲、住在科羅拉多州杜蒙特（Dumont）的菲利普斯被捕，被控兩項謀殺及綁架等罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dumont man serving 2 life sentences for 1982 murders near Breckenridge dies 6 months after his conviction",
+          "publisher": "Summit Daily",
+          "url": "https://www.summitdaily.com/news/dumont-man-serving-2-life-sentences-for-1982-murders-near-breckenridge-dies-6-months-after-his-conviction",
+          "publishedAt": "2023-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-15",
+      "datePrecision": "day",
+      "title": "陪審團裁定謀殺罪成立",
+      "detail": "帕克郡費爾普萊的陪審團裁定菲利普斯兩項一級謀殺等共八項罪名成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dumont man serving 2 life sentences for 1982 murders near Breckenridge dies 6 months after his conviction",
+          "publisher": "Summit Daily",
+          "url": "https://www.summitdaily.com/news/dumont-man-serving-2-life-sentences-for-1982-murders-near-breckenridge-dies-6-months-after-his-conviction",
+          "publishedAt": "2023-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-07",
+      "datePrecision": "day",
+      "title": "判處兩個連續執行的無期徒刑",
+      "detail": "法官判處菲利普斯兩個不得假釋、連續執行的無期徒刑；辯方表示將以DNA證據遭污染為由上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man gets life in killings of 2 Colorado women in 1982",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/national/2022/11/07/man-gets-life-in-killings-of-2-colorado-women-in-1982/",
+          "publishedAt": "2022-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-27",
+      "datePrecision": "day",
+      "title": "菲利普斯死於獄中",
+      "detail": "菲利普斯在奧德韋的阿肯色谷懲教所死亡，距定罪約半年；當時警方稱無他殺嫌疑，CBS《48 Hours》後來報導他是在獄中自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dumont man serving 2 life sentences for 1982 murders near Breckenridge dies 6 months after his conviction",
+          "publisher": "Summit Daily",
+          "url": "https://www.summitdaily.com/news/dumont-man-serving-2-life-sentences-for-1982-murders-near-breckenridge-dies-6-months-after-his-conviction",
+          "publishedAt": "2023-03-06",
+          "lang": "en"
+        },
+        {
+          "title": "How a pair of orange socks connected two Colorado cold case murders committed on the same day in 1982",
+          "publisher": "CBS News 48 Hours",
+          "url": "https://www.cbsnews.com/news/annette-schnee-bobbie-jo-oberholtzer-colorado-murders-orange-socks-connected-1982-cold-cases/",
+          "publishedAt": "2023-08-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（1982年暴風雪夜兩名搭便車女子失蹤、數十年後DNA破案、兇手曾登上當年報紙）判定為科羅拉多州施尼與奧伯霍爾策命案。菲利普斯於影片發布（2023-09-05）前已死亡，之後未找到上訴、新證據等實質後續。各來源對奧伯霍爾策名字拼法不一（Bobbie Jo／Bobbi Jo）；CBS報導中施尼報案失蹤日期的描述前後略有出入。Denver Gazette等網站無法開啟。"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "1UDO2963LbY",
+  "caseName": "坦普街停車場案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已破案定讞：兇手Edward Grant於2002年被判謀殺罪、處20年徒刑，康乃狄克州最高法院2008年維持原判；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1973-07-16",
+      "datePrecision": "day",
+      "title": "Penney Serra於紐黑文坦普街停車場遇害",
+      "detail": "Concetta \"Penney\" Serra於午後在紐黑文市中心Temple Street停車場樓梯間遭刺中心臟身亡；其車內面紙盒上留有一枚指紋，當年無法比對。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant, 286 Conn. 499 (2008)",
+          "publisher": "Connecticut Supreme Court（判決全文，hallapproved.com 收錄）",
+          "url": "https://hallapproved.com/ct/cases/supreme/2008/1941692",
+          "publishedAt": "2008-04-22",
+          "lang": "en"
+        },
+        {
+          "title": "State v. Grant (2002), Superior Court of Connecticut, Judicial District of New Haven",
+          "publisher": "FindLaw Caselaw",
+          "url": "https://caselaw.findlaw.com/court/ct-superior-court/1123609.html",
+          "publishedAt": "2002-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1983",
+      "datePrecision": "year",
+      "title": "李昌鈺鑑定面紙盒指紋早於血跡",
+      "detail": "時任州警鑑識實驗室首席鑑識專家的李昌鈺判定面紙盒上的血跡覆蓋在指紋之上，即指紋先於血跡留下，但無法判斷兩者間隔時間；同年鑑識人員Christopher Grice加入調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant, 286 Conn. 499 (2008)",
+          "publisher": "Connecticut Supreme Court（判決全文，hallapproved.com 收錄）",
+          "url": "https://hallapproved.com/ct/cases/supreme/2008/1941692",
+          "publishedAt": "2008-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1984",
+      "datePrecision": "year",
+      "title": "首位被捕嫌犯後獲撤銷起訴",
+      "detail": "Anthony Golino於1984年被捕，但血型檢驗不符，起訴於1987年撤銷；檢方其後亦曾於1994、1995年兩度申請逮捕另一嫌犯Selman Topciu，均遭法官以缺乏相當理由駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant (2002), Superior Court of Connecticut, Judicial District of New Haven",
+          "publisher": "FindLaw Caselaw",
+          "url": "https://caselaw.findlaw.com/court/ct-superior-court/1123609.html",
+          "publishedAt": "2002-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997",
+      "datePrecision": "year",
+      "title": "自動指紋辨識系統比中Edward Grant",
+      "detail": "州鑑識人員Christopher Grice自1983年起反覆比對，1997年透過自動指紋辨識系統（AFIS）將面紙盒上的指紋比中Edward R. Grant的左手拇指指紋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant, 286 Conn. 499 (2008)",
+          "publisher": "Connecticut Supreme Court（判決全文，hallapproved.com 收錄）",
+          "url": "https://hallapproved.com/ct/cases/supreme/2008/1941692",
+          "publishedAt": "2008-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-06-24",
+      "datePrecision": "day",
+      "title": "Edward Grant在沃特伯里住處被捕",
+      "detail": "檢方取得Grant血液樣本，現場手帕上的DNA與其相符；調查人員於1999年6月24日在其沃特伯里住處執行逮捕令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant, 286 Conn. 499 (2008)",
+          "publisher": "Connecticut Supreme Court（判決全文，hallapproved.com 收錄）",
+          "url": "https://hallapproved.com/ct/cases/supreme/2008/1941692",
+          "publishedAt": "2008-04-22",
+          "lang": "en"
+        },
+        {
+          "title": "Cold Cases - Arrests and Convictions",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/dcj/knowledge-base/articles/cold-cases/cold-cases-arrests-and-convictions",
+          "publishedAt": null,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-02-19",
+      "datePrecision": "day",
+      "title": "法院准許辯方提出第三人犯罪證據",
+      "detail": "紐黑文高等法院駁回檢方限制證據的動議，允許辯方在審判中主張先前嫌犯Topciu涉案；判決並提及後續STR檢驗已排除Topciu為現場手帕血跡來源。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant (2002), Superior Court of Connecticut, Judicial District of New Haven",
+          "publisher": "FindLaw Caselaw",
+          "url": "https://caselaw.findlaw.com/court/ct-superior-court/1123609.html",
+          "publishedAt": "2002-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-05-28",
+      "datePrecision": "day",
+      "title": "陪審團裁定Grant謀殺罪成立",
+      "detail": "距案發約29年，紐黑文高等法院陪審團裁定Edward Grant謀殺罪成立；現場血跡DNA出自他人的機率低於八億七千八百萬分之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold Cases - Arrests and Convictions",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/dcj/knowledge-base/articles/cold-cases/cold-cases-arrests-and-convictions",
+          "publishedAt": null,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-09",
+      "datePrecision": "month",
+      "title": "Grant被判20年徒刑",
+      "detail": "Edward Grant於2002年9月被判處20年有期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold Cases - Arrests and Convictions",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/dcj/knowledge-base/articles/cold-cases/cold-cases-arrests-and-convictions",
+          "publishedAt": null,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-04-22",
+      "datePrecision": "day",
+      "title": "康州最高法院維持有罪判決",
+      "detail": "康乃狄克州最高法院駁回Grant上訴，認定採血搜索令具相當理由、其供述非羈押訊問所得，檢方失當主張亦不成立，維持謀殺罪判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. Grant, 286 Conn. 499 (2008)",
+          "publisher": "Connecticut Supreme Court（判決全文，hallapproved.com 收錄）",
+          "url": "https://hallapproved.com/ct/cases/supreme/2008/1941692",
+          "publishedAt": "2008-04-22",
+          "lang": "en"
+        },
+        {
+          "title": "Cold Cases - Arrests and Convictions",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/dcj/knowledge-base/articles/cold-cases/cold-cases-arrests-and-convictions",
+          "publishedAt": null,
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2020-03-01）後，未找到可靠報導顯示Grant出獄、死亡或再提救濟等新進展。被害人年齡來源不一：州刑事司法廳稱21歲，州最高法院判決稱22歲。被害人名字拼法亦有Penney／Penny兩種。州最高法院判決未說明是誰請李昌鈺協助（影片所述由被害人父親請託一節未能以可靠來源查證）。部分網路文章稱刑期為「20年至無期」，與州刑事司法廳的「20年」不符，採官方說法。"
+}

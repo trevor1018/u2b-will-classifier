@@ -1,0 +1,82 @@
+{
+  "id": "h_Jai2VKIdY",
+  "caseName": "K2喬戈里峰登山事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2008年8月K2山難共11人罹難，多數遇難者遺體未尋回；影片發布後未見新的官方調查、遺體確認或其他實質進展。",
+  "events": [
+    {
+      "date": "2008-08-01",
+      "datePrecision": "day",
+      "title": "「瓶頸」冰塔崩塌，11名登山者罹難",
+      "detail": "多支國際隊伍在同一天登頂K2後下撤時，海拔約8,200公尺「瓶頸」上方的冰壁崩塌，扯斷固定繩，部分登山者被沖走，其餘受困於「死亡地帶」死於失溫與缺氧。巴基斯坦當局確認11人罹難，包括南韓3人、尼泊爾2人、巴基斯坦2人，以及愛爾蘭、法國、塞爾維亞、挪威各1人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pakistan confirms Irishman among 11 dead on K2",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/pakistan-confirms-irishman-among-11-dead-on-k2-1.826867",
+          "publishedAt": "2008-08-04",
+          "lang": "en"
+        },
+        {
+          "title": "Two climbers rescued off K-2",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/5/two-climbers-rescued-off-k-2",
+          "publishedAt": "2008-08-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-08-05",
+      "datePrecision": "day",
+      "title": "倖存者孔福爾托拉抵達營地",
+      "detail": "義大利登山家馬可·孔福爾托拉（Marco Confortola）抵達5,400公尺的前進基地營，等待直升機後送；荷蘭隊長威爾科·范羅伊恩（Wilco van Rooijen）則因腳趾凍傷在軍醫院治療。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Two climbers rescued off K-2",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/5/two-climbers-rescued-off-k-2",
+          "publishedAt": "2008-08-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-12",
+      "datePrecision": "month",
+      "title": "嚮導彭巴出書，歸因於「登頂狂熱」",
+      "detail": "當年冒險救出孔福爾托拉的尼泊爾嚮導彭巴·吉亞傑（Pemba Gyalje Sherpa）與帕特·法爾維合著新書，認為登山者在高海拔停留過久、判斷失誤的「登頂狂熱」是悲劇主因；同名紀錄片《The Summit》亦以此事件為題。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "K2 deaths in 2008 due to \"summit fever\"",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/ireland/irish-news/k2-deaths-in-2008-due-to-summit-fever-1.1615978",
+          "publishedAt": "2013-12-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-22",
+      "datePrecision": "day",
+      "title": "十週年：愛爾蘭登山者登頂紀念麥克唐納",
+      "detail": "愛爾蘭登山者傑森·布萊克（Jason Black）在罹難者傑勒德·麥克唐納（Gerard McDonnell）逝世十週年前夕登頂K2，攜帶麥克唐納母親贈送的上升器，並在基地營安置紀念牌。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Two Irish climbers make summit of world's second-highest mountain, K2",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/offbeat/two-irish-climbers-make-summit-of-world-s-second-highest-mountain-k2-1.3573002",
+          "publishedAt": "2018-07-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "事件跨2008年8月1日至2日，各來源多以8月1日為準。影片發布（2021-07-20）後只找到週年回顧類文章；曾有報導推測K2上發現的遺骸與2008年山難有關（montagna.tv），但無法開啟且未見身分確認，故未列入。倖存者阿爾貝托·塞拉因（Alberto Zerain）2017年在南迦帕爾巴特峰遇難，僅見於Wikipedia，未引用。NPR、montagna.tv等來源無法開啟；補查時網路搜尋額度再度用盡，僅能查閱維基百科英文「2008 K2 disaster」條目（2026年11月版）及傑勒德·麥克唐納條目作為線索，兩者均未記載2021年後的遺體尋獲、身分確認或其他新進展，麥克唐納遺體據載從未尋回；倖存者孔福爾托拉2025年遭喜馬拉雅資料庫質疑其他八千公尺峰登頂紀錄，與K2山難無直接關係，未列入。montagna.tv、Explorersweb、巴基斯坦媒體未能搜尋，最新消息查核仍不完整。"
+}

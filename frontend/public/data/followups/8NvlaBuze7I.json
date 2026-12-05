@@ -1,0 +1,127 @@
+{
+  "id": "8NvlaBuze7I",
+  "caseName": "麥克·彼得森妻子樓梯死亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "彼得森已於2017年以阿爾福德認罪（不承認犯行）接受過失殺人罪並獲釋，刑事程序結束；2022年案件被改編為 HBO Max 劇集並引發爭議。",
+  "events": [
+    {
+      "date": "2001-12-09",
+      "datePrecision": "day",
+      "title": "凱瑟琳·彼得森陳屍樓梯底部",
+      "detail": "北卡羅來納州達勒姆，小說家麥克·彼得森的妻子凱瑟琳被發現倒在自家樓梯底部死亡，彼得森稱她是意外摔落。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mike Peterson walks free as 15-year murder case ends with plea deal",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/mike-peterson-walks-free-after-15-year-murder-case-ends-with-plea-deal/16546848/",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-10",
+      "datePrecision": "month",
+      "title": "一級謀殺罪成立，判處終身監禁",
+      "detail": "陪審團認定彼得森一級謀殺罪成立，判處終身監禁不得假釋。檢方並以他1985年在德國的友人伊莉莎白·拉特利夫同樣陳屍樓梯下一事作為佐證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Judge rules Michael Peterson will stand trial in murder case",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/news/judge-rules-peterson-will-stand-trial-in-murder-case/1605864/",
+          "publishedAt": "2016-11-14",
+          "lang": "en"
+        },
+        {
+          "title": "'The Staircase': What Happened to Elizabeth Ratliff?",
+          "publisher": "Newsweek",
+          "url": "https://www.newsweek.com/what-happened-elizabeth-ratliff-staircase-michael-peterson-hbo-max-1706075",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "關鍵血跡專家遭外部審查揭露問題",
+      "detail": "州調查局（SBI）血液分析部門的外部審查發現，曾在彼得森案出庭作證的分析師杜安·迪佛在多起案件中誇大或虛報檢驗結果，迪佛遭撤職，辯方據此爭取重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Michael Peterson impacted by SBI report?",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/archive/7619462/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "法官下令重審，彼得森獲釋",
+      "detail": "高等法院法官奧蘭多·哈德森認定迪佛在第一次審判中作出「虛假且誤導」的證詞，下令重審並讓彼得森出獄候審，北卡最高法院其後維持此裁定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Judge rules Michael Peterson will stand trial in murder case",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/news/judge-rules-peterson-will-stand-trial-in-murder-case/1605864/",
+          "publishedAt": "2016-11-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-14",
+      "datePrecision": "day",
+      "title": "法官駁回撤案聲請",
+      "detail": "辯方以關鍵證物保存不良、無法重新檢驗為由請求撤案遭駁回，重審訂於2017年5月8日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Judge rules Michael Peterson will stand trial in murder case",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/news/judge-rules-peterson-will-stand-trial-in-murder-case/1605864/",
+          "publishedAt": "2016-11-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-24",
+      "datePrecision": "day",
+      "title": "阿爾福德認罪，案件終結",
+      "detail": "彼得森以阿爾福德認罪方式（不承認犯行但承認證據可能使其被定罪）接受過失殺人罪，刑期64至86個月，因已服刑89個月當庭獲釋，長達15年的訴訟告終。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mike Peterson walks free as 15-year murder case ends with plea deal",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/mike-peterson-walks-free-after-15-year-murder-case-ends-with-plea-deal/16546848/",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "datePrecision": "year",
+      "title": "HBO Max 推出改編劇集並引發爭議",
+      "detail": "HBO Max 推出由柯林·佛斯、東妮·克蕾特主演的改編劇《The Staircase》。彼得森的律師大衛·魯道夫批評劇中多處情節「不準確、誤導甚至完全虛構」，原紀錄片導演德·萊斯特拉德也表示感到被背叛。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "How Accurate Is 'The Staircase' on HBO Max? 'Misleading' Says Michael Peterson's Lawyer",
+          "publisher": "Newsweek",
+          "url": "https://www.newsweek.com/how-accurate-staircase-hbo-max-true-story-michael-peterson-lawyer-david-rudolf-1714216",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2020-04-17）後找到的主要進展為2022年 HBO Max 改編劇集及其引發的爭議；未找到刑事程序上的新進展。Newsweek 談拉特利夫的文章誤將凱瑟琳死亡日期寫為2001年12月1日，其他來源皆為12月9日，此處採12月9日。2011年重審裁定與獲釋、2010年迪佛遭撤職的確切日期，所開啟的來源只提供年份。因本次網路搜尋額度用盡，2023年以後的消息未能充分查證。"
+}
