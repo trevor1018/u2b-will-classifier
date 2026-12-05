@@ -14,7 +14,19 @@ Usage:
     python scripts/refresh.py --skip-classify  # only fetch raw, no LLM
 
 If YOUTUBE_API_KEY is missing, falls back to running generate_mock_data.py
-so the frontend still has data to display.
+so the frontend still has data to display -- but only when no real
+cases.json exists yet (or --allow-shrink is passed), and never in CI.
+
+Exit codes (so a broken weekly CI run goes red instead of shipping bad data):
+    0  success
+    2  YOUTUBE_API_KEY missing while running in CI (or with --no-mock);
+       nothing was written
+    3  fatal LLM error (credit exhausted, invalid key, or ANTHROPIC_API_KEY
+       missing in CI) -- cases.json WAS written with whatever classified, so
+       the next run picks up the rest
+    4  sanity guard refused to write cases.json (case count dropped below
+       95% of the previous file, or more than 10 cases lost coordinates);
+       pass --allow-shrink to override deliberately (e.g. with --limit)
 """
 from __future__ import annotations
 
@@ -53,6 +65,14 @@ RAW_CACHE = ROOT / "scripts" / ".cache" / "raw_videos.json"
 # Persistent classification cache keyed by video id. Only videos not in cache
 # hit the LLM, so weekly incremental refreshes cost ~$0.0005 instead of $0.05.
 CLASSIFICATION_CACHE = ROOT / "scripts" / ".cache" / "classifications.json"
+
+EXIT_MISSING_KEY = 2
+EXIT_FATAL_LLM = 3
+EXIT_SANITY_REFUSED = 4
+
+# Sanity guard thresholds for overwriting an existing cases.json.
+MIN_CASE_RATIO = 0.95
+MAX_COORDS_LOST = 10
 
 
 # --------------------------------------------------------------------------
@@ -703,8 +723,12 @@ def save_classification_cache(cache: dict[str, dict[str, Any]]) -> None:
 
 def classify_with_anthropic(
     items: list[dict[str, Any]], force: bool = False
-) -> dict[str, dict[str, Any]]:
-    """Returns {video_id: classified_dict}.
+) -> tuple[dict[str, dict[str, Any]], str | None]:
+    """Returns ({video_id: classified_dict}, fatal_reason).
+
+    fatal_reason is None on success, or a short description when the run had
+    to stop early (credit exhausted, bad key, key missing). The partial
+    classifications are still returned so the caller can write them.
 
     Persistent cache keyed by video id. Only cache misses hit the LLM, so
     weekly incremental refreshes cost ~$0.0005 instead of $0.05 (full batch).
@@ -718,12 +742,15 @@ def classify_with_anthropic(
         f"({'force' if force else 'incremental'} mode)"
     )
 
-    if not todo:
+    def known() -> dict[str, dict[str, Any]]:
         return {v["id"]: cache[v["id"]] for v in items if v["id"] in cache}
+
+    if not todo:
+        return known(), None
 
     if not ANTHROPIC_API_KEY:
         print("⚠ ANTHROPIC_API_KEY missing — skipping classification of new videos", file=sys.stderr)
-        return {v["id"]: cache[v["id"]] for v in items if v["id"] in cache}
+        return known(), f"ANTHROPIC_API_KEY missing; {len(todo)} new videos left unclassified"
 
     from anthropic import Anthropic
 
@@ -733,11 +760,16 @@ def classify_with_anthropic(
     # Errors that mean "no point retrying — bail out, save progress, ask user"
     fatal_substrings = (
         "credit_balance_too_low",
+        # The real API phrasing (an invalid_request_error), e.g.
+        # "Your credit balance is too low to access the Anthropic API."
+        "credit balance is too low",
         "insufficient_quota",
         "invalid_api_key",
         "authentication_error",
         "permission_error",
     )
+    fatal_exception_names = {"AuthenticationError", "PermissionDeniedError"}
+    failed: list[str] = []
 
     save_every = 10  # checkpoint cache periodically so a crash doesn't lose progress
     for idx, video in enumerate(todo, 1):
@@ -773,7 +805,7 @@ def classify_with_anthropic(
                 save_classification_cache(cache)
         except Exception as e:
             err = str(e)
-            if any(s in err for s in fatal_substrings):
+            if any(s in err for s in fatal_substrings) or type(e).__name__ in fatal_exception_names:
                 print(
                     f"\n!! Fatal API error after {idx-1}/{len(todo)} successful "
                     f"({len(cache)} total in cache):\n   {err}\n"
@@ -782,13 +814,27 @@ def classify_with_anthropic(
                     file=sys.stderr,
                 )
                 save_classification_cache(cache)
-                return {v["id"]: cache[v["id"]] for v in items if v["id"] in cache}
+                return known(), (
+                    f"fatal Anthropic API error after {idx-1}/{len(todo)} "
+                    f"classified: {err[:300]}"
+                )
             print(f"  ! failed for {vid}: {err}", file=sys.stderr)
+            failed.append(vid)
             continue
 
     save_classification_cache(cache)
     print(f"  cache now holds {len(cache)} classifications")
-    return {v["id"]: cache[v["id"]] for v in items if v["id"] in cache}
+    if failed:
+        # Not fatal (one bad JSON reply shouldn't block the week), but make it
+        # visible: these rows stay unclassified and are re-sent next run.
+        msg = (
+            f"{len(failed)}/{len(todo)} videos failed to classify and will be "
+            f"retried next run: {', '.join(failed)}"
+        )
+        print(f"⚠ {msg}", file=sys.stderr)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning title=refresh.py classification::{msg}")
+    return known(), None
 
 
 # --------------------------------------------------------------------------
@@ -1107,6 +1153,63 @@ def build_payload(videos: list[dict[str, Any]], classifications: dict[str, dict[
 # Entry
 # --------------------------------------------------------------------------
 
+def check_payload_sanity(
+    payload: dict[str, Any], previous: dict[str, Any] | None
+) -> str | None:
+    """Return a reason to refuse overwriting `previous` with `payload`, else None."""
+    if not previous:
+        return None
+    prev_cases = previous.get("cases", [])
+    new_cases = payload.get("cases", [])
+    if prev_cases and len(new_cases) < MIN_CASE_RATIO * len(prev_cases):
+        return (
+            f"case count would drop from {len(prev_cases)} to {len(new_cases)} "
+            f"(below {MIN_CASE_RATIO:.0%})"
+        )
+
+    def has_coords(c: dict[str, Any]) -> bool:
+        return c.get("lat") is not None and c.get("lon") is not None
+
+    new_by_id = {c.get("id"): c for c in new_cases}
+    lost = [
+        c.get("id")
+        for c in prev_cases
+        if has_coords(c) and c.get("id") in new_by_id and not has_coords(new_by_id[c.get("id")])
+    ]
+    if len(lost) > MAX_COORDS_LOST:
+        return (
+            f"{len(lost)} cases would lose their coordinates "
+            f"(max {MAX_COORDS_LOST}), e.g. {', '.join(map(str, lost[:5]))}"
+        )
+    return None
+
+
+def load_previous_output() -> dict[str, Any] | None:
+    if not OUTPUT.exists():
+        return None
+    try:
+        return json.loads(OUTPUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print(f"⚠ could not read previous {OUTPUT}: {e}", file=sys.stderr)
+        return None
+
+
+def write_payload(payload: dict[str, Any], allow_shrink: bool = False) -> bool:
+    """Write cases.json unless the sanity guard objects. Returns True if written."""
+    if not allow_shrink:
+        reason = check_payload_sanity(payload, load_previous_output())
+        if reason:
+            print(
+                f"✗ Refusing to overwrite {OUTPUT}: {reason}.\n"
+                f"  Re-run with --allow-shrink if this is intentional.",
+                file=sys.stderr,
+            )
+            return False
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"✓ Wrote {len(payload['cases'])} cases → {OUTPUT}")
+    return True
+
+
 def fallback_to_mock() -> None:
     print("→ Falling back to mock data generator", file=sys.stderr)
     import importlib.util
@@ -1168,9 +1271,39 @@ def main() -> int:
         help="How many top city-stack groups to drill down (default 6). "
              "All 33 = ~111 cases ~$1.10.",
     )
+    p.add_argument(
+        "--no-mock",
+        action="store_true",
+        help="Never fall back to mock data: exit 2 if YOUTUBE_API_KEY is "
+             "missing. Implied when the CI environment variable is set.",
+    )
+    p.add_argument(
+        "--allow-shrink",
+        action="store_true",
+        help="Bypass the sanity guard that refuses to write cases.json when "
+             "the case count drops below 95%% of the previous file or more "
+             "than 10 cases lose coordinates (e.g. for --limit test runs).",
+    )
     args = p.parse_args()
+    strict = bool(os.environ.get("CI")) or args.no_mock
 
     if not YT_API_KEY:
+        if strict:
+            print(
+                "✗ YOUTUBE_API_KEY missing (CI or --no-mock) — refusing to fall "
+                "back to mock data. Nothing written. Check the repo secret.",
+                file=sys.stderr,
+            )
+            return EXIT_MISSING_KEY
+        prev = load_previous_output()
+        if prev and prev.get("cases") and not args.allow_shrink:
+            print(
+                f"✗ YOUTUBE_API_KEY missing in .env, and {OUTPUT} already holds "
+                f"{len(prev['cases'])} real cases — not overwriting them with "
+                f"mock data. Pass --allow-shrink to force the mock fallback.",
+                file=sys.stderr,
+            )
+            return EXIT_MISSING_KEY
         print("⚠ YOUTUBE_API_KEY missing in .env — using mock data instead.", file=sys.stderr)
         fallback_to_mock()
         return 0
@@ -1223,11 +1356,7 @@ def main() -> int:
             v["id"]: cache[v["id"]] for v in videos if v["id"] in cache
         }
         payload = build_payload(videos, classifications)
-        OUTPUT.write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        print(f"Wrote {len(payload['cases'])} cases -> {OUTPUT}")
-        return 0
+        return 0 if write_payload(payload, args.allow_shrink) else EXIT_SANITY_REFUSED
 
     # Standalone web-search lookup pass: for cases LLM couldn't pin down,
     # let Claude search the web for the real location. Costs ~$0.40 / 55 cases.
@@ -1240,11 +1369,7 @@ def main() -> int:
             v["id"]: cache[v["id"]] for v in videos_for_payload if v["id"] in cache
         }
         payload = build_payload(videos_for_payload, classifications)
-        OUTPUT.write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        print(f"Wrote {len(payload['cases'])} cases -> {OUTPUT}")
-        return 0
+        return 0 if write_payload(payload, args.allow_shrink) else EXIT_SANITY_REFUSED
 
     # Standalone geocoding pass: fix entries that already have a city but
     # no lat/lon. Free, just slow (1 req/sec to Nominatim).
@@ -1257,13 +1382,10 @@ def main() -> int:
             v["id"]: cache[v["id"]] for v in videos_for_payload if v["id"] in cache
         }
         payload = build_payload(videos_for_payload, classifications)
-        OUTPUT.write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        print(f"Wrote {len(payload['cases'])} cases -> {OUTPUT}")
-        return 0
+        return 0 if write_payload(payload, args.allow_shrink) else EXIT_SANITY_REFUSED
 
     classifications: dict[str, dict[str, Any]] = {}
+    fatal: str | None = None
     if args.refine_geo and not args.skip_classify:
         # Evict cache entries that lack a specific city + LLM lat/lon so the
         # next pass through classify_with_anthropic re-runs only those.
@@ -1287,7 +1409,7 @@ def main() -> int:
         }
         print(f"--skip-classify: using {len(classifications)} cached classifications")
     else:
-        classifications = classify_with_anthropic(videos, force=args.reclassify)
+        classifications, fatal = classify_with_anthropic(videos, force=args.reclassify)
         # After LLM classification, fill in any city-only entries via
         # Nominatim (free OSM geocoder, rate-limited at 1 req/sec).
         cache_now = load_classification_cache()
@@ -1297,8 +1419,19 @@ def main() -> int:
             }
 
     payload = build_payload(videos, classifications)
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"✓ Wrote {len(payload['cases'])} cases → {OUTPUT}")
+    # Still write on a fatal LLM error so the classified part (and stats)
+    # land; the non-zero exit below turns the CI run red.
+    if not write_payload(payload, args.allow_shrink):
+        return EXIT_SANITY_REFUSED
+    if fatal:
+        # A missing ANTHROPIC_API_KEY is only an error in CI / --no-mock;
+        # locally it is a legitimate "skip the LLM" run.
+        key_missing = not ANTHROPIC_API_KEY
+        if strict or not key_missing:
+            print(f"✗ Classification incomplete: {fatal}", file=sys.stderr)
+            if os.environ.get("GITHUB_ACTIONS"):
+                print(f"::error title=refresh.py classification::{fatal}")
+            return EXIT_FATAL_LLM
     return 0
 
 
