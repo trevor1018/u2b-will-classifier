@@ -1,0 +1,151 @@
+{
+  "id": "rUkBdCarqow",
+  "caseName": "芭提雅膠桶藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "三名韓籍被告的強盜殺人等罪已於2025年12月4日經韓國大法院定讞，分別判處無期徒刑、有期徒刑30年及25年，案件已終結。",
+  "events": [
+    {
+      "date": "2024-05-03",
+      "datePrecision": "day",
+      "title": "韓國觀光客在泰國遭同胞綁架殺害",
+      "detail": "2024年5月3日，一名30多歲的韓國男性觀光客在曼谷夜店被三名韓國男子帶走，押往芭提雅途中遭殺害。被害人母親5月7日報案，稱有人以其子手機來電勒索300萬泰銖。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "태국 파타야 한인 살인사건 마지막 피의자 베트남서 검거…국내 강제송환",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/24/20240924500031",
+          "publishedAt": "2024-09-24",
+          "lang": "ko"
+        },
+        {
+          "title": "'태국 파타야 살인사건' 20대 피의자 강도살인·사체유기 혐의로 구속 송치",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/05/22/20240522500016",
+          "publishedAt": "2024-05-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-11",
+      "datePrecision": "day",
+      "title": "芭提雅水庫發現裝有遺體的塑膠桶",
+      "detail": "泰國警方於5月11日在芭提雅的Map Prachan水庫發現被害人遺體被裝在塑膠桶內棄置，遺體有遭毀損的痕跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'태국 파타야 살인사건' 20대 피의자 강도살인·사체유기 혐의로 구속 송치",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/05/22/20240522500016",
+          "publishedAt": "2024-05-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-14",
+      "datePrecision": "day",
+      "title": "兩名嫌犯分別在柬埔寨與韓國落網",
+      "detail": "一名嫌犯5月14日在柬埔寨金邊被捕，另一名嫌犯5月15日在韓國被捕並經昌原地方法院核准羈押，5月22日以強盜殺人、棄屍等罪嫌移送檢方；第三名嫌犯仍在逃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'태국 파타야 살인사건' 20대 피의자 강도살인·사체유기 혐의로 구속 송치",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/05/22/20240522500016",
+          "publishedAt": "2024-05-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-12",
+      "datePrecision": "day",
+      "title": "最後一名嫌犯在越南被捕並遣返",
+      "detail": "最後一名在逃嫌犯（39歲）於2024年9月12日在越南藏身處被捕，9月24日經仁川機場被強制遣返韓國，三名嫌犯全數到案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "태국 파타야 한인 살인사건 마지막 피의자 베트남서 검거…국내 강제송환",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2024/09/24/20240924500031",
+          "publishedAt": "2024-09-24",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-16",
+      "datePrecision": "day",
+      "title": "昌原地方法院一審判處重刑",
+      "detail": "昌原地方法院以強盜殺人、棄屍等罪，判處28歲被告無期徒刑、40歲被告有期徒刑30年、27歲共犯有期徒刑25年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3 men sentenced to heavy prison terms in Pattaya murder case",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20250116/three-men-sentenced-to-long-prison-terms-in-pattaya-murder-case",
+          "publishedAt": "2025-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-16",
+      "datePrecision": "day",
+      "title": "二審駁回上訴、維持原判",
+      "detail": "三名被告在二審中全面否認犯行，釜山高等法院昌原審判部刑事一庭於7月16日駁回控辯雙方上訴，維持一審刑度。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'파타야 한인 살인' 공범 3명, 항소심 첫 재판서도 범행 전면 부인",
+          "publisher": "한국경제",
+          "url": "https://www.hankyung.com/article/2025043059837",
+          "publishedAt": "2025-04-30",
+          "lang": "ko"
+        },
+        {
+          "title": "[Breaking] Three Defendants in 'Pattaya Drum Murder' Receive Heavy Sentences Again on Appeal",
+          "publisher": "Asia Economy",
+          "url": "https://view.asiae.co.kr/en/article/2025071613445889006",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "[판결] 대법, '파타야 살인사건' 일당 무기징역·징역 30년·25년 확정",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=213795",
+          "publishedAt": "2025-12-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-04",
+      "datePrecision": "day",
+      "title": "韓國大法院駁回上訴，三人刑度定讞",
+      "detail": "韓國大法院第二部駁回三名被告上訴（2025도11835），確定無期徒刑、有期徒刑30年及25年的原判。判決指出三人因電信詐騙收入減少，共謀綁架韓國觀光客劫財，並在被害人死後冒充其仍在世向家屬勒索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "[판결] 대법, '파타야 살인사건' 일당 무기징역·징역 30년·25년 확정",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=213795",
+          "publishedAt": "2025-12-04",
+          "lang": "ko"
+        },
+        {
+          "title": "Supreme Court confirms life sentence, lengthy jail terms in murder case in Pattaya",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20251204/supreme-court-confirms-life-sentence-lengthy-jail-terms-in-murder-case-in-pattaya",
+          "publishedAt": "2025-12-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2025-12-02，大法院定讞（2025-12-04）是唯一的影片後進展；之後以韓文搜尋2026年相關報導（家屬、民事等），未找到新消息。Asia Economy英文版二審報導稱兩名被告被判「死刑」，與韓文主流報導及大法院判決（無期徒刑、30年、25年）不符，應為翻譯錯誤，這裡只採用其二審日期（7/16）與「駁回上訴、維持原判」的內容。各報導中被告年齡與代號（A/B/C/D）不一致，因此這裡只依年齡描述刑度。犯案日期依首爾新聞為2024-05-03。"
+}

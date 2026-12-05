@@ -1,0 +1,144 @@
+{
+  "id": "gg0nh_LiaNA",
+  "caseName": "神戶北區高中生事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "犯案時17歲的男子殺人罪懲役18年已於2025年10月經最高裁確定；2026年3月19日神戶地裁在遺族提起的民事訴訟中命其賠償約9640萬日圓，但未認定其父母責任。",
+  "events": [
+    {
+      "date": "2010-10-04",
+      "datePrecision": "day",
+      "title": "高二生堤將太在住家附近遇刺身亡",
+      "detail": "2010年10月4日晚間約10時45分，神戶弘陵學園高中二年級的堤將太（16歲）與女友坐在神戶市北區筑紫が丘的自動販賣機旁時，遭從馬路對面走來的男子以菜刀多次刺傷頸部等處，因失血過多死亡。案發6天後警方在現場約200公尺外的水溝中找到凶刀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested over murder of high school student in 2010",
+          "publisher": "News On Japan（MBS NEWS）",
+          "url": "https://newsonjapan.com/article/131680.php",
+          "publishedAt": "2021-08-06",
+          "lang": "en"
+        },
+        {
+          "title": "なぜ逮捕に１０年以上かかったのか　捜査関係者への取材メモからたどる神戸・高２刺殺事件",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou1/202108/0014580839.shtml",
+          "publishedAt": "2021-08-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-08-04",
+      "datePrecision": "day",
+      "title": "懸案近11年，兵庫縣警逮捕嫌犯",
+      "detail": "兵庫縣警於2021年8月4日逮捕一名住在愛知縣的28歲男子，他犯案時17歲、當時住在現場附近。認識嫌犯者提供的線索成為破案關鍵，距案發約10年10個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "＜続・将太よ　神戸・高2刺殺事件　家族の闘い＞(1)逮捕　「なぜ命を奪った」問い続け",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202603/0020118844.shtml",
+          "publishedAt": "2026-03-13",
+          "lang": "ja"
+        },
+        {
+          "title": "Suspect arrested over murder of high school student in 2010",
+          "publisher": "News On Japan（MBS NEWS）",
+          "url": "https://newsonjapan.com/article/131680.php",
+          "publishedAt": "2021-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06",
+      "datePrecision": "month",
+      "title": "神戶地裁裁判員審判判處懲役18年",
+      "detail": "神戶地裁裁判員審判於2023年6月7日開庭，被告否認殺意；法院認定其有殺意且具完全刑事責任能力，於同月判處懲役18年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "＜続・将太よ　神戸・高2刺殺事件　家族の闘い＞(2)懲役18年　異例の長期刑「思いが届いた」",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202603/0020122018.shtml",
+          "publishedAt": "2026-03-14",
+          "lang": "ja"
+        },
+        {
+          "title": "Kobe High School Murderer's 18-Year Sentence Upheld",
+          "publisher": "News On Japan（讀賣新聞）",
+          "url": "https://newsonjapan.com/article/146195.php",
+          "publishedAt": "2025-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-20",
+      "datePrecision": "day",
+      "title": "大阪高裁駁回上訴，維持18年刑期",
+      "detail": "辯方主張量刑過重提起上訴，大阪高裁於2025年6月20日駁回，指犯行「極為殘忍、動機毫無道理」，維持一審懲役18年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kobe High School Murderer's 18-Year Sentence Upheld",
+          "publisher": "News On Japan（讀賣新聞）",
+          "url": "https://newsonjapan.com/article/146195.php",
+          "publishedAt": "2025-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10",
+      "datePrecision": "month",
+      "title": "最高裁駁回上告，懲役18年確定",
+      "detail": "最高裁於2025年10月駁回被告上告，一、二審懲役18年的判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "神戸・高2刺殺事件の民事訴訟、男に9640万円賠償命じる　両親の責任は認めず　神戸地裁",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202603/0020142342.shtml",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "datePrecision": "day",
+      "title": "神戶新聞推出連載〈續・將太啊〉",
+      "detail": "神戶新聞自2026年3月13日起刊出連載「續・將太よ　神戶・高2刺殺事件　家族的鬥爭」，回顧逮捕、審判經過與遺族持續追問加害者父母責任的歷程，為2020年連載「將太よ」的續篇。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "＜続・将太よ　神戸・高2刺殺事件　家族の闘い＞(1)逮捕　「なぜ命を奪った」問い続け",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202603/0020118844.shtml",
+          "publishedAt": "2026-03-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "datePrecision": "day",
+      "title": "民事判決：命加害者賠償約9640萬日圓，父母責任不成立",
+      "detail": "遺族5人控告該男子及其父母求償，神戶地裁於2026年3月19日判命男子賠償約9640萬日圓（含遺族慰撫金約9300萬日圓及三名手足共330萬日圓）。法院認為殺人難以預見、母親曾採取帶其就醫等措施，不認定父母違反監督義務；對於母子案發兩天後遷往千葉致破案延遲一事，法院雖認為客觀上助其逃避，但因無證據顯示父母確知其為凶手，亦駁回此部分請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "神戸・高2刺殺事件の民事訴訟、男に9640万円賠償命じる　両親の責任は認めず　神戸地裁",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202603/0020142342.shtml",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的crimeYear（2010）正確。被告因犯案時未成年，依少年法未公開姓名。嫌犯居住地報導不一：MBS記為愛知縣小牧市，神戶新聞2021年報導記為愛知縣豐山町，故正文只寫愛知縣。一審判決確切日期（報導顯示預定6月23日宣判）與最高裁決定日（共同社報導為10月14日付，但該頁已404無法開啟）未能以可開啟來源核實，故用月精度。News On Japan為轉載MBS／讀賣的彙整站，神戶新聞多為付費文章僅能看到前段。民事判決後是否有一方上訴，未找到報導。"
+}

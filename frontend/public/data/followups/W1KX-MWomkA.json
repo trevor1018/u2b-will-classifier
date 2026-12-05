@@ -1,0 +1,104 @@
+{
+  "id": "W1KX-MWomkA",
+  "caseName": "奎克里克礦救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2002年受困的9名礦工全數獲救；影片發布後，礦工Dennis Hall於2022年5月、首位升井的領班Randy Fogle於2026年6月相繼過世。",
+  "events": [
+    {
+      "date": "2002-07-24",
+      "datePrecision": "day",
+      "title": "鑿穿廢棄礦坑引發淹水，9名礦工受困",
+      "detail": "2002年7月24日晚間約9點，賓夕法尼亞州薩默塞特縣Quecreek 1號礦的作業面意外鑿穿1950年代廢棄、積滿水的相鄰礦坑，大量積水湧入，9名礦工被困在地下240多英尺處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miners: 'What took you guys so long?'",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/2002/07/28/Miners-What-took-you-guys-so-long/62581027871875/",
+          "publishedAt": "2002-07-28",
+          "lang": "en"
+        },
+        {
+          "title": "Mine Disaster Investigations 2000",
+          "publisher": "U.S. Mine Safety and Health Administration (MSHA)",
+          "url": "https://www.msha.gov/mine-disaster-investigations-2000",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-07-28",
+      "datePrecision": "day",
+      "title": "受困77小時後9人全數獲救",
+      "detail": "救援人員鑽出救生井，以救生籃將礦工逐一吊上地面；領班Randy Fogle於7月28日凌晨約1點第一個升井，至凌晨2點45分9人全部獲救，受困約77小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miners: 'What took you guys so long?'",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/2002/07/28/Miners-What-took-you-guys-so-long/62581027871875/",
+          "publishedAt": "2002-07-28",
+          "lang": "en"
+        },
+        {
+          "title": "Miner rescued from Quecreek dies at 68",
+          "publisher": "Mon Valley Independent（TribLive）",
+          "url": "https://www.monvalleyindependent.com/2026/06/06/miner-rescued-from-quecreek-dies-at-68/",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-13",
+      "datePrecision": "day",
+      "title": "獲救礦工Dennis Hall過世",
+      "detail": "9名獲救礦工之一的Dennis Hall於2022年5月13日過世，享年68歲，是首位離世的Quecreek獲救礦工。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "6 of 9 miners rescued from Quecreek Mine 20 years ago gather for reunion",
+          "publisher": "FOX 29 Philadelphia (Associated Press)",
+          "url": "https://www.fox29.com/news/6-of-9-miners-rescued-from-quecreek-mine-20-years-ago-gather-for-reunion",
+          "publishedAt": "2022-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-16",
+      "datePrecision": "day",
+      "title": "救援20週年，6名獲救礦工重聚",
+      "detail": "6名獲救礦工與前州長Mark Schweiker於7月16日在薩默塞特縣Jennerstown賽車場重聚，揭開20週年紀念活動序幕，並悼念已故的Dennis Hall。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "6 of 9 miners rescued from Quecreek Mine 20 years ago gather for reunion",
+          "publisher": "FOX 29 Philadelphia (Associated Press)",
+          "url": "https://www.fox29.com/news/6-of-9-miners-rescued-from-quecreek-mine-20-years-ago-gather-for-reunion",
+          "publishedAt": "2022-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "首位升井的領班Randy Fogle過世",
+      "detail": "當年第一個被救上地面的領班Randy Fogle在Windber安寧病房過世，享年68歲。據同為獲救礦工的John Unger表示，他是9人中唯一重返地下採煤工作的人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Miner rescued from Quecreek dies at 68",
+          "publisher": "Mon Valley Independent（TribLive）",
+          "url": "https://www.monvalleyindependent.com/2026/06/06/miner-rescued-from-quecreek-dies-at-68/",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "即2002年賓州Quecreek礦淹水救援事件。Randy Fogle的報導（2026-06-06刊出）只說他「週三」過世，未載確切日期，故以月份精度標示（推測為2026-06-03，未證實）。MSHA事故調查報告PDF無法解析文字，未引用其內容；美國勞工部20週年部落格文章已轉址失效，未引用。TribLive與WPXI原文分別回傳403與地區封鎖，改用轉載的Mon Valley Independent與AP轉載稿。"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "wdt6eE4-PyQ",
+  "caseName": "英吉利海峽漁網發現男子案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手艾伯特·沃克1998年在英國被判謀殺羅納德·普拉特罪成、處無期徒刑，之後移回加拿大服刑；2024年2月加拿大假釋委員會仍駁回他的日間假釋申請，目前未見獲釋的可靠報導。",
+  "events": [
+    {
+      "date": "1990-12",
+      "datePrecision": "month",
+      "title": "加拿大理財顧問沃克捲款潛逃",
+      "detail": "在安大略省伍德斯托克經營理財公司的艾伯特·沃克，被控詐騙安大略西南部居民約320萬加元，1990年12月帶著15歲女兒逃離加拿大，後來被國際刑警組織列為第四號通緝要犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Walker Money Hunt",
+          "publisher": "The Canadian Encyclopedia（原載Maclean's）",
+          "url": "https://thecanadianencyclopedia.ca/en/article/walker-money-hunt",
+          "publishedAt": "1998-07-20",
+          "lang": "en"
+        },
+        {
+          "title": "Fugitive Faces Charge of Murder",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/1996/12/6/19281261/fugitive-faces-charge-of-murder/",
+          "publishedAt": "1996-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-07-20",
+      "datePrecision": "day",
+      "title": "沃克在德文郡外海殺害普拉特",
+      "detail": "化名「羅納德·普拉特」在英國生活的沃克，把真正的普拉特誘至德文郡出海，將他打昏後在腰間綁上約4.5公斤的船錨，丟入海中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Walker Money Hunt",
+          "publisher": "The Canadian Encyclopedia（原載Maclean's）",
+          "url": "https://thecanadianencyclopedia.ca/en/article/walker-money-hunt",
+          "publishedAt": "1998-07-20",
+          "lang": "en"
+        },
+        {
+          "title": "Interpol fugitive jailed for murder",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/interpol-fugitive-jailed-for-murder-1.170593",
+          "publishedAt": "1998-07-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-07-28",
+      "datePrecision": "day",
+      "title": "漁民在英吉利海峽撈起遺體",
+      "detail": "八天後，漁民在離岸約10公里處的漁網中撈到遺體與船錨。警方起初懷疑是自殺，花了約兩個月試圖以齒科紀錄和刺青確認身分，最後靠死者腕上Rolex錶的登記編號查出是普拉特。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Walker Money Hunt",
+          "publisher": "The Canadian Encyclopedia（原載Maclean's）",
+          "url": "https://thecanadianencyclopedia.ca/en/article/walker-money-hunt",
+          "publishedAt": "1998-07-20",
+          "lang": "en"
+        },
+        {
+          "title": "Fugitive Faces Charge of Murder",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/1996/12/6/19281261/fugitive-faces-charge-of-murder/",
+          "publishedAt": "1996-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-10-31",
+      "datePrecision": "day",
+      "title": "沃克以化名被英國警方逮捕",
+      "detail": "英國警方於1996年10月31日逮捕以化名生活的沃克，經加方協助確認身分，並查扣大量現金、金條、油畫及帆船；12月他以本名被控謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fugitive Faces Charge of Murder",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/1996/12/6/19281261/fugitive-faces-charge-of-murder/",
+          "publishedAt": "1996-12-06",
+          "lang": "en"
+        },
+        {
+          "title": "Walker Money Hunt",
+          "publisher": "The Canadian Encyclopedia（原載Maclean's）",
+          "url": "https://thecanadianencyclopedia.ca/en/article/walker-money-hunt",
+          "publishedAt": "1998-07-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-07",
+      "datePrecision": "month",
+      "title": "謀殺罪成立，判處無期徒刑",
+      "detail": "1998年6月22日起在埃克塞特受審，陪審團僅商議約兩小時即裁定沃克謀殺罪成立，判處無期徒刑。法官稱這是經過周密策劃的殺人，並預估他約需服刑20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Interpol fugitive jailed for murder",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/interpol-fugitive-jailed-for-murder-1.170593",
+          "publishedAt": "1998-07-07",
+          "lang": "en"
+        },
+        {
+          "title": "Walker Money Hunt",
+          "publisher": "The Canadian Encyclopedia（原載Maclean's）",
+          "url": "https://thecanadianencyclopedia.ca/en/article/walker-money-hunt",
+          "publishedAt": "1998-07-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02",
+      "datePrecision": "month",
+      "title": "加拿大假釋委員會駁回沃克的假釋申請",
+      "detail": "78歲、在卑詩省監獄服刑的沃克申請假釋遭加拿大假釋委員會駁回，理由是他從未完全承擔罪責。報導指他此前曾獲准數次戒護外出，2023年也參加過為期兩個月的無戒護課程。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Conman Albert Walker denied parole in British Columbia",
+          "publisher": "Ground News（彙整Brantford Expositor、London Free Press、Simcoe Reformer報導）",
+          "url": "https://ground.news/article/conman-albert-walker-denied-parole-in-british-columbia",
+          "publishedAt": "2024-02-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依「1996年、英吉利海峽、漁網中發現男子」比對，即為Albert Walker殺害Ronald Platt案（又稱「Rolex Killer」）。遺體撈起日1996-07-28是由Maclean's所寫「7月20日行兇、八天後撈起」推算而來。AP報導把死者誤寫為「Joseph Platt」。Irish Times寫審判在「a court in Essex」，與Maclean's寫的埃克塞特（Exeter）不一致，一般資料都寫埃克塞特刑事法院。2024年2月駁回假釋一事，Castanet、Times Colonist（PressReader）、Simcoe Reformer等原始報導都無法開啟（403或被擋），只能引用Ground News對這些報導的彙整，可靠性較弱。搜尋結果另提到2023年6月London Free Press報導他曾獲日間假釋、假釋委員會申訴庭也維持了駁回決定，以及他2005年移回加拿大服刑，但都未能開啟驗證，因此未列為事件。2024年以後沒有找到新的可靠報導。"
+}

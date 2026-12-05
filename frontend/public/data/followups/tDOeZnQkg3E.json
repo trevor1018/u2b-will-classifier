@@ -1,0 +1,146 @@
+{
+  "id": "tDOeZnQkg3E",
+  "caseName": "女子露營失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "蘇珊·鮑威爾（Susan Powell）至今仍未尋獲；2022年私人搜索隊在礦坑找到的骨頭經檢驗並非人骨；她父母控告華盛頓州政府的案件，上訴法院於2023年恢復9,850萬美元的陪審團賠償判決。",
+  "events": [
+    {
+      "date": "2009-12-07",
+      "datePrecision": "day",
+      "title": "猶他州母親蘇珊·鮑威爾被報失蹤",
+      "detail": "蘇珊·鮑威爾最後一次被看到是2009年12月6日，隔天因孩子沒去托兒所而被家人報警失蹤。丈夫喬許·鮑威爾聲稱當晚臨時帶兩個兒子到猶他州西部沙漠露營。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Cold': Susan Powell's parents still hold sense of hope 10 years after",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/46687193/cold-susan-powells-parents-still-hold-sense-of-hope-10-years-after",
+          "publishedAt": "2019-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-02-05",
+      "datePrecision": "day",
+      "title": "丈夫喬許殺害兩子後自殺",
+      "detail": "喬許·鮑威爾在一次有社工監督的探視中，於華盛頓州格雷厄姆的租屋處攻擊兩個兒子並縱火，父子三人身亡。喬許始終未因妻子失蹤被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Cold': Susan Powell's parents still hold sense of hope 10 years after",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/46687193/cold-susan-powells-parents-still-hold-sense-of-hope-10-years-after",
+          "publishedAt": "2019-12-06",
+          "lang": "en"
+        },
+        {
+          "title": "Washington state appeals court reinstates jury's $98.5M verdict for Susan Powell's parents",
+          "publisher": "KOMO News",
+          "url": "https://komonews.com/news/local/susan-cox-powell-husband-father-josh-parents-chuck-judy-two-boys-charlie-braden-murdered-washington-state-department-social-health-services-dshs-negligent-jury-awarded-98-million-damages-pierce-county-appeals-court-disappearance-missing-person-homicide",
+          "publishedAt": "2023-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-05-16",
+      "datePrecision": "day",
+      "title": "奧勒岡搜索無果，警方稱案件可能轉為懸案",
+      "detail": "西谷市警方依線報搜索奧勒岡州塞勒姆附近鮑威爾家親戚約180英畝的土地，一無所獲；副局長表示已沒有其他可追查的線索，案件很可能成為懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Search for Susan Powell ends in Oregon — and overall search may be done, too",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/25203559/susan-powell-disappearance-likely-to-become-cold-case-police-say",
+          "publishedAt": "2013-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-04-03",
+      "datePrecision": "day",
+      "title": "「藏屍堅果油灰洞」說法遭否定",
+      "detail": "警方曾接獲多則線報稱蘇珊遺體可能在堅果油灰洞（Nutty Putty Cave）。但該洞在2009年11月John Jones受困身亡後，已於12月1日爆破、12月2日灌入混凝土封閉，而蘇珊在封洞後仍被看到活著，猶他郡警方表示此說法可能性為零。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Cold': Theory of Susan Powell in Nutty Putty Cave debunked",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/46523673/cold-theory-of-susan-powell-in-nutty-putty-cave-debunked",
+          "publishedAt": "2019-04-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-31",
+      "datePrecision": "day",
+      "title": "陪審團判華州社服部門須為兩孫之死負責",
+      "detail": "皮爾斯郡陪審團裁定華盛頓州社會與衛生服務部（DSHS）對兩名男孩之死負有部分責任，判賠約9,800萬美元給兩人的遺產；此案由蘇珊的父母提起。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jury rules Washington state liable in Susan Cox Powell boys' deaths",
+          "publisher": "The Salt Lake Tribune",
+          "url": "https://www.sltrib.com/news/nation-world/2020/07/31/jury-rules-washington",
+          "publishedAt": "2020-07-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-08",
+      "datePrecision": "day",
+      "title": "私人搜索隊在西部沙漠礦坑尋獲骨頭與衣物",
+      "detail": "私人搜索隊在猶他州西部沙漠一處廢棄礦坑底部找到骨頭與破損的褲子，蘇珊的父親查克·考克斯親赴現場，表示「相當有信心」可能是女兒的遺骸，但也承認需等待鑑定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Susan Powell's father 'confident' some of Susan's remains have been discovered",
+          "publisher": "KUTV",
+          "url": "https://kutv.com/news/local/susan-powells-father-confident-some-of-susans-remains-have-been-discovered",
+          "publishedAt": "2022-02-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-24",
+      "datePrecision": "day",
+      "title": "鑑定確認礦坑骨頭不是人骨",
+      "detail": "查克·考克斯表示，DNA檢驗顯示礦坑中的骨頭不是人類的，同處找到的褲子上驗出男性DNA；西谷市警方已介入後續調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bones found in Utah mine not Susan Powell's, father says",
+          "publisher": "KING 5",
+          "url": "https://www.king5.com/article/news/crime/bones-found-utah-mine-not-susan-powell/281-36f58ba9-39e4-4700-9529-1726d296f401",
+          "publishedAt": "2022-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-18",
+      "datePrecision": "day",
+      "title": "華州上訴法院恢復9,850萬美元全額判賠",
+      "detail": "華盛頓州上訴法院第二分庭維持陪審團認定DSHS有過失的裁決，並全額恢復9,850萬美元賠償（先前一審法官已將金額大幅下調）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Washington state appeals court reinstates jury's $98.5M verdict for Susan Powell's parents",
+          "publisher": "KOMO News",
+          "url": "https://komonews.com/news/local/susan-cox-powell-husband-father-josh-parents-chuck-judy-two-boys-charlie-braden-murdered-washington-state-department-social-health-services-dshs-negligent-jury-awarded-98-million-damages-pierce-county-appeals-court-disappearance-missing-person-homicide",
+          "publishedAt": "2023-04-18",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（女子與家人外出露營時失蹤、有人認為她在堅果油灰洞）判定為Susan Powell案；實際上是丈夫聲稱帶孩子去露營，蘇珊本人留在家中後失蹤。TSV的「女子與家人外出露營時失蹤」是影片的簡化說法。2022-02-08為KUTV照片說明標示的物品尋獲日期，KUTV報導本身發布於2022-02-11。陪審團判賠金額各報導寫9,800萬或9,850萬美元（另有說法稱原裁決總額1.15億、調整後9,850萬）；一審法官Stanley Rumbaugh於2020年將金額降至約3,280萬美元（出自搜尋結果摘要，未另行開啟查證，故未列為事件）。2023年上訴判決後州政府是否再上訴到華州最高法院、最終是否付款，沒有找到可靠報導。也沒有找到2024–2026年的可靠新報導。"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "caYu4M-4gYE",
+  "caseName": "泰國龜島海灘謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩名緬甸移工Zaw Lin與Win Zaw Htun（Wai Phyo）的死刑已於2020年經王室特赦減為無期徒刑，仍在泰國服刑並堅稱無罪；2024年辯方尋求減刑未獲改變，查無重審或釋放的可靠報導。",
+  "events": [
+    {
+      "date": "2014-09-15",
+      "datePrecision": "day",
+      "title": "兩名英國背包客陳屍龜島海灘",
+      "detail": "2014年9月15日早晨，英國遊客Hannah Witheridge（23歲）與David Miller（24歲）被發現陳屍於泰國龜島（Koh Tao）海灘，兩人頭部重創，Miller被擊傷後溺斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 confess to murders of British tourists in Thailand",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/2-confess-to-murders-of-british-tourists-in-thailand",
+          "publishedAt": "2014-10-02",
+          "lang": "en"
+        },
+        {
+          "title": "Death sentences stand for Myanmar men in Britons’ murders",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/8/29/death-sentences-stand-for-myanmar-men-in-britons-murders",
+          "publishedAt": "2019-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-10-02",
+      "datePrecision": "day",
+      "title": "警方宣布兩名緬甸移工認罪",
+      "detail": "泰國警方宣布拘留三名緬甸移工問訊，其中兩人認罪，並稱兩人DNA與被害人身上採得的證據相符；警方先前曾向島上逾百名男子採集DNA。兩人其後翻供，稱遭刑求逼供。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 confess to murders of British tourists in Thailand",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/2-confess-to-murders-of-british-tourists-in-thailand",
+          "publishedAt": "2014-10-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-12",
+      "datePrecision": "month",
+      "title": "一審判處兩人死刑",
+      "detail": "2015年12月，蘇梅島法院判處Zaw Lin與Win Zaw Htun（又名Wai Phyo）謀殺罪名成立並判處死刑，Witheridge另遭性侵。辯方質疑認罪供詞與DNA採證程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thai Supreme Court Upholds Death Sentence for Two Myanmar Migrants Convicted of Murdering British Tourists",
+          "publisher": "Radio Free Asia",
+          "url": "https://rfa.org/english/news/myanmar/myanmar-thailand-tourist-murder-appeal-08292019161737.html",
+          "publishedAt": "2019-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-03",
+      "datePrecision": "month",
+      "title": "第八區上訴法院維持死刑",
+      "detail": "2017年3月，泰國第八區上訴法院維持兩人的死刑判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thai Supreme Court Upholds Death Sentence for Two Myanmar Migrants Convicted of Murdering British Tourists",
+          "publisher": "Radio Free Asia",
+          "url": "https://rfa.org/english/news/myanmar/myanmar-thailand-tourist-murder-appeal-08292019161737.html",
+          "publishedAt": "2019-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-08-29",
+      "datePrecision": "day",
+      "title": "最高法院定讞維持死刑",
+      "detail": "泰國最高法院維持死刑，認定鑑識與手機證據支持原判，駁回刑求與證據處理不當的主張；辯方表示將在60天內向國王請求特赦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Death sentences stand for Myanmar men in Britons’ murders",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/8/29/death-sentences-stand-for-myanmar-men-in-britons-murders",
+          "publishedAt": "2019-08-29",
+          "lang": "en"
+        },
+        {
+          "title": "Thai Supreme Court Upholds Death Sentence for Two Myanmar Migrants Convicted of Murdering British Tourists",
+          "publisher": "Radio Free Asia",
+          "url": "https://rfa.org/english/news/myanmar/myanmar-thailand-tourist-murder-appeal-08292019161737.html",
+          "publishedAt": "2019-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-08-14",
+      "datePrecision": "day",
+      "title": "王室特赦令將死刑減為無期徒刑",
+      "detail": "泰王瑪哈·瓦吉拉隆功為慶祝生日頒布的大赦令於2020年8月14日刊登《皇家公報》生效，涵蓋數千名囚犯，兩人死刑因此減為無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thailand commutes death sentences for two men over killings of UK tourists",
+          "publisher": "Irish Examiner (AP)",
+          "url": "https://www.irishexaminer.com/world/arid-40032545.html",
+          "publishedAt": "2020-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-02",
+      "datePrecision": "day",
+      "title": "兩人致信當局再求申訴，減刑未獲改變",
+      "detail": "Thaiger報導，兩人在案發近10年後仍堅稱無罪，致信泰國當局申訴，Zaw Lin並要求律師團隊再提上訴；辯方1月曾向當局詢問減刑進度，獲告知刑滿日期不變。辯方顧問表示，除非出現可信的新證人或新證據，否則難以進一步申訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "British backpacker murderers make fresh appeal against sentence (video)",
+          "publisher": "The Thaiger",
+          "url": "https://thethaiger.com/hot-news/crime/british-backpacker-murderers-make-fresh-appeal-against-sentence-video",
+          "publishedAt": "2024-04-02",
+          "lang": "en"
+        },
+        {
+          "title": "Killers of of Hannah Witheridge insist innocence in letters",
+          "publisher": "Great Yarmouth Mercury",
+          "url": "https://greatyarmouthmercury.co.uk/news/24225085.killers-hannah-witheridge-insist-innocence-letters",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2022-07-19。影片後唯一可靠的新進展為2024年4月兩人透過信件（Daily Mirror取得）再度喊冤、求重審，及辯方1月詢問減刑被告知刑滿日期不變；Great Yarmouth Mercury頁面未標示日期，依內容（服刑近10年、兩人29歲）應同為2024年報導。未找到2025–2026年假釋、再減刑、重審或釋放的可靠報導（含泰文搜尋）。被告第二人英文名有Win Zaw Htun / Win Zaw Tun / Wai Phyo等寫法，AP內文與圖說亦不一致。蘇梅島一審判決日（2015-12-24）與上訴判決月份：Khaosod、Irrawaddy等原始報導無法開啟（403），故以RFA的月份精度為準。"
+}

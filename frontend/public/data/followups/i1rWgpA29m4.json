@@ -1,0 +1,130 @@
+{
+  "id": "i1rWgpA29m4",
+  "caseName": "長崎佐賀殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已定讞：主犯外尾計夫的死刑於2008年由最高法院確定，至查核日止未見執行報導；山口礼子（後改姓水田）二審減為無期徒刑，2005年確定。影片發布後未找到新的可靠報導。",
+  "events": [
+    {
+      "date": "1992-09",
+      "datePrecision": "month",
+      "title": "丈夫在佐賀縣太良町海邊溺斃",
+      "detail": "前保險業務員山口礼子與情夫、古美術商外尾計夫共謀，讓山口的丈夫克彥（38歲）服下安眠藥後推入佐賀縣太良町海中溺死，詐領約9,870萬日圓保險金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "連続保険金殺人 山口被告無期確定へ 最高裁 上告棄却を決定",
+          "publisher": "西日本新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20051027050247/http://www.nishinippon.co.jp/media/news/news-today/morning_news004.html",
+          "publishedAt": "2005-10-27",
+          "lang": "ja"
+        },
+        {
+          "title": "山口、外尾両被告に死刑 長崎地裁 25年ぶり極刑判決",
+          "publisher": "長崎新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20030301083121/https://www.nagasaki-np.co.jp/press/gougai/20030131/",
+          "publishedAt": "2003-01-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1998-10-27",
+      "datePrecision": "day",
+      "title": "16歲次子在長崎縣小長井町港邊溺斃",
+      "detail": "1998年10月26日晚，兩人以撈烏賊為由把山口的次子吉則（16歲，高中生）帶到長崎縣小長井町（今諫早市）岸壁並推落海中，27日凌晨尋獲遺體。警方因現場不像會溺斃之處、遺體掙扎傷痕少而送解剖，驗出含催眠成分的感冒藥，並查出死者投保數千萬日圓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "保険金殺人：高校生の息子を水死させる、母親を逮捕",
+          "publisher": "毎日新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20010223073829/http://www.mainichi.co.jp/news/selection/archive/199908/30/0831m087-400.html",
+          "publishedAt": "1999-08-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999-08-30",
+      "datePrecision": "day",
+      "title": "長崎縣警逮捕兩人",
+      "detail": "長崎縣警以殺害次子的殺人嫌疑，先於8月26日晚逮捕外尾計夫（52歲），取得佐證後於30日逮捕母親山口礼子（40歲）；兩人都背負約1,000萬日圓的消費金融債務。同年9月兩人再因殺害丈夫被逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "保険金殺人：高校生の息子を水死させる、母親を逮捕",
+          "publisher": "毎日新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20010223073829/http://www.mainichi.co.jp/news/selection/archive/199908/30/0831m087-400.html",
+          "publishedAt": "1999-08-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2003-01-31",
+      "datePrecision": "day",
+      "title": "長崎地方法院判兩人死刑",
+      "detail": "長崎地院（山本惠三審判長）依求刑判處兩人死刑，是該院25年來首件死刑判決；判決認定殺夫部分山口的責任遠大於外尾，殺子部分則兩人缺一不可、責任無輕重之分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "山口、外尾両被告に死刑 長崎地裁 25年ぶり極刑判決",
+          "publisher": "長崎新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20030301083121/https://www.nagasaki-np.co.jp/press/gougai/20030131/",
+          "publishedAt": "2003-01-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-05-21",
+      "datePrecision": "day",
+      "title": "福岡高院將山口改判無期徒刑",
+      "detail": "福岡高等法院（虎井寧夫審判長）撤銷山口的一審死刑判決、改判無期徒刑，理由是她在殺害次子一事上本身沒有動機，且多次暗中妨礙犯行；外尾的死刑判決則維持、上訴駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "元看護助手を無期に減刑 連続保険金殺人高裁判決",
+          "publisher": "長崎新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20050309002822/http://www.nagasaki-np.co.jp/news/kako/200405/22.html",
+          "publishedAt": "2004-05-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2005-10-25",
+      "datePrecision": "day",
+      "title": "最高法院駁回山口上訴，無期徒刑確定",
+      "detail": "最高法院第一小法庭駁回山口（已改姓水田）的上訴，二審無期徒刑確定；檢方未提上訴。二審認為兩人角色相當，但考量其長子等人不希望判處極刑等因素，認為其人性與更生可能性有可斟酌之處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "連続保険金殺人 山口被告無期確定へ 最高裁 上告棄却を決定",
+          "publisher": "西日本新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20051027050247/http://www.nishinippon.co.jp/media/news/news-today/morning_news004.html",
+          "publishedAt": "2005-10-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2008-01-31",
+      "datePrecision": "day",
+      "title": "最高法院駁回外尾上訴，死刑確定",
+      "detail": "最高法院第一小法庭（涌井紀夫審判長）以「不顧人之痛苦與生命之重、極為惡劣的犯行，死刑實屬不得已」駁回外尾計夫（60歲）的上訴，其死刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "佐賀・長崎の保険金殺人、古物商の男の死刑確定へ",
+          "publisher": "読売新聞（Wayback Machine 存檔）",
+          "url": "https://web.archive.org/web/20080131130002/https://www.yomiuri.co.jp/national/news/20080131-OYT1T00309.htm",
+          "publishedAt": "2008-01-31",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2024-09-17。日文與英文搜尋均未找到外尾計夫死刑執行、在押死亡或聲請再審的可靠報導；日本在影片發布後的執行案（2025年6月）並非本案。日文維基百科（僅作線索）記載外尾截至2020年9月仍關押於福岡拘置所。所引報導皆為原媒體網頁的 Wayback Machine 存檔（原網址已失效），內容已逐一開啟核對。日期差異：日文維基百科稱外尾於1999-08-30與山口同日被捕，但毎日新聞報導外尾於8月26日晚先被捕、山口於30日被捕，此處依毎日新聞。保險金額各報導略有出入（讀賣約9,900萬日圓、西日本新聞約9,870萬日圓）。搜尋結果摘要中英文 Japan Times 報導（網站阻擋擷取，未能開啟）將殺夫日期寫作1992年9月11日，日文維基百科則寫9月10日，故以月精度記錄。"
+}

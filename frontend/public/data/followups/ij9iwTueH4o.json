@@ -1,0 +1,89 @@
+{
+  "id": "ij9iwTueH4o",
+  "caseName": "印度山脈隧道坍塌事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "41名受困工人已於2023年11月28日全數獲救；隧道於2025年4月貫通，2026年2月報導指土建工程約完成九成，預計2027年初通車。",
+  "events": [
+    {
+      "date": "2023-11-12",
+      "datePrecision": "day",
+      "title": "施工中的錫爾克亞拉隧道部分坍塌，41名工人受困",
+      "detail": "北阿坎德邦北方卡西縣（Uttarkashi）施工中的Silkyara Bend–Barkot公路隧道於2023年11月12日早上部分坍塌，41名工人被困在隧道內。受困區段仍有電力與飲水，物資經由4英寸管線送入。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Silkyara tunnel achieves breakthrough; Dhami says it will be renamed after Baba Baukhnag",
+          "publisher": "The Week (PTI)",
+          "url": "https://www.theweek.in/wire-updates/national/2025/04/16/des25-ukd-silkyara-breakthrough.html",
+          "publishedAt": "2025-04-16",
+          "lang": "en"
+        },
+        {
+          "title": "Silkyara Tunnel In Uttarkashi, Where 41 Workers Were Trapped After 2023 Landslide, To Open Early 2027",
+          "publisher": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/silkyara-tunnel-in-uttarkashi-where-41-workers-were-trapped-after-2023-landslide-to-open-early-2027-enn26020904299",
+          "publishedAt": "2026-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-28",
+      "datePrecision": "day",
+      "title": "鼠洞礦工人工挖通最後一段，41人全數獲救",
+      "detail": "經過17天救援，鑽孔機在瓦礫中損壞後，約12名「鼠洞礦工」以人工方式在不到24小時內挖通最後約10公尺，41名工人於11月28日全數平安救出。國家災害管理局成員稱讚他們的表現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rat-hole miners' talent, experience come in handy in rescue of 41 trapped workers at Silkyara",
+          "publisher": "The Arunachal Times (PTI)",
+          "url": "https://archive.arunachaltimes.in/index.php/2023/11/29/rat-hole-miners-talent-experience-come-in-handy-in-rescue-of-41-trapped-workers-at-silkyara/",
+          "publishedAt": "2023-11-29",
+          "lang": "en"
+        },
+        {
+          "title": "Silkyara Tunnel In Uttarkashi, Where 41 Workers Were Trapped After 2023 Landslide, To Open Early 2027",
+          "publisher": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/silkyara-tunnel-in-uttarkashi-where-41-workers-were-trapped-after-2023-landslide-to-open-early-2027-enn26020904299",
+          "publishedAt": "2026-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "datePrecision": "day",
+      "title": "隧道雙向貫通，邦首席部長宣布將以神祇更名",
+      "detail": "2025年4月16日，全長4.531公里、造價約853億盧比（853 crore）的隧道兩端掘進完成，隧道口的Baba Baukhnag神廟同日舉行開光。首席部長達米（Pushkar Singh Dhami）表示將推動以該神祇為隧道命名；國家公路基礎建設開發公司（NHIDCL）總經理稱還需15至18個月才能全面通車，41名獲救工人中有15至16人仍在工地工作。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Silkyara tunnel achieves breakthrough; Dhami says it will be renamed after Baba Baukhnag",
+          "publisher": "The Week (PTI)",
+          "url": "https://www.theweek.in/wire-updates/national/2025/04/16/des25-ukd-silkyara-breakthrough.html",
+          "publishedAt": "2025-04-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-09",
+      "datePrecision": "day",
+      "title": "報導指土建完成約九成，預計2027年初通車",
+      "detail": "ETV Bharat報導，承包商Navayuga的專案人員表示隧道土建工程約完成90%，電氣工程已開始，預計2027年1至2月通車；報導並指事故後工程曾停工約6個月，經科學評估與技術調查後才復工。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Silkyara Tunnel In Uttarkashi, Where 41 Workers Were Trapped After 2023 Landslide, To Open Early 2027",
+          "publisher": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/silkyara-tunnel-in-uttarkashi-where-41-workers-were-trapped-after-2023-landslide-to-open-early-2027-enn26020904299",
+          "publishedAt": "2026-02-09",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "即2023年北阿坎德邦Silkyara隧道坍塌救援事件。工程造價來源不一：PTI（2025-04）稱約853 crore盧比，ETV Bharat（2026-02）稱1,384 crore盧比，可能是計算口徑或預算調整不同。更名僅為首席部長宣示，未找到正式完成更名的可靠報導。NHIDCL官網狀態頁因憑證錯誤無法開啟，搜尋摘要顯示其預計完工日為2027-03-31，但未經親自開啟核實，故未引用。BBC與ThePrint頁面無法抓取，未引用。截至2026-12-06未找到正式通車的報導。"
+}

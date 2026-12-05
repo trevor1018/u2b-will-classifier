@@ -1,0 +1,149 @@
+{
+  "id": "omwY8tupmSM",
+  "caseName": "陳寶蘭陳寶珍姐妹失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告岩崎龍也經發回重審改判無期徒刑，最高裁已於2023年10月11日駁回上告而定讞；影片發布後未見新的司法或調查進展。",
+  "events": [
+    {
+      "date": "2017-07-06",
+      "datePrecision": "day",
+      "title": "旅日福建姊妹在橫濱住處失聯",
+      "detail": "住在橫濱市的福建籍姊妹陳寶蘭（25歲）與陳寶珍（22歲）於2017年7月6日起失聯，家人朋友報警。監視器拍到一名男子當天進入姊妹住處，隔天拖著行李箱等物品離開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "奇案解密｜旅日福建姊妹花遭殺屍塞行李篋  控方：有人提議假結婚兇手感被利用",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/china-topics/3542136/",
+          "publishedAt": "2026-02-08",
+          "lang": "zh"
+        },
+        {
+          "title": "Man jailed for 23 years for killing Chinese sisters",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/3d3d514e3251544f78457a6333566d54/index.html",
+          "publishedAt": "2018-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-13",
+      "datePrecision": "day",
+      "title": "警方在神奈川山林尋獲兩姊妹遺體",
+      "detail": "警方鎖定常去姊妹打工餐廳的熟客岩崎龍也，並因其車輛曾到過神奈川縣山區而大規模搜山，於7月13日深夜在山林中尋獲裝在行李箱內的兩人遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "奇案解密｜旅日福建姊妹花遭殺屍塞行李篋  控方：有人提議假結婚兇手感被利用",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/china-topics/3542136/",
+          "publishedAt": "2026-02-08",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-16",
+      "datePrecision": "day",
+      "title": "熟人岩崎龍也遭警方拘捕",
+      "detail": "警方於7月16日拘捕與姊妹相識、對姊姊有好感的岩崎龍也（當時39歲）。他始終否認犯行，辯稱只是配合姊妹「假裝失蹤」的計畫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man jailed for 23 years for killing Chinese sisters",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/3d3d514e3251544f78457a6333566d54/index.html",
+          "publishedAt": "2018-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-20",
+      "datePrecision": "day",
+      "title": "橫濱地裁一審判處懲役23年（求刑死刑）",
+      "detail": "橫濱地裁裁判員審判認定犯行出於「強固的殺意」，但以計畫性不足等理由未採納檢方的死刑求刑，判處懲役23年；辯方當日上訴，檢方亦上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "中国人姉妹殺害 知人の男に懲役23年　横浜地裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO33195100Q8A720C1CC0000/",
+          "publishedAt": "2018-07-20",
+          "lang": "ja"
+        },
+        {
+          "title": "令和4年（あ）第655号 住居侵入、殺人、死体遺棄被告事件 決定",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92421.pdf",
+          "publishedAt": "2023-10-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-01-29",
+      "datePrecision": "day",
+      "title": "東京高裁撤銷一審發回重審，最高裁駁回被告上告",
+      "detail": "東京高裁認定一審使用不適當的量刑資料而誤判量刑傾向，撤銷懲役23年判決並發回橫濱地裁；被告上告後，最高裁第三小法庭於2020年1月29日駁回，確定須重新進行裁判員審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "中国人姉妹殺害、再び裁判員審理　差し戻し判決確定へ",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO55081430R30C20A1CE0000/",
+          "publishedAt": "2020-01-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-19",
+      "datePrecision": "day",
+      "title": "發回重審改判無期徒刑，東京高裁維持",
+      "detail": "發回重審的橫濱地裁認定前次二審對其為凶手的判斷具拘束力，判處無期徒刑；被告再上訴，東京高裁於2022年4月19日駁回，維持無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和4年（あ）第655号 住居侵入、殺人、死体遺棄被告事件 決定",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92421.pdf",
+          "publishedAt": "2023-10-11",
+          "lang": "ja"
+        },
+        {
+          "title": "裁判例結果詳細（令和4(あ)655）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/hanrei/92421/detail2/index.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-11",
+      "datePrecision": "day",
+      "title": "最高裁駁回上告，無期徒刑定讞",
+      "detail": "被告主張發回重審禁止其爭執犯人性、侵害受審權利，最高裁第一小法庭全員一致駁回，認定二審發回判決的拘束力及於作為量刑前提的犯人性判斷，無期徒刑確定。此決定收錄於最高裁刑事判例集。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和4年（あ）第655号 住居侵入、殺人、死体遺棄被告事件 決定",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92421.pdf",
+          "publishedAt": "2023-10-11",
+          "lang": "ja"
+        },
+        {
+          "title": "最高裁において関与した主要な裁判（安浪裁判官）（令和5年）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/saikosai/about/saibankan/yasunami_05/index.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV的city（橫濱市）與crimeYear（2017）正確；案件已於2023年定讞，影片（2025-08-05）發布時即已結案。影片發布後僅找到星島頭條2026年2月的回顧專題（無新資訊），未找到新的司法或調查進展，故noFollowupFound為true。最高裁決定書以A、B匿名表示被害人，與本案的對應依據為：懲役23年→高裁以量刑資料不當發回→最高裁駁回→重審無期徒刑→高裁2022-04-19維持，與日經及多家媒體報導的經過完全一致。發回重審的橫濱地裁判決日期（搜尋摘要顯示約2021年9月）無法開啟可靠來源核實，故併入2022-04-19事件敘述。被告姓名寫法有「岩崎竜也」「岩嵜竜也」之別。"
+}

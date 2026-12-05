@@ -1,0 +1,183 @@
+{
+  "id": "yjUs6ms_ki8",
+  "caseName": "義大利雅拉失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "馬西莫·博塞蒂的無期徒刑已於2018年經最高法院確定；辯方2025年取得DNA資料並在2026年申請重驗證物，但貝加莫重罪法院於2026年10月5日駁回，辯方仍表示將爭取再審。",
+  "events": [
+    {
+      "date": "2010-11-26",
+      "datePrecision": "day",
+      "title": "13歲體操少女雅拉失蹤",
+      "detail": "2010年11月26日晚間，13歲的雅拉·甘比拉西奧在貝加莫省布雷姆巴泰迪索普拉（Brembate di Sopra）離開體育館後失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Yara Gambirasio, Bossetti a 10 anni dall'arresto non si arrende: \"Sono innocente\"",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/omicidio-yara-decennale-arresto-bossetti-dieci-bd8e9312",
+          "publishedAt": "2024-06-15",
+          "lang": "it"
+        },
+        {
+          "title": "Bossetti, confermato ergastolo",
+          "publisher": "RSI",
+          "url": "https://www.rsi.ch/info/mondo/Bossetti-confermato-ergastolo--1026630.html",
+          "publishedAt": "2017-07-18",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2011-02-26",
+      "datePrecision": "day",
+      "title": "遺體在奇尼奧洛多伊索拉田野中尋獲",
+      "detail": "失蹤三個月後，雅拉的遺體在奇尼奧洛多伊索拉（Chignolo d'Isola）的田野中被發現；其內衣上驗出一名未知男性的DNA，被稱為「Ignoto 1」（無名氏1號）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Yara, la Cassazione conferma l'ergastolo per Bossetti",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/yara-bossetti-cassazione-9153e755",
+          "publishedAt": "2018-10-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-16",
+      "datePrecision": "day",
+      "title": "DNA比對鎖定泥水匠博塞蒂並將其逮捕",
+      "detail": "經大規模DNA篩查，「Ignoto 1」的DNA被比對為馬皮洛（Mapello）的泥水匠馬西莫·博塞蒂，他於2014年6月16日被捕，始終否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Yara Gambirasio, Bossetti a 10 anni dall'arresto non si arrende: \"Sono innocente\"",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/omicidio-yara-decennale-arresto-bossetti-dieci-bd8e9312",
+          "publishedAt": "2024-06-15",
+          "lang": "it"
+        },
+        {
+          "title": "Caso Yara, la Cassazione conferma l'ergastolo per Bossetti",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/yara-bossetti-cassazione-9153e755",
+          "publishedAt": "2018-10-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2016-07-01",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "貝加莫重罪法院於2016年7月1日判處博塞蒂無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Yara, Bossetti condannato: in appello confermato l'ergastolo",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/sentenza-bossetti-3bfae45c",
+          "publishedAt": "2017-07-18",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-17",
+      "datePrecision": "day",
+      "title": "布雷西亞上訴法院維持無期徒刑",
+      "detail": "布雷西亞重罪上訴法院經超過15小時評議，於2017年7月17日維持無期徒刑，判決理由主要依據DNA證據，並認為檢體已耗盡、無須再做鑑定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Yara, Bossetti condannato: in appello confermato l'ergastolo",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/sentenza-bossetti-3bfae45c",
+          "publishedAt": "2017-07-18",
+          "lang": "it"
+        },
+        {
+          "title": "Caso Yara, valida la prova del Dna: \"Bossetti uccise perché respinto\"",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/bossetti-ergastolo-a0bad8a4",
+          "publishedAt": "2017-10-17",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2018-10-12",
+      "datePrecision": "day",
+      "title": "最高法院確定無期徒刑",
+      "detail": "義大利最高法院（Cassazione）駁回辯方上訴，確定博塞蒂無期徒刑；辯方要求重新鑑定DNA及粒線體DNA不符等主張未獲採納。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Yara, la Cassazione conferma l'ergastolo per Bossetti",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/bergamo/cronaca/yara-bossetti-cassazione-9153e755",
+          "publishedAt": "2018-10-12",
+          "lang": "it"
+        },
+        {
+          "title": "Niente nuovi accertamenti per Bossetti: il caso Yara Gambirasio non sarà una \"Garlasco 2\"",
+          "publisher": "La Sicilia",
+          "url": "https://www.lasicilia.it/news/italia-mondo/3079082/niente-nuovi-accertamenti-per-bossetti-il-caso-yara-gambirasio-non-sara-una-garlasco-2.html",
+          "publishedAt": "2026-10-05",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-17",
+      "datePrecision": "day",
+      "title": "法院准許辯方取得DNA資料與高解析照片",
+      "detail": "貝加莫法院於2025年6月17日簽署命令，執行2019年11月重罪法院的裁定，准許辯護律師取得被害人DNA圖譜、約2.5萬份篩查樣本資料及衣物高解析照片，但不含直接接觸實體證物；辯方希望以此為日後申請再審鋪路。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Massimo Bossetti, la difesa avrà dna di Yara Gambirasio: ipotesi revisione processo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2025/06/20/massimo-bossetti-difesa-dna-yara",
+          "publishedAt": "2025-06-20",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-25",
+      "datePrecision": "day",
+      "title": "辯方申請對現存證物進行新鑑定",
+      "detail": "辯護律師依據義大利憲兵科學偵查單位（RIS）帕爾馬分部拍攝的高解析照片，向貝加莫重罪法院申請以新技術重新檢驗現存證物與生物樣本，重點是關鍵的31G20檢體；律師強調此舉並非直接申請再審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Yara Gambirasio, la difesa di Bossetti chiede l'autorizzazione a svolgere nuove accertamenti sui reperti e i campioni biologici esistenti",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/06/25/yara-gambirasio-la-difesa-di-bossetti-chiede-lautorizzazione-a-svolgere-nuove-accertamenti-sui-reperti-e-i-campioni-biologici-esistenti/8430305/",
+          "publishedAt": "2026-06-25",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "datePrecision": "day",
+      "title": "貝加莫重罪法院駁回重驗申請",
+      "detail": "2026年10月5日開庭約兩小時，雅拉父母的律師強烈反對重啟鑑定、表示要避免「第二個加爾拉斯科案」；法院在庭後四小時內駁回辯方申請，2018年的定讞判決不受影響。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Niente nuovi accertamenti per Bossetti: il caso Yara Gambirasio non sarà una \"Garlasco 2\"",
+          "publisher": "La Sicilia",
+          "url": "https://www.lasicilia.it/news/italia-mondo/3079082/niente-nuovi-accertamenti-per-bossetti-il-caso-yara-gambirasio-non-sara-una-garlasco-2.html",
+          "publishedAt": "2026-10-05",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的city（北部小鎮）即布雷姆巴泰迪索普拉；Il Fatto Quotidiano 2026年文章寫成Bonate Sopra，與多數報導不符，採Brembate di Sopra。辯方的DNA污染、檢體鑑定時序等主張屬辯方論點，非已認定事實。搜尋摘要另提到2025年11月18日辯方律師領取含大量電泳圖的硬碟，以及Open 2026年11月30日報導博塞蒂聲稱握有無罪證據、將走再審途徑，但這兩頁無法開啟（Open網站DNS失敗），未列為事件；摘要中關於博塞蒂已出獄的說法也無法核實，未採用。Cassazione曾於2021年及2023年7月26日裁定准許辯方檢視證物（見Il Fatto Quotidiano），屬影片前事件，未單列。"
+}

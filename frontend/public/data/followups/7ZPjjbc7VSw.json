@@ -1,0 +1,82 @@
+{
+  "id": "7ZPjjbc7VSw",
+  "caseName": "348號密室事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已破：Greg Fleniken 是被隔壁349號房電工 Lance Mueller 把玩手槍走火、子彈穿牆擊中致死；Mueller 對過失殺人不抗辯，2012年10月被判10年徒刑。影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2010-09-15",
+      "datePrecision": "day",
+      "title": "石油公司主管陳屍飯店348號房，解剖裁定他殺",
+      "detail": "55歲的 Greg Fleniken 入住德州博蒙特 MCM Eleganté 飯店348號房，當晚死亡、翌日早上被發現。房內無打鬥跡象，警方起初以為是心臟病等自然死亡。法醫 Tommy Brown 解剖發現肋骨與胸骨骨折、心臟與肝臟撕裂但體表無瘀傷，裁定為死因不明的他殺；陰囊上一處深紫色傷口後來才被確認是子彈射入口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "What Caused This Man's Mysterious Death in a Texas Hotel Room?",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/caused-mans-mysterious-death-texas-hotel-room/story?id=20656854",
+          "publishedAt": "2013-10-23",
+          "lang": "en"
+        },
+        {
+          "title": "Police Thought Man in Room 348 Died of Natural Causes. The Truth Was Buried Inside His Body",
+          "publisher": "People（AOL 轉載）",
+          "url": "https://www.aol.com/police-thought-man-room-348-090000044.html",
+          "publishedAt": "2025-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "私家偵探與警探合作找出牆上彈孔",
+      "detail": "遺孀 Susie Fleniken 聘請前紐約警察、前緝毒局探員出身的私家偵探 Ken Brennan，與博蒙特警探 Scott Apple 合作，發現348號房與349號房之間的牆上有一個用牙膏填補的小孔；當時住在349號房的是三名來自威斯康辛州的電工。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police Thought Man in Room 348 Died of Natural Causes. The Truth Was Buried Inside His Body",
+          "publisher": "People（AOL 轉載）",
+          "url": "https://www.aol.com/police-thought-man-room-348-090000044.html",
+          "publishedAt": "2025-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "同房電工供出 Lance Mueller 手槍走火",
+      "detail": "電工 Tim Steinmetz 向調查人員表示，同事 Lance Mueller 當晚炫耀一把9毫米手槍時走火，另一名同事 Trent Pasano 證實此說法；Mueller 其後被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police Thought Man in Room 348 Died of Natural Causes. The Truth Was Buried Inside His Body",
+          "publisher": "People（AOL 轉載）",
+          "url": "https://www.aol.com/police-thought-man-room-348-090000044.html",
+          "publishedAt": "2025-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-10",
+      "datePrecision": "month",
+      "title": "Mueller 不抗辯過失殺人，判刑10年",
+      "detail": "Lance Mueller 對過失殺人罪（manslaughter）提出不抗辯（no contest），2012年10月被判處10年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police Thought Man in Room 348 Died of Natural Causes. The Truth Was Buried Inside His Body",
+          "publisher": "People（AOL 轉載）",
+          "url": "https://www.aol.com/police-thought-man-room-348-090000044.html",
+          "publishedAt": "2025-07-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2025-11-14。搜尋影片後的進展（Mueller 假釋／出獄、民事訴訟結果、新報導）均未找到可靠來源；2026年7月有 Casefile 等 Podcast 重新介紹此案，但只見於 Podcast 彙整網站，不符來源要求，故未列入。「找到彈孔」與「同事供述」的確切時間在可開啟的來源中未載明，依案情發展暫標為2011年（年精度），屬推定。搜尋結果摘要提到 Beaumont Enterprise 報導2012年9月24日不抗辯、10月29日由法官 Layne Walker 判刑，但該報網站付費牆無法開啟，故判刑日期只標到月份。部分報導對 Mueller 年齡（48或50歲）與死亡日期（9月15日或16日）說法不一。有文章依監獄名冊推測 Mueller 約於2022年刑滿出獄，但無可靠來源證實，未採用。"
+}

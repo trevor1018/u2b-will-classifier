@@ -1,0 +1,92 @@
+{
+  "id": "W_koCGrWMtk",
+  "caseName": "貝克街銀行大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1971年倫敦貝克街勞埃德銀行地道竊案已有四人被定罪；英國國家檔案館的警方卷宗主體已於2013年開放，但約700頁摘錄仍封存至2071年。影片後只有2023年電視紀錄節目重新回顧本案，未見新的調查進展。",
+  "events": [
+    {
+      "date": "1971-09-10",
+      "datePrecision": "day",
+      "title": "盜賊挖地道潛入勞埃德銀行金庫",
+      "detail": "1971年9月10日至13日間，竊賊從附近一間商店地下室挖掘地道，打通至倫敦瑪麗勒本區貝克街185號勞埃德銀行（Lloyds Bank）分行金庫，竊走價值約125萬英鎊的現金與珠寶。行竊期間，一名業餘無線電愛好者截聽到劫匪的對講機通話並通報，與蘇格蘭場展開追查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "MEPO 26/418: Benjamin WOLFE, Thomas Gray STEPHEN, Reginald Samuel TUCKER and Anthony GAVIN: convicted of aggravated burglary ... Lloyds Bank, 185 Baker Street",
+          "publisher": "The National Archives (UK)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/C12737947",
+          "lang": "en"
+        },
+        {
+          "title": "Tuesday, Feb. 21: 'History's Greatest Heists With Pierce Brosnan' Revisits the 1971 Lloyds Bank Robbery",
+          "publisher": "Stay Tuned Magazine (Channel Guide Magazine)",
+          "url": "https://staytunedmag.com/tv-news/2023/02/21/historys-greatest-heists-with-pierce-brosnan-baker-street-bank-burglary/",
+          "publishedAt": "2023-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "datePrecision": "year",
+      "title": "四名主嫌以加重竊盜罪被定罪入獄",
+      "detail": "Benjamin Wolfe、Thomas Gray Stephens、Reginald Samuel Tucker與Anthony Gavin四人因本案被判加重竊盜罪成立，Gavin、Stephens、Tucker等人入獄服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "MEPO 26/418: Benjamin WOLFE, Thomas Gray STEPHEN, Reginald Samuel TUCKER and Anthony GAVIN: convicted of aggravated burglary ... Lloyds Bank, 185 Baker Street",
+          "publisher": "The National Archives (UK)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/C12737947",
+          "lang": "en"
+        },
+        {
+          "title": "Princess Margaret Love Affair Reportedly Linked To Bank Robbery For This Reason",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/princess-margaret-love-affair-reportedly-linked-bank-robbery-reason-2745138",
+          "publishedAt": "2018-12-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-14",
+      "datePrecision": "day",
+      "title": "國家檔案館開放警方卷宗，部分摘錄封存至2071年",
+      "detail": "英國國家檔案館的倫敦警察廳卷宗MEPO 26/418（1971–1978年）於2013年6月14日開放查閱；其中約700頁的「封存摘錄」（MEPO 26/418/4）列為不公開，預定2071年1月1日才開放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "MEPO 26/418: Benjamin WOLFE, Thomas Gray STEPHEN, Reginald Samuel TUCKER and Anthony GAVIN: convicted of aggravated burglary ... Lloyds Bank, 185 Baker Street",
+          "publisher": "The National Archives (UK)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/C12737947",
+          "lang": "en"
+        },
+        {
+          "title": "MEPO 26/418/4: Closed extracts",
+          "publisher": "The National Archives (UK)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/C14499699",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-21",
+      "datePrecision": "day",
+      "title": "History頻道紀錄節目重現本案",
+      "detail": "History頻道節目《History's Greatest Heists With Pierce Brosnan》播出〈The Baker Street Bank Burglary〉一集，以重演方式回顧1971年地道竊案與無線電愛好者截聽劫匪通話的經過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Tuesday, Feb. 21: 'History's Greatest Heists With Pierce Brosnan' Revisits the 1971 Lloyds Bank Robbery",
+          "publisher": "Stay Tuned Magazine (Channel Guide Magazine)",
+          "url": "https://staytunedmag.com/tv-news/2023/02/21/historys-greatest-heists-with-pierce-brosnan-baker-street-bank-burglary/",
+          "publishedAt": "2023-02-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2019-12-27。國家檔案館兩筆紀錄的內容是透過Discovery官方API（同一紀錄ID）讀取確認；網頁版需JavaScript。檔案館寫被告姓名為「Thomas Gray STEPHEN」，其他報導多作Stephens。封存摘錄頁數：檔案館紀錄寫約700頁，維基百科寫約800頁，以檔案館為準。定罪時間：維基百科引1973年1月《泰晤士報》，稱1973年1月審判結束、Gavin、Tucker、Stephens各判12年、Wolfe判8年、另兩名被告無罪，但原報導沒有連結，Telegraph、Guardian、Independent相關報導又封鎖抓取，無法查證，因此只寫年份、不寫刑期。業餘無線電愛好者Robert Rowlands的姓名、所謂政府下達D-Notice封口令及瑪格麗特公主照片等傳聞，均未能以可開啟的可靠來源查證（IBTimes僅以傳聞轉述），故未列為事件。2008年電影《The Bank Job》改編自本案，但相關來源無法開啟，未列入。本工作階段WebSearch額度用盡，影片後的新聞（如2021年50週年報導）無法再搜尋。"
+}

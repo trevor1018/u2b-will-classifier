@@ -1,0 +1,103 @@
+{
+  "id": "Lip0h5l0fG4",
+  "caseName": "莉莉·詹姆斯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "因凶嫌保羅·泰森已在案發後輕生，本案無刑事審判；新南威爾斯州驗屍官於2025年11月27日公布調查結果，認定這是有預謀的家庭暴力與性別暴力殺人，並提出防範科技跟蹤與強制控制的建議。",
+  "events": [
+    {
+      "date": "2023-10-25",
+      "datePrecision": "day",
+      "title": "21歲水球教練在雪梨學校廁所遇害",
+      "detail": "2023年10月25日（週三）午夜前，警方在雪梨市中心聖安德魯座堂學校體育館廁所內發現21歲水球教練莉莉·詹姆斯，她頭部嚴重受傷身亡。警方隨即以凶殺案偵辦，並鎖定同校任教、剛與她分手的前男友保羅·泰森為主要嫌疑人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family pay tribute to Lilie James as body found in manhunt over school death",
+          "publisher": "SBS News（AAP）",
+          "url": "https://www.sbs.com.au/news/article/family-pay-tribute-to-lillie-james-as-body-found-in-manhunt-over-school-death/hk9eoluj7",
+          "publishedAt": "2023-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "What we know about the murder of 21-year-old Lilie James",
+          "publisher": "The Daily Aus",
+          "url": "https://www.thedailyaus.com.au/crime/the-murder-of-21-year-old-lilie-james",
+          "publishedAt": "2025-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-27",
+      "datePrecision": "day",
+      "title": "凶嫌遺體在沃克呂茲懸崖下尋獲",
+      "detail": "10月27日中午過後，警方在雪梨東區沃克呂茲（Vaucluse）Diamond Bay Reserve懸崖下尋獲一具男性遺體，前一天已在該處找到與案件相關的物品。警方表示不再追查其他嫌疑人，並研判泰森可能已在案發後輕生。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family pay tribute to Lilie James as body found in manhunt over school death",
+          "publisher": "SBS News（AAP）",
+          "url": "https://www.sbs.com.au/news/article/family-pay-tribute-to-lillie-james-as-body-found-in-manhunt-over-school-death/hk9eoluj7",
+          "publishedAt": "2023-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "What we know about the murder of 21-year-old Lilie James",
+          "publisher": "The Daily Aus",
+          "url": "https://www.thedailyaus.com.au/crime/the-murder-of-21-year-old-lilie-james",
+          "publishedAt": "2025-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "驗屍官死因調查庭開庭三天",
+      "detail": "新南威爾斯州驗屍法庭於2025年3月就兩人死亡舉行為期三天的調查庭，庭上播放監視器畫面，顯示泰森案發數小時前曾預演攻擊、測試廁所隔間門並放置「清潔中」告示牌；家暴專家作證指出，他曾七次開租賃車到詹姆斯家附近，構成跟蹤行為。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Lilie James' killer was calm and calculated, inquest into murder told",
+          "publisher": "RNZ（ABC News）",
+          "url": "https://www.rnz.co.nz/news/top/545651/lilie-james-killer-was-calm-and-calculated-inquest-into-murder-told",
+          "publishedAt": "2025-03-22",
+          "lang": "en"
+        },
+        {
+          "title": "What we know about the murder of 21-year-old Lilie James",
+          "publisher": "The Daily Aus",
+          "url": "https://www.thedailyaus.com.au/crime/the-murder-of-21-year-old-lilie-james",
+          "publishedAt": "2025-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-27",
+      "datePrecision": "day",
+      "title": "驗屍官公布結果：有預謀的家暴殺人",
+      "detail": "州驗屍官泰瑞莎·奧蘇利文認定詹姆斯死於頭頸部多處鈍器傷，泰森以鐵鎚攻擊至少25次，屬有預謀的殺人，是家庭暴力與性別暴力模式的一部分；他曾七次實地跟蹤並以Snapchat等App騷擾監控，泰森則是從懸崖墜落身亡。驗屍官建議加強對強制控制與科技助長虐待的教育，並為年輕男性提供尊重關係的輔導服務；詹姆斯的父親呼籲媒體勿再以正面字眼描述加害人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Don't call abusers 'delightful': Plea from Lilie James' father as coroner issues warnings",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/heartfelt-plea-from-father-of-lilie-james-as-inquest-findings-handed-down/npi0mbs30",
+          "publishedAt": "2025-11-27",
+          "lang": "en"
+        },
+        {
+          "title": "Heartbreaking plea from parents of slain sports coach",
+          "publisher": "AAP News",
+          "url": "https://aapnews.aap.com.au/news/answers-for-family-of-sports-coach-slain-by-ex",
+          "publishedAt": "2025-11-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的caseType寫murder、status為unknown；實際上凶嫌已死亡，不會有刑事審判，最終以驗屍官調查結果結案。影片稱「體育老師」，報導多稱她為水球教練。泰森年齡報導不一（SBS記23歲、AAP記24歲）。遇害時間：AAP 2025年報導稱10月25日遇害，2023年報導指遺體於週三（10月25日）午夜前被發現；RNZ提到泰森在她死後約三小時、晚上11時45分撥打報警電話，具體遇害時刻未能以已開啟來源確認。驗屍法庭官方判決書PDF（coroners.nsw.gov.au）已下載但無法解析文字，未引用；調查庭日期（搜尋摘要為2025年3月18-20日）以月精度表示。AAP頁面未標示日期，依內容（週四公布結果）與圖片時間推定為2025-11-27。"
+}

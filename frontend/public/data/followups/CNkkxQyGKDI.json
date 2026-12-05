@@ -1,0 +1,129 @@
+{
+  "id": "CNkkxQyGKDI",
+  "caseName": "慕尼黑慘案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "德國已於2022年與遇難者家屬達成2,800萬歐元賠償協議並承認當局失職；德以國際歷史學家委員會自2023年起重新調查事件，2025年公布期中研究成果，至查核日止未見最終報告發表。",
+  "events": [
+    {
+      "date": "1972-09-05",
+      "datePrecision": "day",
+      "title": "慕尼黑奧運村以色列代表團遭挾持",
+      "detail": "1972年慕尼黑奧運期間，巴勒斯坦武裝分子闖入奧運村挾持以色列代表團成員，兩人在奧運村內遇害，其餘九名人質在營救行動中喪生，另有一名西德警察殉職，共12人罹難。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany confirms $28m settlement with 1972 Munich attack families",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/9/2/germany-confirms-28m-settlement-with-1972-munich-attack-families",
+          "publishedAt": "2022-09-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-02",
+      "datePrecision": "day",
+      "title": "德國確認與家屬達成2,800萬歐元賠償協議",
+      "detail": "50週年前夕，德國政府確認與遇難者家屬達成總額2,800萬歐元（含先前已付款項）的賠償協議，較最初1,000萬歐元的方案大幅提高；德國同意承認當年當局的失職，並開放德以歷史學家重新檢視事件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany confirms $28m settlement with 1972 Munich attack families",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/9/2/germany-confirms-28m-settlement-with-1972-munich-attack-families",
+          "publishedAt": "2022-09-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-19",
+      "datePrecision": "day",
+      "title": "檔案顯示一名倖存襲擊者疑曾在柏林自由生活",
+      "detail": "據《南德意志報》依慕尼黑國家檔案館資料的報導，三名倖存襲擊者之一約在事件13年後可能住在柏林，聯邦刑事局線人曾向巴伐利亞警方通報其行蹤，但當局是否追查不明；巴伐利亞內政部表示將交由歷史學家委員會審查相關檔案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "SZ: Olympia-Terrorist von 1972 lebte wohl unbehelligt in Berlin",
+          "publisher": "Jüdische Allgemeine",
+          "url": "https://www.juedische-allgemeine.de/politik/sueddeutsche-zeitung-olympia-terrorist-von-1972-lebte-wohl-unbehelligt-in-berlin/",
+          "publishedAt": "2022-09-19",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-16",
+      "datePrecision": "day",
+      "title": "國際歷史學家委員會展開重新調查",
+      "detail": "德國聯邦內政部設立由八名研究者組成的國際歷史學家委員會，與慕尼黑－柏林當代史研究所合作，以三年時間釐清事件的未解問題，聯邦政府撥款285萬歐元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "1972 Olympic assassination: Open questions finally clarified",
+          "publisher": "LMU München",
+          "url": "https://www.lmu.de/en/newsroom/news-overview/news/1972-olympic-assassination-open-questions-finally-clarified-14778412.html",
+          "publishedAt": "2023-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-11",
+      "datePrecision": "day",
+      "title": "以殉職警察命名的兒童基金會成立",
+      "detail": "聯邦政府、巴伐利亞邦與慕尼黑市共同成立以殉職警察 Anton Fliegerbauer 命名的兒童基金會，協助經歷創傷的兒童與家庭，並資助防暴力與國際交流計畫；聯邦內政部官員在成立時再次承認當局失職與事後調查不足。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "52 Jahre nach Massaker von München: Kinderstiftung gegründet",
+          "publisher": "Jüdische Allgemeine",
+          "url": "https://www.juedische-allgemeine.de/politik/52-jahre-nach-massaker-von-muenchen-kinderstiftung-gegruendet",
+          "publishedAt": "2024-07-11",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-29",
+      "datePrecision": "day",
+      "title": "電影《September 5》於威尼斯影展首映",
+      "detail": "Tim Fehlbaum 執導、以美國ABC體育轉播團隊近24小時直播人質危機為主軸的電影《September 5》在威尼斯影展「地平線特別放映」單元首映，Peter Sarsgaard 等人主演。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'September 5': Venice Review",
+          "publisher": "Screen Daily",
+          "url": "https://www.screendaily.com/reviews/september-5-venice-review/5196596.article",
+          "publishedAt": "2024-08-29",
+          "lang": "en"
+        },
+        {
+          "title": "Biennale Cinema 2024 | September 5",
+          "publisher": "La Biennale di Venezia",
+          "url": "https://www.labiennale.org/en/cinema/2024/orizzonti-extra/september-5",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-14",
+      "datePrecision": "day",
+      "title": "期中研究推翻「襲擊者看電視直播」說法",
+      "detail": "當代史研究所歷史學家公布委員會期中成果：運動員宿舍內根本沒有電視或收音機，長期流傳的「襲擊者透過電視直播掌握警方行動」是迷思；警方攻堅行動被叫停，是因為內政部長 Genscher 率領的談判代表團正前往現場。學者同時強調當局確實存在無能之處。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Olympia-Attentat 1972: Es gab gar keinen Fernseher",
+          "publisher": "taz",
+          "url": "https://taz.de/!6084718/",
+          "publishedAt": "2025-05-14",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2024-08-20。2024年9月5日（事件52週年）慕尼黑以色列總領事館附近發生槍擊，槍手被警方擊斃，但當局表示未證實與週年有直接關聯，與本案非同一事件，故未列入時間軸。歷史學家委員會原定工作三年（2023年起），以德文搜尋至查核日未找到最終報告發表的可靠報導。關於賠償金額，有報導引述不同數字（如4,600萬美元），此處採德國政府確認的2,800萬歐元。德國聯邦內政部官網頁面無法開啟，改用LMU新聞稿作為委員會成立來源。"
+}

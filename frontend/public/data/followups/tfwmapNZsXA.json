@@ -1,0 +1,114 @@
+{
+  "id": "tfwmapNZsXA",
+  "caseName": "28號木屋謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "加州普拉馬斯郡凱迪（Keddie）28號木屋四屍案至今未破、無人被起訴；主要嫌疑人 Martin Smartt 與 John Boubede 均已死亡，警方曾稱DNA吻合一名仍在世的嫌疑人，但影片發布後未見新的可靠進展報導。",
+  "events": [
+    {
+      "date": "1981-04-11",
+      "datePrecision": "day",
+      "title": "凱迪度假村28號木屋發生兇殺",
+      "detail": "1981年4月11日夜間，加州普拉馬斯郡凱迪度假村28號木屋內，Glenna \"Sue\" Sharp、其子 John Sharp 及其友 Dana Wingate 遇害，由14歲的 Sheila Sharp 發現；屋內另有三名孩童未受傷，12歲的 Tina Sharp 則失蹤。現場尋獲一把槌子與刀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder in Cabin 28: Why detectives say they are closer than ever to solving the Keddie Murders case",
+          "publisher": "ABC10",
+          "url": "https://www.abc10.com/article/news/crime/true-crime/murder-in-cabin-28-keddie-murders-unsolved-california/103-1e3e7671-8c2c-4f4c-abb3-fae3ae07425e",
+          "publishedAt": "2021-04-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1984-04-22",
+      "datePrecision": "day",
+      "title": "失蹤的 Tina Sharp 遺骸在巴特郡尋獲",
+      "detail": "約三年後，Tina Sharp 的遺骸在距凱迪約100英里的巴特郡（Butte County）偏遠林地被發現。其後一卷匿名者致電巴特郡警方調度台、提及凱迪案與失蹤女孩的錄音帶，多年來一直被封存在未拆封的信封中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder in Cabin 28: Why detectives say they are closer than ever to solving the Keddie Murders case",
+          "publisher": "ABC10",
+          "url": "https://www.abc10.com/article/news/crime/true-crime/murder-in-cabin-28-keddie-murders-unsolved-california/103-1e3e7671-8c2c-4f4c-abb3-fae3ae07425e",
+          "publishedAt": "2021-04-16",
+          "lang": "en"
+        },
+        {
+          "title": "35 Years Later, New Clues May Solve Keddie Murder Mystery",
+          "publisher": "CBS Sacramento",
+          "url": "https://www.cbsnews.com/sacramento/news/35-years-later-new-clues-may-solve-keddie-murder-mystery/",
+          "publishedAt": "2016-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "郡警長重啟調查",
+      "detail": "普拉馬斯郡警長 Greg Hagwood 於2013年重啟此案，交由特別調查員 Mike Gamberg 負責。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Keddie murders revisited part 1: New evidence discovered links living suspect to grisly scene",
+          "publisher": "Plumas News",
+          "url": "https://www.plumasnews.com/keddie-murders-revisited/",
+          "publishedAt": "2018-04-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-04",
+      "datePrecision": "month",
+      "title": "木屋附近池塘尋獲疑似兇器槌子",
+      "detail": "調查人員在案發現場附近池塘尋獲一把被認為是兇器的槌子（與嫌疑人 Marty Smartt 當年報失的槌子相似）及一把刀，線索來自另一嫌疑人 Bo Boubede 的親屬；同時發現從未列入證物的匿名電話錄音帶，並交由FBI比對聲紋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "35 Years Later, New Clues May Solve Keddie Murder Mystery",
+          "publisher": "CBS Sacramento",
+          "url": "https://www.cbsnews.com/sacramento/news/35-years-later-new-clues-may-solve-keddie-murder-mystery/",
+          "publishedAt": "2016-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-13",
+      "datePrecision": "day",
+      "title": "現場膠帶DNA吻合一名在世嫌疑人",
+      "detail": "Plumas News 報導，Sue Sharp 遺體附近一段白色醫用膠帶上的DNA，與一名已知且仍在世的嫌疑人吻合；調查員 Gamberg 表示他保存該DNA多年，近期才取得比對所需樣本。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Keddie murders revisited part 1: New evidence discovered links living suspect to grisly scene",
+          "publisher": "Plumas News",
+          "url": "https://www.plumasnews.com/keddie-murders-revisited/",
+          "publishedAt": "2018-04-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-16",
+      "datePrecision": "day",
+      "title": "40週年：警方稱「比以往更接近破案」",
+      "detail": "前警長 Hagwood 與調查員 Gamberg 表示比以往更接近破案，並認為有兩名仍在世者涉及事後協助；兩名主要嫌疑人 Smartt（2006年死亡）與 Boubede（1988年死亡）均從未被起訴，案件仍屬懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder in Cabin 28: Why detectives say they are closer than ever to solving the Keddie Murders case",
+          "publisher": "ABC10",
+          "url": "https://www.abc10.com/article/news/crime/true-crime/murder-in-cabin-28-keddie-murders-unsolved-california/103-1e3e7671-8c2c-4f4c-abb3-fae3ae07425e",
+          "publishedAt": "2021-04-16",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2023-09-19。以英文搜尋2023年後（含2026年4月45週年）的逮捕、起訴、DNA或系譜學進展，只找到 Podcast、彙整網站與內容農場的重述（例如稱2025年有新DNA證據），無可靠新聞或官方來源，故判定影片後無可靠新進展。Smartt 的死亡年份：ABC10 寫2006年，部分資料寫2000年，此處依 ABC10。Tina 遺骸與凱迪的距離，各來源說法不一（約100英里為 ABC10 的說法）。"
+}

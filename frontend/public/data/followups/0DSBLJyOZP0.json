@@ -1,0 +1,139 @@
+{
+  "id": "0DSBLJyOZP0",
+  "caseName": "肖恩·格林哈爾藝術品偽造案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "格林哈爾2007年被判刑、2010年出獄，之後出版回憶錄並參與BBC節目；他聲稱《美麗的公主》是自己偽作的說法未被專家接受。影片發布後未見可靠的新報導。",
+  "events": [
+    {
+      "date": "1989-06",
+      "datePrecision": "month",
+      "title": "格林哈爾家族開始長達17年的偽造詐騙",
+      "detail": "肖恩·格林哈爾與父母承認，自1989年6月至2006年3月間共謀把偽造的藝術品與古董當成真品出售，已知獲利約85萬英鎊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "British art forger jailed for four years",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/british-art-forger-jailed-for-four-years-1.814921",
+          "publishedAt": "2007-11-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "博爾頓博物館以44萬英鎊購入偽作「阿瑪納公主」",
+      "detail": "格林哈爾偽造的雪花石膏像「阿瑪納公主」經大英博物館鑑定、佳士得經手，被博爾頓博物館以44萬英鎊購入，購買資金部分來自國家遺產紀念基金與藝術基金的補助。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bolton's fake Egyptian princess returns to the duped museum",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2011/03/01/boltons-fake-egyptian-princess-returns-to-the-duped-museum",
+          "publishedAt": "2011-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006",
+      "datePrecision": "year",
+      "title": "「阿瑪納公主」被揭穿是偽作",
+      "detail": "2006年該雕像被揭穿是偽作，事後補助單位獲賠30.4萬英鎊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bolton's fake Egyptian princess returns to the duped museum",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2011/03/01/boltons-fake-egyptian-princess-returns-to-the-duped-museum",
+          "publishedAt": "2011-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-11-16",
+      "datePrecision": "day",
+      "title": "博爾頓刑事法院判處格林哈爾四年多徒刑",
+      "detail": "博爾頓刑事法院判處47歲的肖恩·格林哈爾四年多徒刑；83歲的母親奧莉芙被判緩刑12個月，84歲的父親喬治則延後宣判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "British art forger jailed for four years",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/british-art-forger-jailed-for-four-years-1.814921",
+          "publishedAt": "2007-11-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "格林哈爾出獄，偽作交給倫敦警察廳作教育展示",
+      "detail": "法院把格林哈爾的偽作判歸倫敦警察廳作「教育」用途，2010年1月曾在維多利亞與艾伯特博物館展出；格林哈爾於2010年出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bolton's fake Egyptian princess returns to the duped museum",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2011/03/01/boltons-fake-egyptian-princess-returns-to-the-duped-museum",
+          "publishedAt": "2011-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-04",
+      "datePrecision": "month",
+      "title": "「阿瑪納公主」回到博爾頓博物館展出",
+      "detail": "倫敦警察廳的「Fakes and Forgeries」展覽巡迴至博爾頓博物館（4月16日至7月2日），「阿瑪納公主」重回當年受騙的博物館展出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bolton's fake Egyptian princess returns to the duped museum",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2011/03/01/boltons-fake-egyptian-princess-returns-to-the-duped-museum",
+          "publishedAt": "2011-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-29",
+      "datePrecision": "day",
+      "title": "回憶錄聲稱達文西《美麗的公主》是他1978年的偽作",
+      "detail": "格林哈爾在回憶錄《A Forger's Tale》中聲稱，被部分學者認定為達文西作品的《美麗的公主》是他1978年在合作社超市工作時畫的；此說由《週日泰晤士報》首先披露。支持達文西說的牛津學者Martin Kemp斥為荒謬，並指出檢測顯示粉筆材料早於17世紀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Could Leonardo's Bella Principessa be Greenhalgh's Bolton Sally?",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2015/11/30/could-leonardos-bella-principessa-be-greenhalghs-bolton-sally",
+          "publishedAt": "2015-11-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-07",
+      "datePrecision": "month",
+      "title": "參與BBC節目《Handmade in Bolton》重返博爾頓博物館",
+      "detail": "博爾頓市政府宣布，格林哈爾參與BBC新節目《Handmade in Bolton》，用傳統工法重製四件古物（包括仿帕利西風格的陶盤）；「阿瑪納公主」則是重新整修後的埃及展廳展品之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bolton's master forger returns to Bolton Museum",
+          "publisher": "Bolton Council",
+          "url": "https://www.bolton.gov.uk/news/article/549/bolton-s-master-forger-returns-to-bolton-museum",
+          "publishedAt": "2019-07-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2024-02-13。以英文搜尋2024至2026年的報導（新訪談、展覽、紀錄片等），沒有找到可靠的新消息。刑期說法不一：Irish Times寫「over four years」，其他二手資料多寫4年8個月，The Art Newspaper則簡寫為四年，這裡寫「四年多」。日後有報導指出《美麗的公主》的顏料經檢測逾250年，與格林哈爾的說法矛盾，但該報導（IBTimes）未開啟驗證。artnet相關頁面遭擋（403），未引用。"
+}
