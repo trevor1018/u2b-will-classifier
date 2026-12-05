@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from "react";
-import { SlidersHorizontal, X } from "lucide-react";
+import { Sparkles, SlidersHorizontal, X } from "lucide-react";
 import { activeFilterCount, applyFilters, caseCountries, DESKTOP_QUERY, useStore } from "../lib/store";
 import { useMediaQuery } from "../lib/useMediaQuery";
 import type { CaseRecord, CaseStatus, CaseType } from "../lib/types";
@@ -87,6 +87,9 @@ function FilterContent() {
   const country = useStore((s) => s.country);
   const yearRange = useStore((s) => s.yearRange);
   const searchText = useStore((s) => s.searchText);
+  const onlyFollowups = useStore((s) => s.onlyFollowups);
+  const followupCaseIds = useStore((s) => s.followupCaseIds);
+  const toggleOnlyFollowups = useStore((s) => s.toggleOnlyFollowups);
   const toggleCaseType = useStore((s) => s.toggleCaseType);
   const toggleStatus = useStore((s) => s.toggleStatus);
   const toggleCountry = useStore((s) => s.toggleCountry);
@@ -121,19 +124,42 @@ function FilterContent() {
   // Faceted counts: for each chip, how many cases would match given every
   // *other* active filter. Keeps the cross-filter readable at a glance.
   const facets = useMemo(() => {
-    const inputs = { cases, caseTypes, statuses, country, yearRange, searchText };
+    const inputs = {
+      cases,
+      caseTypes,
+      statuses,
+      country,
+      yearRange,
+      searchText,
+      onlyFollowups,
+      followupCaseIds,
+    };
     return {
+      followups: applyFilters(inputs, "followup").filter((c) => followupCaseIds.has(c.id)).length,
       types: countBy(applyFilters(inputs, "caseType"), (c) => [c.caseType]),
       statuses: countBy(applyFilters(inputs, "status"), (c) => [c.status]),
       countries: countBy(applyFilters(inputs, "country"), caseCountries),
       active: activeFilterCount(inputs) > 0 || searchText.trim() !== "",
     };
-  }, [cases, caseTypes, statuses, country, yearRange, searchText]);
+  }, [cases, caseTypes, statuses, country, yearRange, searchText, onlyFollowups, followupCaseIds]);
 
   const [yLow, yHigh] = yearRange ?? [stats.minYear, stats.maxYear];
 
   return (
     <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain px-4 py-3">
+      {/* Hidden until some case actually has researched developments. */}
+      {followupCaseIds.size > 0 && (
+        <Section label="FOLLOW-UP" title="後續追蹤">
+          <Chip
+            label="有後續進展"
+            icon={<Sparkles className="h-3 w-3" />}
+            count={facets.followups}
+            active={onlyFollowups}
+            onClick={toggleOnlyFollowups}
+          />
+        </Section>
+      )}
+
       <Section label="TYPE" title="案件類型">
         {stats.types.map((t: CaseType) => (
           <Chip
@@ -237,12 +263,14 @@ function Section({ label, title, children }: { label: string; title: string; chi
 
 function Chip({
   label,
+  icon,
   color,
   count,
   active,
   onClick,
 }: {
   label: string;
+  icon?: React.ReactNode;
   /** Category colour; omitted for neutral (country) chips. */
   color?: string;
   count: number;
@@ -266,6 +294,7 @@ function Chip({
         color ? "" : neutral
       } ${count === 0 && !active ? "opacity-35" : ""}`}
     >
+      {icon}
       {label}
       <span className="font-mono text-[10px] opacity-70">{count}</span>
     </button>

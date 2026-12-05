@@ -1,6 +1,7 @@
-import { useEffect } from "react";
-import { ExternalLink, X } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { ExternalLink, Sparkles, X } from "lucide-react";
 import { useStore } from "../lib/store";
+import { FollowupTimeline } from "./FollowupTimeline";
 import {
   CASE_TYPE_COLOR,
   CASE_TYPE_LABEL,
@@ -12,6 +13,11 @@ export function CaseDetailDrawer() {
   const focusedCaseId = useStore((s) => s.focusedCaseId);
   const cases = useStore((s) => s.cases);
   const focus = useStore((s) => s.focusCase);
+  const followupIndex = useStore((s) => s.followupIndex);
+  const followupCaseIds = useStore((s) => s.followupCaseIds);
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const playerRef = useRef<HTMLDivElement>(null);
+  const followupRef = useRef<HTMLDivElement>(null);
 
   const c = focusedCaseId ? cases.find((x) => x.id === focusedCaseId) : null;
 
@@ -35,6 +41,33 @@ export function CaseDetailDrawer() {
         .filter((x) => x.episodeGroup === c.episodeGroup)
         .sort((a, b) => (a.episodeIndex ?? 0) - (b.episodeIndex ?? 0))
     : [];
+
+  // Which follow-up file to show. Episodes of one case share a timeline, so
+  // an episode without its own file borrows a sibling's. With an index we
+  // know up front when nothing was researched (null → no fetch, no 404);
+  // without one we just try this episode's file.
+  const followupId = !followupIndex
+    ? c.id
+    : followupIndex[c.id]
+      ? c.id
+      : (siblings.find((s) => followupIndex[s.id])?.id ?? null);
+  const hasFollowup = followupCaseIds.has(c.id);
+
+  // Scroll the timeline to just below the player (which may be sticky and
+  // would otherwise cover the section's heading).
+  const scrollToFollowup = () => {
+    const scroller = scrollerRef.current;
+    const section = followupRef.current;
+    if (!scroller || !section) return;
+    const player = playerRef.current;
+    const stuck = player && getComputedStyle(player).position === "sticky" ? player.offsetHeight : 0;
+    const top =
+      scroller.scrollTop +
+      section.getBoundingClientRect().top -
+      scroller.getBoundingClientRect().top -
+      stuck;
+    scroller.scrollTo({ top, behavior: "smooth" });
+  };
 
   return (
     // The map isolates Leaflet's z-indexes (see MapView), so z-50 is enough
@@ -68,9 +101,15 @@ export function CaseDetailDrawer() {
           </button>
         </div>
 
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-5">
-
-          <div className="mb-3 flex flex-wrap gap-1.5">
+        {/* Keyed by case so switching cases/episodes starts at the top. */}
+        <div
+          key={c.id}
+          ref={scrollerRef}
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-4 sm:px-5"
+        >
+          {/* No top padding on the scroller itself: the sticky player below
+              pins to its very top edge. */}
+          <div className="mb-3 flex flex-wrap gap-1.5 pt-4">
             <span
               className="rounded-md px-2 py-0.5 text-xs font-medium"
               style={{ backgroundColor: CASE_TYPE_COLOR[c.caseType] + "33", color: CASE_TYPE_COLOR[c.caseType] }}
@@ -87,6 +126,15 @@ export function CaseDetailDrawer() {
               <span className="rounded-md bg-yellow-500/20 px-2 py-0.5 text-xs font-medium text-yellow-400">
                 🔒 會員專屬
               </span>
+            )}
+            {hasFollowup && (
+              <button
+                type="button"
+                onClick={scrollToFollowup}
+                className="flex items-center gap-1 rounded-md bg-sky-400/15 px-2 py-0.5 text-xs font-medium text-sky-300 hover:bg-sky-400/25"
+              >
+                <Sparkles className="h-3 w-3" /> 有後續進展
+              </button>
             )}
           </div>
 
@@ -118,16 +166,29 @@ export function CaseDetailDrawer() {
             </div>
           )}
 
-          <div className="aspect-video overflow-hidden rounded-md border border-ink-700 bg-black">
-            <iframe
-              src={ytEmbed}
-              className="h-full w-full"
-              allowFullScreen
-              title={c.caseName}
-            />
+          {/* On viewports tall enough, the player sticks to the top of the
+              scrolling body so it stays watchable while reading the
+              follow-up timeline below it. Short (landscape phone) viewports
+              let it scroll away, or it would eat the whole drawer. */}
+          <div
+            ref={playerRef}
+            className="z-10 -mx-4 bg-ink-900 px-4 pb-3 sm:-mx-5 sm:px-5 [@media(min-height:560px)]:sticky [@media(min-height:560px)]:top-0"
+          >
+            <div className="aspect-video overflow-hidden rounded-md border border-ink-700 bg-black">
+              <iframe
+                src={ytEmbed}
+                className="h-full w-full"
+                allowFullScreen
+                title={c.caseName}
+              />
+            </div>
           </div>
 
-          <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
+          <div ref={followupRef}>
+            <FollowupTimeline key={c.id} followupId={followupId} publishedAt={c.publishedAt} />
+          </div>
+
+          <dl className="mt-5 grid grid-cols-2 border-t border-ink-700/60 pt-4 gap-x-4 gap-y-2 text-xs">
             <Row label="案發年份" value={c.crimeYear?.toString() ?? "—"} />
             <Row label="結案年份" value={c.resolveYear?.toString() ?? "—"} />
             <Row label="國家" value={c.country ?? "—"} />
@@ -155,9 +216,6 @@ export function CaseDetailDrawer() {
           >
             <ExternalLink className="h-4 w-4" /> 在 YouTube 觀看
           </a>
-
-          {/* Reserved slot: the 後續追蹤 (follow-up) timeline section goes here,
-              as another full-width block in this scrolling body. */}
         </div>
       </aside>
     </div>
