@@ -1,0 +1,160 @@
+{
+  "id": "9H9wT-zoMuA",
+  "caseName": "日本山口縣職員瑣事引發廣島縣14年懸案破獲",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手鹿嶋學已於2020年被判處無期徒刑並定讞，目前服刑中；被害人父親持續經營部落格、演講，並表態反對兇手將來假釋。",
+  "events": [
+    {
+      "date": "2004-10-05",
+      "datePrecision": "day",
+      "title": "廿日市市高二女生在家中遇刺身亡",
+      "detail": "廣島縣廿日市市一名17歲高二女生北口聰美於午後在自宅遭闖入的年輕男子持刀刺殺，同住的祖母也被刺成重傷，犯人騎機車逃逸，案件長年未破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講演録　犯罪被害者等の置かれた立場｜令和6年版犯罪被害者白書",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_4k01.html",
+          "publishedAt": "2024",
+          "lang": "ja"
+        },
+        {
+          "title": "17歳娘を殺された父が15年後もブログを綴る訳 未解決事件が13年後に犯人逮捕､無期懲役確定",
+          "publisher": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/374387?display=b",
+          "publishedAt": "2020-09-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2005-12-30",
+      "datePrecision": "day",
+      "title": "父親開設部落格蒐集破案線索",
+      "detail": "被害人父親北口忠開設部落格「SA・TO・MI ～娘への想い～」，希望蒐集能找出犯人的情報，此後幾乎每日更新。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17歳娘を殺された父が15年後もブログを綴る訳 未解決事件が13年後に犯人逮捕､無期懲役確定",
+          "publisher": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/374387?display=b",
+          "publishedAt": "2020-09-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-13",
+      "datePrecision": "day",
+      "title": "鹿嶋學因另案比對DNA與指紋落網",
+      "detail": "住在山口縣的鹿嶋學（案發時21歲）因對職場下屬施暴而接受警方調查，其DNA與指紋和現場遺留證物吻合，案件在事發約13年半後告破，警察廳將破案日記為2018年4月13日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講演録　犯罪被害者等の置かれた立場｜令和6年版犯罪被害者白書",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_4k01.html",
+          "publishedAt": "2024",
+          "lang": "ja"
+        },
+        {
+          "title": "「娘の汚名を晴らしたい」広島廿日市・女子高生殺害事件から約20年　今もブログを続ける父の願い",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_17907/",
+          "publishedAt": "2024-09-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-18",
+      "datePrecision": "day",
+      "title": "廣島地方法院裁判員審判判處無期徒刑",
+      "detail": "本案於2020年3月3日在廣島地方法院以裁判員審判首次開庭，3月18日宣判鹿嶋學無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講演録　犯罪被害者等の置かれた立場｜令和6年版犯罪被害者白書",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_4k01.html",
+          "publishedAt": "2024",
+          "lang": "ja"
+        },
+        {
+          "title": "「娘の汚名を晴らしたい」広島廿日市・女子高生殺害事件から約20年　今もブログを続ける父の願い",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_17907/",
+          "publishedAt": "2024-09-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-04-02",
+      "datePrecision": "day",
+      "title": "被告未上訴，無期徒刑定讞",
+      "detail": "鹿嶋學未提起上訴，審判於2020年4月2日結束，無期徒刑判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講演録　犯罪被害者等の置かれた立場｜令和6年版犯罪被害者白書",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_4k01.html",
+          "publishedAt": "2024",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-17",
+      "datePrecision": "day",
+      "title": "媒體報導父親在判決後仍每日更新部落格",
+      "detail": "東洋經濟線上專文報導，北口忠在兇手落網、無期徒刑確定後仍持續每日更新部落格，逮捕時累計文章已超過3600篇。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "17歳娘を殺された父が15年後もブログを綴る訳 未解決事件が13年後に犯人逮捕､無期懲役確定",
+          "publisher": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/374387?display=b",
+          "publishedAt": "2020-09-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "datePrecision": "year",
+      "title": "警察廳犯罪被害者白書收錄父親演講錄",
+      "detail": "警察廳《令和6年版犯罪被害者白書》收錄北口忠的演講，回顧案發經過、2018年破案與2020年判決定讞，並談及遺族至今的心境。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "講演録　犯罪被害者等の置かれた立場｜令和6年版犯罪被害者白書",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_4k01.html",
+          "publishedAt": "2024",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-07",
+      "datePrecision": "day",
+      "title": "案發近20年，父親盼為女兒洗清汙名並反對假釋",
+      "detail": "律師.com新聞專訪北口忠：他表示將持續經營部落格以澄清外界對女兒的不實傳言，不打算使用2023年12月上路的「心情等傳達制度」，並反對鹿嶋學日後獲得假釋，也呼籲加速偵破其他懸案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「娘の汚名を晴らしたい」広島廿日市・女子高生殺害事件から約20年　今もブログを続ける父の願い",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_17907/",
+          "publishedAt": "2024-09-07",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布前案件已破並判決（2020年3月18日），判決於影片發布前的2020年4月2日定讞；影片後僅有媒體專訪與官方白書收錄演講等後續，未見新的司法程序。逮捕時的英文報導（Japan Times、Japan Today）無法開啟，故以警察廳白書與律師.com報導為準；律師.com僅寫鹿嶋學住在山口縣、因對職場下屬施暴被調查，未明確寫出施暴地點。"
+}

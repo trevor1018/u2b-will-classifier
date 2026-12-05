@@ -1,0 +1,128 @@
+{
+  "id": "TrpJZsc263g",
+  "caseName": "上海殺妻冰櫃藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2020-06-04",
+  "currentStatus": "朱曉東一、二審均被判處死刑，經最高人民法院核准後已於2020年6月4日執行，刑事程序已終結；影片發布（2023-04-04）後的消息尚未完整查證。",
+  "events": [
+    {
+      "date": "2016-10-18",
+      "datePrecision": "day",
+      "title": "朱曉東勒死妻子並藏屍冰櫃",
+      "detail": "上海男子朱曉東與妻子楊某因瑣事爭吵後將她勒死，並將遺體藏於陽台冰櫃中約三個多月（報導稱105天）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上海杀妻藏尸男子自首前一天上吊自杀未遂，向父母坦白",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1612880",
+          "publishedAt": "2017-02-06",
+          "lang": "zh-Hans"
+        },
+        {
+          "title": "上海“杀妻藏尸案”一审宣判：凶手朱晓东被判死刑",
+          "publisher": "凤凰网资讯（转载澎湃新闻）",
+          "url": "https://news.ifeng.com/a/20180823/59949209_0.shtml",
+          "publishedAt": "2018-08-23",
+          "lang": "zh-Hans"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-01",
+      "datePrecision": "day",
+      "title": "在父母陪同下投案自首",
+      "detail": "朱曉東前一晚上吊自殺未遂，隨後向父母坦承犯行；農曆正月初五下午約3時，父母陪同他到上海虹口警方投案，警方依其供述尋獲遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上海杀妻藏尸男子自首前一天上吊自杀未遂，向父母坦白",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1612880",
+          "publishedAt": "2017-02-06",
+          "lang": "zh-Hans"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-23",
+      "datePrecision": "day",
+      "title": "一審判處死刑",
+      "detail": "上海市第二中級人民法院以故意殺人罪判處朱曉東死刑，剝奪政治權利終身。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上海“杀妻藏尸案”一审宣判：凶手朱晓东被判死刑",
+          "publisher": "凤凰网资讯（转载澎湃新闻）",
+          "url": "https://news.ifeng.com/a/20180823/59949209_0.shtml",
+          "publishedAt": "2018-08-23",
+          "lang": "zh-Hans"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-13",
+      "datePrecision": "day",
+      "title": "二審開庭",
+      "detail": "上海市高級人民法院二審開庭，朱曉東上訴稱並非預謀殺人且有自首情節，請求從輕處罰。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“杀妻冰柜藏尸案”二审宣判｜驳回上诉，维持死刑判决",
+          "publisher": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_3839050",
+          "publishedAt": "2019-07-05",
+          "lang": "zh-Hans"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-05",
+      "datePrecision": "day",
+      "title": "二審駁回上訴、維持死刑",
+      "detail": "上海市高級人民法院認為朱曉東雖有自首情節，但始終否認預謀殺人、未真誠悔罪，不足以從輕，駁回上訴維持死刑，並報請最高人民法院核准。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“杀妻冰柜藏尸案”二审宣判｜驳回上诉，维持死刑判决",
+          "publisher": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_3839050",
+          "publishedAt": "2019-07-05",
+          "lang": "zh-Hans"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-04",
+      "datePrecision": "day",
+      "title": "最高法院核准，朱曉東被執行死刑",
+      "detail": "最高人民法院複核後裁定核准死刑；2020年6月4日，上海市第二中級人民法院遵照最高法院下達的執行死刑命令，對朱曉東執行死刑。執行前法院安排他會見近親屬，檢察機關派員到場監督。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上海杀妻藏尸案被告人朱晓东被执行死刑",
+          "publisher": "最高人民法院（转载浦江天平）",
+          "url": "https://www.court.gov.cn/zixun/xiangqing/233781.html",
+          "publishedAt": "2020-06-04",
+          "lang": "zh-Hans"
+        },
+        {
+          "title": "上海杀妻藏尸案被告人朱晓东被执行死刑",
+          "publisher": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/159125259515930.html",
+          "publishedAt": "2020-06-04",
+          "lang": "zh-Hans"
+        },
+        {
+          "title": "上海二中院发布“冰柜藏尸案”最新进展：朱晓东被执行死刑",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_7701626",
+          "publishedAt": "2020-06-04",
+          "lang": "zh-Hans"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "行兇日期：起訴書與澎湃新聞寫2016年10月18日，一審法院認定事實及最高人民法院網站2020年報導寫10月17日，此處採10月18日。執行死刑一事已由最高人民法院網站、新京報、澎湃新聞的2020年6月4日報導證實，早於影片發布日。影片發布後未找到新的可靠進展；補查時網路搜尋額度再度用盡，未能專門搜尋2023年後的消息（如民事訴訟後續），搜尋範圍有限。（查核範圍說明：影片發布後的消息未能完整搜尋，statusAsOf 為實際確認進展的最後日期；noFollowupFound 為 false 表示後續追蹤尚待補查，並非已確認有後續進展。）"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "gsEOnCFMyvs",
+  "caseName": "英國女子公寓失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手、鄰居文森特·塔巴克（Vincent Tabak）2011年被判謀殺罪，處無期徒刑且至少服刑20年，至今仍在服刑；曾被誤捕的房東克里斯多福·傑弗里斯2025年再獲《太陽報》出版商道歉與賠償。",
+  "events": [
+    {
+      "date": "2010-12-17",
+      "datePrecision": "day",
+      "title": "喬安娜·耶茨於布里斯托失蹤",
+      "detail": "25歲景觀建築師喬安娜·耶茨（Joanna Yeates）12月17日晚間最後一次被人看見，男友於12月19日報案失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joanna Yeates murder: landlord questioned",
+          "publisher": "Channel 4 News",
+          "url": "https://www.channel4.com/news/joanna-yeates-landlord-held-on-suspicion-of-murder",
+          "publishedAt": "2010-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-12-25",
+      "datePrecision": "day",
+      "title": "聖誕節當天尋獲遺體",
+      "detail": "警方於12月25日在北薩默塞特郡Failand一帶高爾夫球場附近的雪地路邊尋獲她的遺體，翌日確認身分；她是遭勒斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joanna Yeates murder: landlord questioned",
+          "publisher": "Channel 4 News",
+          "url": "https://www.channel4.com/news/joanna-yeates-landlord-held-on-suspicion-of-murder",
+          "publishedAt": "2010-12-30",
+          "lang": "en"
+        },
+        {
+          "title": "Dutch engineer jailed for life for Bristol murder",
+          "publisher": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/2011/10/dutch_engineer_jailed_for_life",
+          "publishedAt": "2011-10-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-12-30",
+      "datePrecision": "day",
+      "title": "房東傑弗里斯被捕，兩天後交保",
+      "detail": "警方以涉嫌謀殺逮捕她的房東、65歲退休教師克里斯多福·傑弗里斯（Christopher Jefferies），兩天後交保獲釋，之後未被追究。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joanna Yeates murder: landlord questioned",
+          "publisher": "Channel 4 News",
+          "url": "https://www.channel4.com/news/joanna-yeates-landlord-held-on-suspicion-of-murder",
+          "publishedAt": "2010-12-30",
+          "lang": "en"
+        },
+        {
+          "title": "Eight newspapers in libel payout to Chris Jefferies",
+          "publisher": "Press Gazette",
+          "url": "https://pressgazette.co.uk/publishers/nationals/eight-newspapers-in-libel-payout-to-chris-jefferies/",
+          "publishedAt": "2011-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-01",
+      "datePrecision": "month",
+      "title": "隔壁鄰居塔巴克被捕並遭起訴謀殺",
+      "detail": "住在隔壁的32歲荷蘭籍工程師文森特·塔巴克於1月20日前後被捕，隨後被控謀殺，1月24日在布里斯托治安法院出庭後遭羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Neighbour charged with Joanna Yeates murder",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30490556.html",
+          "publishedAt": "2011-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-05-05",
+      "datePrecision": "day",
+      "title": "塔巴克承認過失殺人、否認謀殺",
+      "detail": "塔巴克在老貝利法院透過視訊承認過失殺人，但否認謀殺；檢方不接受此認罪，案件進入謀殺審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joanna Yeates neighbour admits manslaughter",
+          "publisher": "Channel 4 News",
+          "url": "https://channel4.com/news/joanna-yeates-neighbour-admits-manslaughter",
+          "publishedAt": "2011-05-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-07-29",
+      "datePrecision": "day",
+      "title": "八家報紙向傑弗里斯支付誹謗賠償",
+      "detail": "《太陽報》《每日鏡報》《每日郵報》等八家報紙在高等法院承認對傑弗里斯的報導嚴重不實，向他道歉並支付金額未公開的「可觀」賠償。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Eight newspapers in libel payout to Chris Jefferies",
+          "publisher": "Press Gazette",
+          "url": "https://pressgazette.co.uk/publishers/nationals/eight-newspapers-in-libel-payout-to-chris-jefferies/",
+          "publishedAt": "2011-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-28",
+      "datePrecision": "day",
+      "title": "塔巴克謀殺罪成立，判無期徒刑",
+      "detail": "布里斯托刑事法院陪審團裁定塔巴克謀殺罪成立，法官判處無期徒刑，至少須服刑20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tabak convicted of Yeates murder",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/tabak-convicted-of-yeates-murder-1.886075",
+          "publishedAt": "2011-10-28",
+          "lang": "en"
+        },
+        {
+          "title": "Dutch engineer jailed for life for Bristol murder",
+          "publisher": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/2011/10/dutch_engineer_jailed_for_life",
+          "publishedAt": "2011-10-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-02",
+      "datePrecision": "day",
+      "title": "塔巴克另承認持有兒童不雅影像",
+      "detail": "塔巴克在布里斯托刑事法院承認四項持有兒童不雅影像罪，被判10個月，與無期徒刑同時執行，並須列入性犯罪者登記10年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer Tabak Admits Having Indecent Child Images",
+          "publisher": "Sky News (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/vincent-tabak-possessed-indecent-child-images-161914994.html",
+          "publishedAt": "2015-03-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11",
+      "datePrecision": "month",
+      "title": "《太陽報》出版商就竊聽等侵權向傑弗里斯道歉賠償",
+      "detail": "News Group Newspapers（《太陽報》及已停刊《世界新聞報》出版商）在高等法院就涉嫌竊聽語音信箱、非法取得其個人資料向傑弗里斯公開道歉並支付可觀賠償，但未承認《太陽報》部分的責任；傑弗里斯藉此呼籲政府重啟萊文森調查第二階段。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Christopher Jefferies urges government to stand up to 'powerful' media",
+          "publisher": "STV News / ITV News",
+          "url": "https://news.stv.tv/world/christopher-jefferies-urges-government-to-stand-up-to-powerful-media",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片未提及年份，依描述（25歲女子聖誕節前失蹤、兩名鄰居成嫌疑人）判定為2010年布里斯托喬安娜·耶茨謀殺案。塔巴克被捕日期依Irish Examiner「上週四」推算為2011年1月20日，故以月份精度記錄。有二手報導（GoodTo轉述MailOnline）稱塔巴克2022年4月由韋克菲爾德監獄移監至溫徹斯特監獄，並曾申請移回荷蘭服刑，但未能開啟原始報導核實，故未列入。2025年道歉案有報導稱和解實際於2024年11月達成、2025年11月才在法庭公開，未能取得原文確認。BBC、Guardian等網站無法存取。2021年9月Channel 5兩集紀錄片《Body in the Snow》屬重述，未列為事件。"
+}

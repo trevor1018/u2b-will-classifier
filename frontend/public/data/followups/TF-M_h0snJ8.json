@@ -1,0 +1,128 @@
+{
+  "id": "TF-M_h0snJ8",
+  "caseName": "長島地下室鐵桶案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2020-10-26",
+  "currentStatus": "死者確認為1969年失蹤的薩爾瓦多移民蕾娜·馬羅金（Reyna Marroquín），頭號嫌犯、前屋主霍華德·艾爾金斯於1999年接受警方訊問後自殺，DNA證實他是胎兒生父；案件未經審判，影片發布後的消息尚未完整查證。",
+  "events": [
+    {
+      "date": "1966-08",
+      "datePrecision": "month",
+      "title": "蕾娜·馬羅金自薩爾瓦多移居紐約",
+      "detail": "婚姻失敗後，蕾娜·馬羅金於1966年8月離開薩爾瓦多前往紐約，約三年後寄給家人的信件中斷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing For 30 Years",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/missing-for-30-years",
+          "publishedAt": "2000-03-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1969",
+      "datePrecision": "year",
+      "title": "懷孕後失蹤",
+      "detail": "1969年她向友人表示懷了已婚上司的孩子，打電話給上司妻子後驚慌地告訴友人對方威脅要殺她；友人之後發現她的公寓門半開、餐點未吃完，從此再沒見過她。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "JUSTICE STORY: Mystery of the mummified woman found stuffed in a drum",
+          "publisher": "New York Daily News（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/justice-story-mystery-mummified-woman-211600125.html",
+          "publishedAt": "2020-10-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1972",
+      "datePrecision": "year",
+      "title": "艾爾金斯出售公司遷居佛州",
+      "detail": "曾經營曼哈頓 Melrose Plastics 公司的霍華德·艾爾金斯於1972年出售公司，搬到佛羅里達州。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "JUSTICE STORY: Mystery of the mummified woman found stuffed in a drum",
+          "publisher": "New York Daily News（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/justice-story-mystery-mummified-woman-211600125.html",
+          "publishedAt": "2020-10-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-09-02",
+      "datePrecision": "day",
+      "title": "長島傑里科住宅爬行空間的鐵桶內發現女屍",
+      "detail": "長島傑里科（Jericho）一棟出售中的住宅，新買家要求清除爬行空間內的大鐵桶，屋主 Ronald Cohen 打開後發現一具木乃伊化女屍；驗屍顯示死者懷有身孕，死因為頭部鈍器傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Over a barrel",
+          "publisher": "The Village Voice",
+          "url": "https://www.villagevoice.com/over-a-barrel/",
+          "publishedAt": "1999-09-28",
+          "lang": "en"
+        },
+        {
+          "title": "Missing For 30 Years",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/missing-for-30-years",
+          "publishedAt": "2000-03-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-09-09",
+      "datePrecision": "day",
+      "title": "警方赴佛州訊問前屋主艾爾金斯",
+      "detail": "拿騷郡警探前往佛州博卡拉頓訊問71歲的前屋主艾爾金斯，他拒絕提供DNA檢體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Over a barrel",
+          "publisher": "The Village Voice",
+          "url": "https://www.villagevoice.com/over-a-barrel/",
+          "publishedAt": "1999-09-28",
+          "lang": "en"
+        },
+        {
+          "title": "JUSTICE STORY: Mystery of the mummified woman found stuffed in a drum",
+          "publisher": "New York Daily News（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/justice-story-mystery-mummified-woman-211600125.html",
+          "publishedAt": "2020-10-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-09-10",
+      "datePrecision": "day",
+      "title": "艾爾金斯飲彈自盡，其後確認死者身分與DNA",
+      "detail": "艾爾金斯在受訊問隔天以霰彈槍自殺。警方其後憑死者地址簿中的移民簽證號碼確認她是蕾娜·馬羅金，DNA鑑定證實艾爾金斯是其腹中胎兒的生父；因嫌犯已死，案件未經審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Over a barrel",
+          "publisher": "The Village Voice",
+          "url": "https://www.villagevoice.com/over-a-barrel/",
+          "publishedAt": "1999-09-28",
+          "lang": "en"
+        },
+        {
+          "title": "JUSTICE STORY: Mystery of the mummified woman found stuffed in a drum",
+          "publisher": "New York Daily News（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/justice-story-mystery-mummified-woman-211600125.html",
+          "publishedAt": "2020-10-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片描述（長島、地下室鐵桶、30年）判定為1999年傑里科 Reyna Marroquín 案。鐵桶在屋內存放時間說法不一：CBS 稱約12年（Cohen 家約1990年入住），影片稱30年（指遇害至發現）。DNA結果時間有衝突：紐約每日新聞稱發現屍體約一個月後，維基百科引述的 Sun Sentinel 報導日期為2000年1月22日。NYT、NY Post、Newsday、Sun Sentinel 原始報導均無法開啟，故未引用。補查時一般搜尋僅找到維基百科鏡像、真實犯罪部落格與無關結果，未見任何2020年12月後的新聞、家屬發言、拿騷郡警方聲明或新紀錄片；維基百科條目（2026年版）所列最新事項為2017年電視節目《Grave Secrets》，屬重述。其後網路搜尋額度再度用盡，未能進一步搜尋 Newsday 等地方媒體，最新消息查核仍不完整。（查核範圍說明：影片發布後的消息未能完整搜尋，statusAsOf 為實際確認進展的最後日期；noFollowupFound 為 false 表示後續追蹤尚待補查，並非已確認有後續進展。）"
+}

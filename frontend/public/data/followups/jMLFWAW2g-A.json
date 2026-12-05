@@ -1,0 +1,82 @@
+{
+  "id": "jMLFWAW2g-A",
+  "caseName": "珠峰高原腦水腫登山者救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2012-03-21",
+  "currentStatus": "當事人澳洲登山家林肯·霍爾於2006年獲救生還，2012年因間皮瘤病逝；影片發布後的消息尚未完整查證。",
+  "events": [
+    {
+      "date": "2006-05-25",
+      "datePrecision": "day",
+      "title": "登頂後出現嚴重高山症，被宣告死亡留在山上",
+      "detail": "50歲澳洲登山家林肯·霍爾約上午9時登頂珠峰，下山時出現腦水腫等嚴重高山症狀、意識混亂並產生幻覺。雪巴人嘗試帶他下山約九小時後，他在約海拔8,500公尺處失去反應，雪巴人於傍晚宣告他死亡並將他留在山上。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miracle on Mount Everest",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/id/wbna13543799",
+          "publishedAt": "2006-06-25",
+          "lang": "en"
+        },
+        {
+          "title": "Mountaineer Lincoln Hall dead at 56",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2012-03-21/lincoln-hall-dies-in-sydney/3903640",
+          "publishedAt": "2012-03-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-05-26",
+      "datePrecision": "day",
+      "title": "隔天清晨被丹·馬祖爾隊伍發現仍存活",
+      "detail": "霍爾在沒有帳篷、睡袋與氧氣的情況下熬過一夜。約上午7時30分，嚮導丹·馬祖爾帶領的隊伍在山脊上發現他，隊員放棄距峰頂約兩小時的登頂機會，提供氧氣與食物並陪伴約四小時直到救援隊抵達。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miracle on Mount Everest",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/id/wbna13543799",
+          "publishedAt": "2006-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-06",
+      "datePrecision": "month",
+      "title": "生還下山，手腳嚴重凍傷",
+      "detail": "霍爾花約11小時走到較低營地，最終生還，但手部與右腳嚴重凍傷，可能失去部分指尖與腳趾，並在尼泊爾接受治療。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miracle on Mount Everest",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/id/wbna13543799",
+          "publishedAt": "2006-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-03",
+      "datePrecision": "month",
+      "title": "林肯·霍爾因間皮瘤病逝",
+      "detail": "霍爾在雪梨醫院因間皮瘤去世，享年56歲。其律師表示，他是在1960年代幫父親用石棉水泥板搭建兒童遊戲屋時染病。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mountaineer Lincoln Hall dead at 56",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2012-03-21/lincoln-hall-dies-in-sydney/3903640",
+          "publishedAt": "2012-03-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片描述（登頂後下山患高原腦水腫、出現幻覺、夜間同伴面臨是否放棄的抉擇）及標題「珠峰上的奇蹟」，判定為2006年澳洲登山家林肯·霍爾事件，但影片說明未點名，屬推定。NBC 寫霍爾於5月25日上午登頂，同日下午同隊德國隊員 Thomas Weber 死亡。ABC 說同伴陪他兩小時後才離開，NBC 說雪巴人花約九小時試圖帶他下山，敘述細節略有出入。死亡日期依 ABC 於2012年3月21日的報導定為2012年3月。BBC、雪梨晨鋒報原始報導無法開啟，未引用。影片發布（2022-01-25）後未找到新的可靠消息；因本次搜尋額度用盡，搜尋範圍有限。（查核範圍說明：影片發布後的消息未能完整搜尋，statusAsOf 為實際確認進展的最後日期；noFollowupFound 為 false 表示後續追蹤尚待補查，並非已確認有後續進展。）"
+}

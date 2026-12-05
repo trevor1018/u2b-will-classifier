@@ -1,0 +1,208 @@
+{
+  "id": "d9xHbrfqZrE",
+  "caseName": "克林頓監獄越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "馬特遭擊斃，斯威特被捕後在加刑之外持續服無期徒刑，協助越獄的監獄員工米契爾已於2020年出獄；2025年越獄十週年時，紐約州監察長表示獄政已有改善，但仍須持續警惕。",
+  "events": [
+    {
+      "date": "2015-06-06",
+      "datePrecision": "day",
+      "title": "兩名殺人犯從克林頓監獄越獄",
+      "detail": "服刑中的殺人犯理查·馬特與大衛·斯威特於6月6日凌晨從紐約州丹尼莫拉的克林頓監獄越獄，他們切穿牆壁與蒸汽管線，經地下管道從監獄數條街外的人孔爬出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Official: 1 escaped murderer fatally shot, other is on run",
+          "publisher": "MPR News (Associated Press)",
+          "url": "https://www.mprnews.org/story/2015/06/26/escaped-prisoner-shot",
+          "publishedAt": "2015-06-26",
+          "lang": "en"
+        },
+        {
+          "title": "The Escape at Dannemora: 10 Years Later",
+          "publisher": "WFFF/WVNY (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/escape-dannemora-10-years-later-230022426.html",
+          "publishedAt": "2025-06-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-06-26",
+      "datePrecision": "day",
+      "title": "馬特遭擊斃",
+      "detail": "經過約三週的大規模搜捕，馬特在馬隆附近遭執法人員擊斃。同一時期，監獄員工喬伊斯·米契爾及獄警吉恩·帕默已因協助越獄或夾帶違禁品被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Official: 1 escaped murderer fatally shot, other is on run",
+          "publisher": "MPR News (Associated Press)",
+          "url": "https://www.mprnews.org/story/2015/06/26/escaped-prisoner-shot",
+          "publishedAt": "2015-06-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-06-28",
+      "datePrecision": "day",
+      "title": "斯威特中槍後被捕",
+      "detail": "兩天後，州警傑伊·庫克在一處苜蓿田發現斯威特，經徒步追捕後將他開槍擊傷逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Escape at Dannemora: 10 Years Later",
+          "publisher": "WFFF/WVNY (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/escape-dannemora-10-years-later-230022426.html",
+          "publishedAt": "2025-06-07",
+          "lang": "en"
+        },
+        {
+          "title": "Joyce Mitchell gets up to 7 years in prison for aiding inmates' escape",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/joyce-mitchell-gets-up-to-7-years-in-prison-for-aiding-inmate-escape",
+          "publishedAt": "2015-09-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-09-28",
+      "datePrecision": "day",
+      "title": "協助越獄的米契爾被判刑",
+      "detail": "監獄裁縫工場員工喬伊斯·米契爾7月認罪後，被判處2又1/3年至7年徒刑；法官不採信她受馬特威脅的說法。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joyce Mitchell gets up to 7 years in prison for aiding inmates' escape",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/joyce-mitchell-gets-up-to-7-years-in-prison-for-aiding-inmate-escape",
+          "publishedAt": "2015-09-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-03",
+      "datePrecision": "day",
+      "title": "斯威特因越獄被加刑",
+      "detail": "斯威特承認兩項一級越獄罪及一項夾帶違禁品罪，被判每項3年半至7年，接續在原本的無期徒刑（不得假釋）之後執行，另須賠償79,841美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sweat Sentenced For Clinton Correctional Escape",
+          "publisher": "WAMC Northeast Public Radio",
+          "url": "https://wamc.org/north-country-news/2016-02-04/sweat-sentenced-for-clinton-correctional-escape",
+          "publishedAt": "2016-02-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-29",
+      "datePrecision": "day",
+      "title": "獄警帕默認罪，被判入獄六個月",
+      "detail": "前獄警吉恩·帕默承認夾帶鉗子、螺絲起子，以及藏有鋼鋸條的漢堡肉，被判入獄六個月並處罰金約5,000美元，同時辭去職務。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former guard implicated in NY prison break pleads guilty",
+          "publisher": "CBS News (Associated Press)",
+          "url": "https://www.cbsnews.com/amp/news/gene-palmer-former-guard-implicated-in-new-york-prison-break-pleads-guilty",
+          "publishedAt": "2016-02-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-06-07",
+      "datePrecision": "day",
+      "title": "紐約州監察長發表調查報告",
+      "detail": "紐約州監察長辦公室發表約150頁的報告，指克林頓監獄的安全與管理失靈形成「自滿文化」：大門未檢查員工攜帶物品、夜間點名草率，只要400多次應有的查房中有一次確實執行，就能阻止越獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inspector General Releases Scathing Report On Prison Escape",
+          "publisher": "WAMC Northeast Public Radio",
+          "url": "https://www.wamc.org/north-country-news/2016-06-07/inspector-general-releases-scathing-report-on-prison-escape",
+          "publishedAt": "2016-06-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-11-18",
+      "datePrecision": "day",
+      "title": "影集《丹尼莫拉越獄事件》首播",
+      "detail": "班·史提勒執導、改編自本案的 Showtime 七集影集《Escape at Dannemora》首播，由班尼西歐·狄奧托飾演馬特、保羅·達諾飾演斯威特、派翠西亞·艾奎特飾演米契爾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Miniseries On Daring 2015 Dannemora Prison Break Premieres Sunday",
+          "publisher": "CBS New York",
+          "url": "https://www.cbsnews.com/amp/newyork/news/dannemora-prison-break-miniseries",
+          "publishedAt": "2018-11-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-02-06",
+      "datePrecision": "day",
+      "title": "米契爾假釋出獄",
+      "detail": "米契爾三度申請假釋遭拒後，因服刑表現良好獲准有條件釋放，從貝德福山監獄出獄，在社區監督下生活至2022年6月8日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman Who Helped 2 Killers Escape Prison In Dannemora Released",
+          "publisher": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/joyce-mitchell-released-dannemora-prison-escape",
+          "publishedAt": "2020-02-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-20",
+      "datePrecision": "day",
+      "title": "斯威特絕食，法院准許強制餵食",
+      "detail": "斯威特2022年3月底起在大草原監獄絕食，要求移監到離克林頓監獄更遠、離家更近的地方；典獄長聲請強制餵食後，法官羅伯特·穆勒於4月20日裁定准許。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted murderer David Sweat on hunger strike, prompting prison to request force-feeding",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/convicted-murderer-david-sweat-hunger-strike",
+          "publishedAt": "2022-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-11",
+      "datePrecision": "day",
+      "title": "越獄十週年，州監察長檢討獄政改善",
+      "detail": "越獄十週年時，紐約州監察長露西·朗召集專家座談，認定自滿是越獄主因，並表示州監獄已加強點名與牢房檢查、獄政文化有所改善；越獄搜捕與修繕共耗費納稅人約2,350萬美元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "WVNY: Discussing Dannemora: ten years later",
+          "publisher": "New York State Inspector General (ABC22/FOX44 報導)",
+          "url": "https://ig.ny.gov/news/wvny-discussing-dannemora-ten-years-later",
+          "publishedAt": "2025-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "WPTZ: 'Culture of carelessness' that led to 2015 prison break has improved, Inspector General says",
+          "publisher": "New York State Inspector General (WPTZ 報導)",
+          "url": "https://ig.ny.gov/news/wptz-culture-carelessness-led-2015-prison-break-has-improved-inspector-general-says",
+          "publishedAt": "2025-06-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "米契爾於2020年2月6日出獄，與影片發布同日（2020-02-06），因此不算影片後的進展。CBS 報導寫她2月6日出獄，卻又稱有條件釋放於2月8日核准，日期有出入；WFFF 2025 年報導寫她被判3至7年，與2015年判決報導的2又1/3至7年不符，以後者為準。斯威特目前關押地點說法不一：WFFF 2025 年報導寫在中州監獄（Mid-State），2022 年報導則寫在大草原監獄（Great Meadow）。另有報導指2023年有六名受刑人就越獄後的偵訊與移監待遇提告，但 Times Union 原文因憑證錯誤無法開啟，未列入。"
+}

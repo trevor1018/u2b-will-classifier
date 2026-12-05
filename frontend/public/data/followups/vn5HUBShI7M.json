@@ -1,0 +1,243 @@
+{
+  "id": "vn5HUBShI7M",
+  "caseName": "釜山新婚夫妻神秘失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2022-10-15",
+  "currentStatus": "2016年5月在釜山水營區自家公寓失蹤的全玟根、崔成熙夫妻至今下落不明；警方鎖定的丈夫前女友張某2017年在挪威被捕，但挪威法院於2018年12月駁回引渡，案件仍未破。",
+  "events": [
+    {
+      "date": "2016-05-28",
+      "datePrecision": "day",
+      "title": "夫妻回家後從公寓消失",
+      "detail": "住在釜山水營區（廣安里一帶）公寓15樓、2015年11月結婚的夫妻，妻子5月27日晚間約11點、丈夫28日凌晨約3點半先後搭電梯回家，之後社區監視器再也沒有拍到兩人離開。屋內沒有闖入或打鬥痕跡，車子仍停在停車場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 30대부부 실종 사건, CCTV서도 '실종'… 마지막 휴대폰 신호 '서울과 기장'",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2016082914578019725",
+          "publishedAt": "2016-08-29",
+          "lang": "ko"
+        },
+        {
+          "title": "작년 부산 30대 신혼부부 실종사건 용의자 노르웨이서 검거",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201711080943001",
+          "publishedAt": "2017-11-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-05-31",
+      "datePrecision": "day",
+      "title": "丈夫父親報案",
+      "detail": "丈夫的父親多次聯絡不上兒子，於5月31日向警方報案；家人進入公寓時屋內無人。屋內只少了手機、筆電、護照、身分證和部分衣物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 30대부부 실종 사건, CCTV서도 '실종'… 마지막 휴대폰 신호 '서울과 기장'",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2016082914578019725",
+          "publishedAt": "2016-08-29",
+          "lang": "ko"
+        },
+        {
+          "title": "'그것이 알고 싶다' 부산 신혼부부 실종 사건 추적",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/bstoday/view.php?code=20170203000170",
+          "publishedAt": "2017-02-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-06-02",
+      "datePrecision": "day",
+      "title": "最後聯絡與手機訊號中斷",
+      "detail": "失蹤後妻子曾傳訊息向劇團負責人表示無法再演出，丈夫則對合夥人說要離開一陣子，並於6月2日傳簡訊告訴父親「沒事」。同日丈夫手機在釜山機張郡、妻子手機在首爾江東區千戶洞一帶關機，警方到兩地搜尋均無所獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 30대부부 실종 사건, CCTV서도 '실종'… 마지막 휴대폰 신호 '서울과 기장'",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2016082914578019725",
+          "publishedAt": "2016-08-29",
+          "lang": "ko"
+        },
+        {
+          "title": "'그것이 알고 싶다' 부산 신혼부부 실종 사건 추적",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/bstoday/view.php?code=20170203000170",
+          "publishedAt": "2017-02-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-08",
+      "datePrecision": "month",
+      "title": "警方研判是否涉及犯罪、擴大偵查",
+      "detail": "失蹤約三個月後，警方表示正研判案件是否涉及犯罪，將與刑事組擴大偵查，並請側寫員分析關係人證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 30대부부 실종 사건, CCTV서도 '실종'… 마지막 휴대폰 신호 '서울과 기장'",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2016082914578019725",
+          "publishedAt": "2016-08-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-02",
+      "datePrecision": "month",
+      "title": "丈夫前女友遭通緝、申請紅色通緝令",
+      "detail": "警方查出住在挪威的丈夫前女友張某在夫妻失蹤前不久入境韓國、失蹤後提前出境，且據友人證詞曾威脅阻止婚事。張某拒絕回國接受調查，法院以恐嚇罪名核發逮捕令，警方向國際刑警組織申請紅色通緝令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 신혼부부 실종사건… \"전 여자친구는 중요참고인\"",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2017110909108055237",
+          "publishedAt": "2017-11-09",
+          "lang": "ko"
+        },
+        {
+          "title": "작년 부산 30대 신혼부부 실종사건 용의자 노르웨이서 검거",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201711080943001",
+          "publishedAt": "2017-11-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-04",
+      "datePrecision": "day",
+      "title": "SBS《그것이 알고 싶다》首度追蹤",
+      "detail": "SBS 調查節目《그것이 알고 싶다》於2017年2月4日播出本案，整理監視器與手機紀錄，並邀專家分析夫妻自願離開或遭控制等可能性。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다' 부산 신혼부부 실종 사건 추적",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/bstoday/view.php?code=20170203000170",
+          "publishedAt": "2017-02-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-05",
+      "datePrecision": "month",
+      "title": "警方以起訴中止意見移送檢方",
+      "detail": "由於無法向張某當面調查，警方於2017年5月以「起訴中止」意見將案件移送釜山地檢東部支廳。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "작년 부산 30대 신혼부부 실종사건 용의자 노르웨이서 검거",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201711080943001",
+          "publishedAt": "2017-11-08",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 신혼부부 실종사건… \"전 여자친구는 중요참고인\"",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2017110909108055237",
+          "publishedAt": "2017-11-09",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-08",
+      "datePrecision": "month",
+      "title": "張某在挪威被捕",
+      "detail": "張某於2017年8月在挪威被當地警方逮捕，釜山南部警察署於11月8日對外公布，並表示引渡審理正在挪威法院進行、可能耗時甚久，待她被遣返後將正式調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "작년 부산 30대 신혼부부 실종사건 용의자 노르웨이서 검거",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201711080943001",
+          "publishedAt": "2017-11-08",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 신혼부부 실종사건… \"전 여자친구는 중요참고인\"",
+          "publisher": "시대신문",
+          "url": "https://www.sidae.com/article/2017110909108055237",
+          "publishedAt": "2017-11-09",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2018-12",
+      "datePrecision": "month",
+      "title": "挪威法院駁回引渡",
+      "detail": "挪威法院於2018年12月對韓國的引渡請求作出不予准許的決定。韓國法務部以條約與外交義務為由不公開理由，媒體報導是因與失蹤案相關的證據不足。張某則主張自己與丈夫只是朋友、對失蹤毫不知情。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고싶다' 부산 신혼부부 실종사건 비밀 찾으러 노르웨이 간 이유는?",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20190519091013912",
+          "publishedAt": "2019-05-19",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 신혼부부 실종 사건의 진실…'그것이 알고 싶다'",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/796382",
+          "publishedAt": "2019-05-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-18",
+      "datePrecision": "day",
+      "title": "《그것이 알고 싶다》再訪，家屬首度具名受訪",
+      "detail": "失蹤三年後，SBS《그것이 알고 싶다》再度播出本案，家屬與友人首次出面受訪並公開夫妻姓名。製作團隊陪同丈夫母親前往挪威找張某，張某夫婦向當地警方報案，警方命一行人48小時內不得靠近其住處。節目指出夫妻失蹤三年來沒有任何出入境、通訊或刷卡紀錄。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'그것이 알고싶다' 부산 신혼부부 실종사건 비밀 찾으러 노르웨이 간 이유는?",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20190519091013912",
+          "publishedAt": "2019-05-19",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 신혼부부 실종 사건의 진실…'그것이 알고 싶다'",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/796382",
+          "publishedAt": "2019-05-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-15",
+      "datePrecision": "day",
+      "title": "SBS《당신이 혹하는 사이4》討論本案",
+      "detail": "失蹤六年仍未破案，SBS 節目《당신이 혹하는 사이4》第7集討論夫妻是否從未離開社區等說法；報導指出張某雖遭紅色通緝，目前仍在挪威、行蹤不明。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "CCTV 21개 있었지만…'부산 신혼부부 실종사건' 전말은?",
+          "publisher": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20221014_0002048446",
+          "publishedAt": "2022-10-14",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2019-04-14）後只查到兩次電視節目重新報導（2019年《그것이 알고 싶다》與2022年《당신이 혹하는 사이4》），沒有找到警方重啟調查、公開偵查、找到夫妻或張某遣返的可靠報導；本次 WebSearch 配額用盡，未能完整搜尋2023–2026年的韓文新聞（例如十週年報導），因此 statusAsOf 設為最後一份已確認來源的日期。來源有出入：手機關機時間，《시대신문》寫6月2日，《경향신문》寫5月28日；申請紅色通緝令的時間，《경향신문》寫2017年2月，《아주경제》寫2017年3月；社區監視器數量有21台與22台兩種說法；夫妻年齡多數報導寫35歲，《데일리안》寫28歲。2017年報導多以化名或縮寫稱呼當事人，2019年起才公開全玟根（전민근）、崔成熙（최성희）的姓名。張某在部分報導中被稱為「重要參考人」而非嫌疑人，至今未被起訴。（查核範圍說明：較新的消息未能完整搜尋，statusAsOf 為實際確認進展的最後日期。）"
+}

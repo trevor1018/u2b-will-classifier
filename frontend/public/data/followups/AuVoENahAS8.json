@@ -1,0 +1,128 @@
+{
+  "id": "AuVoENahAS8",
+  "caseName": "高雄一家六人中邪事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "長女死於多重器官衰竭；其餘五名家人遭依遺棄致死罪起訴，據鏡週刊報導法院以死因與外力無關判五人無罪（判決日期未能確認）；影片發布後無新進展。",
+  "events": [
+    {
+      "date": "2005-02",
+      "datePrecision": "month",
+      "title": "么女自稱三太子附身，長女被叫回家",
+      "detail": "高雄市鼓山區吳姓一家六口中，么女於2月下旬開始「起乩」，自稱三太子附身並稱在台北工作的長女有危險，母親遂將長女接回高雄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一家六口起乩 互餵大便",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/12696",
+          "publishedAt": "2005-04-21",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "搞「鬼」家庭 放任長女病死 1家5口遺棄罪起訴",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/124960",
+          "publishedAt": "2007-04-12",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2005-03",
+      "datePrecision": "month",
+      "title": "全家相繼「起乩」，互相毆打、餵食穢物",
+      "detail": "3月初長女接到一通電話後起乩自稱觀音並自殘，家人帶她到五指山禪寺與楠梓宮壇處理無效，其餘家人亦相繼自稱玉皇大帝、王母娘娘等附身，約一個月間以香、拐杖互毆，並以鹽、糞尿「驅魔」，主要靠符水度日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一家六口起乩 互餵大便",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/12696",
+          "publishedAt": "2005-04-21",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "【全文】電影《咒》原型奇案難解　一家6口集體起乩長女冤死",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20220612soc005",
+          "publishedAt": "2022-06-17",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2005-04-09",
+      "datePrecision": "day",
+      "title": "長女被發現無呼吸，家人未即送醫",
+      "detail": "4月9日晚間家人發現長女四肢冰冷、口吐白沫，僅妹妹施以心肺復甦，未呼救送醫；家人一度認為死去的是附身邪靈。數日後經鄰居協助報案送高醫，已回天乏術。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一家六口起乩 互餵大便",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/12696",
+          "publishedAt": "2005-04-21",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "搞「鬼」家庭 放任長女病死 1家5口遺棄罪起訴",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/124960",
+          "publishedAt": "2007-04-12",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2005-04-20",
+      "datePrecision": "day",
+      "title": "檢察官會同法醫相驗",
+      "detail": "檢方會同法醫相驗，發現遺體有瘀傷但不足致命，初步研判長期未進食導致多重器官衰竭死亡，排除遭毆打致死；檢察官建議家人接受精神鑑定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一家六口起乩 互餵大便",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/12696",
+          "publishedAt": "2005-04-21",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2007-04",
+      "datePrecision": "month",
+      "title": "高雄地檢署依遺棄致死罪起訴五人",
+      "detail": "高雄醫學大學附設醫院鑑定五名家屬均無精神疾病，高雄地檢署據此認定其精神狀態正常，依刑法第294條遺棄致死罪起訴父母及三名子女；父親受訪時堅稱無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "搞「鬼」家庭 放任長女病死 1家5口遺棄罪起訴",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/124960",
+          "publishedAt": "2007-04-12",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2022-03",
+      "datePrecision": "month",
+      "title": "以本案為原型的電影《咒》上映",
+      "detail": "導演柯孟融的恐怖片《咒》以此案為原型之一，2022年3月上映，票房約新台幣1.7億元；鏡週刊報導並指法院最終以長女死因為器官衰竭、與外力無關，判五人無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【全文】電影《咒》原型奇案難解　一家6口集體起乩長女冤死",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20220612soc005",
+          "publishedAt": "2022-06-17",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2023-07-25）後未找到新的可靠報導或司法進展。送醫日期說法不一：自由時報2005年報導稱4月10日送高醫，2007年起訴報導及鏡週刊稱4月11日報案送醫。無罪判決僅見於鏡週刊2022年回顧，未能查得判決書或判決日期。地點為高雄市鼓山區（非路竹）。"
+}

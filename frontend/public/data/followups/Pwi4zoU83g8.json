@@ -1,0 +1,75 @@
+{
+  "id": "Pwi4zoU83g8",
+  "caseName": "福島便池怪死案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "警方當年以在狹窄便槽內受壓迫致呼吸困難及凍死處理，未認定為犯罪；男子如何、為何進入便槽至今未解，無新調查。",
+  "events": [
+    {
+      "date": "1989-02-28",
+      "datePrecision": "day",
+      "title": "女教師宿舍便槽內發現男性遺體",
+      "detail": "福島縣田村郡都路村（今田村市都路町）教職員住宅的便槽中發現一名26歲男性遺體，男子為核電維修公司營業主任、村青年會幹部；遺體上半身赤裸、身體彎折卡在狹窄的U字形槽內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【高橋ユキ】のこちら傍聴席41｜都路・便槽内怪死事件の謎",
+          "publisher": "月刊 政経東北",
+          "url": "https://note.com/seikeitohoku/n/naf48c76f12bf",
+          "publishedAt": "2026-07-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1989-03",
+      "datePrecision": "month",
+      "title": "警方判定非犯罪，村民連署要求徹查",
+      "detail": "警方認定死因為在狹窄空間受壓迫導致呼吸困難及凍死；村民在一個月內收集約4,300份連署，向三春警察署（今田村警察署）陳情要求徹底調查，警方回應沒有指向犯罪的材料。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【高橋ユキ】のこちら傍聴席41｜都路・便槽内怪死事件の謎",
+          "publisher": "月刊 政経東北",
+          "url": "https://note.com/seikeitohoku/n/naf48c76f12bf",
+          "publishedAt": "2026-07-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1989-07-04",
+      "datePrecision": "day",
+      "title": "《AERA》報導此案",
+      "detail": "據政經東北一文作者在大宅壯一文庫查閱，當年僅有《AERA》1989年7月4日一篇雜誌報導此案，相關報導總共僅六篇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【高橋ユキ】のこちら傍聴席41｜都路・便槽内怪死事件の謎",
+          "publisher": "月刊 政経東北",
+          "url": "https://note.com/seikeitohoku/n/naf48c76f12bf",
+          "publishedAt": "2026-07-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-04",
+      "datePrecision": "day",
+      "title": "福島在地月刊《政經東北》專文回顧",
+      "detail": "記者高橋由紀在《月刊 政經東北》撰文重新整理案情與村長選舉相關傳聞等說法，但未提出新的證據或官方調查進展，案件仍無解。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【高橋ユキ】のこちら傍聴席41｜都路・便槽内怪死事件の謎",
+          "publisher": "月刊 政経東北",
+          "url": "https://note.com/seikeitohoku/n/naf48c76f12bf",
+          "publishedAt": "2026-07-04",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "日本主要報社（福島民友、福島民報、河北新報等）的當年報導無法在網路上取得，網路上多為部落格、整理網站或內容農場，未採用。唯一可開啟且具一定可信度的來源為福島在地月刊《政經東北》2026年專文；各網路文章對發現者、發現時間、死者年齡等細節說法不一。2026年的回顧文章僅屬重新整理，無新事證。"
+}

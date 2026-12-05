@@ -1,0 +1,144 @@
+{
+  "id": "jRt9QkzMpk4",
+  "caseName": "拉爾斯失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "拉爾斯·米坦克（Lars Mittank）仍下落不明；德國伊策霍（Itzehoe）警方持續受理線報，但認為他仍在世的可能性「相當低」，家屬則相信他還活著。",
+  "events": [
+    {
+      "date": "2014-06-30",
+      "datePrecision": "day",
+      "title": "與朋友赴保加利亞瓦爾納度假",
+      "detail": "1986年生於柏林的拉爾斯·約阿希姆·米坦克與朋友自6月30日起在保加利亞瓦爾納度假，預定7月7日結束。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "PD IZ, Vermisstensache Lars Mittank, 29.08.2014",
+          "publisher": "Landespolizei Schleswig-Holstein",
+          "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/Fahndungen/fahndungen_vermisstePersonen/pdIZ_LarsMittank_/pdIZ_LarsMittank",
+          "publishedAt": "2014-08-29",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-05",
+      "datePrecision": "day",
+      "title": "左耳遭毆打受傷",
+      "detail": "拉爾斯在7月5日左耳遭擊打後幾乎聽不見。據德國聯邦刑事警察局（BKA）與友人說法，起因是與德國球迷發生衝突。7月7日醫師建議他不要搭機，朋友們按原定行程返國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "PD IZ, Vermisstensache Lars Mittank, 29.08.2014",
+          "publisher": "Landespolizei Schleswig-Holstein",
+          "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/Fahndungen/fahndungen_vermisstePersonen/pdIZ_LarsMittank_/pdIZ_LarsMittank",
+          "publishedAt": "2014-08-29",
+          "lang": "de"
+        },
+        {
+          "title": "Lars Mittank seit Bulgarien-Urlaub vermisst: Psychose durch Medikamente?",
+          "publisher": "t-online",
+          "url": "https://hamburg.t-online.de/region/hamburg/id_100026640/lars-mittank-seit-bulgarien-urlaub-vermisst-psychose-durch-medikamente-.html",
+          "publishedAt": "2024-08-01",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-08",
+      "datePrecision": "day",
+      "title": "在瓦爾納機場診間突然跑出後失蹤",
+      "detail": "7月8日上午他在瓦爾納機場看診時突然離開診間與機場，行李與手機都留在原地，當地時間10點11分後即告失蹤，也未搭乘母親另訂的航班或巴士。機場監視器拍下他奔跑離開的畫面，是他最後的影像。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "PD IZ, Vermisstensache Lars Mittank, 29.08.2014",
+          "publisher": "Landespolizei Schleswig-Holstein",
+          "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/Fahndungen/fahndungen_vermisstePersonen/pdIZ_LarsMittank_/pdIZ_LarsMittank",
+          "publishedAt": "2014-08-29",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-08-29",
+      "datePrecision": "day",
+      "title": "什勒斯維希-霍爾斯坦邦警方發布協尋公告",
+      "detail": "伊策霍刑事警察局負責此案，邦警察發布協尋公告，公布其外貌與失蹤經過並徵求線索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "PD IZ, Vermisstensache Lars Mittank, 29.08.2014",
+          "publisher": "Landespolizei Schleswig-Holstein",
+          "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/Fahndungen/fahndungen_vermisstePersonen/pdIZ_LarsMittank_/pdIZ_LarsMittank",
+          "publishedAt": "2014-08-29",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-02",
+      "datePrecision": "day",
+      "title": "失蹤十年，警方稱生還機率「相當低」",
+      "detail": "伊策霍警察局發言人表示仍不時接獲疑似目擊的線報，但查證結果皆為否定；警方認為他可能仍在世，但機率「相當低」，且沒有具體跡象顯示他還活著。家屬同時宣布正籌備一項「大行動」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Lars Mittank: Vermisst im Bulgarien-Urlaub – Ermittler mit düsterer Aussage",
+          "publisher": "t-online",
+          "url": "https://hamburg.t-online.de/region/hamburg/id_100460596/lars-mittank-vermisst-im-bulgarien-urlaub-ermittler-mit-duesterer-aussage.html",
+          "publishedAt": "2024-08-02",
+          "lang": "de"
+        },
+        {
+          "title": "Lars Mittank in Bulgarien-Urlaub verschwunden: Familie plant 'große Sache'",
+          "publisher": "t-online",
+          "url": "https://hamburg.t-online.de/region/hamburg/id_100459584/lars-mittank-in-bulgarien-urlaub-verschwunden-familie-plant-grosse-sache-.html",
+          "publishedAt": "2024-08-02",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-05",
+      "datePrecision": "day",
+      "title": "果昔品牌 true fruits 將協尋啟事印上瓶身",
+      "detail": "德國果昔製造商 true fruits 將拉爾斯與另一名失蹤者 Inga Gehricke 的協尋啟事印在瓶身標籤上，於超市冷藏櫃販售，瓶上並附 QR code 連到線報表單。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "True Fruits bringt Vermisstenanzeigen von Lars Mittank und Inga Gehricke ins Kühlregal",
+          "publisher": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/true-fruits-bringt-vermisstenanzeigen-von-lars-mittank-und-inga-gehricke-ins-kuehlregal-2269048",
+          "publishedAt": "2024-11-05",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-08",
+      "datePrecision": "day",
+      "title": "活動後收到首批線報，懸賞提高至5萬歐元",
+      "detail": "活動協調律師證實已收到首批線報，部分被認為有價值並將交由警方追查；true fruits 在原有4萬歐元懸賞外再加1萬歐元，總額達5萬歐元。其後亦有自稱在保加利亞目擊拉爾斯的線報，但未附照片難以評估。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ungewöhnliche Aktion von True Fruits - Erste Hinweise auf Vermisste nach Smoothieflaschen-Kampagne",
+          "publisher": "Lebensmittel Praxis",
+          "url": "https://lebensmittelpraxis.de/industrie-aktuell/41905-ungewoehnliche-aktion-von-true-fruits-erste-hinweise-auf-vermisste-nach-smoothieflaschen-kampagne.html",
+          "publishedAt": "2024-11-08",
+          "lang": "de"
+        },
+        {
+          "title": "Lars Mittank: Vermisstenfall bei Hamburg ungelöst – \"Hoffnung bleibt\"",
+          "publisher": "t-online",
+          "url": "https://hamburg.t-online.de/region/hamburg/id_100546582/lars-mittank-vermisstenfall-bei-hamburg-ungeloest-hoffnung-bleibt-.html",
+          "publishedAt": "2025-10-11",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題稱拉爾斯為「德國小伙」，國家欄位為保加利亞（失蹤地）。抗生素名稱各報導寫法不一（Cefzil 500／Cefprozil），其可能引發精神症狀之說僅為醫師與家屬推測，未獲官方證實。t-online「Hoffnung bleibt」一文頁面僅標示2025-10-11更新，內容推測寫於2024年11-12月，原始發布日不明。2020年母親上德國節目《Akte》受訪的確切日期無法確認是否在影片之後，故未列為事件。未找到保加利亞當地可靠媒體的後續報導。"
+}

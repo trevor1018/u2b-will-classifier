@@ -1,0 +1,89 @@
+{
+  "id": "6IbMTHjmCfw",
+  "caseName": "華盛頓州韓裔埋妻案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫Chae Kyong An於2024年3月認罪二級殺人未遂（家暴），同年4月被判165個月徒刑及36個月社區監管並終身禁止接觸被害人，目前服刑中；影片發布後未見上訴或其他新進展報導。",
+  "events": [
+    {
+      "date": "2022-10-16",
+      "datePrecision": "day",
+      "title": "妻子遭綁架活埋後自行脫困",
+      "detail": "分居中的丈夫Chae An（53歲）在萊西住處襲擊妻子Young An（42歲），以膠帶綑綁、刺傷後載往約7英里外的林地淺坑掩埋；她曾以Apple Watch撥打911，手錶被丈夫砸毀。約12小時後她爬出土坑求救，丈夫約6小時後在埋人地點附近被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Washington wife buried alive: Muffled screams revealed in violent kidnapping caught in Apple Watch 911 call",
+          "publisher": "FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/news/washington-wife-buried-alive-muffled-screams-revealed-in-violent-kidnapping-caught-in-apple-watch-911-call",
+          "publishedAt": "2022-11-03",
+          "lang": "en"
+        },
+        {
+          "title": "Lacey man sentenced to 13 years for attempting to bury his wife alive",
+          "publisher": "KGW",
+          "url": "https://www.kgw.com/article/news/crime/lacey-man-sentenced-13-years-attempted-murder-bury-wife-alive/281-d395663c-a723-48a9-ac87-5ba3504dde78",
+          "publishedAt": "2024-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-01",
+      "datePrecision": "day",
+      "title": "被告否認一級殺人未遂等罪",
+      "detail": "Chae An被控殺人未遂等罪，11月1日出庭表示不認罪，羈押不得交保；警方同時公開911錄音與他駕車與警車擦身而過的監視畫面。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Washington wife buried alive: Muffled screams revealed in violent kidnapping caught in Apple Watch 911 call",
+          "publisher": "FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/news/washington-wife-buried-alive-muffled-screams-revealed-in-violent-kidnapping-caught-in-apple-watch-911-call",
+          "publishedAt": "2022-11-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03",
+      "datePrecision": "month",
+      "title": "被告改認二級殺人未遂",
+      "detail": "依認罪協議，Chae An於2024年3月初承認二級殺人未遂（家暴）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lacey man sentenced to 13 years for attempting to bury his wife alive",
+          "publisher": "KGW",
+          "url": "https://www.kgw.com/article/news/crime/lacey-man-sentenced-13-years-attempted-murder-bury-wife-alive/281-d395663c-a723-48a9-ac87-5ba3504dde78",
+          "publishedAt": "2024-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-22",
+      "datePrecision": "day",
+      "title": "判處165個月徒刑",
+      "detail": "瑟斯頓郡高等法院判處Chae An 165個月（約13年9個月）徒刑、36個月社區監管，並核發終身禁止接觸令；辯方以創傷後壓力症候群等因素請求從輕，被告當庭道歉，被害人於庭上恐慌發作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lacey man sentenced after attempting to murder, bury estranged wife alive in 2022",
+          "publisher": "KOMO News",
+          "url": "https://komonews.com/news/local/lacey-man-sentenced-after-attempting-to-murder-and-bury-estranged-wife-alive-surveillance-video-emotionally-charged-husband-wife-conflict-alive-military-veteran-chae-apple-watch-911-domestic-violence",
+          "publishedAt": "2024-04-22",
+          "lang": "en"
+        },
+        {
+          "title": "Lacey man sentenced to 13 years for attempting to bury his wife alive",
+          "publisher": "KGW",
+          "url": "https://www.kgw.com/article/news/crime/lacey-man-sentenced-13-years-attempted-murder-bury-wife-alive/281-d395663c-a723-48a9-ac87-5ba3504dde78",
+          "publishedAt": "2024-04-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "各報導對被告年齡記載不一（53至55歲）。Lifetime電影《Buried Alive and Survived》於2024年9月21日首播（早於影片發布），僅有娛樂網站稱其取材自本案，未見可靠媒體證實，故未列入。KIRO 7報導因地區限制無法開啟；《The Olympian》報導僅能透過Yahoo轉載讀取，故未引用。截至2026年12月未找到上訴、減刑或其他後續報導。"
+}

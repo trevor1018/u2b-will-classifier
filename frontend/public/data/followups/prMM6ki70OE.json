@@ -1,0 +1,151 @@
+{
+  "id": "prMM6ki70OE",
+  "caseName": "約書亞樹國家公園失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Bill Ewasko 的遺骸已於2022年2月在公園西北部尋獲；影片發布後未見官方公布死因等新進展。",
+  "events": [
+    {
+      "date": "2010-06-24",
+      "datePrecision": "day",
+      "title": "獨自出發健行後失聯",
+      "detail": "經驗豐富的健行者 William（Bill）Ewasko 獨自前往約書亞樹國家公園進行一日健行，原定傍晚5點左右結束，但當晚未依約聯絡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        },
+        {
+          "title": "Human remains found at Joshua Tree may belong to hiker missing since 2010",
+          "publisher": "The Desert Sun (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/human-remains-found-joshua-tree-032732931.html",
+          "publishedAt": "2022-02-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-06-26",
+      "datePrecision": "day",
+      "title": "直升機發現其停放的車輛",
+      "detail": "加州公路巡警直升機在 Juniper Flats 步道口停車場發現他的車，搜索隨即集中在 Quail Mountain 一帶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        },
+        {
+          "title": "Human remains found at Joshua Tree may belong to hiker missing since 2010",
+          "publisher": "The Desert Sun (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/human-remains-found-joshua-tree-032732931.html",
+          "publishedAt": "2022-02-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-06-27",
+      "datePrecision": "day",
+      "title": "手機訊號顯示他已遠離預定路線",
+      "detail": "清晨6時50分，他的手機訊號連上公園西北方 Yucca Valley 的 Serin Drive 基地台，顯示他已走到 Quail Mountain 以外，但搜救隊轉往後仍無所獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-07",
+      "datePrecision": "month",
+      "title": "官方停止大規模搜索",
+      "detail": "國家公園在每日搜索七天後暫停行動，河濱郡（Riverside County）停止主動搜索並改以失蹤人口案處理；超過100名志工投入逾1,400小時。此後志工多年持續搜尋，搜索軌跡累計達1,772人英里。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Daily Search For William Eqasko Suspended",
+          "publisher": "National Park Service (Joshua Tree National Park)",
+          "url": "https://www.nps.gov/jotr/learn/news/ewasco3.htm",
+          "publishedAt": null,
+          "lang": "en"
+        },
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "研究者以貝氏機率模型推估位置",
+      "detail": "犯罪學者 Kim Rossmo、Lorie Velarde 與曾參與搜救的 Tom Mahood 在《Journal of Search & Rescue》發表論文，結合手機基地台訊號範圍、地形視域與既有搜索軌跡繪製最佳搜索機率圖，高機率區位於 Quail Mountain 以北。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02",
+      "datePrecision": "month",
+      "title": "健行者發現遺骸",
+      "detail": "健行者在公園西北部 Panorama Loop 步道附近發現人類遺骸與背包，現場皮夾據報印有 Ewasko 的名字；聖伯納迪諾郡警方回收遺骸，當時尚未正式確認身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Human remains found at Joshua Tree may belong to hiker missing since 2010",
+          "publisher": "The Desert Sun (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/human-remains-found-joshua-tree-032732931.html",
+          "publishedAt": "2022-02-10",
+          "lang": "en"
+        },
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-01",
+      "datePrecision": "month",
+      "title": "研究團隊發表遺骸位置分析",
+      "detail": "同一研究團隊發表追蹤論文指出，遺骸位於 Quail Mountain 以北約3.9英里、停車處西北約7.6英里的山脊鞍部，距 Park Boulevard 僅約1.5英里，並位於原模型高機率區附近；推測他因不熟地形、高溫與脫水而遇難，也可能曾受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Optimizing Wilderness Search and Rescue: Discovery and Outcome",
+          "publisher": "Journal of Search & Rescue",
+          "url": "https://journalofsar.com/wp-content/uploads/2023/01/jsar_v6i1-rossmo.pdf",
+          "publishedAt": "2023-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "官方停止搜索的日期說法不一：國家公園新聞稿稱河濱郡自7月2日起停止主動搜索，《Desert Sun》與 JSAR 論文則寫7月5日。正式確認身分的官方公告未能取得；JSAR 2023年論文已將遺骸視為 Ewasko。發現遺骸的日期，《Desert Sun》寫「週二」（推定為2022年2月8日），故以月份精度標示。《Desert Sun》原文網址無法取得，改引 Yahoo News 的授權轉載版。遺骸發現時曾依慣例以可能的他殺案調查，但查無後續官方死因公布。影片發布後未找到可靠新聞報導有新進展。"
+}

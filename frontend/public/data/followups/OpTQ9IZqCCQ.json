@@ -1,0 +1,135 @@
+{
+  "id": "OpTQ9IZqCCQ",
+  "caseName": "東京地板藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2024-03-03",
+  "currentStatus": "兩名菲律賓籍嫌犯已於2024年3月以殺人嫌疑再度被捕；其後的起訴、審判與判決尚未查證，後續追蹤待補查。",
+  "events": [
+    {
+      "date": "2024-01-16",
+      "datePrecision": "day",
+      "title": "長子返家發現父母失蹤並報警",
+      "detail": "東京足立區自營業者高橋徳弘（55歲）與妻子希美江（52歲）的長子下班返家後發現父母不在、屋內有血跡，隨即報警。警方研判夫婦約於當天遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Second Suspect Arrested in Connection to Slaying of Tokyo Couple",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/second-suspect-arrested-in-connection-to-slaying-of-tokyo-couple/",
+          "publishedAt": "2024-01-23",
+          "lang": "en"
+        },
+        {
+          "title": "Pinoys charged for abandoning corpses arrested anew for murder",
+          "publisher": "The Philippine Star",
+          "url": "https://www.philstar.com/headlines/2024/03/02/2337470/pinoys-charged-abandoningcorpses-arrested-anew-murder",
+          "publishedAt": "2024-03-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-18",
+      "datePrecision": "day",
+      "title": "夫婦遺體在住家浴室地板下被發現",
+      "detail": "警方在住宅浴室地板下尋獲兩人遺體。司法解剖顯示兩人皆因胸部遭刺、心臟受損死亡，丈夫身上有十多處刺傷及防禦傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Second Suspect Arrested in Connection to Slaying of Tokyo Couple",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/second-suspect-arrested-in-connection-to-slaying-of-tokyo-couple/",
+          "publishedAt": "2024-01-23",
+          "lang": "en"
+        },
+        {
+          "title": "足立区　住宅の床下から夫婦遺体　夫の遺体に刺し傷など十数カ所",
+          "publisher": "TOKYO MX",
+          "url": "https://s.mxtv.jp/mxnews/article/jiken/1c1z40n0i4t4ze9vj.html",
+          "publishedAt": "2024-01-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-19",
+      "datePrecision": "day",
+      "title": "長子前女友以棄屍嫌疑被捕",
+      "detail": "警視廳以棄屍嫌疑逮捕菲律賓籍女子 Hazel Ann Baguisa Morales（30歲）。報導指她是死者長子的前交往對象，與長子有金錢糾紛；她否認涉案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "足立区　住宅の床下から夫婦遺体　夫の遺体に刺し傷など十数カ所",
+          "publisher": "TOKYO MX",
+          "url": "https://s.mxtv.jp/mxnews/article/jiken/1c1z40n0i4t4ze9vj.html",
+          "publishedAt": "2024-01-22",
+          "lang": "ja"
+        },
+        {
+          "title": "DFA: Not yet right time for 2 Pinoys arrested in Japan to post bail",
+          "publisher": "GMA News",
+          "url": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/895325/dfa-not-yet-right-time-for-2-pinoys-arrested-in-japan-to-post-bail/story/",
+          "publishedAt": "2024-01-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-22",
+      "datePrecision": "day",
+      "title": "第二名菲律賓籍男子被捕",
+      "detail": "警方以共同棄屍嫌疑逮捕住在茨城縣土浦市的菲律賓籍男子 Bryan Jefferson Lising Dela Cruz（34歲），他承認棄屍。監視器曾拍到他與 Morales 在案發當晚出現在住宅附近。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Second Suspect Arrested in Connection to Slaying of Tokyo Couple",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/second-suspect-arrested-in-connection-to-slaying-of-tokyo-couple/",
+          "publishedAt": "2024-01-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-01",
+      "datePrecision": "day",
+      "title": "兩人以殺人嫌疑再度被捕",
+      "detail": "警方以涉嫌闖入住宅刺殺夫婦，對兩人以殺人嫌疑再度逮捕。Dela Cruz 承認棄屍但稱只有 Morales 殺人，Morales 否認涉案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pinoys charged for abandoning corpses arrested anew for murder",
+          "publisher": "The Philippine Star",
+          "url": "https://www.philstar.com/headlines/2024/03/02/2337470/pinoys-charged-abandoningcorpses-arrested-anew-murder",
+          "publishedAt": "2024-03-02",
+          "lang": "en"
+        },
+        {
+          "title": "DFA provides aid to 2 Phl alleged murder suspects",
+          "publisher": "Daily Tribune",
+          "url": "https://tribune.net.ph/2024/03/03/dfa-provides-aid-to-2-phl-alleged-murder-suspects",
+          "publishedAt": "2024-03-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-03",
+      "datePrecision": "day",
+      "title": "菲律賓外交部稱嫌犯恐面臨死刑",
+      "detail": "菲律賓外交部次長表示，若殺人罪成立兩人可能被判死刑；並引述日本媒體報導，凶器上驗出 Morales 的 DNA，她在案發前數日購買刀具，Dela Cruz 的 DNA 也在住宅內被驗出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2 detained Filipinos may face death penalty over Japanese couple death - DFA",
+          "publisher": "DZRH News",
+          "url": "https://www.dzrh.com.ph/post/2-pinoy-na-muling-inaresto-sa-japan-posibleng-hatulan-ng-bitay-dfa",
+          "publishedAt": "2024-03-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2024-04-16）後，以日文與英文搜尋（含 Google News）皆未找到殺人罪起訴日期、初公判或判決的可靠報導；菲方原稱最終起訴罪名將於2024年3月底前決定。Daily Tribune 稱兩人於1月23日被捕，與日本媒體報導的1月19日（Morales）、1月22日（Dela Cruz）不一致，此處採日本媒體日期。讀賣新聞、產經新聞、Japan Times 等原始報導無法開啟，未引用。2026-12-06 補查：再以日文搜尋起訴、裁判員裁判與判決，只找到逮捕階段的報導（如週刊女性PRIME 2024-01-26），之後 WebSearch 配額再度用盡，起訴、審判、判決與上訴仍未查證。（查核範圍說明：影片發布後的消息未能完整搜尋，statusAsOf 為實際確認進展的最後日期；noFollowupFound 為 false 表示後續追蹤尚待補查，並非已確認有後續進展。）"
+}

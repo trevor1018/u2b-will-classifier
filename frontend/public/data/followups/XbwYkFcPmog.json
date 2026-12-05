@@ -1,0 +1,146 @@
+{
+  "id": "XbwYkFcPmog",
+  "caseName": "迪亞特洛夫事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "俄羅斯檢方2020年以雪崩加上惡劣天候導致失溫結案，2021年瑞士學者的板狀雪崩模型也支持此說，但遇難者家屬不接受；2026年6月家屬律師再度要求立案重新調查，截至查證時未見官方同意重啟。",
+  "events": [
+    {
+      "date": "1959-02",
+      "datePrecision": "month",
+      "title": "九名登山者於烏拉爾山北部遇難",
+      "detail": "1959年2月1日至2日夜間，由伊戈爾·迪亞特洛夫帶領的登山隊中，七男二女共九人在烏拉爾山北部的山口遇難，該處後來以隊長之名命名為迪亞特洛夫山口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Investigators Reopen Mysterious 1959 Dyatlov Pass Case",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russian-investigators-reopen-mysterious-1959-dyatlov-pass-case/29746643.html",
+          "publishedAt": "2019-02-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1959-02-26",
+      "datePrecision": "day",
+      "title": "搜救人員發現登山隊帳篷",
+      "detail": "搜救人員於1959年2月26日找到登山隊的帳篷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Officials Reportedly Close Investigation Into Mysterious 1959 Hiking Disaster",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russian-officials-reportedly-close-investigation-into-mysterious-1959-hiking-disaster-dyatlov/30722068.html",
+          "publishedAt": "2020-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1959-05",
+      "datePrecision": "month",
+      "title": "蘇聯當局以「不可抗的自然力量」結案",
+      "detail": "蘇聯當局調查約三個月後結案，將死因歸於「不可抗的自然力量」，相關資料直到1970年代仍屬機密。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Using science to explore a 60-year-old Russian mystery",
+          "publisher": "EPFL (via EurekAlert!)",
+          "url": "https://www.eurekalert.org/news-releases/923224",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        },
+        {
+          "title": "Russian Officials Reportedly Close Investigation Into Mysterious 1959 Hiking Disaster",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russian-officials-reportedly-close-investigation-into-mysterious-1959-hiking-disaster-dyatlov/30722068.html",
+          "publishedAt": "2020-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-01",
+      "datePrecision": "day",
+      "title": "俄羅斯總檢察署宣布重啟調查",
+      "detail": "俄羅斯總檢察署發言人庫連諾伊宣布重新調查此案，並表示雪崩或強烈暴風雪是最可能的原因；調查人員與法醫專家預定於3月前往現場確認營地位置、坡度與積雪深度。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Investigators Reopen Mysterious 1959 Dyatlov Pass Case",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russian-investigators-reopen-mysterious-1959-dyatlov-pass-case/29746643.html",
+          "publishedAt": "2019-02-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-11",
+      "datePrecision": "day",
+      "title": "檢方公布結論：雪崩與惡劣天候致死",
+      "detail": "烏拉爾地區檢方官員表示，登山者在惡劣天候中為躲避可能的雪崩離開帳篷，因能見度極低迷失方向、無法返回而凍死，死因是「無法克服的自然力量」，重啟的調查隨之結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Officials Reportedly Close Investigation Into Mysterious 1959 Hiking Disaster",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russian-officials-reportedly-close-investigation-into-mysterious-1959-hiking-disaster-dyatlov/30722068.html",
+          "publishedAt": "2020-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-28",
+      "datePrecision": "day",
+      "title": "瑞士學者發表板狀雪崩模型研究",
+      "detail": "EPFL的戈姆與ETH蘇黎世的普茲林在《Communications Earth & Environment》發表研究，認為搭帳篷時切開的坡面加上下坡風吹積的雪，數小時後可能引發小型板狀雪崩，並以模擬顯示其衝擊可造成類似的傷勢；作者強調這只證明雪崩說合理可行，並非定論。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Using science to explore a 60-year-old Russian mystery",
+          "publisher": "EPFL (via EurekAlert!)",
+          "url": "https://www.eurekalert.org/news-releases/923224",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-03",
+      "datePrecision": "month",
+      "title": "後續論文與考察證實山口一帶會發生雪崩",
+      "detail": "研究團隊2022年3月發表後續論文，回應外界對坡度與天候條件的質疑：2021年夏季的無人機測量顯示帳篷上方坡度超過30度，2022年1月的考察隊也拍到兩起近期的板狀雪崩，證實迪亞特洛夫山口一帶確實會發生雪崩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Intense press coverage prompts new expeditions to Dyatlov Pass",
+          "publisher": "EPFL",
+          "url": "https://actu.epfl.ch/news/intense-press-coverage-prompts-new-expeditions-to-",
+          "publishedAt": "2022-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-02",
+      "datePrecision": "day",
+      "title": "遇難者家屬要求重新立案調查",
+      "detail": "代表迪亞特洛夫之妹等家屬的律師切爾諾烏索夫表示，家屬將要求另立刑事案件重新調查，理由是1959年九具遺體的驗屍報告未附化學與組織學檢驗結果；家屬也要求聯邦電視台停播與事實不符的死因推測節目。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Relatives of the deceased members of Dyatlov's group demanded to reopen the case.",
+          "publisher": "Izvestia (iz.ru)",
+          "url": "https://en.iz.ru/en/2107602/2026-06-02/relatives-deceased-members-dyatlovs-group-demanded-reopen-case",
+          "publishedAt": "2026-06-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "1959年蘇聯結案的確切日期，可開啟的來源只寫調查「約三個月後」結案，因此以1959-05（月份精度）推估標示。2026年6月家屬要求重啟調查一事，Izvestia 英文版原站在本環境無法直接連線，改以 r.jina.ai 閱讀器取得該頁原文後確認內容（Izvestia 引述 TASS 報導）；截至2026-12-06未找到檢方同意重啟或另立案件的可靠報導。檢方2020年的結論（雪崩後失溫）與2021年板狀雪崩研究並非完全相同的機制；外界與部分俄羅斯研究者（如2025年的私人考察）仍質疑雪崩說，這類自費發表的研究未列為來源。"
+}

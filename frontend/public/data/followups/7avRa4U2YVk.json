@@ -1,0 +1,201 @@
+{
+  "id": "7avRa4U2YVk",
+  "caseName": "凱琳·斯特羅姆案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手為丈夫的前同事愛德華·歐文斯，他於2009年經DNA證據定罪並在量刑時認罪；他聲稱是受丈夫史蒂夫指使，但檢方查無證據，決定不起訴史蒂夫，此後未見新的司法進展。",
+  "events": [
+    {
+      "date": "1980-06-06",
+      "datePrecision": "day",
+      "title": "凱琳·斯特羅姆在家中遭勒斃",
+      "detail": "25歲的凱琳·斯特羅姆在猶他州伍茲克羅斯的住處遭勒斃，由下夜班返家的丈夫史蒂夫發現遺體並報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Charges dropped against man accused of murder",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/12/21/20060747/charges-dropped-against-man-accused-of-murder/",
+          "publishedAt": "2007-12-21",
+          "lang": "en"
+        },
+        {
+          "title": "1980 killing to be re-examined",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/2/27/20004535/1980-killing-to-be-re-examined/",
+          "publishedAt": "2007-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1980-08",
+      "datePrecision": "month",
+      "title": "丈夫史蒂夫遭逮捕起訴",
+      "detail": "警方取得逮捕令，在北鹽湖城一處公寓逮捕凱琳的丈夫史蒂夫·斯特羅姆，以殺人罪起訴，他不認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "1980 killing to be re-examined",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/2/27/20004535/1980-killing-to-be-re-examined/",
+          "publishedAt": "2007-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1981",
+      "datePrecision": "year",
+      "title": "關鍵證據遭排除，對丈夫的起訴撤銷",
+      "detail": "法官排除關鍵的傳聞證據後，對史蒂夫的起訴遭撤銷，案件成為懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "1980 killing to be re-examined",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/2/27/20004535/1980-killing-to-be-re-examined/",
+          "publishedAt": "2007-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-02",
+      "datePrecision": "month",
+      "title": "伍茲克羅斯警方重啟懸案調查",
+      "detail": "伍茲克羅斯警方重啟這起懸置近27年的命案，表示有數名嫌疑人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "1980 killing to be re-examined",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/2/27/20004535/1980-killing-to-be-re-examined/",
+          "publishedAt": "2007-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-03",
+      "datePrecision": "month",
+      "title": "指甲內DNA比對吻合，前同事歐文斯投案被捕",
+      "detail": "被害人指甲下保存的DNA經檢驗與史蒂夫的前同事愛德華·歐文斯吻合，警佐布萊德·班森因歐文斯在電話訪談中閃爍其詞而優先送驗其DNA；歐文斯到警局投案，以殺人案嫌疑被收押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested in 1980 killing",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/3/16/20007697/man-arrested-in-1980-killing/",
+          "publishedAt": "2007-03-16",
+          "lang": "en"
+        },
+        {
+          "title": "DNA Evidence Cracks 27-Year-Old Homicide Case",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/992318",
+          "publishedAt": "2007-03-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-12-21",
+      "datePrecision": "day",
+      "title": "DNA證據受質疑，對歐文斯的起訴撤銷",
+      "detail": "後續檢驗使DNA證據的可信度受質疑，檢方聲請撤銷對歐文斯的一級謀殺起訴，法官准許且保留日後再起訴的權利；檢方表示歐文斯仍是主要嫌疑人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Charges dropped against man accused of murder",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2007/12/21/20060747/charges-dropped-against-man-accused-of-murder/",
+          "publishedAt": "2007-12-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-08-06",
+      "datePrecision": "day",
+      "title": "新DNA證據出現，檢方再度起訴",
+      "detail": "被害人衣物重新送猶他州犯罪實驗室檢驗後，發現歐文斯的血跡，戴維斯郡檢察長羅林斯據此再度以謀殺罪起訴歐文斯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Charges refiled against accused murderer",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/3953791",
+          "publishedAt": "2008-08-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-04-01",
+      "datePrecision": "day",
+      "title": "陪審團判決歐文斯一級謀殺罪成立",
+      "detail": "陪審團在法明頓的第二地方法院審議約十小時後，判決歐文斯一級謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man guilty of murdering Woods Cross woman in 1980",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/2009/4/2/20310284/man-guilty-of-murdering-woods-cross-woman-in-1980/",
+          "publishedAt": "2009-04-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-05-21",
+      "datePrecision": "day",
+      "title": "歐文斯量刑時認罪，並指控丈夫買兇",
+      "detail": "歐文斯被判處五年至無期徒刑。他在量刑庭上承認勒死凱琳，並聲稱史蒂夫曾多次要他殺妻，並承諾分給他一半保險金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Owens admits to killing Strom in 1980, implicates husband",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/6561896/owens-admits-to-killing-strom-in-1980-implicates-husband",
+          "publishedAt": "2009-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-08-20",
+      "datePrecision": "day",
+      "title": "檢方決定不起訴丈夫史蒂夫",
+      "detail": "戴維斯郡檢方宣布不起訴史蒂夫，表示警方無法證實歐文斯前後不一的說法，也沒有證據顯示史蒂夫涉案；史蒂夫始終否認涉案。謀殺罪沒有追訴期，若有新證據仍可起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Prosecutors won't file charges against murdered woman's husband",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/7615376",
+          "publishedAt": "2009-08-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-21",
+      "datePrecision": "day",
+      "title": "Oxygen 真實犯罪節目報導本案",
+      "detail": "美國 Oxygen 頻道配合節目《An Unexpected Killer》刊出本案報導，回顧班森警佐重查與DNA破案經過，並指稍後的調查認定史蒂夫未涉案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Utah Woman's 'Aggressive, Vicious, Violent' Murder Goes Unsolved Until New DNA Testing",
+          "publisher": "Oxygen",
+          "url": "https://www.oxygen.com/an-unexpected-killer/crime-news/karin-strom-murder-solved-by-new-dna-testing",
+          "publishedAt": "2021-05-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片簡介說丈夫「被判無罪」，但可靠報導指出史蒂夫的案件是在1981年因證據遭排除而撤銷起訴，並未經審判。行兇日期：多數報導寫1980年6月6日，Deseret News 2007-02-27 的報導則寫6月5日（推估死亡時間在5日深夜至6日凌晨）。刑期說法不一：KSL 2009 年報導為五年至無期徒刑（何時出獄由假釋委員會決定），Oxygen 2021 年報導則稱終身監禁不得假釋。歐文斯目前是否仍在監或已獲假釋，查無可靠官方或新聞來源。影片發布後唯一找到的是2021年 Oxygen 的電視節目報導，並無新的司法進展。"
+}

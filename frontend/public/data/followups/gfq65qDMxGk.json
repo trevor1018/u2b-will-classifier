@@ -1,0 +1,112 @@
+{
+  "id": "gfq65qDMxGk",
+  "caseName": "惡魔島監獄越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "三名越獄者官方仍列為「失蹤、推定溺斃」，美國法警局案件至今未結，2022年曾公布年齡推算畫像。",
+  "events": [
+    {
+      "date": "1962-06-11",
+      "datePrecision": "day",
+      "title": "莫里斯與安格林兄弟越獄",
+      "detail": "法蘭克·莫里斯與約翰、克拉倫斯·安格林兄弟擴大牢房通風孔、在床上放假人頭，經屋頂通風口爬出，用雨衣製成救生衣與筏子下水。另一名共謀者艾倫·韋斯特未能及時離開牢房。事後搜索僅找到救生衣、槳及以防水方式包好的信件與照片，數週後尋獲一具無法辨識的遺體，三人官方列為「失蹤、推定溺斃」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alcatraz",
+          "publisher": "Federal Bureau of Prisons",
+          "url": "https://www.bop.gov/about/history/alcatraz.jsp",
+          "lang": "en"
+        },
+        {
+          "title": "Feds still looking for Alcatraz fugitives, 3 men in their 90s 'if they're still alive'",
+          "publisher": "ABC7 San Francisco",
+          "url": "https://abc7news.com/post/did-anyone-escape-alcatraz-prisoners-john-anglin-frank-morris/11985690/",
+          "publishedAt": "2022-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1963-03-21",
+      "datePrecision": "day",
+      "title": "惡魔島聯邦監獄關閉",
+      "detail": "惡魔島在運作29年後關閉。聯邦監獄局說明關閉原因是營運成本過高，且關閉決定在1962年越獄前已作出，並非因越獄而關閉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alcatraz",
+          "publisher": "Federal Bureau of Prisons",
+          "url": "https://www.bop.gov/about/history/alcatraz.jsp",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1979",
+      "datePrecision": "year",
+      "title": "FBI 結束調查，案件移交美國法警局",
+      "detail": "FBI 調查17年未果後將案件移交美國法警局，法警局持續追查至今。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Feds still looking for Alcatraz fugitives, 3 men in their 90s 'if they're still alive'",
+          "publisher": "ABC7 San Francisco",
+          "url": "https://abc7news.com/post/did-anyone-escape-alcatraz-prisoners-john-anglin-frank-morris/11985690/",
+          "publishedAt": "2022-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-10-12",
+      "datePrecision": "day",
+      "title": "紀錄片公開巴西照片與聖誕卡",
+      "detail": "History 頻道紀錄片《Alcatraz: Search for the Truth》播出，安格林家族公開據稱攝於巴西農場的兄弟合照及越獄後寄給母親的聖誕卡，主張三人生還；美國法警局表示重新關注此線索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Photograph & Christmas Cards Proves 1962 Alcatraz Escapees Survived, Family Says",
+          "publisher": "CBS San Francisco (KPIX)",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/photograph-christmas-cards-proves-1962-alcatraz-escapees-survived-family-says",
+          "publishedAt": "2015-10-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-01",
+      "datePrecision": "month",
+      "title": "自稱約翰·安格林的信件曝光",
+      "detail": "KPIX 取得一封2013年寄給舊金山警局、署名約翰·安格林的信，聲稱三人均生還。FBI 無法確認信件真偽，美國法警局視此線索已結束。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Relative Of Escaped Alcatraz Inmates Talks About Alleged Letter",
+          "publisher": "CBS San Francisco (KPIX)",
+          "url": "https://www.cbsnews.com/amp/sanfrancisco/news/relative-escaped-alcatraz-inmates-talks-about-alleged-letter/",
+          "publishedAt": "2018-01-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06",
+      "datePrecision": "month",
+      "title": "美國法警局公布三人年齡推算畫像",
+      "detail": "越獄60週年前後，美國法警局公布三人若仍在世的年齡推算畫像，表示仍在追查此案，並呼籲民眾提供線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Feds still looking for Alcatraz fugitives, 3 men in their 90s 'if they're still alive'",
+          "publisher": "ABC7 San Francisco",
+          "url": "https://abc7news.com/post/did-anyone-escape-alcatraz-prisoners-john-anglin-frank-morris/11985690/",
+          "publishedAt": "2022-06-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2019-04-07）後唯一找到的實質進展是2022年6月法警局公布的年齡推算畫像；其餘多為週年回顧文章，未列入。2025年美國總統下令研議重啟惡魔島為監獄，與本案調查無直接關係，未列為事件。1975年巴西照片經家族委託的分析師認為可信，但 FBI 未予認可。FBI 官方案件頁面無法開啟（403），FBI 移交時間依 ABC7「調查17年」推算為1979年。"
+}

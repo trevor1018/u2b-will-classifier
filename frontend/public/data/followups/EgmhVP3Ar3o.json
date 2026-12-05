@@ -1,0 +1,178 @@
+{
+  "id": "EgmhVP3Ar3o",
+  "caseName": "億萬富翁三起迷案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "羅伯特．杜斯特（Robert Durst）2021年因謀殺蘇珊．伯曼被判無期徒刑不得假釋，同年又在紐約被起訴謀殺前妻凱西，但他於2022年1月在服刑期間病逝，上訴未決使加州定罪依法撤銷，紐約案亦未能開審。",
+  "events": [
+    {
+      "date": "1982-01-31",
+      "datePrecision": "day",
+      "title": "第一任妻子凱西．杜斯特失蹤",
+      "detail": "杜斯特當時29歲的妻子凱西（Kathleen Durst）在紐約州南塞勒姆住處失蹤，遺體始終未尋獲，2017年被宣告法律上死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New York grand jury indicts Robert Durst with second-degree murder in wife's 1982 disappearance",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/robert-durst-second-degree-murder-charge-wife-kathleen",
+          "publishedAt": "2021-11-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-12",
+      "datePrecision": "month",
+      "title": "好友蘇珊．伯曼在洛杉磯家中遭槍殺",
+      "detail": "杜斯特的多年好友蘇珊．伯曼（Susan Berman）在洛杉磯住處被人從後腦近距離槍殺。檢方日後指她是凱西失蹤案的關鍵證人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Robert Durst sentenced to life in prison for killing best friend Susan Berman",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/robert-durst-sentenced-to-life-in-prison-for-killing-best-friend-susan-berman/",
+          "publishedAt": "2021-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "德州鄰居莫里斯．布萊克命案獲判無罪",
+      "detail": "2001年鄰居莫里斯．布萊克（Morris Black）的殘肢在德州加爾維斯頓灣陸續被發現，杜斯特以自衛為由在2003年獲判謀殺罪不成立，之後就棄保與湮滅證據等罪認罪，服刑約三年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Robert Durst, real estate heir convicted of murder, dead at 78",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/nation/robert-durst-real-estate-heir-convicted-of-murder-dead-at-78",
+          "publishedAt": "2022-01-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-14",
+      "datePrecision": "day",
+      "title": "紀錄片完結篇播出前一晚在紐奧良被捕",
+      "detail": "FBI依洛杉磯郡核發的伯曼命案逮捕令，在紐奧良一家飯店逮捕杜斯特，時間點就在HBO紀錄片《厄運》（The Jinx）最後一集播出前一天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Robert Durst, Subject Of HBO Series, Arrested In Connection With Los Angeles Murder Probe",
+          "publisher": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/robert-durst-subject-of-hbo-series-the-jinx-arrested-in-connection-with-los-angeles-murder-investigation/",
+          "publishedAt": "2015-03-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-15",
+      "datePrecision": "day",
+      "title": "《厄運》完結篇播出「忘關麥克風」自白",
+      "detail": "完結篇揭露杜斯特受訪後戴著未關的麥克風走進廁所，喃喃自語「What the hell did I do? Killed them all, of course.」，被外界視為自白。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Robert Durst says in HBO finale he 'killed them all'",
+          "publisher": "ABC7 News",
+          "url": "https://abc7news.com/post/robert-durst-says-in-hbo-finale-he-killed-them-all/558878/",
+          "publishedAt": "2015-03-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-17",
+      "datePrecision": "day",
+      "title": "洛杉磯陪審團裁定一級謀殺罪成立",
+      "detail": "洛杉磯高等法院陪審團在三天內評議約七小時，裁定杜斯特謀殺伯曼的一級謀殺罪成立；裁決當天杜斯特因曾接觸新冠病毒感染者而在羈押處所隔離。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Robert Durst found guilty of killing best friend Susan Berman",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/robert-durst-susan-berman-guilty-verdict",
+          "publishedAt": "2021-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-14",
+      "datePrecision": "day",
+      "title": "判處無期徒刑不得假釋",
+      "detail": "洛杉磯高等法院法官馬克．溫德姆（Mark Windham）駁回辯方重審動議，判處杜斯特無期徒刑、不得假釋；辯方表示將上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Robert Durst sentenced to life in prison for killing best friend Susan Berman",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/robert-durst-sentenced-to-life-in-prison-for-killing-best-friend-susan-berman/",
+          "publishedAt": "2021-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-01",
+      "datePrecision": "day",
+      "title": "紐約大陪審團起訴謀殺前妻凱西",
+      "detail": "紐約州威徹斯特郡大陪審團以二級謀殺罪起訴杜斯特，指控他殺害1982年失蹤的妻子凱西，地檢署並對他發出逮捕令。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New York grand jury indicts Robert Durst with second-degree murder in wife's 1982 disappearance",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/robert-durst-second-degree-murder-charge-wife-kathleen",
+          "publishedAt": "2021-11-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-01-10",
+      "datePrecision": "day",
+      "title": "杜斯特在服刑期間病逝",
+      "detail": "杜斯特在加州史塔克頓的監獄醫療設施因多重疾病自然死亡，享年78歲。由於上訴仍在進行中，法律學者指出依加州法律其定罪將被撤銷，紐約的凱西謀殺案也無法開審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Robert Durst, real estate heir convicted of murder, dead at 78",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/nation/robert-durst-real-estate-heir-convicted-of-murder-dead-at-78",
+          "publishedAt": "2022-01-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-21",
+      "datePrecision": "day",
+      "title": "HBO推出續集紀錄片《厄運：第二部》",
+      "detail": "HBO與Max播出六集的《The Jinx – Part Two》，內容涵蓋杜斯特2015年被捕後到2021年審判的經過、他在獄中與親友的通話錄音，以及新證人訪談。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'The Jinx – Part Two' Review: HBO True Crime Sensation Attempts a Victory Lap",
+          "publisher": "TheWrap",
+          "url": "https://www.thewrap.com/the-jinx-part-two-review-robert-durst-hbo/",
+          "publishedAt": "2024-04-21",
+          "lang": "en"
+        },
+        {
+          "title": "So Far, the Biggest Mystery of the New 'Jinx' Is: What's the Mystery?",
+          "publisher": "KQED (NPR)",
+          "url": "https://www.kqed.org/arts/13956374/new-the-jinx-part-two-hbo-max-review-robert-durst-confession",
+          "publishedAt": "2024-04-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片說明（美國億萬富翁接受紀錄片訪問後忘關麥克風、牽涉三起案件）判定為羅伯特．杜斯特案；cases.json 的國家/城市/年份（加拿大、多倫多、2017）與此案不符，疑為誤植（可能與2017年多倫多億萬富翁Barry Sherman命案混淆）。其死後加州定罪依「訴訟消滅」原則撤銷的正式裁定（多家媒體報導為2022年2月）僅見於Oxygen、Rolling Stone（付費牆無法開啟）等來源，未能以權威來源直接確認日期，故未列為獨立事件。"
+}
