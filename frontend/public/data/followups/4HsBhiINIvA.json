@@ -1,0 +1,160 @@
+{
+  "id": "4HsBhiINIvA",
+  "caseName": "東廣島三原殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "倉本幹太已因三原活埋案以強盜殺人等罪被捕送審，並以現住建造物放火等罪被起訴；東廣島社長命案的殺人部分檢方以證據不足不起訴，警方9月追加移送詐欺等案後表示偵查告一段落，截至查證日未見公判開始的可靠報導。",
+  "events": [
+    {
+      "date": "2026-02",
+      "datePrecision": "month",
+      "title": "東廣島市住宅起火，社長川本健一遇刺身亡",
+      "detail": "2026年2月，廣島縣東廣島市黑瀨春日野一處住宅起火，住在該處的住宅改建公司經營者川本健一（當時49歲）遭刺殺，其妻也受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東広島の殺人放火事件、義理のおいを再逮捕へ　三原の強盗殺人事件の容疑者",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/864433",
+          "publishedAt": "2026-07-17",
+          "lang": "ja"
+        },
+        {
+          "title": "広島の放火殺人疑い、元従業員再逮捕",
+          "publisher": "共同通信（熊本日日新聞社）",
+          "url": "https://www.kumanichi.com/articles/2014699",
+          "publishedAt": "2026-07-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "datePrecision": "day",
+      "title": "共犯友人徳田雅希在三原市遭活埋",
+      "detail": "警方指控倉本幹太於3月9日在三原市沼田的一處用地，對身在坑洞中的熟人徳田雅希大量傾倒土砂將其掩埋致窒息死亡，藉此逃避還款。警方認為兩人是東廣島命案的共犯，倉本為滅口而下手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三原の強盗殺人事件と東広島の殺人事件　2つの事件の関連は…構図を整理",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/857761",
+          "publishedAt": "2026-07-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "datePrecision": "month",
+      "title": "三原市公司用地地底發現男性遺體",
+      "detail": "2026年4月，三原市一處公司用地的地底下發現鐵工業者徳田雅希（29歲）的遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三原の地中から男性遺体、強盗殺人容疑で知人の男を逮捕　東広島殺人事件にともに関与で口封じか",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/854855",
+          "publishedAt": "2026-06-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "datePrecision": "day",
+      "title": "倉本幹太以強盜殺人嫌疑被捕",
+      "detail": "廣島縣警聯合搜查本部以殺害徳田雅希等嫌疑，依強盜殺人罪逮捕其熟人、住在廣島市南區的無業男子倉本幹太（29歲）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三原の地中から男性遺体、強盗殺人容疑で知人の男を逮捕　東広島殺人事件にともに関与で口封じか",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/854855",
+          "publishedAt": "2026-06-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-03",
+      "datePrecision": "day",
+      "title": "報導指倉本案發後侵占被害人公司現金",
+      "detail": "中國新聞報導，倉本在2月東廣島命案發生後，因侵占被害人經營公司的現金約200萬日圓已遭逮捕、起訴；他當時是該公司員工。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東広島の殺人事件後に被害者の会社の現金横領か　当時、従業員だった三原の強盗殺人容疑の男",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/857737",
+          "publishedAt": "2026-07-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "datePrecision": "day",
+      "title": "以殺人、放火嫌疑再度逮捕倉本",
+      "detail": "廣島縣警以殺人及現住建造物放火等嫌疑再度逮捕倉本幹太。他是被害人川本健一妻子的外甥，也是川本經營的住宅改建公司前員工。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "広島の放火殺人疑い、元従業員再逮捕",
+          "publisher": "共同通信（熊本日日新聞社）",
+          "url": "https://www.kumanichi.com/articles/2014699",
+          "publishedAt": "2026-07-17",
+          "lang": "ja"
+        },
+        {
+          "title": "東広島の殺人放火事件、義理のおいを再逮捕へ　三原の強盗殺人事件の容疑者",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/864433",
+          "publishedAt": "2026-07-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-07",
+      "datePrecision": "day",
+      "title": "放火罪追加起訴，殺人部分不起訴",
+      "detail": "廣島地檢以現住建造物放火罪追加起訴倉本幹太，但對夫妻的殺人及殺人未遂嫌疑作出不起訴處分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "広島地検、放火容疑者を起訴、殺人は不起訴",
+          "publisher": "共同通信（熊本日日新聞社）",
+          "url": "https://www.kumanichi.com/articles/2023121",
+          "publishedAt": "2026-08-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "datePrecision": "day",
+      "title": "追加移送詐欺、侵占、竊盜案，偵查告一段落",
+      "detail": "廣島縣警公布，已以共10件詐欺、侵占及竊盜嫌疑追加移送倉本；嫌疑內容為2025年3月至2026年2月間詐取或侵占公司資金及客戶工程款約2900萬日圓，其中約35萬日圓是在川本葬禮當天等時間潛入公司從保險箱偷走。縣警稱偵查「告一段落」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東広島の殺人放火事件、被害者の義理のおいを追送検　捜査に一区切り",
+          "publisher": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/901259",
+          "publishedAt": "2026-09-28",
+          "lang": "ja"
+        },
+        {
+          "title": "東広島放火、おいの被告追送検　勤務時２９００万円詐取など疑い―県警",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026092800934&g=soc",
+          "publishedAt": "2026-09-28",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片於2026-10-13發布。以日文搜尋（倉本幹太被告、公判、追起訴等）未找到影片發布後可開啟的可靠報導。搜尋結果顯示テレビ新広島曾報導以詐欺、竊盜、侵占追加起訴及部分詐欺不起訴，但相關TSS及Yahoo!ニュース頁面均已下架（404），無法確認日期與內容，故未採用；強盜殺人罪於7月起訴的報導（共同、時事）頁面亦已失效，故未列為事件。案發日期多家報導為2月16日，但可開啟的來源僅寫「2月」，故以月份精度記載；遺體發現日（報導為4月29日）同理。動機（賭博虧損約8千萬日圓）來自已失效頁面，未寫入。"
+}

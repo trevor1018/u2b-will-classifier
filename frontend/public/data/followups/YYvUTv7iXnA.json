@@ -1,0 +1,220 @@
+{
+  "id": "YYvUTv7iXnA",
+  "caseName": "貝特萊奇偽畫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "貝特萊奇2015年出獄後以本名作畫；影片發布後，日本德島與高知兩座縣立美術館的收藏陸續被認定為他的偽作，德島縣已於2025年獲賣方全額退款6720萬日圓，高知縣立美術館截至2026年1月仍在與畫廊交涉退款。",
+  "events": [
+    {
+      "date": "2010-08",
+      "datePrecision": "month",
+      "title": "貝特萊奇夫婦被捕",
+      "detail": "德國偽畫家沃爾夫岡・貝特萊奇（Wolfgang Beltracchi）與妻子海倫妮於2010年8月被捕。案件起因是一幅假托坎彭東克（Heinrich Campendonk）的《紅色馬匹畫》，2006年經科隆Lempertz拍賣行以290萬歐元售出，後經科學分析發現含有1914年尚不存在的顏料。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "High life ends for couple who conned art world",
+          "publisher": "NZ Herald（The Independent）",
+          "url": "https://nzherald.co.nz/world/high-life-ends-for-couple-who-conned-art-world/EYYZT3R57PSABPDWZLIDVIAU7E",
+          "publishedAt": "2011-10-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-27",
+      "datePrecision": "day",
+      "title": "科隆地方法院判處貝特萊奇六年徒刑",
+      "detail": "科隆地方法院依認罪協商，就14件偽作判貝特萊奇偽造文書與詐欺罪成立，處有期徒刑六年；妻子海倫妮判四年、同夥Otto Schulte-Kellinghaus判五年、妻妹Jeanette判21個月緩刑。德國警方另列出共53件涉嫌偽作，其中多數已過追訴期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Art Forgers Get Short Sentence For $20m Fraud",
+          "publisher": "Artlyst",
+          "url": "https://artlyst.com/?p=173628",
+          "publishedAt": "2011-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "True scale of alleged Beltracchi forgeries revealed",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2011/12/01/true-scale-of-alleged-beltracchi-forgeries-revealed",
+          "publishedAt": "2011-12-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-09",
+      "datePrecision": "day",
+      "title": "貝特萊奇刑滿獲釋",
+      "detail": "據德新社，貝特萊奇於2015年1月9日獲釋，羈押期間折抵刑期，其後處於緩刑狀態。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wolfgang Beltracchi German Master Art Forger Completes Jail Term",
+          "publisher": "Artlyst",
+          "url": "https://artlyst.com/wolfgang-beltracchi-german-master-art-forger-completes-jail-term/",
+          "publishedAt": "2015-01-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-06",
+      "datePrecision": "month",
+      "title": "日本德島、高知縣立美術館收藏被疑為其偽作",
+      "detail": "德島縣立近代美術館1999年以6720萬日圓購入、標為梅欽傑（Jean Metzinger）的《騎自行車的人》，以及高知縣立美術館1996年以1800萬日圓購入、標為坎彭東克的《少女與天鵝》，2024年6月被發現疑為貝特萊奇偽作；德島於同年7月公布撤展。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "近代美術館 贋作事案における購入先との合意について（令和7年11月定例会 経済委員会資料）",
+          "publisher": "徳島県 観光スポーツ文化部",
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1033962.pdf",
+          "publishedAt": "2025-11",
+          "lang": "ja"
+        },
+        {
+          "title": "再考《少女と白鳥》 贋作を持つ美術館で贋作について考える",
+          "publisher": "Tokyo Art Beat",
+          "url": "https://www.tokyoartbeat.com/articles/-/a-girl-and-her-swan-kochi-news-202508",
+          "publishedAt": "2025-08-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-14",
+      "datePrecision": "day",
+      "title": "高知縣立美術館正式認定《少女與天鵝》為偽作",
+      "detail": "高知縣與縣立美術館依京都大學團隊的科學調查結果，宣布《少女與天鵝》為偽作，依據包括檢出與創作年代不符的合成顏料鈦白，以及畫背「弗萊希特海姆收藏」標籤。德島縣立近代美術館也於同月認定《騎自行車的人》為貝特萊奇偽作，依據包括柏林州警方提供的資訊與貝特萊奇本人的說法。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「30年近く感動を与えてきた事実は否定できない」…日本の美術館が1800万円をだましとられた「ニセの名画」の“意外なその後”",
+          "publisher": "文春オンライン（畠山卓也『贋作師ベルトラッキ』抜粋）",
+          "url": "https://bunshun.jp/articles/-/94051",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        },
+        {
+          "title": "近代美術館 所蔵作品真贋事案について（令和7年6月定例会 経済委員会資料）",
+          "publisher": "徳島県 観光スポーツ文化部",
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1012187.pdf",
+          "publishedAt": "2025-06",
+          "lang": "ja"
+        },
+        {
+          "title": "近代美術館 贋作事案における購入先との合意について（令和7年11月定例会 経済委員会資料）",
+          "publisher": "徳島県 観光スポーツ文化部",
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1033962.pdf",
+          "publishedAt": "2025-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04",
+      "datePrecision": "month",
+      "title": "日本企業收藏的基斯林畫作也被指為偽作",
+      "detail": "山田養蜂場2013年向東京畫廊購入、標為基斯林（Moïse Kisling）的《蒙帕納斯的琪琪》，2025年4月出借給廣島縣福山市展覽時被指疑為偽作，畫背同樣貼有「弗萊希特海姆收藏」標籤。貝特萊奇接受記者採訪時承認該畫是他約1992至1993年所畫。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "日本企業が買い取った4600万円の“世界的名画”はなんと…「100%、私が描いたものだね」75歳の男性が明かした“耳を疑う言葉”",
+          "publisher": "文春オンライン（畠山卓也『贋作師ベルトラッキ』抜粋）",
+          "url": "https://bunshun.jp/articles/-/94052",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        },
+        {
+          "title": "Wolfgang Beltracchi's ¥67 Million Forgery Scandal Shakes Japan's Art World",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/art_and_culture/wolfgang-beltracchi-forgery-japanese-museum/",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-11",
+      "datePrecision": "day",
+      "title": "德島縣立近代美術館舉辦偽作說明展示",
+      "detail": "德島縣立近代美術館於2025年5月11日至6月15日舉辦報告展示，向公眾說明《騎自行車的人》偽作事件經過，期間共舉行14場說明會。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "近代美術館 所蔵作品真贋事案について（令和7年6月定例会 経済委員会資料）",
+          "publisher": "徳島県 観光スポーツ文化部",
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1012187.pdf",
+          "publishedAt": "2025-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-13",
+      "datePrecision": "day",
+      "title": "高知縣立美術館公開展出偽作與調查過程",
+      "detail": "高知縣立美術館舉辦特別展「再考《少女與天鵝》」，公開展出已認定為偽作的畫作並揭露全部調查過程，分兩期於2025年9月13日至25日、10月4日至19日展出。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "高知県立美術館で贋作と判明した作品が公開決定。調査過程もすべて開示",
+          "publisher": "美術手帖",
+          "url": "https://bijutsutecho.com/magazine/news/exhibition/31193",
+          "publishedAt": "2025-08-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-20",
+      "datePrecision": "day",
+      "title": "德島縣與賣方達成解約退款協議",
+      "detail": "德島縣與賣方桂France公司簽署協議解除1999年的購買契約，對方於10月22日退還6720萬日圓，縣方於11月18日歸還畫作。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "近代美術館 贋作事案における購入先との合意について（令和7年11月定例会 経済委員会資料）",
+          "publisher": "徳島県 観光スポーツ文化部",
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/1033962.pdf",
+          "publishedAt": "2025-11",
+          "lang": "ja"
+        },
+        {
+          "title": "Wolfgang Beltracchi's ¥67 Million Forgery Scandal Shakes Japan's Art World",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/art_and_culture/wolfgang-beltracchi-forgery-japanese-museum/",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-01",
+      "datePrecision": "month",
+      "title": "高知縣立美術館退款交涉仍未達成協議",
+      "detail": "據前共同通信記者畠山卓也的著作，截至2026年1月，高知縣立美術館與售畫畫廊的退款交涉仍未達成協議，學藝課長表示交涉持續中。貝特萊奇在受訪時否認故意欺騙日本美術館。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「30年近く感動を与えてきた事実は否定できない」…日本の美術館が1800万円をだましとられた「ニセの名画」の“意外なその後”",
+          "publisher": "文春オンライン（畠山卓也『贋作師ベルトラッキ』抜粋）",
+          "url": "https://bunshun.jp/articles/-/94051",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        },
+        {
+          "title": "日本の美術館が8500万円以上だましとられたのに…「申し訳ないとは思わない」反省の色ゼロの贋作師が放った“信じられない一言”",
+          "publisher": "文春オンライン（畠山卓也『贋作師ベルトラッキ』抜粋）",
+          "url": "https://bunshun.jp/articles/-/94049",
+          "publishedAt": "2026-11-30",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題「成功騙過頂級拍賣行的男人，偽畫大師貝特萊奇」，確認為德國偽畫家Wolfgang Beltracchi；影片未給犯罪年份。被捕日期：NZ Herald（轉載The Independent）稱2010年8月，維基百科稱2010年8月27日，此處以月份標示。德島退款日期：縣府資料為2025-10-20簽約、10-22入帳、11-18歸還畫作；部分英文報導稱11月19日退款，以縣府資料為準。德島購入年份：縣府資料寫購入年度平成10年度、契約日期平成11年（1999年）1月11日。山田養蜂場的基斯林畫作是否已由科學調查確認，文春摘錄未載，故只寫「被指疑為偽作」及貝特萊奇本人說法；Tokyo Weekender稱該畫位於岡山縣。高知縣府PDF新聞稿無法解析內容，未引用。Spiegel、artnet頁面無法開啟，未引用。"
+}

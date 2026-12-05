@@ -1,0 +1,114 @@
+{
+  "id": "yCcbfimtV0k",
+  "caseName": "雷修古拉洞救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1991年受困的洞穴探險家艾蜜莉．莫布利（Emily Davis Mobley）已在4天救援後獲救；此事件被國家公園管理局稱為美國史上最複雜、最昂貴的洞穴救援之一，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1991-03-31",
+      "datePrecision": "day",
+      "title": "探險家在雷修古拉洞內被落石壓斷腿",
+      "detail": "來自紐約州的資深洞穴探險家艾蜜莉．莫布利（40歲）在卡爾斯巴德洞窟國家公園的雷修古拉洞進行測繪時，一塊約80磅的岩石鬆脫砸中她，造成左腿骨折。受傷地點距洞口約1.5至2英里、深約1,000英尺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "SPELUNKER WITH BROKEN LEG DRAGGING SELF TO RESCUERS",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/1991/4/2/18913382/spelunker-with-broken-leg-dragging-self-to-rescuers/",
+          "publishedAt": "1991-04-02",
+          "lang": "en"
+        },
+        {
+          "title": "Spelunker makes progress, orders pizza",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1991/04/03/Spelunker-makes-progress-orders-pizza/3736670654800/",
+          "publishedAt": "1991-04-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1991-04-03",
+      "datePrecision": "day",
+      "title": "約200人投入救援，以擔架穿越裂谷",
+      "detail": "UPI報導，約200人參與救援，其中約18人在洞內直接作業；救援隊以硬式與軟式擔架帶她通過名為「The Rift」的裂谷與狹窄通道，並仍須克服180英尺深的Boulder Falls等垂直落差。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Spelunker makes progress, orders pizza",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1991/04/03/Spelunker-makes-progress-orders-pizza/3736670654800/",
+          "publishedAt": "1991-04-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1991-04-04",
+      "datePrecision": "day",
+      "title": "莫布利被救出洞外",
+      "detail": "4月4日凌晨1時過後，莫布利的擔架抵達地面，結束約4天的救援行動。她生命徵象穩定、精神良好，隨後被送往卡爾斯巴德的醫院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "`YEE HAW!' SPUNKY SPELUNKER LEAVES CAVE",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/1991/4/4/18913697/yee-haw-spunky-spelunker-leaves-cave/",
+          "publishedAt": "1991-04-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-28",
+      "datePrecision": "day",
+      "title": "同一洞穴再度發生志工救援",
+      "detail": "2014年6月28日，一名在雷修古拉洞更換舊繩索的志工疑似中暑脫水，公園洞穴技術人員與消防局人員入洞為其輸液，他於翌日下午自行攀出洞外。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rescue in Lechuguilla Cave",
+          "publisher": "U.S. National Park Service",
+          "url": "https://www.nps.gov/cave/learn/news/rescue-in-lechuguilla-cave.htm",
+          "publishedAt": "2014-06-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-07",
+      "datePrecision": "month",
+      "title": "莫布利受訪談泰國洞穴救援",
+      "detail": "泰國少年足球隊受困洞穴期間，莫布利接受Inside Edition訪問，回顧當年受困4天、超過200人參與救援的經歷，並表示她如今教授洞穴救援。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Emily Mobley, Who Was Pulled From Cave in 1991, Monitoring Thailand Rescue Effort",
+          "publisher": "Inside Edition",
+          "url": "https://www.insideedition.com/emily-mobley-who-was-pulled-cave-1991-monitoring-thailand-rescue-effort-44861",
+          "publishedAt": "2018-07-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-18",
+      "datePrecision": "day",
+      "title": "國家公園舉行洞穴救援演練",
+      "detail": "國家公園管理局文章回顧1991年救援（約200人、近一週、地下1,200英尺）為「可說是美國史上最複雜、最昂貴的洞穴救援」，並記載公園於2018年舉辦為期一週的洞穴搜救訓練、2019年9月18日舉行模擬救援演練。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Preparing for the Inevitable: Cave Search and Rescue Practice at Carlsbad Caverns National Park",
+          "publisher": "U.S. National Park Service",
+          "url": "https://www.nps.gov/articles/000/preparing-for-the-inevitable-cave-search-and-rescue-practice-at-carlsbad-caverns-national-park.htm",
+          "publishedAt": "2020-10-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片資料列發生年份為1990，但所有來源均指事故發生於1991年3月31日（週日）、4月4日獲救。各來源數字有出入：深度有900、1,000、1,200英尺等說法；救援人數有約200人、超過200人等；NPS文章稱救援「近一週」，當時報導為約4天。Deseret News 4月2日報導未寫日期，「週日＝3月31日」為依報導日期推算，UPI亦稱「early Sunday」。Roanoke Times（維吉尼亞理工大學典藏）1991年報導連結已失效（HTTP 410），未採用。以英文搜尋影片發布（2022-08-16）後的週年報導、紀錄片或莫布利近況（含訃聞），未找到可靠資料。"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SPVPbCDVUoY",
+  "caseName": "黑田美貴失聯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "德島市前僧侶來見佳典已於2015年12月被松山地方法院判處有期徒刑16年，案件已審結；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2014-12-16",
+      "datePrecision": "day",
+      "title": "黑田美貴在松山市公寓內遇害",
+      "detail": "2014年12月16日，37歲的黑田美貴被熟人發現陳屍於愛媛縣松山市自家公寓三樓，遭毆打並被刀刺傷頸部。她當晚未出席聚會，友人前往查看後發現遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ehime police: Monk stalked, killed sex worker",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/?p=62850",
+          "publishedAt": "2015-07-07",
+          "lang": "en"
+        },
+        {
+          "title": "女性刺殺、徳島市の元僧侶に懲役１６年　松山地裁",
+          "publisher": "徳島新聞",
+          "url": "https://www.topics.or.jp/articles/-/7782",
+          "publishedAt": "2015-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-06-04",
+      "datePrecision": "day",
+      "title": "警方以殺人罪嫌逮捕德島僧侶",
+      "detail": "2015年6月4日，愛媛縣警以殺人罪嫌逮捕德島市一間由其父任住持之寺院的29歲僧侶來見佳典，他坦承犯行。報導指他因接客與保險工作結識被害人，曾在網路上中傷她並跟蹤她；據週刊報導，他案發時假扮送貨員進入公寓，並稱事後將刀與被害人手機丟入海中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "松山市の女性殺害容疑で徳島市の男性僧侶を逮捕",
+          "publisher": "宗教情報リサーチセンター（RIRC）『ラーク便り』データベース",
+          "url": "https://rirc.or.jp/database/?rircdb=11433",
+          "publishedAt": "2015",
+          "lang": "ja"
+        },
+        {
+          "title": "日美女美甲師遭割喉案 凶僧落網",
+          "publisher": "中央通訊社",
+          "url": "https://www.cna.com.tw/news/aopl/201506050327.aspx",
+          "publishedAt": "2015-06-05",
+          "lang": "zh"
+        },
+        {
+          "title": "Ehime police: Monk stalked, killed sex worker",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/?p=62850",
+          "publishedAt": "2015-07-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-06-25",
+      "datePrecision": "day",
+      "title": "松山地檢以殺人罪等起訴",
+      "detail": "松山地方檢察廳於2015年6月25日以殺人罪等罪名起訴來見佳典。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "松山市の女性殺害容疑で徳島市の男性僧侶を逮捕",
+          "publisher": "宗教情報リサーチセンター（RIRC）『ラーク便り』データベース",
+          "url": "https://rirc.or.jp/database/?rircdb=11433",
+          "publishedAt": "2015",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-01",
+      "datePrecision": "day",
+      "title": "松山地院判處前僧侶有期徒刑16年",
+      "detail": "松山地方法院裁判員審判以殺人及違反槍砲刀劍類持有取締法等罪，判處來見佳典（30歲）有期徒刑16年（求刑18年）。審判長日野浩一郎指出，被告無法斷絕對被害人的戀愛感情，因交付金錢卻無法見面而心生怨恨，動機「過於幼稚」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性刺殺、徳島市の元僧侶に懲役１６年　松山地裁",
+          "publisher": "徳島新聞",
+          "url": "https://www.topics.or.jp/articles/-/7782",
+          "publishedAt": "2015-12-01",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題寫「失聯」，但實際為2014年12月松山市美甲師黑田美貴遇害案（影片說明亦提及僧侶秘密戀情），凶手為德島市僧侶來見佳典；「手機信號在170km外」應指被告由德島往返松山並帶走被害人手機。日本全國媒體2015年的逮捕報導多已下架或無法存取，逮捕與起訴改以宗教情報リサーチセンター（RIRC）資料庫條目為主要來源，該條目彙整每日新聞（東京版6/5）、德島新聞（6/5）、朝日新聞（愛媛版6/26）等報導；另以台灣中央社2015-06-05東京電（引日本媒體）佐證。跟蹤、假扮送貨員、丟棄刀與手機等細節僅見Tokyo Reporter（轉引週刊Friday、日刊體育），可靠度較低，保留作補充。原先引用的荷蘭佛教新聞網站已移除。逮捕日期：RIRC（引每日、德島新聞）、Tokyo Reporter均作6月4日，中央社6月5日電稱「昨天深夜」逮捕，亦即6月4日深夜，故以6月4日為準；荷蘭網站稱「週五」（6月5日）應為誤差。寺院名稱：英文報導作Chokenji，部分日文網站稱「潮見寺」，均無法以可靠來源確認，故未列寺名。是否上訴、一審判決是否確定：德島新聞判決報導可見部分未提及上訴，其他可靠來源亦未找到控訴審（高松高裁）報導，未能查證。另有搜尋摘要稱判決為2016年2月，但德島新聞原文日期為2015-12-01，以後者為準。2026-12-06以日文再查影片發布（2026-05-26）後的新報導，仍未找到任何可靠後續（本次網路搜尋配額用盡前已完成主要查詢）。"
+}

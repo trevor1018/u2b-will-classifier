@@ -1,0 +1,114 @@
+{
+  "id": "vmxf2Z_NQ88",
+  "caseName": "上田美由紀案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "上田美由紀因兩起強盜殺人罪於2017年死刑定讞，2023年1月14日在廣島看守所進食時噎住窒息死亡，未執行死刑；影片發布後僅有回顧性報導與書籍，無新的司法進展。",
+  "events": [
+    {
+      "date": "2009-04",
+      "datePrecision": "month",
+      "title": "卡車司機遺體在鳥取縣海域被發現",
+      "detail": "2009年4月，一名47歲卡車司機的遺體在鳥取縣北榮町外海被發現，體內驗出安眠藥成分；法院後來認定是上田美由紀讓他服下安眠藥後使其溺死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鳥取の連続不審死とは",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0400K_U2A201C1CR0000/",
+          "publishedAt": "2012-12-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-10",
+      "datePrecision": "month",
+      "title": "電器行老闆遺體在鳥取市河川被發現",
+      "detail": "2009年10月，一名57歲電器行經營者的遺體在鳥取市摩尼川被發現，同樣驗出安眠藥成分。檢方指上田美由紀是為逃避償還借款與家電貨款而行兇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鳥取の連続不審死とは",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0400K_U2A201C1CR0000/",
+          "publishedAt": "2012-12-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "以強盜殺人罪嫌被逮捕、起訴",
+      "detail": "前小吃店店員上田美由紀被指從熟人住處取得成分相符的安眠藥，2010年以強盜殺人罪嫌被逮捕並起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鳥取の連続不審死とは",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0400K_U2A201C1CR0000/",
+          "publishedAt": "2012-12-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-12-04",
+      "datePrecision": "day",
+      "title": "鳥取地院一審判處死刑",
+      "detail": "鳥取地方法院裁判員審判認定兩起強盜殺人及詐欺、竊盜等共16件罪名，依求刑判處死刑。案件沒有自白或目擊證詞等直接證據，被告主張無罪並稱同居男性才是真兇，未獲採信。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "連続不審死、上田被告に死刑　鳥取地裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASFK0401P_U2A201C1000000/",
+          "publishedAt": "2012-12-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-27",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "最高法院第一小法庭駁回上訴，維持一審死刑及廣島高院松江支部的二審判決，認定為「基於強烈殺意、有計畫的冷酷犯行」；死刑於2017年8月確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「裁判はストレスの連続」鳥取連続不審死、被告人に睡眠薬渡した「検察側証人」の苦悩",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1018/n_6468/",
+          "publishedAt": "2017-08-05",
+          "lang": "ja"
+        },
+        {
+          "title": "上田美由紀死刑囚が死亡　食事で窒息、鳥取不審死",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE150YW0V10C23A1000000/",
+          "publishedAt": "2023-01-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-14",
+      "datePrecision": "day",
+      "title": "上田美由紀在看守所窒息死亡",
+      "detail": "據法務省1月15日公布，上田美由紀（49歲）於1月14日下午約4時20分在廣島看守所單人房吃晚餐時噎住倒下，送醫後宣告死亡；她在1月10日也曾因進食時失去意識被送醫。她死後，全國在押死刑犯為105人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "上田美由紀死刑囚が死亡　食事で窒息、鳥取不審死",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE150YW0V10C23A1000000/",
+          "publishedAt": "2023-01-15",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片資料將發生年份列為2004年，是因為上田周邊自2004年起陸續有多名男性不審死（文春報導稱「已知至少6人」），但起訴並定讞的只有2009年的兩起強盜殺人。上田死亡（2023-01-14）早於影片發布（2023-02-07），所以不算影片後的進展。影片發布後，只有回顧性的報導與書籍：文春Online 2023-10-01（鐵人社編輯部，上田2017年受訪時的話）、2025-01-04（高木瑞穗）、2026-04-07（片岡健《実録 死刑囚26人の素顔》節錄）、2026-10-02（高木瑞穗新書《殺め人》，2026-08-26出版，節錄），皆無再審聲請、新證據等新進展，因此設noFollowupFound為true。二審（廣島高院松江支部）判決日期未能以可開啟的可靠來源確認，所以未單列事件。"
+}

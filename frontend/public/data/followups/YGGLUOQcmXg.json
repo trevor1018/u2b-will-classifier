@@ -1,0 +1,151 @@
+{
+  "id": "YGGLUOQcmXg",
+  "caseName": "韓國尼古丁謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "妻子宋某與情夫黃某以殺人等罪被判無期徒刑，2018年11月29日由大法院確定（2018도11514）；據報導兩人聲請再審也被駁回，目前仍在服刑。影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2016-04-22",
+      "datePrecision": "day",
+      "title": "53歲男子在南楊州家中睡夢中死亡",
+      "detail": "2016年4月22日晚間，京畿道南楊州市一名53歲男子吳某死於家中，身上沒有外傷，也沒有外人闖入的痕跡。國立科學搜查研究院解剖後，在不吸菸的吳某體內驗出致死濃度的尼古丁與大量安眠藥成分唑吡坦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "니코틴으로 남편 살해하고 내연남과 함께 재산 빼돌린 40대 구속",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201608211440001",
+          "publishedAt": "2016-08-21",
+          "lang": "ko"
+        },
+        {
+          "title": "니코틴 살인사건 피고인들 무기징역 확정",
+          "publisher": "대법원",
+          "url": "https://www.scourt.go.kr/portal/gongbo/PeoplePopupView.work?gubun=21&seqNum=2200",
+          "publishedAt": "2018-12-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-08-21",
+      "datePrecision": "day",
+      "title": "警方羈押妻子與情夫，韓國首例尼古丁殺人案",
+      "detail": "南楊州警察署以殺人及詐欺未遂罪羈押47歲的妻子宋某與46歲的情夫黃某。警方查出兩人在吳某死前約兩個月辦了結婚登記，吳某帳戶有資金流向黃某，黃某也曾從海外網站購買尼古丁原液。兩人否認犯行，報導稱這是韓國首例已知用尼古丁原液殺人的案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "니코틴으로 남편 살해하고 내연남과 함께 재산 빼돌린 40대 구속",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201608211440001",
+          "publishedAt": "2016-08-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-09-29",
+      "datePrecision": "day",
+      "title": "兩人被羈押起訴",
+      "detail": "宋某與黃某以殺人、詐欺及詐欺未遂等罪被羈押起訴。起訴內容指兩人瞞著吳某偽造結婚登記，再讓他服用唑吡坦與尼古丁原液致死，之後冒充合法繼承人領取保險解約金等款項。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[그해의 날들] 국내 첫 '니코틴 살인사건' 판결…여전히 풀리지 않는 점은?",
+          "publisher": "아이뉴스24",
+          "url": "https://www.inews24.com/view/1760830",
+          "publishedAt": "2024-09-07",
+          "lang": "ko"
+        },
+        {
+          "title": "니코틴 살인사건 피고인들 무기징역 확정",
+          "publisher": "대법원",
+          "url": "https://www.scourt.go.kr/portal/gongbo/PeoplePopupView.work?gubun=21&seqNum=2200",
+          "publishedAt": "2018-12-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-07",
+      "datePrecision": "day",
+      "title": "一審憑間接證據判兩人無期徒刑",
+      "detail": "議政府地方法院刑事合議11部判處宋某、黃某無期徒刑（檢方8月28日求處無期徒刑）。法院雖無直接證據證明尼古丁如何注入體內，仍認為黃某從海外購買尼古丁原液、上網搜尋尼古丁殺人方法與喪葬程序、宋某匯給黃某1億韓元等間接證據，綜合起來已足以定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "국내 첫 '니코틴 살인' 부인ㆍ내연남에 무기징역",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201709071667944100",
+          "publishedAt": "2017-09-07",
+          "lang": "ko"
+        },
+        {
+          "title": "국내 첫 '니코틴 살해사건' 부인·내연남 무기징역 구형",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/201708280940868",
+          "publishedAt": "2017-08-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2018-11-29",
+      "datePrecision": "day",
+      "title": "大法院駁回上訴，無期徒刑確定",
+      "detail": "二審駁回被告與檢方的上訴，維持一審判決，之後只有被告上訴。大法院刑事第1部於2018年11月29日駁回上訴，認可原審的事實認定與量刑，兩人無期徒刑確定（2018도11514）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'니코틴 살해' 부인·내연남, 무기징역 확정",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=148777",
+          "publishedAt": "2018-11-29",
+          "lang": "ko"
+        },
+        {
+          "title": "니코틴 살인사건 피고인들 무기징역 확정",
+          "publisher": "대법원",
+          "url": "https://www.scourt.go.kr/portal/gongbo/PeoplePopupView.work?gubun=21&seqNum=2200",
+          "publishedAt": "2018-12-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-07",
+      "datePrecision": "day",
+      "title": "媒體回顧：再審聲請遭駁回，注入方式仍未查明",
+      "detail": "iNews24在判決7週年回顧報導中指出，兩名被告曾向大法院上訴並聲請再審，都被駁回，目前仍在服刑；尼古丁究竟如何進入被害人體內，至今仍沒有直接證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[그해의 날들] 국내 첫 '니코틴 살인사건' 판결…여전히 풀리지 않는 점은?",
+          "publisher": "아이뉴스24",
+          "url": "https://www.inews24.com/view/1760830",
+          "publishedAt": "2024-09-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-07",
+      "datePrecision": "day",
+      "title": "SBS《咬尾巴的那天故事》播出本案",
+      "detail": "SBS節目《咬尾巴的那天故事》（꼬꼬무）第187集介紹本案，並提到本案是韓國首例尼古丁殺人案，事後促使尼古丁的管理標準更加嚴格。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "국내 최초 '니코틴' 살인 사건…내연남과 계획해 남편 죽인 아내의 끔찍 범행 (꼬꼬무)",
+          "publisher": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2037703",
+          "publishedAt": "2025-08-08",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片資料的城市寫首爾，但依標題（韓國首例尼古丁謀殺案、2016年、男子睡夢中死亡、靠間接證據定罪）可確認是京畿道南楊州的尼古丁殺人案，所有可靠來源都記為南楊州。標題提到的「照搬《金田一》手法」，在已開啟的可靠來源中都沒有提及，無法查證。報導之間有幾處不一致：血中尼古丁濃度，韓國日報寫1.95 mg/L，iNews24寫推估7.58 mg/L；涉及財產金額有約8億與約10億韓元兩種說法；法律新聞寫「注入」尼古丁，大法院資料則寫「以不詳方法投與」。再審聲請被駁回只有iNews24的報導，沒有寫出法院與日期；二審日期（namu.wiki稱2018年7月）沒有可靠來源，因此未列為事件。另一宗2021年的尼古丁殺夫案（2025年無罪確定）是不同案件，未納入。影片於2026-09-11發布，以韓文搜尋（니코틴 살인사건 남양주 2026、재심 等）後，找不到影片發布後的新發展。"
+}

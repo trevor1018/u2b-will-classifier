@@ -1,0 +1,190 @@
+{
+  "id": "1N5E1yWSXLc",
+  "caseName": "韓國安養貨幣兌換店命案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主嫌崔世溶（최세용）與共犯金成坤（김성곤）均被判無期徒刑並已確定，崔世溶在韓國服刑；另一名共犯金鍾錫（김종석）已於2012年死亡。崔世溶至今仍否認殺人，2025年SBS紀錄片《怪物的時間》重新檢視此案及其在菲律賓的連環綁架殺人案。",
+  "events": [
+    {
+      "date": "2007-07-09",
+      "datePrecision": "day",
+      "title": "安養市貨幣兌換店女店員遇害",
+      "detail": "2007年7月9日上午約8時50分，京畿道安養市東安區飛山洞一家貨幣兌換店的26歲女店員被綁住雙手、塞住嘴後遭持刀殺害，歹徒搶走約1億8千萬至1億8500萬韓元的現金與財物。主嫌崔世溶等3人事後逃往菲律賓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "6년전 환전소 살인사건 가담한 2명 구속",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/201305020509777",
+          "publishedAt": "2013-05-02",
+          "lang": "ko"
+        },
+        {
+          "title": "안양 환전소 여직원 살해범도 결국…",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201407091587978180",
+          "publishedAt": "2014-07-09",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2012-11",
+      "datePrecision": "month",
+      "title": "主嫌崔世溶在泰國被捕",
+      "detail": "崔世溶潛逃菲律賓期間，涉嫌在2008至2012年間對韓國遊客犯下多起綁架強盜案。2012年11月他入境泰國時以偽造護照等罪名被捕，2013年2月遭泰國法院判處9年10個月徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "환전소 여성 살해, 필리핀 도주 납치 행각… 최세용, 태국서 첫 '임시 인도' 압송",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201310151237051270",
+          "publishedAt": "2013-10-15",
+          "lang": "ko"
+        },
+        {
+          "title": "안양 환전소 여직원 살해범도 결국…",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201407091587978180",
+          "publishedAt": "2014-07-09",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-05-02",
+      "datePrecision": "day",
+      "title": "警方羈押兩名協助作案的共犯",
+      "detail": "安養東安警察署以涉嫌殺人羈押兩名共犯：一人是主嫌的弟弟，另一人被指在案發前一天刺破兌換店老闆的車胎，使老闆延遲上班。警方同時表示將向泰國及菲律賓請求遣返主嫌等人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "6년전 환전소 살인사건 가담한 2명 구속",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/201305020509777",
+          "publishedAt": "2013-05-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-10-16",
+      "datePrecision": "day",
+      "title": "崔世溶從泰國「臨時引渡」回韓國",
+      "detail": "韓國法務部依韓泰引渡條約，在崔世溶服完泰國刑期前先將他臨時引渡回國受審，這是泰國首次依該條約引渡嫌犯。崔世溶10月16日抵韓，被移送釜山蓮堤警察署拘留。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "환전소 여성 살해, 필리핀 도주 납치 행각… 최세용, 태국서 첫 '임시 인도' 압송",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201310151237051270",
+          "publishedAt": "2013-10-15",
+          "lang": "ko"
+        },
+        {
+          "title": "태국서 송환된 살인 용의자",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201310161863154388",
+          "publishedAt": "2013-10-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-10-16",
+      "datePrecision": "day",
+      "title": "一審判崔世溶25年徒刑，兌換店案只認定強盜致死",
+      "detail": "釜山地方法院刑事第6部判處崔世溶25年徒刑（檢方求處無期徒刑）。法院認為他策劃、主導兌換店案並製造不在場證明，但未直接參與殺人，因此不採強盜殺人罪，改判強盜致死；在菲律賓搶劫11名遊客的部分則判特殊強盜罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 강도 최세용 징역 25년",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201510161581912955",
+          "publishedAt": "2015-10-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-04",
+      "datePrecision": "day",
+      "title": "崔世溶、金成坤一審被判無期徒刑",
+      "detail": "釜山地方法院刑事第6部以強盜殺人、綁架強盜等罪，判處崔世溶、金成坤無期徒刑，起訴罪名包括安養兌換店女店員命案及在菲律賓殺害兩名韓國旅客。法院批評被告把殺人責任推給已死亡的共犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'필리핀의 악마' 최세용에 무기징역 선고",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/201611041561804583",
+          "publishedAt": "2016-11-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-10-30",
+      "datePrecision": "day",
+      "title": "無期徒刑確定，泰國同意最終引渡",
+      "detail": "韓國法務部宣布，崔世溶的強盜殺人等罪已由大法院確定判處無期徒刑；泰國透過赦免、減刑結束他在當地的刑期，同意把他最終引渡給韓國。這是首次將臨時引渡轉為最終引渡的案例。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[국제형사과] 최세용 한국으로 최종 인도 결정",
+          "publisher": "법무부",
+          "url": "https://www.moj.go.kr/moj/221/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW9qJTJGMTgyJTJGMjIzNjYyJTJGYXJ0Y2xWaWV3LmRvJTNGcGFzc3dvcmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNmJic0NsU2VxJTNEJTI2cmdzRW5kZGVTdHIlM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZwYWdlJTNEMSUyNmJic09wZW5XcmRTZXElM0QlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJUVDJUI1JTlDJUVDJTg0JUI4JUVDJTlBJUE5JTI2",
+          "publishedAt": "2017-10-30",
+          "lang": "ko"
+        },
+        {
+          "title": "법무부, 안양 환전소 살인범 최세용 최종인도 받았다",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=122386",
+          "publishedAt": "2017-10-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-30",
+      "datePrecision": "day",
+      "title": "媒體回顧：三人犯下兌換店命案後逃往菲律賓",
+      "detail": "《每日新聞》回顧報導指出，2007年7月的安養兌換店命案由崔世溶、金成坤與已死亡的金鍾錫三人犯下，他們經馬來西亞逃往菲律賓。崔、金兩人均被判無期徒刑，並分別被命令佩戴電子腳鐐10年與30年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "필리핀서 온 '죽음의 초대장'... '너 납치된거야' 범죄도시, 현실이었다 [사건번호.zip]",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2025083018185154638",
+          "publishedAt": "2025-08-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-08",
+      "datePrecision": "day",
+      "title": "SBS紀錄片《怪物的時間》播出崔世溶篇",
+      "detail": "SBS《想知道真相》團隊製作的紀錄片《怪物的時間》在11月8、9日播出第3、4集，聚焦崔世溶集團在菲律賓的連環綁架殺人案，並提及安養兌換店命案。片中首度公開崔世溶在獄中寫的親筆信；據估計該集團至少綁架19人、殺害7人，其中4人遺體至今未尋獲。崔世溶在片中仍否認殺人，聲稱「搶劫是有，但沒殺人」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "충격 다큐 '괴물의 시간', 필리핀 연쇄 납치·살인 사건 주범 최세용 조명…자필편지 최초 공개",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008322554",
+          "publishedAt": "2025-11-07",
+          "lang": "ko"
+        },
+        {
+          "title": "현실판 '범죄도시2' 최세용, 혐의 부인…\"사람 안 죽였다\"",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2025/11/09/2025110914402066988",
+          "publishedAt": "2025-11-09",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片資料的crimeYear記為2000年，但依影片標題描述（女店員獨自看店、多人團夥策劃搶劫、安養貨幣兌換店），可確認為2007年7月9日的安養飛山洞兌換店命案，各報導都記為2007年。報導之間有幾處出入：被害人年齡有25歲（韓國日報2014）與26歲（京畿日報、韓國日報2016）兩種；被搶金額有1億8千餘萬與1億8500萬韓元兩種說法。泰國判刑的罪名，各來源分別寫成偽造護照/公文書、違反護照法或偷渡。2015年一審就兌換店案只認定崔世溶強盜致死（判25年），2016年同一法庭卻以強盜殺人判他無期徒刑，兩案之間的合併與上訴經過未找到可靠報導，大法院確定的確切日期也無法確認（法務部2017-10-30新聞稿只寫已確定）。韓國新聞報導（topstarnews等）稱2017年9月上訴被駁回，但來源可靠性不足，未採用。Money Today 2025年報導稱崔世溶「在菲律賓服刑」，與法務部、SBS所述在韓國服刑不符，以官方資料為準。kukinews 2016年報導開啟時回傳403，未引用。"
+}

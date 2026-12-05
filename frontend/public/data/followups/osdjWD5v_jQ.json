@@ -1,0 +1,217 @@
+{
+  "id": "osdjWD5v_jQ",
+  "caseName": "斯潘塞莊園失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "米雪兒．哈里斯（Michele Harris）至今下落不明、遺體未尋獲；丈夫卡爾．哈里斯歷經四次審判後於2016年獲判無罪，他提起的惡意追訴民事訴訟已於2025年與郡政府及前檢察官部分和解，對州警調查員等其餘被告的部分結果未能查證。",
+  "events": [
+    {
+      "date": "2001-09-11",
+      "datePrecision": "day",
+      "title": "米雪兒．哈里斯下班後失蹤",
+      "detail": "2001年9月11日晚，35歲的米雪兒．哈里斯在紐約州泰奧加郡斯潘塞鎮結束餐廳女服務生的工作後失蹤。翌日（9月12日）早上約7時，家中保母在夫妻宅邸約四分之一英里長私人車道的盡頭發現她的空廂型車。當時她正與丈夫卡爾．哈里斯辦理離婚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Husband faces 3rd murder trial; wife vanished in 2001",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/2015/2/5/20477079/husband-faces-3rd-murder-trial-wife-vanished-in-2001/",
+          "publishedAt": "2015-02-05",
+          "lang": "en"
+        },
+        {
+          "title": "Verdict in case of NY man tried 4 times in wife's death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cal-harris-verdict-in-case-of-new-york-man-tried-4-times-for-wifes-death/",
+          "publishedAt": "2016-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "第一次審判：丈夫被判謀殺罪成立，後獲重審",
+      "detail": "2007年陪審團經約4小時評議，判卡爾．哈里斯謀殺罪成立。判決隔天一名農場工人表示，9月12日清晨5時半曾在車道盡頭看到米雪兒與一名年輕男子，辯方因此爭取到重新審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Husband faces 3rd murder trial; wife vanished in 2001",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/2015/2/5/20477079/husband-faces-3rd-murder-trial-wife-vanished-in-2001/",
+          "publishedAt": "2015-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "第二次審判再度被判有罪",
+      "detail": "2009年第二個陪審團再次判卡爾．哈里斯謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Husband faces 3rd murder trial; wife vanished in 2001",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/2015/2/5/20477079/husband-faces-3rd-murder-trial-wife-vanished-in-2001/",
+          "publishedAt": "2015-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "紐約州最高法院撤銷第二次定罪",
+      "detail": "紐約州上訴法院（州最高法院）以一審法官未指示陪審團不得將米雪兒妯娌的傳聞證詞當作事實為由，撤銷2009年的有罪判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Husband faces 3rd murder trial; wife vanished in 2001",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/2015/2/5/20477079/husband-faces-3rd-murder-trial-wife-vanished-in-2001/",
+          "publishedAt": "2015-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-05",
+      "datePrecision": "month",
+      "title": "第三次審判陪審團僵持，宣告審判無效",
+      "detail": "移至斯科哈里郡進行的第三次謀殺審判於2015年2月開庭，同年5月因陪審團無法達成一致而宣告審判無效（mistrial）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Verdict in case of NY man tried 4 times in wife's death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cal-harris-verdict-in-case-of-new-york-man-tried-4-times-for-wifes-death/",
+          "publishedAt": "2016-05-24",
+          "lang": "en"
+        },
+        {
+          "title": "Husband faces 3rd murder trial; wife vanished in 2001",
+          "publisher": "Deseret News (Associated Press)",
+          "url": "https://www.deseret.com/2015/2/5/20477079/husband-faces-3rd-murder-trial-wife-vanished-in-2001/",
+          "publishedAt": "2015-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-05-24",
+      "datePrecision": "day",
+      "title": "第四次審判（法官審）獲判無罪",
+      "detail": "卡爾．哈里斯放棄陪審團，由斯科哈里郡法官審理的第四次審判判他二級謀殺罪不成立。米雪兒遺體與凶器始終未尋獲，官方仍將她列為失蹤人口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Verdict in case of NY man tried 4 times in wife's death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cal-harris-verdict-in-case-of-new-york-man-tried-4-times-for-wifes-death/",
+          "publishedAt": "2016-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-06",
+      "datePrecision": "month",
+      "title": "獲判無罪後被控跟蹤州警調查員",
+      "detail": "無罪判決後不久，卡爾．哈里斯被控在一名參與此案調查的州警調查員位於奧尼昂塔的住家外停留約一小時並出言威脅，以輕罪跟蹤罪名被傳訊；他否認指控，稱是警方報復。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man acquitted of wife's murder after four trials now charged with stalking police investigator",
+          "publisher": "ABA Journal",
+          "url": "https://abajournal.com/news/article/man_acquitted_of_wifes_murder_after_four_trials_now_charged_with_stalking_s",
+          "publishedAt": "2016-06-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-08",
+      "datePrecision": "month",
+      "title": "另案騷擾罪成立",
+      "detail": "因2015年3月在泰奧加郡政府大樓外警告一名在課堂上談論其審判的同學，卡爾．哈里斯經奧韋戈村法官審理，被判二級騷擾罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Calvin Harris Convicted in Owego Harassment Case",
+          "publisher": "WNBF News Radio",
+          "url": "https://wnbf.com/calvin-harris-convicted-in-owego-harassment-case/",
+          "publishedAt": "2016-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "datePrecision": "year",
+      "title": "提起惡意追訴聯邦民事訴訟",
+      "detail": "卡爾．哈里斯於2017年向聯邦法院起訴泰奧加郡、前郡檢察官及州警調查員等人，指控惡意追訴與侵害民權，稱證人被誘導作出不實證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cal Harris' malicious prosecution lawsuit moves forward: Here's the latest",
+          "publisher": "Press & Sun-Bulletin (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/cal-harris-malicious-prosecution-lawsuit-090709294.html",
+          "publishedAt": "2024-10-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-23",
+      "datePrecision": "day",
+      "title": "聯邦法院裁定惡意追訴等訴因可進入審判",
+      "detail": "紐約北區聯邦地院法官David N. Hurd就簡易判決聲請作出裁定：對州警調查員Mulvey、Andersen及前檢察官Keene的惡意追訴訴因，以及捏造證據、共謀與對郡政府的市政責任等訴因保留至審判，部分訴因與被告則被駁回；前檢察官的絕對豁免主張未獲採納。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "HARRIS v. TIOGA COUNTY (2023)",
+          "publisher": "U.S. District Court, N.D.N.Y.（FindLaw 收錄判決全文）",
+          "url": "https://caselaw.findlaw.com/court/us-dis-crt-n-d-new-yor/2194264.html",
+          "publishedAt": "2023-03-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-22",
+      "datePrecision": "day",
+      "title": "家屬懸賞10萬美元尋找米雪兒遺體",
+      "detail": "卡爾．哈里斯與四名子女召開記者會，宣布懸賞10萬美元徵求能尋獲米雪兒遺體的線索，且不論是否有人因此被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cal Harris offering $100,000 for information leading to Michele",
+          "publisher": "WIVT/WBGH (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/cal-harris-offering-100-000-150428293.html",
+          "publishedAt": "2025-05-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-13",
+      "datePrecision": "day",
+      "title": "民事訴訟與郡政府及前檢察官部分和解",
+      "detail": "卡爾．哈里斯的律師在8月13日致法院的信中表示，已與泰奧加郡及前郡檢察官Gerald Keene達成和解，條件保密；對州警調查員Andersen、Mulvey及前保母Barbara Thayer的訴訟則預定於10月27日在奧爾巴尼開審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Part of a federal malicious prosecution lawsuit filed by Cal Harris has been settled",
+          "publisher": "Press & Sun-Bulletin (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/part-federal-malicious-prosecution-lawsuit-155904394.html",
+          "publishedAt": "2025-09-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片未標示年份，資料將地點誤列為英國倫敦。依影片說明（女子下班後徹夜未歸，隔天早上家中幫傭在離家不遠的路旁發現她的空車，夫妻正陷入婚姻危機）與標題「斯潘塞莊園」比對，判定為2001年紐約州泰奧加郡斯潘塞鎮的Michele Harris失蹤案（夫妻住在約200英畝的莊園）。報導中發現車輛者為保母（babysitter），影片說法為女傭。這是依描述推定，可信度高但非百分之百。民事訴訟對州警調查員等其餘被告的審判（原定2025-10-27，奧爾巴尼）結果未能以可靠來源確認：Grokipedia稱2025年11月陪審團判被告勝訴，但不屬可靠來源，未採用；Owego Pennysaver與Morning Times的和解報導因HTTP 429無法開啟。先前報導曾稱審判預定2024-11-04在尤蒂卡開審，後延期。紐約州警失蹤人口頁面未開啟。"
+}

@@ -1,0 +1,203 @@
+{
+  "id": "MwUyyZ9lURo",
+  "caseName": "默道克律師家族謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "艾力克斯・默道克2023年的殺妻殺子定罪已於2026年5月被南卡羅來納州最高法院撤銷，重審定於2027年4月5日在桑特郡（Sumter County）開庭；他仍因金融犯罪服州刑27年與聯邦刑40年。",
+  "events": [
+    {
+      "date": "2021-06-07",
+      "datePrecision": "day",
+      "title": "瑪姬與保羅・默道克在家族莊園遇害",
+      "detail": "律師艾力克斯・默道克的妻子瑪姬（Maggie）與小兒子保羅（Paul）在南卡羅來納州科勒頓郡（Colleton County）的家族莊園被槍殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Attorney General Alan Wilson and SLED Chief Mark Keel announce Colleton County Grand Jury indicts Alex Murdaugh for two counts of murder",
+          "publisher": "South Carolina Attorney General",
+          "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-and-sled-chief-mark-keel-announce-colleton-county-grand-jury-indicts-alex-murdaugh-for-two-counts-of-murder/",
+          "publishedAt": "2022-07-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-14",
+      "datePrecision": "day",
+      "title": "默道克被大陪審團起訴兩項謀殺罪",
+      "detail": "科勒頓郡大陪審團以兩項謀殺罪及兩項在暴力犯罪中持有武器罪起訴艾力克斯・默道克，由南卡州檢察長與州執法局（SLED）宣布。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Attorney General Alan Wilson and SLED Chief Mark Keel announce Colleton County Grand Jury indicts Alex Murdaugh for two counts of murder",
+          "publisher": "South Carolina Attorney General",
+          "url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-and-sled-chief-mark-keel-announce-colleton-county-grand-jury-indicts-alex-murdaugh-for-two-counts-of-murder/",
+          "publishedAt": "2022-07-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-02",
+      "datePrecision": "day",
+      "title": "陪審團裁定默道克謀殺妻兒罪名成立",
+      "detail": "陪審團經不到三小時評議，裁定默道克謀殺妻子與兒子罪名成立。次日（3月3日）法官克里夫頓・紐曼（Clifton Newman）判處兩個連續執行的無期徒刑、不得假釋。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Alex Murdaugh receives life in prison for murder of his wife and son",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/alex-murdaugh-receives-life-in-prison-for-murder-of-his-wife-and-son",
+          "publishedAt": "2023-03-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-17",
+      "datePrecision": "day",
+      "title": "默道克就州層級金融犯罪認罪，協議刑期27年",
+      "detail": "默道克在博福特（Beaufort）州法院就盜取客戶款項等22項州罪名認罪，認罪協議刑期為27年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ex-lawyer Alex Murdaugh, already convicted of murder, pleads guilty to state charges for stealing from clients",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/ex-lawyer-alex-murdaugh-already-convicted-of-murder-pleads-guilty-to-state-charges-for-stealing-from-clients",
+          "publishedAt": "2023-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-29",
+      "datePrecision": "day",
+      "title": "法官托爾駁回以陪審團干預為由的重審聲請",
+      "detail": "前州最高法院首席大法官琴・托爾（Jean Toal）聽取書記官貝琪・希爾（Becky Hill）涉嫌干預陪審團的指控後，雖質疑希爾的可信度，仍認為其「短暫而愚蠢的言論」未改變陪審員的裁決，駁回重審聲請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Alex Murdaugh is denied new double-murder trial after judge hears jury tampering allegations",
+          "publisher": "NBC 5 Dallas-Fort Worth (Associated Press)",
+          "url": "https://www.nbcdfw.com/news/national-international/alex-murdaugh-murder-conviction-appeal/3446811/",
+          "publishedAt": "2024-01-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "datePrecision": "day",
+      "title": "聯邦法院以金融犯罪判處40年",
+      "detail": "聯邦地區法官理查・格格爾（Richard Gergel）以盜取客戶及律師事務所款項判處默道克40年聯邦徒刑，遠高於檢方建議，並命賠償近900萬美元，與州刑同時執行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted murderer Alex Murdaugh gets 40 years in federal prison for stealing from clients and his law firm",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/convicted-murderer-alex-murdaugh-gets-40-years-in-federal-prison-for-stealing-from-clients-and-his-law-firm",
+          "publishedAt": "2024-04-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-08",
+      "datePrecision": "day",
+      "title": "前書記官貝琪・希爾認罪，未判監禁",
+      "detail": "已於2024年3月辭職的前科勒頓郡法院書記官希爾，就向記者展示封存證物照片後作偽證、妨礙司法及兩項瀆職罪認罪，被判緩刑而未入獄；她未被以干預陪審團起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court clerk who helped with Alex Murdaugh's trial pleads guilty to showing sealed exhibits",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/court-clerk-helped-alex-murdaughs-trial-pleads-guilty-showing-sealed-e-rcna248011",
+          "publishedAt": "2025-12-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "datePrecision": "day",
+      "title": "南卡州最高法院撤銷謀殺定罪、下令重審",
+      "detail": "南卡羅來納州最高法院一致認定書記官希爾不當干預陪審團，依 Remmer 判例推定有偏見且州政府未能反駁，撤銷默道克的謀殺定罪並下令重審；法院也指出金融犯罪證據篇幅過長，重審時須精簡呈現。檢察長艾倫・威爾森表示不同意判決，將盡快再次起訴審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "SC Supreme Court overturns Alex Murdaugh's 2023 murder conviction, orders new trial",
+          "publisher": "WCIV ABC News 4",
+          "url": "https://abcnews4.com/news/murdaugh-murders/sc-supreme-court-rules-alex-murdaugh-is-eligible-for-a-new-trial",
+          "publishedAt": "2026-05-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "datePrecision": "day",
+      "title": "重審法官裁定移出原審地區，開庭日定為2027年4月5日",
+      "detail": "主審法官黛博拉・麥卡斯林（Debra McCaslin）在審前聽證中認定默道克無法在科勒頓郡獲得公平審判，重審不得在第14司法巡迴區內舉行，並維持2027年4月5日開庭；同月稍早，默道克對希爾提起的民事訴訟遭駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge rules Alex Murdaugh's retrial will have a change of venue, but no location set",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/alex-murdaugh-due-back-court-ahead-april-2027/story?id=135629096",
+          "publishedAt": "2026-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "datePrecision": "day",
+      "title": "重審地點確定移至桑特郡",
+      "detail": "麥卡斯林法官下令將重審移至桑特郡（Sumter County）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge orders Murdaugh retrial venue transfer to Sumter County",
+          "publisher": "WCIV ABC News 4",
+          "url": "https://abcnews4.com/news/local/judge-orders-murdaugh-retrial-venue-transfer-to-sumter-county",
+          "publishedAt": "2026-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "datePrecision": "day",
+      "title": "法官駁回撤銷謀殺起訴書的聲請",
+      "detail": "辯方主張前州執法局探員向大陪審團提供錯誤資訊、聲請撤銷起訴書；麥卡斯林法官於11月13日聽證後裁定，探員的錯誤並非故意且有其他證據支持起訴，駁回聲請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge denies Alex Murdaugh's request to reconsider ruling keeping murder indictments in place",
+          "publisher": "WLTX",
+          "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/judge-denies-alex-murdaughs-reconsider-ruling-murder-indictments-place/101-ab081e33-01ec-4b92-bae6-f794b8ac1dd3",
+          "publishedAt": "2026-12-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "title": "法官駁回辯方的重新考慮聲請",
+      "detail": "麥卡斯林法官駁回辯方11月23日提出的重新考慮聲請，維持謀殺起訴書有效，重審仍定於2027年4月5日在桑特郡舉行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge denies Alex Murdaugh's request to reconsider ruling keeping murder indictments in place",
+          "publisher": "WLTX",
+          "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/judge-denies-alex-murdaughs-reconsider-ruling-murder-indictments-place/101-ab081e33-01ec-4b92-bae6-f794b8ac1dd3",
+          "publishedAt": "2026-12-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2022-10-25，當時默道克已被起訴但尚未受審。希爾的緩刑期間報導不一：NBC News 寫1年緩刑，其他地方媒體有3年緩刑或5年徒刑緩期執行等說法，故 detail 僅寫判緩刑未入獄。希爾辭職時間 NBC 寫2024年3月，另有報導寫5月。州金融犯罪部分為22項認罪、協議27年（ABA Journal），正式量刑聽證在2023年11月28日，未另列事件。CNN、The Hill 等報導最高法院判決的頁面無法開啟，改用 WCIV 報導。"
+}

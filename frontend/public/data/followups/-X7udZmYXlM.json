@@ -1,0 +1,105 @@
+{
+  "id": "-X7udZmYXlM",
+  "caseName": "上海龍柱都市傳說",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "延安路高架與南北高架交會處的「龍柱」（PM109號墩）傳說，已由設計、施工及雕塑當事人在媒體上澄清為附會；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1993-10-25",
+      "datePrecision": "day",
+      "title": "南北高架（成都路高架）開工",
+      "detail": "上海南北高架於1993年10月25日正式開工；龍柱所在的PM109號墩是延安路高架與成都路高架「申」字形立交中心的主柱。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "回眸40年‖南北高架，为上海发展提速",
+          "publisher": "澎湃新闻（澎湃号·政务）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_2455646",
+          "publishedAt": "2018-09-18",
+          "lang": "zh"
+        },
+        {
+          "title": "揭秘！上海高架龙柱的真正由来",
+          "publisher": "上观新闻（转载自解放日报）",
+          "url": "https://www.shobserver.cn/wx/detail.do?id=4610",
+          "publishedAt": "2015-04-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "1995",
+      "datePrecision": "year",
+      "title": "龍柱建成，傳說開始流傳",
+      "detail": "PM109號墩直徑5米、高32米、樁基長62米，需承載四層高架，是上海高架最粗的立柱，打樁時曾遇困難；外包不鏽鋼並裝飾雕塑家趙志榮創作的浮雕「龍騰萬里・日月同輝」。據上海市市政工程建設處人員回憶，「打到龍脈、請高僧作法」的傳說在1995年立柱建成後逐漸在坊間發酵。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "延安路“龙柱”只是一个传说",
+          "publisher": "东方早报（新浪新闻转载）",
+          "url": "https://news.sina.com.cn/o/2012-02-21/064123964651.shtml",
+          "publishedAt": "2012-02-21",
+          "lang": "zh"
+        },
+        {
+          "title": "揭秘！上海高架龙柱的真正由来",
+          "publisher": "上观新闻（转载自解放日报）",
+          "url": "https://www.shobserver.cn/wx/detail.do?id=4610",
+          "publishedAt": "2015-04-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "1995-12-10",
+      "datePrecision": "day",
+      "title": "南北高架全線竣工通車",
+      "detail": "南北高架於1995年12月10日全線竣工通車。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "回眸40年‖南北高架，为上海发展提速",
+          "publisher": "澎湃新闻（澎湃号·政务）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_2455646",
+          "publishedAt": "2018-09-18",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2012-02-21",
+      "datePrecision": "day",
+      "title": "《東方早報》訪問當事人澄清傳說",
+      "detail": "報導引述施工方說法：打樁困難與該處原為杜月笙公館、地下已有舊木樁，以及在小範圍內密集布設28根樁、當時樁錘不夠重有關，後以取出部分樁內土芯並加打4根鋼管樁解決；雕塑家趙志榮表示龍的創意出自本人，並非「九龍戲珠」或鎮風水。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "延安路“龙柱”只是一个传说",
+          "publisher": "东方早报（新浪新闻转载）",
+          "url": "https://news.sina.com.cn/o/2012-02-21/064123964651.shtml",
+          "publishedAt": "2012-02-21",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2015-04-20",
+      "datePrecision": "day",
+      "title": "《解放日報》／上觀新聞再度闢謠",
+      "detail": "報導引述造橋專家張耿耿，指原施工隊缺乏高密度立柱經驗、遇硬土層，改由上海市政一公司以8噸重錘連續錘打等方法完成36根樁，「做法事」之說純屬無稽之談；雕塑家趙志榮也表示龍紋純屬裝飾創意，因柱子粗大影響美觀與駕駛視線而加以裝飾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "揭秘！上海高架龙柱的真正由来",
+          "publisher": "上观新闻（转载自解放日报）",
+          "url": "https://www.shobserver.cn/wx/detail.do?id=4610",
+          "publishedAt": "2015-04-20",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "兩篇闢謠報導對打樁困難的細節說法不一：《東方早報》（2012）稱打了10個月仍打不進，原因與杜月笙公館舊木樁、布樁過密及樁錘不足有關，最後以取土芯加打4根鋼管樁解決；上觀新聞（2015）稱前6根樁遇硬土層，市政一公司接手後一個月零5天打完36根樁。兩者均否定作法驅龍之說。網路上將高僧指為真禪法師等說法僅見於論壇與非可靠來源，未採用。以中文搜尋影片發布（2025-06-27）後關於龍柱的新報導、修繕或官方說明，未找到可靠來源。龍柱確切建成日期無可靠來源，僅以1995年表示。"
+}

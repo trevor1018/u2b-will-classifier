@@ -1,0 +1,218 @@
+{
+  "id": "zFqYyDYA8e0",
+  "caseName": "京都動畫縱火殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "青葉真司一審被判死刑後於2025年1月自行撤回上訴；大阪高院2026年3月裁定撤回有效，辯方提出異議，截至2026年7月的報導仍由高院另一庭審理中，死刑未執行。",
+  "events": [
+    {
+      "date": "2019-07-18",
+      "datePrecision": "day",
+      "title": "京都動畫第1工作室遭縱火",
+      "detail": "2019年7月18日上午約10時半，青葉真司闖入京都市伏見區京都動畫第1工作室，潑灑汽油點火，建物全毀，當時在內的70名員工中36人死亡、32人輕重傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "京アニ事件、青葉真司死刑囚の控訴取り下げ「有効」 大阪高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2021J0Q5A820C2000000/",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        },
+        {
+          "title": "控訴取下げ有効決定（大阪高等裁判所第1刑事部、令和8年3月17日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95875.pdf",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-05-27",
+      "datePrecision": "day",
+      "title": "青葉真司在治療後被正式逮捕",
+      "detail": "青葉本人全身嚴重燒傷，經治療病情穩定、多名醫師判斷可承受羈押後，京都府警於事發約10個月後的2020年5月27日將他通常逮捕，以擔架移送伏見警察署。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "京アニ「行いと結果が全て。仲間が戻ることも傷が癒えることもない」 青葉容疑者を逮捕、動機解明へ",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/7055549",
+          "publishedAt": "2020-05-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-16",
+      "datePrecision": "day",
+      "title": "以殺人等罪名遭起訴",
+      "detail": "青葉真司以侵入建築物、現住建造物放火、殺人、殺人未遂及違反槍砲刀劍類持有取締法（攜帶6把柳刃菜刀）等罪名被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "控訴取下げ有効決定（大阪高等裁判所第1刑事部、令和8年3月17日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95875.pdf",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-09",
+      "datePrecision": "month",
+      "title": "京都地院裁判員審判開庭",
+      "detail": "京都地方法院的裁判員審判於2023年9月開庭，共開庭32次；爭點為犯行時的刑事責任能力，青葉一方主張無罪或減刑，檢方於同年12月求處死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Kyoto Animation Arson Suspect Withdraws Appeal, Death Sentence Confirmed",
+          "publisher": "Anime News Network",
+          "url": "https://animenewsnetwork.com/news/2025-01-28/kyoto-animation-arson-suspect-withdraws-appeal-death-sentence-confirmed/.220562",
+          "publishedAt": "2025-01-28",
+          "lang": "en"
+        },
+        {
+          "title": "京アニ事件で死刑確定　青葉真司被告が深めた孤立、国は対策強化",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF289190Y5A120C2000000/",
+          "publishedAt": "2025-01-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-25",
+      "datePrecision": "day",
+      "title": "京都地院判處死刑",
+      "detail": "京都地方法院認定青葉雖罹患妄想性障礙，但妄想幾乎未影響犯行手段的選擇，並非心神喪失或耗弱，具完全責任能力，依求刑判處死刑。辯方於翌日上訴，青葉本人亦於2月7日上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "京都アニメーション放火、青葉被告に死刑判決",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35214381.html",
+          "publishedAt": "2024-01-25",
+          "lang": "ja"
+        },
+        {
+          "title": "控訴取下げ有効決定（大阪高等裁判所第1刑事部、令和8年3月17日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95875.pdf",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-27",
+      "datePrecision": "day",
+      "title": "青葉自行撤回上訴，死刑判決確定",
+      "detail": "青葉未與辯護人商量，自行向大阪看守所提出撤回上訴書，檢方未上訴，一審死刑判決因而確定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "京アニ事件で死刑確定　青葉真司被告が深めた孤立、国は対策強化",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF289190Y5A120C2000000/",
+          "publishedAt": "2025-01-28",
+          "lang": "ja"
+        },
+        {
+          "title": "Kyoto Animation Arson Suspect Withdraws Appeal, Death Sentence Confirmed",
+          "publisher": "Anime News Network",
+          "url": "https://animenewsnetwork.com/news/2025-01-28/kyoto-animation-arson-suspect-withdraws-appeal-death-sentence-confirmed/.220562",
+          "publishedAt": "2025-01-28",
+          "lang": "en"
+        },
+        {
+          "title": "控訴取下げ有効決定（大阪高等裁判所第1刑事部、令和8年3月17日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95875.pdf",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        },
+        {
+          "title": "京アニ事件、青葉真司死刑囚の控訴取り下げ「有効」 大阪高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2021J0Q5A820C2000000/",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "datePrecision": "day",
+      "title": "大阪高院裁定撤回上訴有效",
+      "detail": "辯方主張青葉撤回時無法作出正常判斷、撤回應屬無效；大阪高院第1刑事部（伊藤壽審判長）認定妄想性障礙對其決定的影響相當有限，他明白撤回上訴的意義且具保護自身權利的能力，裁定撤回有效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "控訴取下げ有効決定（大阪高等裁判所第1刑事部、令和8年3月17日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95875.pdf",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        },
+        {
+          "title": "京アニ放火殺人、青葉死刑囚の控訴取り下げ「有効」と決定　大阪高裁",
+          "publisher": "時事通信（時事ドットコム）",
+          "url": "https://www.jiji.com/jc/article?k=2026031700701&g=soc",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        },
+        {
+          "title": "京アニ事件、青葉真司死刑囚の控訴取り下げ「有効」 大阪高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2021J0Q5A820C2000000/",
+          "publishedAt": "2026-03-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "datePrecision": "day",
+      "title": "辯方對有效裁定提出異議",
+      "detail": "辯方不服高院裁定，向大阪高院提出異議，將由高院另一庭審查。若有效確定，將不開二審而維持死刑確定；若認定無效，則將重開二審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "青葉真司死刑囚の控訴取り下げ有効決定、弁護側が大阪高裁に異議申し立て",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1681748",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        },
+        {
+          "title": "京アニ放火殺人、弁護側が異議申し立て　控訴取り下げ有効に",
+          "publisher": "時事通信（時事ドットコム）",
+          "url": "https://www.jiji.com/jc/article?k=2026032300787&g=soc",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "datePrecision": "day",
+      "title": "事件七週年，撤回效力爭議仍未了結",
+      "detail": "前特搜部主任檢察官前田恒彥在事件七週年撰文指出，辯方異議仍由大阪高院另一庭審理中，異議若遭駁回仍可向最高法院特別抗告；青葉因重度燒傷無法站立，死刑尚未執行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "京アニ放火殺人から7年…死刑確定の青葉真司死刑囚はなぜ執行されないのか？（前田恒彦）",
+          "publisher": "Yahoo!ニュース エキスパート",
+          "url": "https://news.yahoo.co.jp/expert/articles/fbcdadbc51430b5e5087e37a59055958c6b6da8d",
+          "publishedAt": "2026-07-18",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "死刑「確定」的表述在各報導間略有差異：日經2025年1月報導撤回即確定；但因辯方爭執撤回效力，大阪高院於2026年3月17日才作出有效裁定，辯方再提異議，故最終程序仍未結束。死傷人數依日經、裁判所決定書為死亡36人、受傷32人（決定書另載34人未遂、其中32人受傷）。2026年7月以後異議結果，以日文搜尋未找到可靠報導。七週年事件的來源為前檢察官的Yahoo!新聞專家專欄（評論性質），頁面未標年份，依「事件後7年」與7月18日（週六）推定為2026年。"
+}

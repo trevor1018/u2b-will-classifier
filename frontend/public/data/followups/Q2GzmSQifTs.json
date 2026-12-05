@@ -1,0 +1,151 @@
+{
+  "id": "Q2GzmSQifTs",
+  "caseName": "三鷹情侶事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前男友池永查爾斯托馬斯殺害18歲女高中生一案，有期徒刑22年已於2017年2月確定，此後（含影片發布後）未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2013-10-08",
+      "datePrecision": "day",
+      "title": "18歲女高中生在三鷹自家遭前男友刺殺",
+      "detail": "2013年10月8日，東京都三鷹市一名從事演藝活動的18歲高三女生，在自家住宅附近遭前男友池永查爾斯托馬斯（當時21歲）持刀刺殺。池永事前潛伏在被害人家中至少6小時，並在案發前後將交往期間拍攝的私密影像上傳網路散布。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三鷹女子高生殺害　「会いたい」「釣り合わない」浮かびあがる葛藤",
+          "publisher": "イザ！（産経デジタル）／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20131026103517/https://www.iza.ne.jp/kiji/events/news/131016/evt13101611360023-n1.html",
+          "publishedAt": "2013-10-16",
+          "lang": "ja"
+        },
+        {
+          "title": "三鷹の高３刺殺、やり直し裁判も懲役２２年判決",
+          "publisher": "朝日新聞デジタル／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20160315164102/http://www.asahi.com/articles/ASJ3H53V9J3HUTIL02T.html",
+          "publishedAt": "2016-03-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-08-01",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑22年",
+      "detail": "東京地方法院立川支部裁判員審判認定犯行「執拗且殘忍」，判處有期徒刑22年（檢方求處無期徒刑）；被害人父親表示失望。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三鷹女子高生殺害、元交際相手に懲役22年　地裁立川支部判決「執拗で残忍」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKDZO75135550S4A800C1CC1000/",
+          "publishedAt": "2014-08-02",
+          "lang": "ja"
+        },
+        {
+          "title": "＜三鷹ストーカー殺人事件＞無期求刑より軽い判決「懲役22年」は妥当だったのか？",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_1865/",
+          "publishedAt": "2014-08-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-11-19",
+      "datePrecision": "day",
+      "title": "「復仇色情」防止法通過",
+      "detail": "本案使散布前任私密影像的「復仇色情」問題浮上檯面；2014年11月19日，日本參議院通過《私事性的画像記録の提供等による被害の防止に関する法律》，公開散布可辨識當事人的私密影像最重可處3年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "リベンジポルノ防止法が成立",
+          "publisher": "ITmedia ニュース／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20141121055847/http://www.itmedia.co.jp//news//articles//1411//19//news104.html",
+          "publishedAt": "2014-11-19",
+          "lang": "ja"
+        },
+        {
+          "title": "三鷹ストーカー殺人：差し戻し２審も懲役２２年　東京高裁",
+          "publisher": "毎日新聞／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20170202105706/http://mainichi.jp/articles/20170124/k00/00e/040/263000c",
+          "publishedAt": "2017-01-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-02-06",
+      "datePrecision": "day",
+      "title": "東京高院撤銷一審、發回更審",
+      "detail": "東京高等法院認為一審實質上以未起訴的散布私密影像行為加重量刑，審理程序違法，撤銷懲役22年判決並發回東京地院重審。其後遺族提出告訴，檢方以違反兒童色情禁止法（公然陳列）等罪名追加起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【三鷹ストーカー殺人控訴審】池永被告の１審判決（懲役２２年）を破棄　「リベンジポルノの過大評価は誤り」",
+          "publisher": "産経ニュース／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20150206124452/http://www.sankei.com/affairs/news/150206/afr1502060025-n1.html",
+          "publishedAt": "2015-02-06",
+          "lang": "ja"
+        },
+        {
+          "title": "三鷹の高３刺殺、やり直し裁判も懲役２２年判決",
+          "publisher": "朝日新聞デジタル／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20160315164102/http://www.asahi.com/articles/ASJ3H53V9J3HUTIL02T.html",
+          "publishedAt": "2016-03-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-15",
+      "datePrecision": "day",
+      "title": "更審仍判有期徒刑22年",
+      "detail": "東京地院立川支部重新進行裁判員審判，連同追加起訴部分仍判處有期徒刑22年（求刑25年），並認定追加起訴並非濫用公訴權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三鷹の高３刺殺、やり直し裁判も懲役２２年判決",
+          "publisher": "朝日新聞デジタル／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20160315164102/http://www.asahi.com/articles/ASJ3H53V9J3HUTIL02T.html",
+          "publishedAt": "2016-03-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-24",
+      "datePrecision": "day",
+      "title": "東京高院維持22年",
+      "detail": "東京高院駁回檢辯雙方上訴，維持有期徒刑22年；遺族表示判決未反映女兒所受痛苦，深感遺憾。由於檢方當初未對一審上訴，依不利益變更禁止原則，刑度已無法超過22年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "三鷹ストーカー殺人：差し戻し２審も懲役２２年　東京高裁",
+          "publisher": "毎日新聞／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20170202105706/http://mainichi.jp/articles/20170124/k00/00e/040/263000c",
+          "publishedAt": "2017-01-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-08",
+      "datePrecision": "day",
+      "title": "有期徒刑22年確定",
+      "detail": "被告與檢方均未上告，判決於2017年2月8日零時確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "池永被告、懲役２２年が確定　三鷹ストーカー事件",
+          "publisher": "東京新聞（共同通信）／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20170211081005/https://www.tokyo-np.co.jp/s/article/2017020801001137.html",
+          "publishedAt": "2017-02-08",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題「18歲女童星自家門前遭遇狀況」「三鷹」「2013」對應三鷹ストーカー殺人事件。被害人姓名雖曾見報，依規範不在內文重述。以日文搜尋影片發布（2024-12-17）後的遺族動態、加害人現況或出獄等消息，未找到可靠報導；加害人22年刑期依計算尚未屆滿，但未見官方或媒體說明。部分舊報導原網址已失效，改引Internet Archive存檔（均已開啟確認）；Japan Times相關報導因Cloudflare無法開啟，未引用。日經一審報導頁面顯示日期為2014-08-02（判決為8月1日）。"
+}

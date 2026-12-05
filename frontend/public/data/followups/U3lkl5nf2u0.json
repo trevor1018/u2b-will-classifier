@@ -1,0 +1,160 @@
+{
+  "id": "U3lkl5nf2u0",
+  "caseName": "赤腳大盜柯爾頓·摩爾案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "柯爾頓·哈里斯－摩爾服刑後於2016年出獄，2019年前後完成緩刑監督並淡出公眾視野；影片發布（2021年10月）後的搜尋未完成，目前未找到新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2008-04-29",
+      "datePrecision": "day",
+      "title": "從少年安置機構逃脫，展開逃亡",
+      "detail": "當時17歲的哈里斯－摩爾從華盛頓州倫頓的少年住宿治療中心翻窗逃走，此後在華盛頓州北部島嶼一帶犯下大量竊案，因在部分犯案現場留下赤腳腳印而有「赤腳大盜」之稱。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "True Crime: The Barefoot Bandit",
+          "publisher": "HistoryLink.org",
+          "url": "https://historylink.org/File/22562",
+          "publishedAt": "2022-09-20",
+          "lang": "en"
+        },
+        {
+          "title": "\"Barefoot Bandit\" who stole airplane leaves prison for work release",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/barefoot-bandit-colton-harris-moore-who-stole-airplane-leaves-prison-for-work-release/",
+          "publishedAt": "2016-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-11",
+      "datePrecision": "month",
+      "title": "首次偷飛機",
+      "detail": "他在沒有受過正式飛行訓練的情況下，從奧卡斯島機庫偷走一架塞斯納小飛機並自行駕駛，最後迫降。此後一年多又陸續偷走數架小飛機。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "True Crime: The Barefoot Bandit",
+          "publisher": "HistoryLink.org",
+          "url": "https://historylink.org/File/22562",
+          "publishedAt": "2022-09-20",
+          "lang": "en"
+        },
+        {
+          "title": "'Barefoot Bandit' gets 7 year sentence",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2011/12/17/Barefoot-Bandit-gets-7-year-sentence/36111324138368/",
+          "publishedAt": "2011-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-04",
+      "datePrecision": "day",
+      "title": "從印第安納州偷機飛往巴哈馬",
+      "detail": "他逃離華盛頓州後，在印第安納州布盧明頓偷走一架塞斯納飛機，原打算飛往古巴，最後迫降在巴哈馬大阿巴科島附近。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "True Crime: The Barefoot Bandit",
+          "publisher": "HistoryLink.org",
+          "url": "https://historylink.org/File/22562",
+          "publishedAt": "2022-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-11",
+      "datePrecision": "day",
+      "title": "在巴哈馬落網",
+      "detail": "他於黎明前在巴哈馬哈勃島被捕，13日由拿索遣送至邁阿密，之後移押華盛頓州西塔克的聯邦拘留中心。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "True Crime: The Barefoot Bandit",
+          "publisher": "HistoryLink.org",
+          "url": "https://historylink.org/File/22562",
+          "publishedAt": "2022-09-20",
+          "lang": "en"
+        },
+        {
+          "title": "'Barefoot Bandit' gets 7 year sentence",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2011/12/17/Barefoot-Bandit-gets-7-year-sentence/36111324138368/",
+          "publishedAt": "2011-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-12-16",
+      "datePrecision": "day",
+      "title": "州法院判刑逾7年",
+      "detail": "華盛頓州法院就33起入室竊盜與竊案（包括偷飛機）判處他超過7年徒刑；他在致法官的信中道歉，並稱行為源於酗酒、施虐母親下的失能家庭。他同年稍早已對聯邦罪名認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Barefoot Bandit' gets 7 year sentence",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2011/12/17/Barefoot-Bandit-gets-7-year-sentence/36111324138368/",
+          "publishedAt": "2011-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-01-27",
+      "datePrecision": "day",
+      "title": "聯邦法院判刑6年半",
+      "detail": "聯邦地方法院法官Richard A. Jones判處他6年半聯邦徒刑，與先前的州刑期同時執行；被害人損失合計約130萬美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Barefoot Bandit' sentenced to 6 1/2 years",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2012/01/28/Barefoot-Bandit-sentenced-to-6-12-years/70941327765804/",
+          "publishedAt": "2012-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-09",
+      "datePrecision": "month",
+      "title": "出獄轉入工作釋放計畫",
+      "detail": "華盛頓州矯正局證實，25歲的哈里斯－摩爾從監獄移至西雅圖的工作釋放機構，並為他的律師John Henry Browne工作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Barefoot Bandit\" who stole airplane leaves prison for work release",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/barefoot-bandit-colton-harris-moore-who-stole-airplane-leaves-prison-for-work-release/",
+          "publishedAt": "2016-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-04-23",
+      "datePrecision": "day",
+      "title": "聲請提前結束緩刑",
+      "detail": "他向聯邦法官聲請提前結束3年緩刑，以便到外州從事演講；當時緩刑僅剩約5個月，賠償債務已從約120萬美元降至不到10萬美元，且自2010年後無違規或犯罪紀錄。報導未提及法官裁定結果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'I have learned from my past': 'Barefoot Bandit' asks for probation release",
+          "publisher": "KOMO News",
+          "url": "https://komonews.com/news/local/i-have-learned-from-my-past-colton-harris-moore-asks-for-probation-release",
+          "publishedAt": "2019-04-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片於2021-10-14發布。以英文搜尋2022–2026年新聞，未找到任何新進展的可靠報導；HistoryLink 2022年9月的專文指他在2019年5月最後一次公開受訪後完成緩刑、刪除社群帳號，下落不明。刑期描述有出入：UPI寫州刑期7年半、聯邦6年半同時執行，HistoryLink寫聯邦判6年，CBS寫2012年依協議判7年；KOMO稱他服刑78個月後獲釋。首次偷飛機日期：HistoryLink寫2008年11月12日，UPI寫2008年11月11日，故以月份記載。出獄日期：HistoryLink寫2016年9月2日以緩刑身分移至西雅圖附近中途之家，CBS於9月29日報導矯正局證實已移至工作釋放機構，故以月份記載。NPR報導頁面開啟逾時，未採用。影片後搜尋未完成：第一輪只做了一次英文搜尋（未找到2022年以後報導），第二輪補查時網路搜尋額度再次用盡，中文與英文的完整影片後搜尋都未能進行，因此依規約將noFollowupFound設為false（並非已找到影片後事件），建議日後補查。"
+}
