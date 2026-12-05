@@ -860,10 +860,10 @@ def to_int(s: Any) -> int:
 
 
 # Frontend's known case types — anything outside this is normalised below.
-KNOWN_CASE_TYPES = {
-    "murder", "missing", "serial", "cult", "fraud", "robbery", "escape",
-    "disaster", "mystery", "kidnap", "curio", "other",
-}
+# Shared with overrides.py so hand-written overrides are validated against
+# the same vocabulary the LLM output is normalized to.
+from overrides import KNOWN_CASE_TYPES, KNOWN_STATUSES  # noqa: E402
+
 # Maps LLM-invented synonyms onto our supported set.
 CASE_TYPE_ALIASES = {
     "theft": "robbery",
@@ -882,8 +882,6 @@ CASE_TYPE_ALIASES = {
     "prison_break": "escape",
     "fugitive": "escape",
 }
-KNOWN_STATUSES = {"solved", "cold", "partial", "exonerated", "ongoing", "unknown"}
-
 # Strong keywords (anything containing these = escape case, no further check)
 ESCAPE_KEYWORDS = ("越獄", "越狱", "逃獄", "脫獄", "脱獄", "越牢", "獄逃")
 # Weaker keywords — only count as escape when paired with prison context
@@ -1135,6 +1133,14 @@ def build_payload(videos: list[dict[str, Any]], classifications: dict[str, dict[
     n_ep = annotate_episodes(cases)
     if n_ep:
         print(f"  annotated {n_ep} episodes across multi-part cases")
+
+    # Hand-verified corrections (scripts/overrides.json) win over everything
+    # above — LLM output, geocoding, centroid fallback, stale local caches.
+    from overrides import apply_overrides
+
+    n_ov = apply_overrides(cases)
+    if n_ov:
+        print(f"  applied overrides to {n_ov} cases")
 
     cases.sort(key=lambda c: c["publishedAt"], reverse=True)
     return {

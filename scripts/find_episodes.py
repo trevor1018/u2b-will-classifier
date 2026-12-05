@@ -122,7 +122,7 @@ def _main() -> None:
         print()
 
     if inconsistent:
-        print(f"⚠ {inconsistent} case(s) have parts in different places — fix via manual_pins.py")
+        print(f"⚠ {inconsistent} case(s) have parts in different places — fix via scripts/overrides.json")
     else:
         print("All multi-part cases are internally consistent.")
 
