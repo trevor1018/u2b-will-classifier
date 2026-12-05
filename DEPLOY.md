@@ -32,6 +32,7 @@ git push -u origin main
 
 `frontend/vite.config.ts` 的 `base` 預設是 `/u2b-will-classifier/`。
 如果你的 repo 名字不同（例如 fork 後改名），改成 `/<repo-name>/`。
+`frontend/index.html` 的 canonical / `og:url` / `og:image` / `twitter:image` 是寫死的絕對網址（`https://trevor1018.github.io/u2b-will-classifier/`），帳號或 repo 名字不同時也要一併改掉，否則分享預覽卡會指向原站。
 
 ---
 
