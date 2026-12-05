@@ -1,0 +1,176 @@
+{
+  "id": "cic3PQVqyLU",
+  "caseName": "寢屋川中學生被害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手山田浩二（後改姓）的死刑已於2021年確定、尚未執行；他在大阪拘置所提出的國家賠償訴訟於2026年7月經最高法院確定部分勝訴。",
+  "events": [
+    {
+      "date": "2015-08-13",
+      "datePrecision": "day",
+      "title": "女學生遺體在高槻市被發現",
+      "detail": "寢屋川市國中一年級女生平田奈津美（13歲）與同學星野凌斗（12歲）深夜外出後失聯，平田的遺體於8月13日深夜在大阪府高槻市一處停車場被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "子どもを襲い、粘着テープで縛って監禁　中学生遺棄容疑者、13年前の事件の手口に共通点",
+          "publisher": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2015/08/22243296.html",
+          "publishedAt": "2015-08-22",
+          "lang": "ja"
+        },
+        {
+          "title": "寝屋川中1男女殺害で死刑確定　最高裁、控訴取り下げ有効",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE27AQO0X20C21A8000000/",
+          "publishedAt": "2021-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-08-21",
+      "datePrecision": "day",
+      "title": "山田浩二被捕、男學生遺體尋獲",
+      "detail": "8月21日晚間，大阪府警以棄屍嫌疑逮捕住在寢屋川市的無業男子山田浩二（45歲），同晚星野的遺體在柏原市竹林中被發現。山田否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "子どもを襲い、粘着テープで縛って監禁　中学生遺棄容疑者、13年前の事件の手口に共通点",
+          "publisher": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2015/08/22243296.html",
+          "publishedAt": "2015-08-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-19",
+      "datePrecision": "day",
+      "title": "大阪地方法院判處死刑",
+      "detail": "大阪地方法院裁判員審判認定兩名學生均遭勒斃、構成殺人罪，並認定山田具完全責任能力，判處死刑；辯方當日提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "寝屋川中１男女殺害　山田被告、死刑判決に放心「生命軽視の姿勢著しい」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2018/12/20/0011919212.shtml",
+          "publishedAt": "2018-12-20",
+          "lang": "ja"
+        },
+        {
+          "title": "寝屋川の中1男女殺害事件で被告に死刑判決　日本人の８割が賛成でも、死刑制度は廃止すべき？",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/5442901",
+          "publishedAt": "2018-12-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-05",
+      "datePrecision": "month",
+      "title": "首次撤回上訴引發效力爭議",
+      "detail": "山田於2019年5月提出撤回上訴書；大阪高等法院同年12月以其與拘置所職員糾紛導致精神困擾為由認定撤回無效，此判斷後遭撤銷並發回重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "寝屋川中1男女殺害で死刑確定　最高裁、控訴取り下げ有効",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE27AQO0X20C21A8000000/",
+          "publishedAt": "2021-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-03",
+      "datePrecision": "month",
+      "title": "第二次撤回上訴",
+      "detail": "山田於2020年3月再次提出撤回上訴，大阪高等法院認定「第二次撤回應由被告自負責任」而屬有效，辯方異議被駁回後提出特別抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "寝屋川中1男女殺害で死刑確定　最高裁、控訴取り下げ有効",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE27AQO0X20C21A8000000/",
+          "publishedAt": "2021-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-08-25",
+      "datePrecision": "day",
+      "title": "最高法院駁回特別抗告，死刑確定",
+      "detail": "最高法院第三小法庭駁回辯方特別抗告，撤回上訴有效，一審死刑判決確定。報導時被告已改姓水海。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "寝屋川中1男女殺害で死刑確定　最高裁、控訴取り下げ有効",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE27AQO0X20C21A8000000/",
+          "publishedAt": "2021-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "datePrecision": "day",
+      "title": "國賠訴訟一審：拘置所塗黑信件違法",
+      "detail": "山田在死刑確定後寫給律師的信件中，請求律師擔任再審請求辯護人等段落遭拘置所刪除或塗黑。大阪地方法院認定此舉違法，判國家賠償6萬6千日圓。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "令和5(ワ)3268 国家賠償請求事件",
+          "publisher": "裁判所（大阪地方裁判所）",
+          "url": "https://www.courts.go.jp/hanrei/93891/detail4/index.html",
+          "publishedAt": "2025-02-28",
+          "lang": "ja"
+        },
+        {
+          "title": "死刑囚の手紙黒塗り、違法確定　「再審依頼」削除、国に賠償命令―最高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/sp/article?k=2026071300768&g=soc",
+          "publishedAt": "2026-07-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-09",
+      "datePrecision": "month",
+      "title": "大阪高等法院提高賠償金額",
+      "detail": "大阪高等法院認定另一封信遭刪除亦屬違法，將賠償金額提高至8萬8千日圓。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "死刑囚の手紙黒塗り、違法確定　「再審依頼」削除、国に賠償命令―最高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/sp/article?k=2026071300768&g=soc",
+          "publishedAt": "2026-07-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，國賠判決確定",
+      "detail": "最高法院第一小法庭駁回山田的上訴，命國家賠償8萬8千日圓的大阪高等法院判決確定。報導仍稱其為死刑犯，未見執行紀錄。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "死刑囚の手紙黒塗り、違法確定　「再審依頼」削除、国に賠償命令―最高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/sp/article?k=2026071300768&g=soc",
+          "publishedAt": "2026-07-13",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2023-07-18）後的發展僅涉及兇手在押期間的國家賠償訴訟，與案件事實無關；未找到再審請求或死刑執行的報導。日文維基百科另載2025年9月19日高院判決及2026年4月15日大阪地院駁回其就24小時攝影機監控求償約680萬日圓之訴，後者的朝日新聞來源無法開啟，故未列入。部分英文轉載稱死刑於2019年5月撤回上訴時即確定，與日經報導的2021年8月最高法院裁定不符，此處採日經。週刊文春報導兇手死刑確定後曾改姓水海、後再改姓，屬八卦性質未列為事件。"
+}

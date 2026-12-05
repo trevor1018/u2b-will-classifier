@@ -1,0 +1,147 @@
+{
+  "id": "YHOVry8V_bs",
+  "caseName": "瑟克維爾鎮匿名信事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "瑟克維爾匿名信的寫信人身分至今未獲確證，皮卡威郡警長辦公室視此案為已結案，唯一被定罪的保羅·弗雷沙爾已於2012年過世。",
+  "events": [
+    {
+      "date": "1977",
+      "datePrecision": "year",
+      "title": "匿名信開始出現",
+      "detail": "俄亥俄州瑟克維爾開始出現大量匿名信，最初指控學區督學 Gordon Massie 與校車司機 Mary Gillispie 有婚外情，之後轉而針對 Gillispie 一家。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anonymous letters threaten to expose an Ohio town's rumored secrets",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-ohio-rumors-secrets/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1977-08",
+      "datePrecision": "month",
+      "title": "Ron Gillispie 車禍身亡",
+      "detail": "Mary 的丈夫 Ron Gillispie 深夜接到電話後駕車外出，撞樹身亡；驗屍官判定為意外，但其屍體下方發現一把曾擊發一次的槍，親屬懷疑他遭謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1983-02-07",
+      "datePrecision": "day",
+      "title": "校車路線上發現詭雷裝置",
+      "detail": "Mary Gillispie 在校車路線旁的圍籬上發現一塊告示牌，後方藏有以繩索連接的上膛手槍，經判定為未成功擊發的詭雷；槍枝追查到她的姊夫保羅·弗雷沙爾（Paul Freshour）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anonymous letters threaten to expose an Ohio town's rumored secrets",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-ohio-rumors-secrets/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1983-10",
+      "datePrecision": "month",
+      "title": "弗雷沙爾被判謀殺未遂罪",
+      "detail": "弗雷沙爾以謀殺未遂罪受審，兩名文件鑑定專家作證匿名信筆跡可能出自他手，他被判有罪並處7至25年最重刑期。他入獄後匿名信仍持續寄出，包括寄給獄中的他本人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anonymous letters threaten to expose an Ohio town's rumored secrets",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-ohio-rumors-secrets/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1994",
+      "datePrecision": "year",
+      "title": "弗雷沙爾假釋出獄",
+      "detail": "弗雷沙爾於1994年獲假釋，據報匿名信也在此時停止。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-06-28",
+      "datePrecision": "day",
+      "title": "弗雷沙爾過世",
+      "detail": "弗雷沙爾以70歲之齡過世，至死都否認寫信或設置詭雷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-24",
+      "datePrecision": "day",
+      "title": "《48小時》節目重新檢視此案",
+      "detail": "CBS《48小時》播出專題：受託的文件鑑定專家 Beverley East 比對49封信後表示百分之百確定弗雷沙爾就是寫信人；前FBI側寫專家 Mary Ellen O'Toole 則對此存疑，認為詭雷可能另有他人所為。警長辦公室表示此案已結案，但從未有人以寫信罪名被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Has the anonymous author of the infamous Circleville letters been unmasked?",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-author-unmask/",
+          "publishedAt": "2022-12-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anonymous letters threaten to expose an Ohio town's rumored secrets",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/circleville-letters-ohio-rumors-secrets/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "清單記載年份為1976，CBS 報導稱匿名信約自1977年3月開始，故以1977年記錄。CBS 第一篇報導註明「previously aired on Dec. 24, 2022」，網頁最後更新於2024-05-26，可能另有更早的首播日期。2023年後僅找到 Podcast 及部落格類內容，未見可靠新聞的新進展。"
+}

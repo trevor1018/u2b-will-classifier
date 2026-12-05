@@ -1,0 +1,135 @@
+{
+  "id": "IVWBitlGGtk",
+  "caseName": "華麗號郵輪李英蕾失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "義大利最高法院於2026年4月撤銷丈夫貝林（Daniel Belling）的二審無罪判決並發回更審，新的上訴審尚無已公開的結果，李英蕾遺體至今未尋獲。",
+  "events": [
+    {
+      "date": "2017-02",
+      "datePrecision": "month",
+      "title": "李英蕾於MSC華麗號郵輪上失蹤",
+      "detail": "36歲的中國籍女子李英蕾與德籍丈夫貝林及兩名年幼子女搭乘MSC華麗號（MSC Magnifica）從義大利奇維塔韋基亞出發航行地中海，航程中失蹤；郵輪返港時船員發現下船人數比登記少一人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dublin-based man to be charged with murder of wife on cruise",
+          "publisher": "The Irish Times",
+          "url": "https://irishtimes.com/news/crime-and-law/dublin-based-man-to-be-charged-with-murder-of-wife-on-cruise-1.2987714",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Colpo di scena nel caso di Li Yinglei, la donna sparita nel nulla durante una crociera: la Cassazione annulla l’assoluzione del marito, il giallo senza corpo né movente",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/04/05/colpo-di-scena-nel-caso-di-li-yinglei-la-donna-sparita-nel-nulla-durante-una-crociera-la-cassazione-annulla-lassoluzione-del-marito-il-giallo-senza-corpo-ne-movente/8345353/",
+          "publishedAt": "2026-04-05",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-22",
+      "datePrecision": "day",
+      "title": "丈夫在羅馬機場被拘捕",
+      "detail": "貝林帶著兩名子女準備從羅馬錢皮諾機場飛回都柏林時遭警方拘捕，關押於羅馬天后監獄，檢方準備以謀殺罪起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Colpo di scena nel caso di Li Yinglei, la donna sparita nel nulla durante una crociera: la Cassazione annulla l’assoluzione del marito, il giallo senza corpo né movente",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/04/05/colpo-di-scena-nel-caso-di-li-yinglei-la-donna-sparita-nel-nulla-durante-una-crociera-la-cassazione-annulla-lassoluzione-del-marito-il-giallo-senza-corpo-ne-movente/8345353/",
+          "publishedAt": "2026-04-05",
+          "lang": "it"
+        },
+        {
+          "title": "Dublin-based man to be charged with murder of wife on cruise",
+          "publisher": "The Irish Times",
+          "url": "https://irishtimes.com/news/crime-and-law/dublin-based-man-to-be-charged-with-murder-of-wife-on-cruise-1.2987714",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-04",
+      "datePrecision": "month",
+      "title": "貝林獲釋返回愛爾蘭",
+      "detail": "據愛爾蘭媒體報導，貝林在羅馬遭羈押至2018年4月獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dublin man sentenced for murdering his wife on cruise ship",
+          "publisher": "Extra.ie",
+          "url": "https://extra.ie/2024/06/01/news/dublin-man-daniel-belling",
+          "publishedAt": "2024-06-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05",
+      "datePrecision": "month",
+      "title": "一審缺席判處26年徒刑",
+      "detail": "羅馬重罪法院在被告缺席下，以故意殺人及隱匿屍體罪判處貝林26年有期徒刑；法院認定他在艙房內殺害妻子後將遺體拋入海中。貝林否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dublin man sentenced for murdering his wife on cruise ship",
+          "publisher": "Extra.ie",
+          "url": "https://extra.ie/2024/06/01/news/dublin-man-daniel-belling",
+          "publishedAt": "2024-06-01",
+          "lang": "en"
+        },
+        {
+          "title": "Colpo di scena nel caso di Li Yinglei, la donna sparita nel nulla durante una crociera: la Cassazione annulla l’assoluzione del marito, il giallo senza corpo né movente",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/04/05/colpo-di-scena-nel-caso-di-li-yinglei-la-donna-sparita-nel-nulla-durante-una-crociera-la-cassazione-annulla-lassoluzione-del-marito-il-giallo-senza-corpo-ne-movente/8345353/",
+          "publishedAt": "2026-04-05",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-05",
+      "datePrecision": "month",
+      "title": "二審改判無罪",
+      "detail": "羅馬重罪上訴法院推翻一審判決，以「犯罪事實不存在」為由宣判貝林無罪；檢察總長曾要求維持原判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Donna scomparsa in crociera, ribaltata la sentenza in appello: assolto il marito",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2025/05/29/daniel-belling-assolto-omicidio-moglie-scomparsa-crociera-notizie/8007485/",
+          "publishedAt": "2025-05-29",
+          "lang": "it"
+        },
+        {
+          "title": "Colpo di scena nel caso di Li Yinglei, la donna sparita nel nulla durante una crociera: la Cassazione annulla l’assoluzione del marito, il giallo senza corpo né movente",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/04/05/colpo-di-scena-nel-caso-di-li-yinglei-la-donna-sparita-nel-nulla-durante-una-crociera-la-cassazione-annulla-lassoluzione-del-marito-il-giallo-senza-corpo-ne-movente/8345353/",
+          "publishedAt": "2026-04-05",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-03",
+      "datePrecision": "day",
+      "title": "最高法院撤銷無罪判決發回更審",
+      "detail": "義大利最高法院（Cassazione）撤銷二審無罪判決並發回，命由另一合議庭重新審理上訴；辯方表示對此感到意外。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Colpo di scena nel caso di Li Yinglei, la donna sparita nel nulla durante una crociera: la Cassazione annulla l’assoluzione del marito, il giallo senza corpo né movente",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/04/05/colpo-di-scena-nel-caso-di-li-yinglei-la-donna-sparita-nel-nulla-durante-una-crociera-la-cassazione-annulla-lassoluzione-del-marito-il-giallo-senza-corpo-ne-movente/8345353/",
+          "publishedAt": "2026-04-05",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "船名「華麗號」即 MSC Magnifica。各報導對被害人姓名拼法不一（Li Yinglei／Li Yingley／Xing Lei Li），年齡（36或38歲）與失蹤日期亦有出入：Irish Times 稱2月10日登船，Il Fatto Quotidiano 稱2月9日出發、9日晚至10日早上失蹤，Extra.ie 稱最後目擊為2月11日，故失蹤事件以月份精度記錄。一審判決日：Open 報導日期為2024-05-30，Extra.ie 稱為5月31日，故以月份記錄。Open（open.online）網站無法連線，未引用。截至2026年12月搜尋未找到發回更審的開庭日期或判決結果。"
+}

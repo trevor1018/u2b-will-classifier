@@ -1,0 +1,238 @@
+{
+  "id": "ePmfZkS9Gqc",
+  "caseName": "細谷家族事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2025-04-01",
+  "currentStatus": "細谷健一與妻子志保已因以防凍液殺害健一的姊姊及父母並詐領保險金遭起訴，志保另被控殺害四歲次女（健一此部分不起訴），截至查得的最新報導尚未見開庭審理消息。",
+  "events": [
+    {
+      "date": "2018-01-21",
+      "datePrecision": "day",
+      "title": "健一之母八惠子死亡",
+      "detail": "細谷健一的母親八惠子（68歲）自2017年9月昏倒送醫後一直住院，2018年1月21日在東京都內醫院死亡。警方後來認為她在2017年8月至2018年1月間多次被摻入防凍液（乙二醇）的飲食。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "同じマンションに住む中で親族と対立深めたか 「建物内で不審に思われず」次々と 台東区の親族殺人再逮捕",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/368715",
+          "publishedAt": "2024-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-04",
+      "datePrecision": "month",
+      "title": "健一之姊美奈子中毒死亡",
+      "detail": "健一的姊姊美奈子（41歲）於2018年4月下旬在台東區自家中毒死亡，當時並未被視為刑事案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "4歳次女殺害、夫婦を再逮捕へ 同じ有害物質を夫の姉に飲ませ殺害した疑い 2018年に不審死",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/313302",
+          "publishedAt": "2024-03-05",
+          "lang": "ja"
+        },
+        {
+          "title": "同じマンションに住む中で親族と対立深めたか 「建物内で不審に思われず」次々と 台東区の親族殺人再逮捕",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/368715",
+          "publishedAt": "2024-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-06-05",
+      "datePrecision": "day",
+      "title": "健一之父勇死亡",
+      "detail": "健一的父親勇（73歲）自2017年9月起住院，2018年6月5日在台東區醫院因藥物中毒引發的敗血症死亡；其死後公司與資產由健一繼承。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "6年前に火葬された父親の「他殺」を立件 台東の親族連続死で社長夫婦を再逮捕 母の死も捜査中",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/362473",
+          "publishedAt": "2024-10-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-13",
+      "datePrecision": "day",
+      "title": "四歲次女美輝中毒死亡",
+      "detail": "細谷夫婦四歲的次女美輝於2023年3月中旬死亡，報導指她被餵食防凍液成分乙二醇而中毒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "台東区の親族殺害事件「安堵した」次女殺人容疑で不起訴の夫「どうして救えなかったのか…本当に無念」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18640/",
+          "publishedAt": "2025-04-01",
+          "lang": "ja"
+        },
+        {
+          "title": "同じマンションに住む中で親族と対立深めたか 「建物内で不審に思われず」次々と 台東区の親族殺人再逮捕",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/368715",
+          "publishedAt": "2024-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-14",
+      "datePrecision": "day",
+      "title": "夫婦以殺害次女嫌疑被捕",
+      "detail": "警視廳於2024年2月14日以殺人嫌疑逮捕經營淺草飯店公司的細谷健一與妻子志保，警方隨後重新調查三名親屬過去的死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "同じマンションに住む中で親族と対立深めたか 「建物内で不審に思われず」次々と 台東区の親族殺人再逮捕",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/368715",
+          "publishedAt": "2024-11-22",
+          "lang": "ja"
+        },
+        {
+          "title": "台東区の親族殺害事件「安堵した」次女殺人容疑で不起訴の夫「どうして救えなかったのか…本当に無念」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18640/",
+          "publishedAt": "2025-04-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-06",
+      "datePrecision": "day",
+      "title": "以殺害姊姊嫌疑再逮捕",
+      "detail": "警視廳搜查一課以讓健一的姊姊美奈子攝取同一種有害物質乙二醇致死的殺人嫌疑再度逮捕夫婦，報導指動機疑與公司經營權及遺產繼承糾紛有關。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "4歳次女殺害、夫婦を再逮捕へ 同じ有害物質を夫の姉に飲ませ殺害した疑い 2018年に不審死",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/313302",
+          "publishedAt": "2024-03-05",
+          "lang": "ja"
+        },
+        {
+          "title": "6年前に火葬された父親の「他殺」を立件 台東の親族連続死で社長夫婦を再逮捕 母の死も捜査中",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/362473",
+          "publishedAt": "2024-10-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09",
+      "datePrecision": "month",
+      "title": "以殺害姊姊罪起訴",
+      "detail": "東京地檢於2024年9月以殺害美奈子的殺人罪起訴細谷夫婦。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "6年前に火葬された父親の「他殺」を立件 台東の親族連続死で社長夫婦を再逮捕 母の死も捜査中",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/362473",
+          "publishedAt": "2024-10-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-25",
+      "datePrecision": "day",
+      "title": "以殺害父親嫌疑再逮捕",
+      "detail": "警方指夫婦於2017年8月至2018年6月間讓父親勇攝取防凍液致死，動機疑為與父親的經營爭執及繼承；手機分析顯示兩人自2017年8月起多次網購防凍液，兩人皆保持緘默。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "6年前に火葬された父親の「他殺」を立件 台東の親族連続死で社長夫婦を再逮捕 母の死も捜査中",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/362473",
+          "publishedAt": "2024-10-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-22",
+      "datePrecision": "day",
+      "title": "以殺害母親嫌疑第四度逮捕",
+      "detail": "警視廳以殺害母親八惠子的嫌疑第四度逮捕夫婦，警方認為兩人同住一棟大樓、能頻繁接觸親屬而不被懷疑，並以飲食摻入防凍液。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "同じマンションに住む中で親族と対立深めたか 「建物内で不審に思われず」次々と 台東区の親族殺人再逮捕",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/368715",
+          "publishedAt": "2024-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-13",
+      "datePrecision": "day",
+      "title": "母親命案追加起訴",
+      "detail": "東京地檢以殺害母親的殺人罪追加起訴夫婦，為本案第三次起訴（此前已就姊姊與父親命案起訴）；手機分析發現兩人曾上網搜尋「完全犯罪」等字詞。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "母殺害で夫婦を追起訴 親族連続死巡り 東京地検",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO85474810U4A211C2CE0000/",
+          "publishedAt": "2024-12-14",
+          "lang": "ja"
+        },
+        {
+          "title": "「完全犯罪」をネットで検索 バレない方法探すため？ 台東・親族連続死の被告夫婦がたどり着いた、無色無臭の液体",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/373440",
+          "publishedAt": "2024-12-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-18",
+      "datePrecision": "day",
+      "title": "詐領保險金追加移送，警方結束偵查",
+      "detail": "警視廳以隱瞞殺害父親的事實、申領企業年金保險約670萬日圓的詐欺嫌疑將夫婦追加移送檢方，並宣布結束整起親屬連續死亡案的偵查；兩人此前也因詐領死亡保險金被逮捕起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "台東「不凍液殺人」、社長夫妻を追送検 父親の保険金だまし取った疑い 警視庁、親族4人連続死の捜査終結",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/392651",
+          "publishedAt": "2025-03-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-31",
+      "datePrecision": "day",
+      "title": "次女案：志保起訴、健一不起訴",
+      "detail": "東京地檢就次女命案僅起訴志保，健一獲不起訴處分；健一透過律師表示感到安心並否認涉案。夫婦二人仍因殺害姊姊及父母和詐領保險金被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "台東区の親族殺害事件「安堵した」次女殺人容疑で不起訴の夫「どうして救えなかったのか…本当に無念」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18640/",
+          "publishedAt": "2025-04-01",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "截至2026-12-06多次以日文、英文搜尋，未找到任何開庭（初公判）或判決報導，故statusAsOf取最新可確認報導日期2025-04-01；Japan Times、時事通信、nippon.com等多頁面無法開啟（403/404），未能用作來源。2024年3月6日再逮捕之日期出自東京新聞前一日「預定再逮捕」報導及10月報導的「3月再逮捕」敘述。週刊誌報導另提及向精神藥奧氮平（olanzapine），因未在已開啟的新聞機構頁面確認而未寫入。被告年齡各報導因時點不同為43或44歲。"
+}

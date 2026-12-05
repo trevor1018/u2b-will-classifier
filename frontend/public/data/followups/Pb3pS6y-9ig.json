@@ -1,0 +1,103 @@
+{
+  "id": "Pb3pS6y-9ig",
+  "caseName": "全日空61號航班劫機事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "劫機犯已於2005年被判處無期徒刑，機長遺族亦於2007年與全日空、日本政府及犯人家屬達成和解，此後未見新的重大發展。",
+  "events": [
+    {
+      "date": "1999-07-23",
+      "datePrecision": "day",
+      "title": "全日空61號班機遭劫、機長遇害",
+      "detail": "羽田飛往札幌（新千歲）、載有517人的全日空波音747起飛後遭一名28歲男子持刀劫持，51歲機長長島直之遭刺身亡，犯人一度操縱飛機，副機長與非值勤機組員衝入駕駛艙將其制伏，飛機約1小時19分後安全降落羽田。犯人熱衷飛行模擬遊戲，據報想駕機穿越彩虹大橋下方，且事前曾就羽田安檢漏洞向機場管理公司等示警未果，之後利用該漏洞將菜刀帶上飛機。此為日本劫機史上首宗致死案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hijacker Kills Pilot In Japan",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/hijacker-kills-pilot-in-japan",
+          "publishedAt": "1999-07-23",
+          "lang": "en"
+        },
+        {
+          "title": "Hijacker captured after pilot is fatally stabbed",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/hijacker-captured-after-pilot-is-fatally-stabbed-1.209946",
+          "publishedAt": "1999-07-24",
+          "lang": "en"
+        },
+        {
+          "title": "万能薬の「ハッピードラッグ」その思わぬ副作用とあの刺殺事件",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/43709?page=3",
+          "publishedAt": "2021-03-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999-07-23",
+      "datePrecision": "day",
+      "title": "安檢規定隨即強化",
+      "detail": "事發當天機場當局即加強金屬探測器的行李檢查，政府並著手調查刀具如何通過安檢；其後運輸省下令對所有手提行李進行人工與X光檢查，並要求機場增加保安人員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The ANA Flight 61 Hijacking | On This Day in Japan",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/art_and_culture/history/the-ana-flight-61-hijacking/",
+          "publishedAt": "2026-07-23",
+          "lang": "en"
+        },
+        {
+          "title": "Hijacker Kills Pilot In Japan",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/hijacker-kills-pilot-in-japan",
+          "publishedAt": "1999-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "犯人被判無期徒刑",
+      "detail": "犯人西澤裕司被判處無期徒刑；法院審理焦點在於其犯案時的精神狀態與刑事責任能力，其治療醫師的診斷曾在法庭上出現變化。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The ANA Flight 61 Hijacking | On This Day in Japan",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/art_and_culture/history/the-ana-flight-61-hijacking/",
+          "publishedAt": "2026-07-23",
+          "lang": "en"
+        },
+        {
+          "title": "機長を殺害したハイジャック犯にみる薬の副作用と刑事責任能力",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/43710",
+          "publishedAt": "2021-03-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "機長遺族達成和解",
+      "detail": "長島機長遺族與全日空、日本政府及西澤家屬就機長之死達成和解，和解條件未公開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The ANA Flight 61 Hijacking | On This Day in Japan",
+          "publisher": "Tokyo Weekender",
+          "url": "https://www.tokyoweekender.com/art_and_culture/history/the-ana-flight-61-hijacking/",
+          "publishedAt": "2026-07-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片描述對應1999年7月23日全日空61號班機劫機事件；TSV中的案發年份1982與地點「大田區」似與1982年日航350號班機羽田外海墜機事故混淆。以日文與英文搜尋2022年6月影片發布後至2026年的報導，僅找到Tokyo Weekender於2026-07-23刊出的「歷史上的今天」回顧文章，未含新資訊，故未列為後續事件。關於檢方求刑，Tokyo Weekender稱檢方求處死刑，但搜尋摘要中Japan Times週刊報導稱求處無期徒刑，兩者矛盾且Japan Times頁面無法開啟核實；判決日期據搜尋摘要為2005年3月23日（東京地方法院），亦未能開啟原文核實。"
+}

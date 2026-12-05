@@ -1,0 +1,208 @@
+{
+  "id": "W5vgC846t8o",
+  "caseName": "新西蘭倫迪謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-04-24",
+  "currentStatus": "兩度被判謀殺妻女的馬克·倫迪（Mark Lundy）已於2025年5月假釋出獄並在電子監控下生活，他始終堅稱無辜，紐西蘭刑事案件審查委員會對其定罪的審查尚未公布結果。",
+  "events": [
+    {
+      "date": "2000-08-30",
+      "datePrecision": "day",
+      "title": "母女陳屍北帕默斯頓家中",
+      "detail": "克莉絲汀·倫迪（Christine Lundy）與7歲女兒安柏（Amber）被發現陳屍於紐西蘭北帕默斯頓（Palmerston North）的住處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-03",
+      "datePrecision": "month",
+      "title": "丈夫首次被判有罪",
+      "detail": "丈夫馬克·倫迪於2001年2月被捕，2002年3月在北帕默斯頓高等法院被陪審團判定謀殺罪成立，4月被判無期徒刑、最低服刑17年；同年8月上訴法院應檢方上訴將最低服刑期提高至20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-10",
+      "datePrecision": "month",
+      "title": "英國樞密院撤銷定罪",
+      "detail": "倫迪上訴至倫敦的樞密院，樞密院於2013年6月審理後，在10月撤銷其定罪並下令重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-04",
+      "datePrecision": "month",
+      "title": "重審再度判定有罪",
+      "detail": "在威靈頓進行的重審中，倫迪再次被判謀殺罪成立，法院重新判處無期徒刑、最低服刑20年。重審前他曾交保約18個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted killer Mark Lundy to be released from jail",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/558485/convicted-killer-mark-lundy-to-be-released-from-jail",
+          "publishedAt": "2025-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-12",
+      "datePrecision": "month",
+      "title": "最高法院駁回上訴",
+      "detail": "上訴法院於2018年10月駁回其上訴後，紐西蘭最高法院於2019年12月亦駁回上訴，定罪維持。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08",
+      "datePrecision": "month",
+      "title": "首次假釋申請遭拒",
+      "detail": "倫迪於2022年取得假釋資格，但在8月的假釋聽證中被拒絕釋放。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murderer Mark Lundy's parole bid denied",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/490628/murderer-mark-lundy-s-parole-bid-denied",
+          "publishedAt": "2023-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-25",
+      "datePrecision": "day",
+      "title": "第二次假釋遭拒",
+      "detail": "假釋委員會在東加里羅監獄聽證後認定他「仍具不當風險」而再度拒絕假釋，並指出他堅稱無辜、未就犯行進行更生治療，使風險評估更為困難；心理學家則評估其再犯風險低。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murderer Mark Lundy's parole bid denied",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/490628/murderer-mark-lundy-s-parole-bid-denied",
+          "publishedAt": "2023-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-17",
+      "datePrecision": "day",
+      "title": "假釋委員會准予假釋",
+      "detail": "假釋委員會在第三次聽證後決定讓倫迪於5月獲釋，條件包括禁止進入馬納瓦圖等地區、電子監控宵禁、禁止接觸登記被害人家屬及禁止接受媒體採訪等。報導指他仍在等待刑事案件審查委員會完成對其案件的調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted killer Mark Lundy to be released from jail",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/558485/convicted-killer-mark-lundy-to-be-released-from-jail",
+          "publishedAt": "2025-04-18",
+          "lang": "en"
+        },
+        {
+          "title": "Fight to clear convicted double murderer Mark Lundy's name continues, supporters say",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/558486/fight-to-clear-convicted-double-murderer-mark-lundy-s-name-continues-supporters-say",
+          "publishedAt": "2025-04-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-07",
+      "datePrecision": "day",
+      "title": "服刑逾20年後出獄",
+      "detail": "66歲的倫迪於清晨離開東加里羅監獄，須遵守19項假釋條件。假釋委員會稱准予假釋「並非容易的決定」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Parole Board says decision to release convicted murder Mark Lundy was not easy",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/560223/parole-board-says-decision-to-release-convicted-murder-mark-lundy-was-not-easy",
+          "publishedAt": "2025-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10",
+      "datePrecision": "month",
+      "title": "監督聽證後放寬假釋條件",
+      "detail": "假釋委員會在10月的監督聽證後取消其夜間宵禁及不得接受媒體採訪的限制，但仍禁止他持有社群媒體帳號，並維持電子監控與禁止進入特定地區等條件；報告於12月公布。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mark Lundy no longer has night-time curfew, expanding social contacts - Parole Board",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/581416/mark-lundy-no-longer-has-night-time-curfew-expanding-social-contacts-parole-board",
+          "publishedAt": "2025-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "Parole conditions relaxed for convicted double murderer Mark Lundy after 'full compliance' with rules",
+          "publisher": "New Zealand Herald",
+          "url": "https://www.nzherald.co.nz/nz/parole-conditions-relaxed-for-convicted-double-murderer-mark-lundy-after-full-compliance-with-rules/HN77CDLONFDV3EEELRW2E3GQMQ/",
+          "publishedAt": "2025-12-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "電子監控暫不解除",
+      "detail": "3月的進度聽證中，假釋委員會表示倫迪遵守所有條件，但認為其律師詢問何時可解除電子監控為時過早，無法給出明確時間表。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mark Lundy's lawyer asks for indication of electronic monitoring timeframe",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/593354/mark-lundy-s-lawyer-asks-for-indication-of-electronic-monitoring-timeframe",
+          "publishedAt": "2026-04-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "資料列中的案發年份（1970）與地點（倫迪）有誤；依影片說明（男子出差離家約150公里、返家發現妻女遇害後反被鎖定為嫌犯、輿論兩極）判斷為2000年紐西蘭北帕默斯頓的倫迪謀殺案。倫迪於2021年向刑事案件審查委員會（CCRC）提出申請，截至查得的最新報導（2025年）委員會仍在調查，未查得公布結果。2026年3月聽證的報導已改引RNZ原文。紐西蘭假釋委員會官方決定書頁面無法開啟（403），未直接引用。 statusAsOf取最新報導日期2026-04-24；搜尋2026年下半年的假釋監督聽證或CCRC決定均未找到報導，但無法確認期間沒有新進展。"
+}

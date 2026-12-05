@@ -1,0 +1,247 @@
+{
+  "id": "qTPxc7JdSVA",
+  "caseName": "普克卡瓦血屋案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "克魯夫婦命案至今仍未破案，警方表示檔案未關閉但無進行中的偵查；曾遭冤判的亞瑟·艾倫·湯瑪斯另涉的性侵案因無限期中止起訴而未再審。",
+  "events": [
+    {
+      "date": "1970-06-17",
+      "datePrecision": "day",
+      "title": "克魯夫婦遭槍殺",
+      "detail": "哈維與珍妮特·克魯（Harvey and Jeannette Crewe）夫婦當晚在普克卡瓦農舍客廳遭.22口徑槍擊頭部身亡，遺體被拖出並拋入懷卡托河，其後數月內陸續尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970-06-22",
+      "datePrecision": "day",
+      "title": "幼女獨自在嬰兒床被發現",
+      "detail": "夫婦18個月大的女兒蘿雪兒（Rochelle）由外祖父倫納德·德姆勒（Lenard Demler）發現，雖受疏於照料但仍存活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "Arthur Allan Thomas - pardoned for the 1970 Crewe murders - charged with rape, sex offences",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2019/12/18/arthur-allan-thomas-pardoned-for-the-1970-crewe-murders-charged-with-rape-sex-offences",
+          "publishedAt": "2019-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971",
+      "datePrecision": "year",
+      "title": "湯瑪斯首度被定罪",
+      "detail": "普克卡瓦農民亞瑟·艾倫·湯瑪斯（Arthur Allan Thomas）因一枚據稱來自其步槍的彈殼等證據，被判謀殺克魯夫婦罪成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "datePrecision": "year",
+      "title": "重審再度定罪",
+      "detail": "湯瑪斯於1973年重審中再度被判有罪，定罪並經多次上訴維持。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "Arthur Allan Thomas - pardoned for the 1970 Crewe murders - charged with rape, sex offences",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2019/12/18/arthur-allan-thomas-pardoned-for-the-1970-crewe-murders-charged-with-rape-sex-offences",
+          "publishedAt": "2019-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1979-12-17",
+      "datePrecision": "day",
+      "title": "湯瑪斯獲特赦出獄",
+      "detail": "司法部長麥克雷於12月16日寫下特赦建議，總理馬爾登於翌日內閣會後宣布給予湯瑪斯無條件特赦，他此時已服刑約九年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Crewe murders: The dramatic path to Arthur Allan Thomas's pardon",
+          "publisher": "New Zealand Herald (New Zealand Listener)",
+          "url": "https://www.nzherald.co.nz/the-listener/crime/the-crewe-murders-the-dramatic-path-to-arthur-allan-thomass-pardon/7IYESKMUFZHC7KVBGZNOKN6HW4",
+          "publishedAt": "2023-12-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1980",
+      "datePrecision": "year",
+      "title": "皇家調查委員會認定警方栽贓",
+      "detail": "皇家調查委員會認定警探哈頓與強斯頓栽贓彈殼證據，稱其行為是「難以言喻的暴行」，湯瑪斯其後獲得95萬紐元賠償；兩名警探均未被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "Arthur Allan Thomas - pardoned for the 1970 Crewe murders - charged with rape, sex offences",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2019/12/18/arthur-allan-thomas-pardoned-for-the-1970-crewe-murders-charged-with-rape-sex-offences",
+          "publishedAt": "2019-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-30",
+      "datePrecision": "day",
+      "title": "警方公布案件覆查報告",
+      "detail": "紐西蘭警方公布覆查報告，承認關鍵彈殼證據可能是警員偽造，但表示未發現能指認任何特定兇手的新證據，無法推進刑事偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police release Crewe file review",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/index.php/node/33947",
+          "publishedAt": "2014-07-30",
+          "lang": "en"
+        },
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-12",
+      "datePrecision": "month",
+      "title": "湯瑪斯被控歷史性侵罪",
+      "detail": "81歲的湯瑪斯被控一項強姦及多項猥褻罪，涉及兩名女性的陳年指控；他否認並選擇陪審團審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas - pardoned for the 1970 Crewe murders - charged with rape, sex offences",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2019/12/18/arthur-allan-thomas-pardoned-for-the-1970-crewe-murders-charged-with-rape-sex-offences",
+          "publishedAt": "2019-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-12",
+      "datePrecision": "day",
+      "title": "命案50週年仍無解答",
+      "detail": "命案50週年之際，警方表示檔案未關閉但目前無進行中的偵查工作，亦未收到重大可信的新線索；湯瑪斯家族仍要求重新調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "New Zealand Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-28",
+      "datePrecision": "day",
+      "title": "性侵案陪審團無法達成裁決",
+      "detail": "曼努考地方法院審理湯瑪斯的性侵案，陪審團就全部五項控罪均無法達成一致，遭解散。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas rape trial: Jury discharged, unable to reach verdicts",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/445679/arthur-allan-thomas-rape-trial-jury-discharged-unable-to-reach-verdicts",
+          "publishedAt": "2021-06-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-14",
+      "datePrecision": "day",
+      "title": "法院排定重審",
+      "detail": "法官下令湯瑪斯性侵案於2022年11月重審，辯方則表示將申請無限期中止起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas, 83, to face trial again on historic sex abuse charges",
+          "publisher": "New Zealand Herald",
+          "url": "https://www.nzherald.co.nz/nz/arthur-allan-thomas-83-to-face-trial-again-on-historic-sex-abuse-charges/M3Q2X6SKHY36BSVOZAJ6BWVGDI/",
+          "publishedAt": "2021-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-10",
+      "datePrecision": "day",
+      "title": "湯瑪斯不再面臨重審",
+      "detail": "報導指出湯瑪斯不會就歷史性侵控罪接受第二次審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas, pardoned for Crewe murders, won't face second trial on sex charges",
+          "publisher": "Stuff",
+          "url": "https://www.stuff.co.nz/national/crime/300683534/arthur-allan-thomas-pardoned-for-crewe-murders-wont-face-second-trial-on-sex-charges",
+          "publishedAt": "2022-09-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "datePrecision": "month",
+      "title": "援救運動領袖韋西辭世",
+      "detail": "當年創立「亞瑟·湯瑪斯重審委員會」並長期奔走的帕特·韋西（Pat Vesey）以97歲高齡去世；報導重申克魯命案至今未破。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crewe murders: Arthur Allan Thomas campaigner Pat Vesey dies aged 97",
+          "publisher": "New Zealand Herald",
+          "url": "https://www.nzherald.co.nz/waikato-news/news/crewe-murders-arthur-allan-thomas-campaigner-pat-vesey-dies-aged-97/26NDDSR45JANTDKS2MWBJJ4L5U/",
+          "publishedAt": "2026-04-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2019-10-05。湯瑪斯性侵案中止起訴的原因，據維基百科引述Stuff報導係因其精神健康惡化、被認為不適合受審，但筆者開啟的Stuff頁面僅見標題，未能直接核實原因（來源品質弱：「不再面臨重審」一事僅由Stuff標題明確支持，故事件內容僅依標題撰寫）。2026-12清查時曾嘗試尋找RNZ或NZ Herald的相應報導，但搜尋額度用盡而未能完成，仍以Stuff標題為唯一來源。性侵案與克魯命案無關，列入係因涉及本案關鍵人物。1971年首次定罪的確切日期未能從已開啟的來源核實。"
+}

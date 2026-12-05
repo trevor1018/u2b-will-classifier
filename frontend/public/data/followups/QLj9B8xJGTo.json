@@ -1,0 +1,73 @@
+{
+  "id": "QLj9B8xJGTo",
+  "caseName": "泰國血色婚禮事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "槍手新郎案發後當場自盡，案件無人可起訴，警方初步認定動機為酒後爭執與嫉妒，此後未見新的官方調查結論或後續報導。",
+  "events": [
+    {
+      "date": "2023-11-25",
+      "datePrecision": "day",
+      "title": "婚宴槍擊造成多人死亡",
+      "detail": "2023年11月25日晚間約11時，呵叻府（那空叻差是瑪府）旺南銀縣一處婚宴上，29歲新郎、前泰國身障游泳與射擊國手 Jaturong Suksuk（暱稱 Jack）與新娘爭吵後，從車上取出9毫米手槍開槍。新娘、新娘母親、新娘妹妹及一名賓客死亡，另一名賓客重傷，新郎隨後開槍自盡，連同槍手共5人死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Para games medalist groom kills bride, 3 others and himself at reception",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/thailand/general/40033229",
+          "publishedAt": "2023-11-26",
+          "lang": "en"
+        },
+        {
+          "title": "งานแต่งเลือด เจ้าบ่าวอดีตทีมชาติ สาดยิงดับ 5 ศพ เจ้าสาว-แม่-น้องไม่รอด",
+          "publisher": "ไทยรัฐออนไลน์",
+          "url": "https://www.thairath.co.th/news/crime/2743489",
+          "publishedAt": "2023-11-26",
+          "lang": "th"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-26",
+      "datePrecision": "day",
+      "title": "警方初步研判動機為酒後爭執與嫉妒",
+      "detail": "警方在現場尋獲11枚彈殼，依目擊者說法，新郎當天大量飲酒並與新娘激烈爭吵、掀翻餐桌後開槍。警方初步懷疑動機與嫉妒有關，報導指他對自身肢體障礙及比新娘年輕15歲感到不安，但動機尚未正式確認。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "งานแต่งเลือด เจ้าบ่าวอดีตทีมชาติ สาดยิงดับ 5 ศพ เจ้าสาว-แม่-น้องไม่รอด",
+          "publisher": "ไทยรัฐออนไลน์",
+          "url": "https://www.thairath.co.th/news/crime/2743489",
+          "publishedAt": "2023-11-26",
+          "lang": "th"
+        },
+        {
+          "title": "โศกนาฏกรรมหมู่5ศพในงานแต่งแยกตั้งสวดตามวัดที่ผู้เสียชีวิตอาศัยอยู่ เพื่อนบ้านเจ็บสาหัสพ้นขีดอันตรายแล้ว",
+          "publisher": "ผู้จัดการออนไลน์",
+          "url": "https://mgronline.com/local/detail/9660000106311",
+          "publishedAt": "2023-11-26",
+          "lang": "th"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-26",
+      "datePrecision": "day",
+      "title": "遇難者分別治喪、傷者脫險",
+      "detail": "新娘母女三人在旺南銀縣的寺廟舉行喪禮，新郎遺體送回披邁縣家鄉，罹難賓客則在另一寺廟治喪。重傷的鄰居經手術後脫離險境，但仍在醫院治療。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "โศกนาฏกรรมหมู่5ศพในงานแต่งแยกตั้งสวดตามวัดที่ผู้เสียชีวิตอาศัยอยู่ เพื่อนบ้านเจ็บสาหัสพ้นขีดอันตรายแล้ว",
+          "publisher": "ผู้จัดการออนไลน์",
+          "url": "https://mgronline.com/local/detail/9660000106311",
+          "publishedAt": "2023-11-26",
+          "lang": "th"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案發日期為2023年11月25日深夜（TSV 的 crimeYear 2023 正確）。各報導對新娘年齡（38歲或44歲）、死亡人數算法（4人或連同槍手5人）及傷者人數（1人或2人）有出入。泰文、英文搜尋均未找到影片發布（2024-06-04）後的新發展，槍手已死亡故無司法程序。Bangkok Post、Khaosod English、Daily News 原文無法開啟，故改用 The Nation、Thairath、MGR Online。"
+}

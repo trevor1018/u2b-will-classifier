@@ -1,0 +1,199 @@
+{
+  "id": "7d1tRVZ3Qbg",
+  "caseName": "巴西中央銀行盜竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2025-11-24",
+  "currentStatus": "此案133名被告中已有119人被定罪、約35%贓款追回，主嫌「Alemão」仍在聯邦監獄服刑，2023至2025年間仍有逃亡或脫逃的涉案者陸續落網或在警方行動中身亡。",
+  "events": [
+    {
+      "date": "2005-08-06",
+      "datePrecision": "day",
+      "title": "挖地道潛入央行金庫",
+      "detail": "竊盜集團以偽裝成人工草皮公司的福塔雷薩（Fortaleza）租屋為據點，花約三個月挖出約80公尺地道，於2005年8月5日夜間至6日清晨進入巴西中央銀行福塔雷薩分行金庫，盜走164,755,150雷亞爾的50元舊鈔，重逾3.5噸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: 20 anos depois, a poeira do túnel ainda paira no ar",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/05/furto-ao-banco-central-20-anos-depois-a-poeira-do-tunel-ainda-paira-no-ar.html",
+          "publishedAt": "2025-08-05",
+          "lang": "pt"
+        },
+        {
+          "title": "Furto ao Banco Central: a poeira do túnel, os que escaparam e outras histórias",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+          "publishedAt": "2025-08-06",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2005-08-08",
+      "datePrecision": "day",
+      "title": "週一上班時發現失竊",
+      "detail": "8月8日週一早上員工進入金庫時發現地面破洞與失竊，聯邦警察隨即接手調查；當地無人察覺異狀，過程中未開一槍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: 20 anos depois, a poeira do túnel ainda paira no ar",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/05/furto-ao-banco-central-20-anos-depois-a-poeira-do-tunel-ainda-paira-no-ar.html",
+          "publishedAt": "2025-08-05",
+          "lang": "pt"
+        },
+        {
+          "title": "Assalto ao Banco Central: série da Netflix estreia nesta quarta-feira, 16",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/jornal/vidaearte/2022/03/13/assalto-ao-banco-central-serie-da-netflix-estreia-nesta-quarta-feira-16.html",
+          "publishedAt": "2022-03-13",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2005-10",
+      "datePrecision": "month",
+      "title": "金主「Fernandinho」遭綁架撕票",
+      "detail": "被指為集團出資者之一的Luiz Fernando Ribeiro（Fernandinho）於2005年10月在聖保羅遭綁架，家屬付出200萬雷亞爾贖金後他仍被殺害；案後還發生多起針對涉案者的勒索、綁架與殺人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: a poeira do túnel, os que escaparam e outras histórias",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+          "publishedAt": "2025-08-06",
+          "lang": "pt"
+        },
+        {
+          "title": "Assalto ao Banco Central: série da Netflix estreia nesta quarta-feira, 16",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/jornal/vidaearte/2022/03/13/assalto-ao-banco-central-serie-da-netflix-estreia-nesta-quarta-feira-16.html",
+          "publishedAt": "2022-03-13",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "主嫌「Alemão」落網",
+      "detail": "被指為策劃者之一的Antônio Jussivan Alves dos Santos（Alemão）逃亡約兩年半後於2008年被捕，現關押於巴拉那州Catanduvas聯邦監獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: a poeira do túnel, os que escaparam e outras histórias",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+          "publishedAt": "2025-08-06",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-16",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片上線",
+      "detail": "Netflix三集紀錄片《3 Tonelada$: Assalto ao Banco Central》全球上線，訪問30多名警察、檢察官、法官與罪犯，並重建地道場景。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Assalto ao Banco Central: série da Netflix estreia nesta quarta-feira, 16",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/jornal/vidaearte/2022/03/13/assalto-ao-banco-central-serie-da-netflix-estreia-nesta-quarta-feira-16.html",
+          "publishedAt": "2022-03-13",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-01",
+      "datePrecision": "day",
+      "title": "高等法院大幅減輕Alemão刑期",
+      "detail": "巴西高等法院（STJ）將Alemão的刑期由80年10個月20天減為11年6個月，但維持竊盜定罪；州法院指他至少須服刑至2035年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: a poeira do túnel, os que escaparam e outras histórias",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+          "publishedAt": "2025-08-06",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-19",
+      "datePrecision": "day",
+      "title": "在逃多年的「Bocão」落網",
+      "detail": "聖保羅州軍警於Sumaré逮捕綽號「Bocão」的涉案者，他已被判處29年徒刑並長年在逃；警方在其住處查獲毒品，認定該處為毒品分銷點。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Após 18 anos, um dos líderes do assalto ao Banco Central de Fortaleza é preso em SP",
+          "publisher": "Terra",
+          "url": "https://www.terra.com.br/noticias/brasil/policia/apos-18-anos-um-dos-lideres-do-assalto-ao-banco-central-de-fortaleza-e-preso-em-sp,c090007c022e878d6fd9190fd93b05250i9d7i3o.html",
+          "publishedAt": "2023-09-20",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-05",
+      "datePrecision": "day",
+      "title": "案發20週年，司法統計出爐",
+      "detail": "《O POVO》推出20週年系列報導：此案共有133名被告、28件刑事訴訟，119人被定罪；聯邦法院估計約35%贓款被追回，多名主要成員刑期已獲減輕。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Furto ao Banco Central: 20 anos depois, a poeira do túnel ainda paira no ar",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/05/furto-ao-banco-central-20-anos-depois-a-poeira-do-tunel-ainda-paira-no-ar.html",
+          "publishedAt": "2025-08-05",
+          "lang": "pt"
+        },
+        {
+          "title": "Furto ao Banco Central: a poeira do túnel, os que escaparam e outras histórias",
+          "publisher": "O POVO",
+          "url": "https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/06/furto-ao-banco-central-a-poeira-do-tunel-os-que-escaparam-e-outras-historias.html",
+          "publishedAt": "2025-08-06",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-10",
+      "datePrecision": "day",
+      "title": "脫逃涉案者在坎皮納斯被捕",
+      "detail": "聖保羅州軍警在坎皮納斯Viracopos機場附近攔查時，逮捕一名持假證件的涉案者；他2005年被捕，2008年獲准暫時外出後未歸，2022年再度落網，2025年2月又在暫時外出後脫逃。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Assaltante que participou do roubo ao Banco Central em 2005 é preso pela PM",
+          "publisher": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/assaltante-que-participou-do-roubo-ao-banco-central-em-2005-e-preso-pela-pm/",
+          "publishedAt": "2025-09-10",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-22",
+      "datePrecision": "day",
+      "title": "涉案者「Pedro Bó」與警方交火身亡",
+      "detail": "曾因參與此案被判11年徒刑的José Almeida Santana（Pedro Bó，52歲）在戈亞斯州Anápolis一間市場遭警方攔查時開槍，警方還擊後他送醫不治；警方稱他為PCC幫派成員。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Criminoso ligado ao roubo do Banco Central morre em confronto com a CPE em Anápolis",
+          "publisher": "O Hoje",
+          "url": "https://ohoje.com/2025/11/24/morte-de-criminoso-em-anapolis/",
+          "publishedAt": "2025-11-24",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV所列城市「巴西利亞」有誤，案發地為塞阿拉州福塔雷薩。「Bocão」（Marcos Rogério Machado de Morais）落網日期有衝突：Terra報導為2023-09-19於Sumaré，《O POVO》20週年報導則寫Marcos Rogério於2023年12月由聖保羅Deic逮捕；其刑期各報導有29、49、99年等不同說法。Alemão被捕日期在同一篇報導中有2008年1月與2月25日兩種寫法。贓款追回金額說法不一（約35%、約6,000萬雷亞爾、2,770萬雷亞爾等）。Diário do Nordeste報導另一名被判17年的涉案者Fernando de Carvalho Pereira在聖保羅與警方交火身亡（約2024年），但該站無法開啟（403），未列入。搜尋至2026年12月未找到2025-11-24之後的新進展。"
+}

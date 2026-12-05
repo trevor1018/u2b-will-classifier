@@ -1,0 +1,130 @@
+{
+  "id": "FnlMC9MQDT4",
+  "caseName": "釜山母女在家遭遇不測案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手為被害人的50多歲女性鄰居，已於2023年11月經大法院駁回上訴、無期徒刑定讞，此後未見新發展。",
+  "events": [
+    {
+      "date": "2022-09-12",
+      "datePrecision": "day",
+      "title": "釜山鎮區楊亭洞別墅發現母女遺體",
+      "detail": "中秋連假最後一天中午約12時49分，釜山鎮區楊亭洞一棟別墅內發現40多歲母親與10多歲女兒死亡；在另一房間熟睡的國中生兒子醒來後發現，並在鄰居協助下報警。警方起初因無外力入侵跡象而考慮自殺，後發現財物失蹤、女兒手機被丟在屋外，且兩人體內驗出安眠成分，轉向他殺偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "추석 마지막 날 부산서 숨진 채 발견된 모녀 살인 용의자 입건",
+          "publisher": "더팩트",
+          "url": "https://news.tf.co.kr/read/ogmeta/1972465.htm",
+          "publishedAt": "2022-10-18",
+          "lang": "ko"
+        },
+        {
+          "title": "'부산 빌라 모녀 살인사건' 범인인 이웃주민 무기징역 확정",
+          "publisher": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2023111613250605391",
+          "publishedAt": "2023-11-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-18",
+      "datePrecision": "day",
+      "title": "與被害人相識者以殺人嫌疑立案",
+      "detail": "警方將與被害人相識的A某以殺人嫌疑立案，A某否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "추석 마지막 날 부산서 숨진 채 발견된 모녀 살인 용의자 입건",
+          "publisher": "더팩트",
+          "url": "https://news.tf.co.kr/read/ogmeta/1972465.htm",
+          "publishedAt": "2022-10-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-26",
+      "datePrecision": "day",
+      "title": "50多歲女性鄰居遭羈押",
+      "detail": "法院於11月25日以有湮滅證據之虞核發羈押令，警方26日宣布以殺人嫌疑羈押50多歲女性鄰居A某。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 양정동 모녀 사망 사건…이웃 여성, 살인 혐의 '구속'",
+          "publisher": "더팩트",
+          "url": "https://news.tf.co.kr/read/ogmeta/1982013.htm",
+          "publishedAt": "2022-11-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-02",
+      "datePrecision": "month",
+      "title": "首次公判、倖存兒子出庭作證",
+      "detail": "15歲的倖存兒子在釜山地方法院作證，稱A某以「對身體好的果汁」名義讓他喝下桔梗水後，他昏睡約15小時，醒來時母親與姊姊已死亡。檢方指控A某將自己服用的精神科藥物摻入飲料，目的是奪取約600萬韓元的金飾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘양정동 모녀 살인사건’서 살아남은 15세 아들 “이웃이 준 도라지물 먹고 15시간 잠들어”",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20230302522511",
+          "publishedAt": "2023-03-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-03",
+      "datePrecision": "month",
+      "title": "紀錄片《國家搜查本部》重現偵查過程",
+      "detail": "Wavve 原創紀錄片《국가수사본부》於2023年3月3日首播，第1、2集追蹤釜山鎮警察署偵辦此案的過程。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그알' 배정훈 PD 신작 '국가수사본부', 부산 양정동 모녀 살인사건 재조명..범인은 누구",
+          "publisher": "OSEN",
+          "url": "https://www.osen.co.kr/article/G1112052196",
+          "publishedAt": "2023-03-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-28",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "釜山地方法院刑事6部判處A某無期徒刑，法院指其否認犯行並試圖湮滅證據，須與社會永久隔離；檢方原求處死刑並提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "수면제 음료 먹이고 이웃 모녀 살해한 50대 무기징역 선고",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0115_202304281144305794",
+          "publishedAt": "2023-04-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-16",
+      "datePrecision": "day",
+      "title": "大法院駁回上訴，無期徒刑定讞",
+      "detail": "二審維持無期徒刑後，大法院不經言詞辯論駁回A某上訴，無期徒刑確定。A某始終否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'부산 빌라 모녀 살인사건' 범인인 이웃주민 무기징역 확정",
+          "publisher": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2023111613250605391",
+          "publishedAt": "2023-11-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題（釜山母女在家遭遇不測、兒子毫髮無傷、真相最終揭開）與2022年9月釜山鎮區楊亭洞母女命案高度吻合；但TSV記載的地點（水營區廣安洞）與年份（2020）與此案不符。以韓文搜尋2020年廣安洞類似案件未找到任何報導，故判定影片所述為楊亭洞案，TSV 中繼資料可能有誤。首次公判日期各報導不一（世界日報網頁稱2月27日開庭，Daum轉載版稱2月27日起訴），故以月份表示。YTN 一審報導僅稱「50대 A 씨」未載明性別，The Fact 與 Pressian 均指為50多歲女性。二審（釜山高等法院）宣判日未能以可開啟的新聞來源確認，故併入大法院事件。影片發布（2026-01-06）後未找到新發展。"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "3N1YDT32cj0",
+  "caseName": "彭羅斯階梯現象研究",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "彭羅斯階梯是只能存在於平面圖像中的「不可能物體」，羅徹斯特理工大學（RIT）的「艾雪樓梯」影片已證實是學生製作的特效作品，2026年數學家仍以此為起點發表新的不可能物體研究。",
+  "events": [
+    {
+      "date": "1937",
+      "datePrecision": "year",
+      "title": "瑞典藝術家首創不可能階梯",
+      "detail": "瑞典平面藝術家奧斯卡·路特斯瓦德（Oscar Reutersvärd）於1937年獨立畫出不可能階梯，早於彭羅斯父子與艾雪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Penrose Stairs",
+          "publisher": "The Illusions Index (Centre for the Study of Perceptual Experience, University of Glasgow)",
+          "url": "https://www.illusionsindex.org/i/penrose-stairs",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1958",
+      "datePrecision": "year",
+      "title": "彭羅斯父子發表論文",
+      "detail": "英國精神科醫師暨遺傳學家萊昂內爾·彭羅斯與其子數學家羅傑·彭羅斯於1958年在《英國心理學期刊》發表論文，提出這個無限循環的階梯圖形。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Penrose Stairs",
+          "publisher": "The Illusions Index (Centre for the Study of Perceptual Experience, University of Glasgow)",
+          "url": "https://www.illusionsindex.org/i/penrose-stairs",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1960",
+      "datePrecision": "year",
+      "title": "艾雪創作《上升與下降》",
+      "detail": "荷蘭版畫家艾雪收到彭羅斯父子的論文後受到啟發，於1960年完成石版畫《上升與下降》，使此錯覺廣為人知。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Penrose Stairs",
+          "publisher": "The Illusions Index (Centre for the Study of Perceptual Experience, University of Glasgow)",
+          "url": "https://www.illusionsindex.org/i/penrose-stairs",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-04",
+      "datePrecision": "month",
+      "title": "RIT學生發表「艾雪樓梯」影片",
+      "detail": "羅徹斯特理工大學電影動畫研究生 Michael Lacanilao 在其介紹校園傳說的影片系列「Can You Imagine」第三集中呈現校內一座會無限循環的「艾雪樓梯」，並在 Imagine RIT 校園節設展。《科學人》後來指出該影片為惡作劇，現實中並不存在這樣的樓梯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Search for the Escherian Stairwell",
+          "publisher": "Rochester Institute of Technology",
+          "url": "https://www.rit.edu/news/story.php?id=49980",
+          "publishedAt": "2013-04-30",
+          "lang": "en"
+        },
+        {
+          "title": "Search for the Escherian Stairwell | Student Government",
+          "publisher": "Rochester Institute of Technology",
+          "url": "https://www.rit.edu/studentgovernment/news/search-escherian-stairwell",
+          "publishedAt": "2013-04-30",
+          "lang": "en"
+        },
+        {
+          "title": "The Ups and Downs of an Impossible Staircase",
+          "publisher": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/the-ups-and-downs-of-an-impossible-staircase/",
+          "publishedAt": "2021-05-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "datePrecision": "day",
+      "title": "數學家以彭羅斯階梯為起點提出「克萊因梯」",
+      "detail": "《科學人》報導賓州大學數學家 Robert Ghrist 與其前博士生 Zoe Cooperband 建立分類視覺悖論的數學框架，從彭羅斯階梯的變體出發，設計出以克萊因瓶為模型的連續多層「克萊因梯」，被稱為首個具有「非交換」性質的不可能物體。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mathematicians created an 'impossible' shape that shouldn't exist",
+          "publisher": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/mathematicians-created-an-impossible-shape-that-shouldnt-exist/",
+          "publishedAt": "2026-04-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "此條目非犯罪案件，以彭羅斯階梯及 RIT「艾雪樓梯」影片（Escherian Stairwell）為主題。RIT 官方頁面未提及 Kickstarter 或「影片為造假」，造假性質依據《科學人》2021年文章（引述 Snopes）。部分網路資料稱彭羅斯論文為1959年，學術來源 Illusions Index 記為1958年。2020年羅傑·彭羅斯獲諾貝爾物理獎一事因官方網頁無法開啟而未列入。"
+}
