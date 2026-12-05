@@ -59,9 +59,11 @@ function expandPoints(c: CaseRecord): RenderablePoint[] {
 // looks unrelated to real geography.
 //
 // Compute deterministic display coords: cases that share a position get
-// distributed on a small circle around it (radius scales with √count, so
-// 21 cases on the US centroid spread across ~75km, still inside the
-// country). Single-point cases keep their real coords.
+// distributed on a small circle around it (radius scales with √count but is
+// capped at ~3km, so a 25-case Hong Kong stack stays in Hong Kong instead of
+// spilling into Shenzhen and the sea). The ring only opens up at street-level
+// zoom; until then markercluster keeps the stack as one numbered cluster.
+// Single-point cases keep their real coords.
 function buildDisplayCoords(
   allCases: CaseRecord[],
 ): Map<string, [number, number]> {
@@ -92,11 +94,10 @@ function buildDisplayCoords(
     // Sort by key so positions are stable across filter changes
     group.sort((a, b) => a.key.localeCompare(b.key));
     const [baseLat, baseLon] = key.split(",").map(Number);
-    // Tighter than the previous 0.15·√n. With 0.07: n=2 → 0.10° (≈11km),
-    // n=12 → 0.24° (≈27km), n=21 → 0.32° (≈36km). Big enough to be
-    // visibly separated at country zoom (≥6) but always inside the
-    // country, never flung out to a neighbour.
-    const radius = Math.min(0.4, 0.07 * Math.sqrt(group.length));
+    // n=2 → 0.014° (≈1.5km), n≥9 → capped at 0.03° (≈3km). Small enough to
+    // stay inside a city, large enough that the ring separates by about
+    // zoom 13; markercluster clusters it until then.
+    const radius = Math.min(0.03, 0.01 * Math.sqrt(group.length));
     for (let i = 0; i < group.length; i++) {
       const angle = (i * 2 * Math.PI) / group.length;
       out.set(group[i].key, [
@@ -109,13 +110,62 @@ function buildDisplayCoords(
   return out;
 }
 
-const WORLD_CENTER: L.LatLngTuple = [20, 0];
+/** Lowest zoom at which the Mercator world (256·2^z px tall) is at least as
+ *  tall as the map, so no empty band ever shows above or below it. */
+function fillZoom(map: L.Map): number {
+  const h = map.getSize().y;
+  return h > 0 ? Math.max(1, Math.ceil(Math.log2(h / 256))) : 1;
+}
 
-/** Zoom that shows (most of) the world in this container: at z2 the world is
- *  1024px wide, which crops the Americas and Asia off a portrait phone, so
- *  narrow maps use z1 (512px). */
-function worldZoom(el: HTMLElement): number {
-  return el.clientWidth < 640 ? 1 : 2;
+/** Where the cases are: the 5th–95th percentile box (ignores a handful of
+ *  outliers that would otherwise force a whole-world view) plus the median
+ *  point, used as the centre when the box does not fit (portrait phones). */
+interface HomeExtent {
+  bounds: L.LatLngBounds;
+  median: L.LatLngTuple;
+}
+
+const FALLBACK_HOME: HomeExtent = {
+  bounds: L.latLngBounds([-30, -120], [55, 145]),
+  median: [30, 100],
+};
+
+function computeHomeExtent(allCases: CaseRecord[]): HomeExtent {
+  const lats: number[] = [];
+  const lons: number[] = [];
+  for (const c of allCases) {
+    if (isSecondaryEpisode(c)) continue;
+    for (const p of expandPoints(c)) {
+      lats.push(p.lat);
+      lons.push(p.lon);
+    }
+  }
+  if (lats.length === 0) return FALLBACK_HOME;
+  lats.sort((a, b) => a - b);
+  lons.sort((a, b) => a - b);
+  const q = (a: number[], f: number) => a[Math.floor(f * (a.length - 1))];
+  return {
+    bounds: L.latLngBounds([q(lats, 0.05), q(lons, 0.05)], [q(lats, 0.95), q(lons, 0.95)]),
+    median: [q(lats, 0.5), q(lons, 0.5)],
+  };
+}
+
+/** First view / "back to world" view: fit the case box when it fits at a
+ *  zoom that fills the map's height; otherwise (narrow screens) centre on the
+ *  median case at that minimum zoom, which on a phone shows East Asia, where
+ *  most cases are, instead of the Atlantic. */
+function homeView(map: L.Map, home: HomeExtent): [L.LatLngTuple, number] {
+  const minZoom = fillZoom(map);
+  // getBoundsZoom clamps to minZoom, so measure the box at minZoom directly.
+  const box = map
+    .project(home.bounds.getNorthEast(), minZoom)
+    .subtract(map.project(home.bounds.getSouthWest(), minZoom));
+  const size = map.getSize();
+  if (Math.abs(box.x) <= size.x && Math.abs(box.y) <= size.y) {
+    const c = home.bounds.getCenter();
+    return [[c.lat, c.lng], map.getBoundsZoom(home.bounds)];
+  }
+  return [home.median, minZoom];
 }
 
 // Strategy stack (top = applied first):
@@ -145,6 +195,9 @@ export function MapView() {
     () => buildDisplayCoords(allCases),
     [allCases],
   );
+  const homeExtent = useMemo(() => computeHomeExtent(allCases), [allCases]);
+  const homeRef = useRef(homeExtent);
+  homeRef.current = homeExtent;
 
   // How many episodes each multi-part group has, so the collapsed marker's
   // tooltip can say "共 N 集".
@@ -167,15 +220,20 @@ export function MapView() {
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
     const map = L.map(containerRef.current, {
-      center: WORLD_CENTER,
-      zoom: worldZoom(containerRef.current),
       minZoom: 1,
-      worldCopyJump: false,
-      maxBounds: L.latLngBounds([-85, -210], [85, 210]),
+      // Pan freely east–west across the date line (Asia → Americas on a
+      // phone); markers live in one world copy and the view jumps to it.
+      // Latitude is clamped to the Mercator edge so no void shows.
+      worldCopyJump: true,
+      maxBounds: L.latLngBounds([-85.05, -540], [85.05, 540]),
       maxBoundsViscosity: 1.0,
       preferCanvas: true,
+      // A wider hit area than the default 0 so small dots are tappable.
+      renderer: L.canvas({ tolerance: 8 }),
       zoomControl: true,
     });
+    map.setMinZoom(fillZoom(map));
+    map.setView(...homeView(map, homeRef.current));
     // Esri "World Dark Gray Base" — free, no API key, keeps the dark theme.
     // (CARTO's basemaps.cartocdn.com now serves an "API KEY REQUIRED"
     // watermark tile for keyless requests, which broke the map.)
@@ -193,23 +251,32 @@ export function MapView() {
     const cluster = (L as any).markerClusterGroup({
       maxClusterRadius: 40,
       showCoverageOnHover: false,
-      // No spiderfy: jittered display coords already separate stacked
-      // points naturally as the user zooms in.
-      spiderfyOnMaxZoom: false,
-      // At country-zoom and beyond, every marker is shown individually.
-      // (zoomToBoundsOnClick still kicks in at lower zooms when a cluster
-      // is clicked, so the experience is: click cluster → zoom in → dots.)
-      disableClusteringAtZoom: 6,
+      // Clusters persist at every zoom so a jittered stack (≤3km ring, see
+      // buildDisplayCoords) reads as one numbered cluster until it actually
+      // separates. Clicking zooms to its bounds; anything still overlapping
+      // at max zoom fans out instead.
+      spiderfyOnMaxZoom: true,
       chunkedLoading: true,
       removeOutsideVisibleBounds: true,
       iconCreateFunction: (cluster: { getChildCount: () => number }) => {
         const n = cluster.getChildCount();
         const size = n < 10 ? 30 : n < 50 ? 36 : n < 200 ? 44 : 52;
-        return L.divIcon({
-          html: `<div class="u2b-cluster"><span>${n}</span></div>`,
+        const label = `${n} 件案件，點擊放大`;
+        const icon = L.divIcon({
+          html: `<div class="u2b-cluster" aria-hidden="true"><span>${n}</span></div>`,
           className: "u2b-cluster-wrap",
           iconSize: L.point(size, size),
         });
+        // Name the focusable marker element itself (Leaflet gives it
+        // role="button"), so screen readers announce more than a bare number.
+        const createIcon = icon.createIcon.bind(icon);
+        icon.createIcon = (oldIcon?: HTMLElement) => {
+          const el = createIcon(oldIcon);
+          el.setAttribute("aria-label", label);
+          el.title = label;
+          return el;
+        };
+        return icon;
       },
     });
     cluster.addTo(map);
@@ -220,7 +287,10 @@ export function MapView() {
     // The map fills whatever the layout leaves it; re-measure whenever that
     // changes (filter sidebar toggled, orientation change, header wrapping…),
     // not only on window resize.
-    const ro = new ResizeObserver(() => map.invalidateSize());
+    const ro = new ResizeObserver(() => {
+      map.invalidateSize();
+      map.setMinZoom(fillZoom(map));
+    });
     ro.observe(containerRef.current);
     return () => {
       ro.disconnect();
@@ -260,7 +330,7 @@ export function MapView() {
           // (no fill, dashed stroke) so they read as "locked / different"
           // at a glance.
           const radius = c.memberOnly
-            ? 4
+            ? 5
             : 1.5 + Math.log10(Math.max(1, c.viewCount)) * 0.8;
           // Cases with researched developments after the video get a white
           // ring (fill keeps the case-type colour).
@@ -323,7 +393,7 @@ export function MapView() {
     if (!map) return;
 
     if (!country) {
-      map.flyTo(WORLD_CENTER, worldZoom(map.getContainer()), { duration: 0.6 });
+      map.flyTo(...homeView(map, homeRef.current), { duration: 0.6 });
       return;
     }
     const geo = COUNTRY_GEO[country];
@@ -334,7 +404,7 @@ export function MapView() {
 
   const resetView = () => {
     const map = mapRef.current;
-    map?.flyTo(WORLD_CENTER, worldZoom(map.getContainer()), { duration: 0.6 });
+    if (map) map.flyTo(...homeView(map, homeRef.current), { duration: 0.6 });
   };
 
   return (
