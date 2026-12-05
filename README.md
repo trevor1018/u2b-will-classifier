@@ -13,6 +13,8 @@
 🗺 **案件世界地圖**（Leaflet + Esri Dark Gray 底圖）：佔滿畫面。每案件 = 一個圓點，**顏色** = 類型，**大小** = 觀看數；同一地點的案件自動分群（數字泡泡），點一下放大；多集案件合併成一個點
 
 🎛 **篩選器**：關鍵字搜尋 + 案件類型 / 破案狀態 / 案發年份 / 國家。每個選項旁顯示「套用其他條件後還有幾件」；選國家時地圖會飛過去
+- 搜尋涵蓋標題、案名、國家、城市與類型 / 狀態標籤，繁簡與異體字視為相同（臺北 = 台北、倫敦 = 伦敦）
+- 設定年份範圍時預設排除年份不詳的案件，可勾選「含年份不詳」納入
 - 桌機：左側可收合的側欄（按「篩選」開關）
 - 手機：「篩選」按鈕叫出底部抽屜，Esc 或點背景關閉
 
@@ -85,6 +87,7 @@ u2b-will-classifier/
 │   │   ├── lib/
 │   │   │   ├── types.ts           CaseRecord schema + 類型/狀態色票
 │   │   │   ├── store.ts           Zustand cross-filter store
+│   │   │   ├── fold.ts            搜尋用繁簡字對照表（由 scripts/build-fold-table.mjs 產生）
 │   │   │   ├── useMediaQuery.ts   桌機 / 手機版面切換
 │   │   │   ├── followups.ts       後續追蹤資料：型別、lazy 載入、索引
 │   │   │   └── dataLoader.ts      fetch /data/cases.json
@@ -100,6 +103,7 @@ u2b-will-classifier/
 │   │   └── index.css              dark theme + 不捲動的頁面 + Leaflet tweaks
 │   ├── public/data/cases.json     → mock 或真實資料（gitignored 不適用）
 │   ├── public/data/followups/     → 每案一個 <videoId>.json 後續追蹤檔
+│   ├── scripts/build-fold-table.mjs 以 OpenCC 重建 src/lib/fold.ts（手動執行）
 │   ├── vite.config.ts             base + manual chunks
 │   ├── tailwind.config.js
 │   └── package.json
