@@ -1,0 +1,263 @@
+{
+  "id": "fLA-gtbniWs",
+  "caseName": "烏爾維拉謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "妻子Anneli Auer已於2015年獲判無罪確定；中央刑事警察局（KRP）自2024年底接手重新偵查，2025年曾搜查兇宅尋找第二件兇器未果，至2026年12月案發20週年時仍無嫌疑人、未獲突破。",
+  "events": [
+    {
+      "date": "2006-12-01",
+      "datePrecision": "day",
+      "title": "Jukka S. Lahti於烏爾維拉家中遇害",
+      "detail": "51歲的Jukka S. Lahti凌晨在烏爾維拉Tähtisentie住家遭刀刺身亡。妻子Anneli Auer於凌晨3時前報警，稱有蒙面陌生人打破露台門窗闖入行兇，她本人亦受刀傷；警方8分鐘內抵達但未尋獲兇手，現場留有一把刀與一根木柴，另一件鈍器至今未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta 15 vuotta: Poliisi on saanut viime aikoina normaalia enemmän vihjeitä siitä, kuka murhasi Jukka S. Lahden",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joku-rikkoi-15-vuotta-sitten-omakotitalon-ikkunan-ulvilassa-ja-murhasi-jukka-s-lahden-poliisi-on-saanut-viime-aikoina-normaalia-enemman-vihjeita-pimeasta-henkirikoksesta/8301732",
+          "publishedAt": "2021-12-01",
+          "lang": "fi"
+        },
+        {
+          "title": "Joku murhasi Jukka S. Lahden kotonaan Ulvilassa 15 vuotta sitten – nyt poliisi saa enemmän vihjeitä kuin aikoihin",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/3-12191939",
+          "publishedAt": "2021-11-29",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "妻子Anneli Auer被捕",
+      "detail": "警方多年追查外來兇手未果（2007年曾依Auer指認逮捕一名無關的波里演員），2009年秋改將Auer列為主要嫌疑人並逮捕。警方稱她曾自白，她在法庭上否認，稱是疲憊與警方施壓所致。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joku murhasi Jukka S. Lahden kotonaan Ulvilassa 15 vuotta sitten – nyt poliisi saa enemmän vihjeitä kuin aikoihin",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/3-12191939",
+          "publishedAt": "2021-11-29",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2010-11",
+      "datePrecision": "month",
+      "title": "一審判處無期徒刑",
+      "detail": "薩塔昆塔地方法院以謀殺罪判處Auer無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta 15 vuotta: Poliisi on saanut viime aikoina normaalia enemmän vihjeitä siitä, kuka murhasi Jukka S. Lahden",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joku-rikkoi-15-vuotta-sitten-omakotitalon-ikkunan-ulvilassa-ja-murhasi-jukka-s-lahden-poliisi-on-saanut-viime-aikoina-normaalia-enemman-vihjeita-pimeasta-henkirikoksesta/8301732",
+          "publishedAt": "2021-12-01",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2011-07",
+      "datePrecision": "month",
+      "title": "瓦薩上訴法院改判無罪",
+      "detail": "上訴法院撤銷一審判決，改判Auer謀殺罪不成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta 15 vuotta: Poliisi on saanut viime aikoina normaalia enemmän vihjeitä siitä, kuka murhasi Jukka S. Lahden",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joku-rikkoi-15-vuotta-sitten-omakotitalon-ikkunan-ulvilassa-ja-murhasi-jukka-s-lahden-poliisi-on-saanut-viime-aikoina-normaalia-enemman-vihjeita-pimeasta-henkirikoksesta/8301732",
+          "publishedAt": "2021-12-01",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "最高法院發回地方法院重審",
+      "detail": "因出現以Auer子女陳述為主的新證據，最高法院將謀殺案發回地方法院重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ei valituslupaa – Anneli Auerin vapauttava tuomio jää voimaan",
+          "publisher": "Kaleva",
+          "url": "https://www.kaleva.fi/ei-valituslupaa-anneli-auerin-vapauttava-tuomio-ja/1789301",
+          "publishedAt": "2015-12-18",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2013-07",
+      "datePrecision": "month",
+      "title": "關鍵DNA證據證實為鑑識人員污染",
+      "detail": "現場木柴上的不明DNA多年被視為關鍵線索，警方曾對波里地區約700人採樣比對；2013年7月確認該DNA屬於KRP一名鑑識研究員，證據價值歸零。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hämäävä DNA-löydös ja veriset kengänjäljet – Ulvilan murhan tutkinnassa on yhä monta arvoitusta",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/74-20135119",
+          "publishedAt": "2025-01-08",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2013-12",
+      "datePrecision": "month",
+      "title": "重審一審再判無期徒刑",
+      "detail": "地方法院以2比1再次判處Auer謀殺罪成立、無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta 15 vuotta: Poliisi on saanut viime aikoina normaalia enemmän vihjeitä siitä, kuka murhasi Jukka S. Lahden",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joku-rikkoi-15-vuotta-sitten-omakotitalon-ikkunan-ulvilassa-ja-murhasi-jukka-s-lahden-poliisi-on-saanut-viime-aikoina-normaalia-enemman-vihjeita-pimeasta-henkirikoksesta/8301732",
+          "publishedAt": "2021-12-01",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2015-02",
+      "datePrecision": "month",
+      "title": "上訴法院再度改判無罪",
+      "detail": "瓦薩上訴法院以2比1表決再次改判Auer無罪，並嚴厲批評當地警方的偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ei valituslupaa – Anneli Auerin vapauttava tuomio jää voimaan",
+          "publisher": "Kaleva",
+          "url": "https://www.kaleva.fi/ei-valituslupaa-anneli-auerin-vapauttava-tuomio-ja/1789301",
+          "publishedAt": "2015-12-18",
+          "lang": "fi"
+        },
+        {
+          "title": "Yllätyskäänne Ulvilan murhatutkinnassa – Ylen tiedot: KRP kävi etsimässä tekovälinettä surmatalolla",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/74-20228045",
+          "publishedAt": "2026-06-03",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-18",
+      "datePrecision": "day",
+      "title": "最高法院不准上訴，無罪確定",
+      "detail": "檢方、部分子女及死者親屬聲請上訴許可，最高法院予以駁回，Auer謀殺罪無罪判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ei valituslupaa – Anneli Auerin vapauttava tuomio jää voimaan",
+          "publisher": "Kaleva",
+          "url": "https://www.kaleva.fi/ei-valituslupaa-anneli-auerin-vapauttava-tuomio-ja/1789301",
+          "publishedAt": "2015-12-18",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2016",
+      "datePrecision": "year",
+      "title": "國庫賠償羈押611天",
+      "detail": "國庫局就Auer無罪前遭羈押611天支付約50萬歐元賠償，據報為芬蘭史上最高的羈押賠償。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta 15 vuotta: Poliisi on saanut viime aikoina normaalia enemmän vihjeitä siitä, kuka murhasi Jukka S. Lahden",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joku-rikkoi-15-vuotta-sitten-omakotitalon-ikkunan-ulvilassa-ja-murhasi-jukka-s-lahden-poliisi-on-saanut-viime-aikoina-normaalia-enemman-vihjeita-pimeasta-henkirikoksesta/8301732",
+          "publishedAt": "2021-12-01",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-26",
+      "datePrecision": "day",
+      "title": "中央刑事警察局接手重啟偵查",
+      "detail": "媒體報導本案已由西南芬蘭警察局移交中央刑事警察局（KRP），將重新以謀殺案偵查；KRP於12月初自波里取回「一整車」卷宗及兇宅的塑膠椅與露台門，表示目前無嫌疑人，Auer涉案與外來兇手兩種可能都會調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "MTV: Ulvilan murha otetaan uudelleen tutkintaan – KRP:llä \"autolastillisen verran materiaalia\"",
+          "publisher": "Kaleva（MTV Uutiset）",
+          "url": "https://www.kaleva.fi/mtv-ulvilan-murha-otetaan-uudelleen-tutkintaan-krp/11458906",
+          "publishedAt": "2024-12-26",
+          "lang": "fi"
+        },
+        {
+          "title": "KRP:lle suuri määrä yhteydenottoja Ulvilan murhasta: \"Ovat yllättäneet\"",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/krp-lle-suuri-maara-yhteydenottoja-ulvilan-murhasta-ovat-yllattaneet/9086324",
+          "publishedAt": "2025-01-22",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-23",
+      "datePrecision": "day",
+      "title": "KRP：尚無新DNA或技術證據",
+      "detail": "KRP接獲約十多則民眾來電後表示，目前沒有可能指向嫌疑人的不明DNA，也未發現新技術證據；死者鞋子、疑為撬棍的兇器及來源不明的合成纖維仍是未解關鍵。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ulvilan murhasta ei ole löytynyt uusia teknisiä todisteita – näin KRP kommentoi tutkinnan etenemistä",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/74-20138689",
+          "publishedAt": "2025-01-23",
+          "lang": "fi"
+        },
+        {
+          "title": "KRP:lle suuri määrä yhteydenottoja Ulvilan murhasta: \"Ovat yllättäneet\"",
+          "publisher": "MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/krp-lle-suuri-maara-yhteydenottoja-ulvilan-murhasta-ovat-yllattaneet/9086324",
+          "publishedAt": "2025-01-22",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "datePrecision": "day",
+      "title": "Yle披露KRP曾秘密搜查兇宅尋找兇器",
+      "detail": "Yle報導，KRP約一年前（2025年）曾到兇宅庭院搜尋疑為撬棍的第二件兇器，但未尋獲；警方近期也約談數名證人，仍未列任何嫌疑人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Yllätyskäänne Ulvilan murhatutkinnassa – Ylen tiedot: KRP kävi etsimässä tekovälinettä surmatalolla",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/74-20228045",
+          "publishedAt": "2026-06-03",
+          "lang": "fi"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "datePrecision": "day",
+      "title": "案發20週年，KRP稱仍積極偵查",
+      "detail": "KRP表示仍積極偵辦，但尚無突破與嫌疑人，正以新視角重新檢視卷宗，並評估能否以新技術重新鑑驗現場物證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jukka S. Lahden murhasta on kulunut jo 20 vuotta – poliisi kertoo nyt, mitä seuraavaksi tapahtuu",
+          "publisher": "Yle",
+          "url": "https://yle.fi/a/74-20258440",
+          "publishedAt": "2026-12-01",
+          "lang": "fi"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Identified as the 2006 Ulvila homicide (Jukka S. Lahti; Anneli Auer acquitted). Transfer to KRP happened in late autumn 2024 (before the 2024-12-24 video), but first public report found is 26 Dec 2024, so event dated then and flagged afterVideo. Yle 2026-06-03 says search was 'last spring' (about a year earlier) while Yle 2026-12-01 says 'last summer' - event dated by Yle report date 2026-06-03. Yle 2026-12-01 page shows no year; inferred 2026 from '20 years'. Yle Jan 2025 reportedly mentions limitation in Dec 2026 if reclassified, while MTV 2021 says murder never expires - omitted. Auer's separate child sexual-offence conviction (2012-2014) omitted as not part of this case's milestones. Kaleva 2015 article dated 18.12.2015 on page."
+}

@@ -1,0 +1,98 @@
+{
+  "id": "fnSe-gIz62c",
+  "caseName": "桶川跟蹤狂殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "刑事部分早已審結；事件促成2000年《跟蹤騷擾行為規制法》。影片發布後，遺屬猪野夫婦持續在警察學校與媒體研修演講，並於2024、2026年座談會及2025年川崎跟蹤殺人案時公開發聲。",
+  "events": [
+    {
+      "date": "1999-10-26",
+      "datePrecision": "day",
+      "title": "猪野詩織於JR桶川站前遇刺身亡，警方失職遭揭露",
+      "detail": "21歲女大學生猪野詩織在埼玉縣JR桶川站前遭刺殺。她生前約半年間遭前交往對象等人跟蹤騷擾，家人多次向警方求助卻未獲適當處理。事後攝影週刊記者清水潔獨立採訪查出實際行兇者，並揭露埼玉縣警曾將筆錄中的「告訴」改為「報案」、要求撤回告訴，當時三名警察後來被判有罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "捜査しない警察、家の前を占拠するマスコミ…桶川ストーカー事件遺族が戦い続けた25年「娘は3度殺された」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18191/",
+          "publishedAt": "2024-12-01",
+          "lang": "ja"
+        },
+        {
+          "title": "Father of 1999 Stalking Murder Victim Saddened by Fresh Fatal Case",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2025/09/30/father-of-1999-stalking-murder-victim-saddened-by-fresh-fatal-case/",
+          "publishedAt": "2025-09-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-05-18",
+      "datePrecision": "day",
+      "title": "《跟蹤騷擾行為規制法》成立",
+      "detail": "受本案推動，日本《跟蹤騷擾行為規制法》於2000年5月18日、詩織生日當天成立，其後歷經數次修正。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "捜査しない警察、家の前を占拠するマスコミ…桶川ストーカー事件遺族が戦い続けた25年「娘は3度殺された」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18191/",
+          "publishedAt": "2024-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-30",
+      "datePrecision": "day",
+      "title": "事件25週年座談會，遺屬重申「女兒被殺了三次」",
+      "detail": "「桶川事件を学ぶ会」於東京舉辦座談會檢討事件採訪與報導，約50人出席。父親猪野憲一表示女兒被罪犯、怠於偵辦的警察與不報導真相的媒體「殺了三次」，記者清水潔亦回顧獨立採訪經過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "捜査しない警察、家の前を占拠するマスコミ…桶川ストーカー事件遺族が戦い続けた25年「娘は3度殺された」",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_18191/",
+          "publishedAt": "2024-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-30",
+      "datePrecision": "day",
+      "title": "父親就川崎跟蹤殺人案批評神奈川縣警",
+      "detail": "2025年4月川崎市20歲女性遭前男友殺害、事前曾向神奈川縣警求助未果，縣警報告承認初期處置不當。75歲的猪野憲一表示深受震撼，批評警方內部溝通不良、缺乏責任感，並主張加害者出獄前應接受輔導。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Father of 1999 Stalking Murder Victim Saddened by Fresh Fatal Case",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2025/09/30/father-of-1999-stalking-murder-victim-saddened-by-fresh-fatal-case/",
+          "publishedAt": "2025-09-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "datePrecision": "day",
+      "title": "事件27年，遺屬於座談會談從對抗走向對話",
+      "detail": "猪野憲一、京子夫婦在東京座談會上表示仍對警察與媒體抱持憤怒，但已轉向對話；憲一約十年前起在警察學校等處演講，累計146場，盼年輕警察與記者記取教訓。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "警察とマスコミへの怒りは今も消えず…桶川ストーカー事件27年、遺族がそれでも若い世代に語り続ける理由",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_21110/",
+          "publishedAt": "2026-10-26",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Identified as the Okegawa stalker murder of Shiori Ino (1999-10-26). Criminal trial milestones (Komatsu Takeshi life sentence upheld by Tokyo High Court Dec 2005 per Japan Times; main stalker Komatsu Kazuto found dead Jan 2000) and the civil suit vs Saitama Prefecture not included because sources could not be opened (Japan Times 403). Date of officers' convictions not given in the opened source; folded into occurrence event. Shizuoka Shimbun (at-s.com) report of an Aug 2026 police-academy lecture could not be fetched (405)."
+}

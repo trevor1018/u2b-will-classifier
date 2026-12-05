@@ -1,0 +1,146 @@
+{
+  "id": "ffSGKjYrFM4",
+  "caseName": "妻子在學校加班丈夫遭暗算事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主謀妻子Pamela Smart仍在紐約州監獄服無期徒刑不得假釋；2025年州長拒絕給予減刑聽證，2026年她聲請人身保護令要求推翻定罪，也於9月遭新罕布什爾州法院駁回。",
+  "events": [
+    {
+      "date": "1990-05-01",
+      "datePrecision": "day",
+      "title": "Gregg Smart在德里鎮自家遭槍殺",
+      "detail": "新罕布什爾州德里鎮（屬羅金厄姆郡）的Gregg Smart在自家公寓遭槍殺。其妻Pamela Smart當時22歲，是當地高中的媒體協調員，與15歲學生William Flynn有婚外情；Flynn與其他三名少年後來承認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pamela Smart on teen lover who murdered husband nearly 3 decades ago: 'I loved him'",
+          "publisher": "Good Morning America (ABC News)",
+          "url": "https://www.goodmorningamerica.com/news/story/pamela-smart-teen-lover-murdered-husband-decades-ago-67946265",
+          "publishedAt": "2024-08-16",
+          "lang": "en"
+        },
+        {
+          "title": "New Hampshire governor rejects hearing for Pamela Smart, sentenced to life for husband’s 1990 death",
+          "publisher": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/hampshire-governor-rejects-hearing-pamela-130329075.html",
+          "publishedAt": "2025-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1991-03",
+      "datePrecision": "month",
+      "title": "Pamela Smart被判有罪，終身監禁不得假釋",
+      "detail": "Pamela Smart被陪審團判定妨害證人、共謀殺人及一級謀殺共犯等罪，判處無期徒刑不得假釋。她始終否認知情；開槍的Flynn等四名少年認罪二級謀殺並出庭作證，日後陸續假釋出獄，Flynn於2015年獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pamela Smart on teen lover who murdered husband nearly 3 decades ago: 'I loved him'",
+          "publisher": "Good Morning America (ABC News)",
+          "url": "https://www.goodmorningamerica.com/news/story/pamela-smart-teen-lover-murdered-husband-decades-ago-67946265",
+          "publishedAt": "2024-08-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-23",
+      "datePrecision": "day",
+      "title": "行政委員會第三度拒絕減刑聽證",
+      "detail": "新罕布什爾州行政委員會以5比0否決Pamela Smart舉行減刑聽證的請求，這是她第三度提出申請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Pamela Smart denied chance at freedom decades after killing",
+          "publisher": "New Hampshire Public Radio (AP)",
+          "url": "https://www.nhpr.org/nh-news/2022-03-23/pam-smart-denied-chance-at-freedom-decades-after-killing",
+          "publishedAt": "2022-03-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-29",
+      "datePrecision": "day",
+      "title": "州最高法院駁回其聲請",
+      "detail": "新罕布什爾州最高法院以無管轄權為由駁回Smart要求命令行政委員會重新考慮的聲請，認為此屬政治問題，法院介入將違反權力分立。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Hampshire's top court dismisses latest Pamela Smart petition",
+          "publisher": "Bangor Daily News (AP)",
+          "url": "https://www.bangordailynews.com/2023/03/29/news/pamela-smart-petition-dismissed/",
+          "publishedAt": "2023-03-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-06",
+      "datePrecision": "month",
+      "title": "發布影片首度承認責任",
+      "detail": "Smart在2024年6月公開的影片中表示自己多年來一直推卸責任，並承認對丈夫之死負有責任。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Hampshire governor rejects hearing for Pamela Smart, sentenced to life for husband’s 1990 death",
+          "publisher": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/hampshire-governor-rejects-hearing-pamela-130329075.html",
+          "publishedAt": "2025-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-29",
+      "datePrecision": "day",
+      "title": "州長Ayotte拒絕給予減刑聽證",
+      "detail": "Smart於5月28日致函州長與行政委員會，向丈夫家屬道歉並請求減刑聽證；州長Kelly Ayotte隔天表示，審閱後認為本案不符合只應用於特殊情況的聽證門檻，予以拒絕。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Hampshire governor rejects hearing for Pamela Smart, sentenced to life for husband’s 1990 death",
+          "publisher": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/hampshire-governor-rejects-hearing-pamela-130329075.html",
+          "publishedAt": "2025-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-05",
+      "datePrecision": "day",
+      "title": "聲請人身保護令要求推翻定罪",
+      "detail": "Smart在紐約州與新罕布什爾州聲請人身保護令，主張檢方提供陪審團的錄音譯文含錄音中聽不到的字眼、審判受媒體報導影響、陪審團指示有誤，以及共犯罪名不應強制判處無期徒刑不得假釋。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Pamela Smart seeks to overturn conviction for having teenager murder her husband in 1990 NH case",
+          "publisher": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/pamela-smart-seeks-overturn-conviction-212806754.html",
+          "publishedAt": "2026-01-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "datePrecision": "day",
+      "title": "法院駁回重審聲請",
+      "detail": "梅里馬克郡高等法院法官James Kennedy在7月聽證後，裁定准許州政府駁回聲請，認為相關主張先前已提出或本可提出，且欠缺依據。Smart仍在服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge rejects Pamela Smart's latest bid for a new trial in 1990 accomplice to murder case",
+          "publisher": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/09/17/metro/nh-judge-rejects-new-trial-pam-smart/",
+          "publishedAt": "2026-09-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（妻子晚上在學校加班、丈夫獨自返家遇害）與新罕布什爾州羅金厄姆郡比對，判定為1990年德里鎮Gregg Smart命案（Pamela Smart案）；影片未標年份。Boston Globe文章摘錄只寫「週四」裁定，日期取自網址（2026-09-17，週四）。Flynn案發時年齡各報導寫15或16歲。共犯假釋年份：GMA寫Fowler 2003年、Lattime 2005年，另有報導寫兩人皆2005年。2024年6月影片僅由AP 2025年報導轉述（CNN時間軸頁面無法存取）。"
+}

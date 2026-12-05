@@ -1,0 +1,73 @@
+{
+  "id": "zekeLIAFvbc",
+  "caseName": "益野友利香羅馬尼亞事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手Nicolae Vlad已於2013年3月被布加勒斯特上訴法院判處無期徒刑（當時尚未定讞）；影片發布後未見可靠新報導。",
+  "events": [
+    {
+      "date": "2012-08-15",
+      "datePrecision": "day",
+      "title": "日本女大學生在布加勒斯特機場附近遇害",
+      "detail": "到羅馬尼亞實習教日語的日本女大學生益野友梨香，當晚約8時抵達布加勒斯特亨利·科安達機場後，在機場附近Corbeanca一帶的森林中遭殺害，遺體約兩天後尋獲；兇手並奪走她的行李。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ucigaşul japonezei, condamnat pe viaţă. Poliţistul care l-a favorizat pe criminal, condamnat la patru ani de închisoare",
+          "publisher": "Jurnalul.ro",
+          "url": "https://jurnalul.ro/stiri/observator/ucigasul-japonezei-condamnat-pe-viata-politistul-care-l-a-favorizat-pe-criminal-condamnat-la-patru-ani-de-inchisoare-638597.html",
+          "publishedAt": "2013-03-07",
+          "lang": "ro"
+        },
+        {
+          "title": "UPDATE Vlad Nicolae, ucigaşul studentei japoneze a fost condamnat la închisoare pe viaţă. Sentinţa nu este definitivă",
+          "publisher": "Adevărul",
+          "url": "https://adevarul.ro/stiri-interne/evenimente/update-vlad-nicolae-ucigasul-studentei-japoneze-a-1416085.html",
+          "publishedAt": "2013-03-07",
+          "lang": "ro"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-19",
+      "datePrecision": "day",
+      "title": "嫌犯Nicolae Vlad遭羈押",
+      "detail": "26歲的Nicolae Vlad被列為嫌犯並遭預防性羈押。他此前已涉及多起性侵案，負責審查其中一名被害人申訴的布夫泰亞檢察首長於同年9月10日因失職被撤職。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ucigaşul japonezei, condamnat pe viaţă. Poliţistul care l-a favorizat pe criminal, condamnat la patru ani de închisoare",
+          "publisher": "Jurnalul.ro",
+          "url": "https://jurnalul.ro/stiri/observator/ucigasul-japonezei-condamnat-pe-viata-politistul-care-l-a-favorizat-pe-criminal-condamnat-la-patru-ani-de-inchisoare-638597.html",
+          "publishedAt": "2013-03-07",
+          "lang": "ro"
+        }
+      ]
+    },
+    {
+      "date": "2013-03-07",
+      "datePrecision": "day",
+      "title": "上訴法院判處兇手無期徒刑",
+      "detail": "布加勒斯特上訴法院以三起加重殺人、七起強制性交、多起搶劫等罪判處Nicolae Vlad無期徒刑；判決書認定益野友梨香死於口、頸、胸受壓迫導致的機械性窒息。一名曾偽造性侵被害人筆錄而使Vlad逃過追訴的警察，同案被判4年徒刑。判決當時尚未定讞，可上訴至最高法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UPDATE Vlad Nicolae, ucigaşul studentei japoneze a fost condamnat la închisoare pe viaţă. Sentinţa nu este definitivă",
+          "publisher": "Adevărul",
+          "url": "https://adevarul.ro/stiri-interne/evenimente/update-vlad-nicolae-ucigasul-studentei-japoneze-a-1416085.html",
+          "publishedAt": "2013-03-07",
+          "lang": "ro"
+        },
+        {
+          "title": "Ucigaşul japonezei, condamnat pe viaţă. Poliţistul care l-a favorizat pe criminal, condamnat la patru ani de închisoare",
+          "publisher": "Jurnalul.ro",
+          "url": "https://jurnalul.ro/stiri/observator/ucigasul-japonezei-condamnat-pe-viata-politistul-care-l-a-favorizat-pe-criminal-condamnat-la-patru-ani-de-inchisoare-638597.html",
+          "publishedAt": "2013-03-07",
+          "lang": "ro"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片caseName寫「益野友利香」，日文報導常見寫法為「益野友梨香」（Yurika Masuno，東京聖心女子大學學生，據報20歲）。caseType標missing，但實為殺人案（失蹤後兩天尋獲遺體）。Japan Times（2013-03-09）與Romania Insider報導開啟失敗（403/429），未採用。未找到羅馬尼亞最高法院（ICCJ）對上訴的最終判決報導，因此無法確認無期徒刑何時定讞。以羅馬尼亞文、日文、英文搜尋影片發布（2022-11-29）後的新報導，均無可靠結果。"
+}

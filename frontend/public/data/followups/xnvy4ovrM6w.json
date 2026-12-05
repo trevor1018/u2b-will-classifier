@@ -1,0 +1,229 @@
+{
+  "id": "xnvy4ovrM6w",
+  "caseName": "阿里克·麥凱妻子綁架案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手Hosein兄弟早已於1970年被判無期徒刑；Muriel McKay遺體至今未尋獲，倫敦警察廳2022年與2024年依倖存兇手提供的線索兩度搜索赫特福德郡農場均無所獲，並表示2024年為最後一次搜索。",
+  "events": [
+    {
+      "date": "1969-12-29",
+      "datePrecision": "day",
+      "title": "梅鐸副手之妻遭誤綁",
+      "detail": "澳洲籍的Muriel McKay（55歲）在倫敦住家遭Arthur與Nizamodeen Hosein兄弟綁架。兄弟倆跟蹤梅鐸借給副手Alick McKay使用的勞斯萊斯，誤以為她是梅鐸當時的妻子Anna，並索取100萬英鎊贖金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New search launched for body of woman kidnapped, killed 54 years ago after being mistaken for Rupert Murdoch's wife",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/amp/detroit/news/muriel-mckay-search-kidnapped-killed-1969-mistaken-rupert-murdoch-wife",
+          "publishedAt": "2024-07-15",
+          "lang": "en"
+        },
+        {
+          "title": "Muriel McKay: Police call off week-long search at Hertfordshire farm for remains of woman murdered in 1969",
+          "publisher": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/muriel-mckay-police-call-off-102441227.html",
+          "publishedAt": "2022-04-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970",
+      "datePrecision": "year",
+      "title": "Hosein兄弟被判謀殺罪",
+      "detail": "Hosein兄弟經1970年審判被判謀殺與綁架罪成立，均判處無期徒刑；兩人否認殺人，也未交代埋屍地點，本案成為英國最早在未尋獲遺體下定罪的謀殺案之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Muriel McKay: Police call off week-long search at Hertfordshire farm for remains of woman murdered in 1969",
+          "publisher": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/muriel-mckay-police-call-off-102441227.html",
+          "publishedAt": "2022-04-08",
+          "lang": "en"
+        },
+        {
+          "title": "New search launched for body of woman kidnapped, killed 54 years ago after being mistaken for Rupert Murdoch's wife",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/amp/detroit/news/muriel-mckay-search-kidnapped-killed-1969-mistaken-rupert-murdoch-wife",
+          "publishedAt": "2024-07-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1990",
+      "datePrecision": "year",
+      "title": "Nizamodeen Hosein出獄後遣返千里達",
+      "detail": "Nizamodeen Hosein服刑約20年後於1990年獲釋，隨即被遣返千里達及托巴哥，並被下達禁止返英的遣返令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Muriel McKay's family meet killer to ask for details on where her body is buried",
+          "publisher": "Sky News (via Yahoo News)",
+          "url": "https://malaysia.news.yahoo.com/muriel-mckays-family-meet-killer-213400423.html",
+          "publishedAt": "2024-01-29",
+          "lang": "en"
+        },
+        {
+          "title": "Met Police will fly to Caribbean to interview Muriel McKay's freed killer in search for her remains",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/met-police-fly-caribbean-interview-muriel-mckay-killer/",
+          "publishedAt": "2024-02-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "Arthur Hosein死於英國獄中",
+      "detail": "兄長Arthur Hosein於2009年在英國一處精神醫療機構死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Trini convicted of UK woman's 1969 killing",
+          "publisher": "Trinidad and Tobago Guardian",
+          "url": "https://guardian.co.tt/news/trini-convicted-of-uk-womans-1969-killing-6.2.1855718.9806744c52",
+          "publishedAt": "2023-11-18",
+          "lang": "en"
+        },
+        {
+          "title": "New search launched for body of woman kidnapped, killed 54 years ago after being mistaken for Rupert Murdoch's wife",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/amp/detroit/news/muriel-mckay-search-kidnapped-killed-1969-mistaken-rupert-murdoch-wife",
+          "publishedAt": "2024-07-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12",
+      "datePrecision": "month",
+      "title": "兇手向家屬律師透露埋屍處",
+      "detail": "2021年Nizamodeen向McKay家屬委託的律師表示，Muriel是心臟病發死亡，被他埋在農舍附近；家屬於2021年12月將資訊交給倫敦警察廳，警方重啟調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Muriel McKay: Police call off week-long search at Hertfordshire farm for remains of woman murdered in 1969",
+          "publisher": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/muriel-mckay-police-call-off-102441227.html",
+          "publishedAt": "2022-04-08",
+          "lang": "en"
+        },
+        {
+          "title": "Trini convicted of UK woman's 1969 killing",
+          "publisher": "Trinidad and Tobago Guardian",
+          "url": "https://guardian.co.tt/news/trini-convicted-of-uk-womans-1969-killing-6.2.1855718.9806744c52",
+          "publishedAt": "2023-11-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-29",
+      "datePrecision": "day",
+      "title": "警方第二度搜索農場無所獲",
+      "detail": "倫敦警察廳在赫特福德郡Stocking Pelham的Stocking Farm展開為期約一週的挖掘，結果一無所獲；家屬認為警方挖錯了地方。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Muriel McKay: Police call off week-long search at Hertfordshire farm for remains of woman murdered in 1969",
+          "publisher": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/muriel-mckay-police-call-off-102441227.html",
+          "publishedAt": "2022-04-08",
+          "lang": "en"
+        },
+        {
+          "title": "Trini convicted of UK woman's 1969 killing",
+          "publisher": "Trinidad and Tobago Guardian",
+          "url": "https://guardian.co.tt/news/trini-convicted-of-uk-womans-1969-killing-6.2.1855718.9806744c52",
+          "publishedAt": "2023-11-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11",
+      "datePrecision": "month",
+      "title": "兇手表示願返英指認埋屍處",
+      "detail": "現年76歲的Nizamodeen向媒體表示，最後心願是指出遺體位置，但無法說出確切地點、需親臨現場指認，而他仍受禁止入境英國的遣返令限制。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Trini convicted of UK woman's 1969 killing",
+          "publisher": "Trinidad and Tobago Guardian",
+          "url": "https://guardian.co.tt/news/trini-convicted-of-uk-womans-1969-killing-6.2.1855718.9806744c52",
+          "publishedAt": "2023-11-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01",
+      "datePrecision": "month",
+      "title": "家屬赴千里達與兇手會面",
+      "detail": "Muriel的女兒Dianne與外孫Mark Dyer在千里達西班牙港與Nizamodeen會談兩天。他稱Muriel在觀看家屬電視呼籲時倒地死亡，被埋在穀倉後方距樹籬約兩英尺處；英國內政部拒絕撤銷其遣返令。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Muriel McKay's family meet killer to ask for details on where her body is buried",
+          "publisher": "Sky News (via Yahoo News)",
+          "url": "https://malaysia.news.yahoo.com/muriel-mckays-family-meet-killer-213400423.html",
+          "publishedAt": "2024-01-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02",
+      "datePrecision": "month",
+      "title": "倫敦警察廳派員赴加勒比海訊問兇手",
+      "detail": "倫敦警察廳表示將派員前往加勒比海訊問Nizamodeen，以取得埋屍地點的資訊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Met Police will fly to Caribbean to interview Muriel McKay's freed killer in search for her remains",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/met-police-fly-caribbean-interview-muriel-mckay-killer/",
+          "publishedAt": "2024-02-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-15",
+      "datePrecision": "day",
+      "title": "警方第三度搜索農場",
+      "detail": "警方依兇手提供的新資訊，在Stocking Farm穀倉後方從未挖掘過的區域展開第三度搜索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New search launched for body of woman kidnapped, killed 54 years ago after being mistaken for Rupert Murdoch's wife",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/amp/detroit/news/muriel-mckay-search-kidnapped-killed-1969-mistaken-rupert-murdoch-wife",
+          "publishedAt": "2024-07-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-22",
+      "datePrecision": "day",
+      "title": "搜索失敗，警方稱為最後一次",
+      "detail": "警方完成約定區域及額外區段的挖掘，未找到遺骸或任何與綁架謀殺相關的證據，宣布終止搜索並表示這將是最後一次嘗試；家屬批評警方的搜索與溝通。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Search for murdered Muriel McKay's remains called off by police after 'unsuccessful' farm dig",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/search-murdered-muriel-mckay-remains-called-off-by-met-police/",
+          "publishedAt": "2024-07-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件資料表的國家/城市（美國/紐約）有誤，實際發生於英國倫敦溫布頓（被害者為澳洲籍），依標題「將錯就錯的綁架案、綁匪要找的人另有其人」與1969年判定為Muriel McKay案。2022年搜索日期：Independent寫2022-03-29開始、T&T Guardian寫2022年3月結束，但LBC 2024-02文寫農場搜索是「去年」（2023），LBC 2024-07文又稱家屬指警方漏挖2022年6月的初始挖掘區，有出入，採用Independent。2024年11月Muriel之子Ian McKay赴千里達會見兇手的報導（ITV）無法連線，未寫入；ITV 2024年10月家屬願購買農場的報導也無法開啟。倫敦警察廳官網新聞稿已404。未找到2025年後的可靠新報導。"
+}

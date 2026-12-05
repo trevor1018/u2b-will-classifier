@@ -1,0 +1,98 @@
+{
+  "id": "SJ4V_jYc_g4",
+  "caseName": "德國美妝博主被害案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "英戈爾施塔特地方法院2024年12月判處兩名被告無期徒刑，聯邦最高法院2025年9月駁回主嫌上訴，判決已全部確定；Amazon 並於2025年10月推出紀錄片。",
+  "events": [
+    {
+      "date": "2022-08-16",
+      "datePrecision": "day",
+      "title": "23歲女子遇害，主嫌與共犯隨後被捕",
+      "detail": "來自巴登-符騰堡州埃平根的23歲女子 Khadidja O. 被以免費雷射美容為藉口接走，途中在埃平根至海爾布隆一帶遇害。當晚遺體在英戈爾施塔特一輛黑色賓士轎跑車內被主嫌的父母發現，起初被誤認為是車主本人，隔日警方宣布死者並非主嫌，只是外貌極為相似。主嫌 Sharaban Kh.-B. 隔天在英戈爾施塔特一家披薩店被目擊，不久即與涉嫌共犯 Sheqir K. 一同被捕羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Auftakt im Mordprozess in Ingolstadt: „Doppelgängerin_Mord“: Ein perfider, ein dummer Plan?",
+          "publisher": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/auftakt-im-mordprozess-in-ingolstadt-doppelgaengerin-mord-ein-perfider-ein-dummer-plan-78938233.html",
+          "publishedAt": "2024-01-16",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-16",
+      "datePrecision": "day",
+      "title": "英戈爾施塔特地方法院開庭審理",
+      "detail": "謀殺案在英戈爾施塔特地方法院開審，檢方指控主嫌在 Instagram 上尋找與自己相貌相似的女子，企圖藉由殺害對方假死脫身。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Auftakt im Mordprozess in Ingolstadt: „Doppelgängerin_Mord“: Ein perfider, ein dummer Plan?",
+          "publisher": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/auftakt-im-mordprozess-in-ingolstadt-doppelgaengerin-mord-ein-perfider-ein-dummer-plan-78938233.html",
+          "publishedAt": "2024-01-16",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-19",
+      "datePrecision": "day",
+      "title": "兩名被告均判無期徒刑",
+      "detail": "經53個開庭日，法院認定兩人以免費雷射美容為餌誘騙被害人並以陰險手段殺害，共犯持指虎重擊後刺殺56刀；兩人均判無期徒刑，主嫌另因教唆謀殺姊夫未遂併罰，並被認定罪責特別重大，原則上不得於15年後假釋。法院表示動機仍不明，且與巫術或雅茲迪宗教無關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "5. Pressemitteilung \"Doppelgängermord\" (Pressemitteilung vom 19.12.2024)",
+          "publisher": "Landgericht Ingolstadt (Bayerisches Staatsministerium der Justiz)",
+          "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/ingolstadt/presse/2024/7.php",
+          "publishedAt": "2024-12-19",
+          "lang": "de"
+        },
+        {
+          "title": "Spektakulärer Prozess in Ingolstadt: Beide Angeklagte wegen Mordes an Doppelgängerin aus Baden-Württemberg verurteilt",
+          "publisher": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/spektakulaerer-prozess-in-ingolstadt-beide-angeklagte-wegen-mordes-an-doppelgaengerin-aus-baden-wuerttemberg-verurteilt-79113229.html",
+          "publishedAt": "2024-12-19",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-30",
+      "datePrecision": "day",
+      "title": "聯邦最高法院駁回上訴，判決確定",
+      "detail": "檢方與共犯先前已撤回上訴，聯邦最高法院（BGH）駁回主嫌的上訴，一審判決全部確定；地方法院於2025年11月5日發布新聞稿公告。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "6. Pressemitteilung \"Doppelgängermord\" (Pressemitteilung vom 05.11.2025)",
+          "publisher": "Landgericht Ingolstadt (Bayerisches Staatsministerium der Justiz)",
+          "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/ingolstadt/presse/2025/4.php",
+          "publishedAt": "2025-11-05",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-16",
+      "datePrecision": "day",
+      "title": "Amazon 推出紀錄片《Der Insta-Mord》",
+      "detail": "以本案為題材的真實犯罪紀錄片《Der Insta-Mord》在 Amazon Prime Video 上線。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"Der Insta-Mord\" bei Amazon Prime: Das ist der wahre Fall des Doppelgänger-Mordes von Ingolstadt",
+          "publisher": "kino.de",
+          "url": "https://www.kino.de/streaming/der-insta-mord-bei-amazon-prime-das-ist-der-wahre-fall-des-doppelgaenger-mordes-von-ingolstadt--01K7KG1WPMA1VXT5G5FKWVWXP7",
+          "publishedAt": "2025-10-21",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Video metadata lists city as Berlin; the case is Ingolstadt (Bavaria) / Eppingen-Heilbronn area (Baden-Wuerttemberg). Arrest date not given exactly in sources opened (\"soon after\" the day after discovery). Defendant name spellings vary in media (Shahraban / Sharaban K.-B.)."
+}

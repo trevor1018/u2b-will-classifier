@@ -1,0 +1,178 @@
+{
+  "id": "ivi4_THZbmk",
+  "caseName": "加比·佩蒂托案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手布萊恩·朗德里已於2021年自殺身亡；佩蒂托家與朗德里父母的民事訴訟於2024年和解，控告摩押警方的5000萬美元過失致死訴訟遭地方法院以政府豁免權駁回，上訴案仍待猶他州最高法院審理（言詞辯論原訂2026年3月4日後延期，據家屬律師2026年11月撰文，改訂12月9日）。",
+  "events": [
+    {
+      "date": "2021-08-12",
+      "datePrecision": "day",
+      "title": "猶他州摩押警方處理兩人爭執",
+      "detail": "摩押警方接獲報案稱一名男子在廂型車上攻擊女子，到場後依兩人說法認定朗德里是家暴受害者，未提出任何指控。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "What Netflix's American Murder: Gabby Petito Reveals About the Final Days of Her Life",
+          "publisher": "TIME",
+          "url": "https://time.com/7252972/american-murder-gabby-petito-true-story-netflix",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-11",
+      "datePrecision": "day",
+      "title": "母親向警方報案失蹤",
+      "detail": "朗德里獨自開著廂型車返回佛州後，加比的母親向紐約州薩福克郡警方報案，通報女兒失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "What Netflix's American Murder: Gabby Petito Reveals About the Final Days of Her Life",
+          "publisher": "TIME",
+          "url": "https://time.com/7252972/american-murder-gabby-petito-true-story-netflix",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-19",
+      "datePrecision": "day",
+      "title": "懷俄明州尋獲遺體",
+      "detail": "加比的遺體在懷俄明州布里杰-提頓國家森林被發現，解剖確認死因為遭勒斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Settlement reached between Gabby Petito and Laundrie families",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/settlement-reached-gabby-petito-laundrie-families-rcna139905",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        },
+        {
+          "title": "What Netflix's American Murder: Gabby Petito Reveals About the Final Days of Her Life",
+          "publisher": "TIME",
+          "url": "https://time.com/7252972/american-murder-gabby-petito-true-story-netflix",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-20",
+      "datePrecision": "day",
+      "title": "朗德里遺骸在佛州保護區尋獲",
+      "detail": "失蹤多日的朗德里遺骸在佛州卡爾頓保護區被發現，判定為自殺；FBI表示其遺留文字中承認對加比之死負責。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Settlement reached between Gabby Petito and Laundrie families",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/settlement-reached-gabby-petito-laundrie-families-rcna139905",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-21",
+      "datePrecision": "day",
+      "title": "佩蒂托家與朗德里父母民事訴訟和解",
+      "detail": "加比父母控告朗德里父母及其律師明知加比已死仍發表「保持希望」聲明、造成精神痛苦的訴訟，經調解達成和解，原訂5月開庭的審判取消，和解條件保密。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Settlement reached between Gabby Petito and Laundrie families",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/settlement-reached-gabby-petito-laundrie-families-rcna139905",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-20",
+      "datePrecision": "day",
+      "title": "控告摩押警方的過失致死訴訟遭駁回",
+      "detail": "猶他州第七地方法院法官唐·托格森以現行政府豁免法為由，駁回佩蒂托家向摩押警局求償5000萬美元的過失致死訴訟，並指出豁免法是否違憲可由上級法院審理；家屬律師表示將上訴至猶他州最高法院。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge dismisses lawsuit against Moab police for Gabby Petito's death",
+          "publisher": "KSL.com",
+          "url": "https://www.ksl.com/article/news/utah/judge-dismisses-lawsuit-against-moab-police-for-gabby-petitos-death/51581185",
+          "publishedAt": "2024-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-17",
+      "datePrecision": "day",
+      "title": "Netflix推出紀錄影集《美國謀殺案：加比·佩蒂托》",
+      "detail": "Netflix上線三集紀錄影集，回顧加比最後的公路旅行與摩押警方處理過程，並引用朗德里遺書中的說法與解剖結果不符之處。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "What Netflix's American Murder: Gabby Petito Reveals About the Final Days of Her Life",
+          "publisher": "TIME",
+          "url": "https://time.com/7252972/american-murder-gabby-petito-true-story-netflix",
+          "publishedAt": "2025-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "datePrecision": "day",
+      "title": "猶他州最高法院排定上訴言詞辯論",
+      "detail": "猶他州最高法院排定3月4日就佩蒂托家上訴案進行言詞辯論，爭點為地方法院依政府豁免框架駁回對摩押警局及員警的5000萬美元訴訟是否妥當。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Utah Supreme Court schedules argument in Petito family case",
+          "publisher": "KPCW",
+          "url": "https://www.kpcw.org/2026-01-30/utah-supreme-court-schedules-argument-in-petito-family-case",
+          "publishedAt": "2026-01-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "datePrecision": "day",
+      "title": "最高法院言詞辯論延期",
+      "detail": "因州議會將猶他州最高法院大法官由5人擴增為7人，法院准許雙方聯合聲請延期，以便由7人合議庭與另一宗挑戰政府豁免法的案件同日審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Gabby Petito's Family's Wrongful Death Lawsuit To Be Rescheduled In Utah With 7-Justice Panel: Attorneys",
+          "publisher": "Patch",
+          "url": "https://new.patch.com/new-york/patchogue/utah-court-hear-oral-arguments-gabby-petitos-family-wrongful-death-case-wednesday",
+          "publishedAt": "2026-03-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "datePrecision": "day",
+      "title": "家屬律師撰文：最高法院言詞辯論改訂12月9日",
+      "detail": "代表佩蒂托家的律師在《鹽湖論壇報》撰文，主張猶他州政府豁免法違反州憲法對過失致死訴權的保障，並指出最高法院言詞辯論排定於12月9日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Voices: In cases like Gabby Petito's and Charlie Kirk's, Utah's immunity law stands in the way of accountability",
+          "publisher": "The Salt Lake Tribune",
+          "url": "https://www.sltrib.com/opinion/commentary/2026/11/24/voices-utahs-government-immunity/",
+          "publishedAt": "2026-11-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "The Dec. 9 (2026) oral argument date comes only from an op-ed by the family's own attorney (Parker & McConkie); no independent news confirmation found as of 2026-12-06, and no ruling yet. The earlier $3M wrongful-death judgment against Laundrie's estate is dated inconsistently across outlets (2022 vs Nov 2023), so it was left out. ABC4 report on the postponement returned 403 and was not cited."
+}

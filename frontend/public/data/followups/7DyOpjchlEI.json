@@ -1,0 +1,142 @@
+{
+  "id": "7DyOpjchlEI",
+  "caseName": "厄爾維爾農場疑案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫托德·穆利斯（Todd Mullis）已於2019年被判一級謀殺罪、終身監禁不得假釋；上訴於2022年遭駁回，2026年5月其定罪後救濟聲請亦被法院駁回。",
+  "events": [
+    {
+      "date": "2018-11-10",
+      "datePrecision": "day",
+      "title": "艾美·穆利斯在自家農場身亡",
+      "detail": "39歲的艾美·穆利斯（Amy Mullis）在愛荷華州厄爾維爾（Earlville）郊區的自家農場受傷，送抵曼徹斯特的醫院時已死亡。丈夫托德撥打911，最初對外說法是她跌倒受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "November Death of Earlville Woman Now Ruled Homicide",
+          "publisher": "98.1 KHAK",
+          "url": "https://khak.com/november-death-of-earlville-woman-now-ruled-homicide/",
+          "publishedAt": "2018-12-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-07",
+      "datePrecision": "day",
+      "title": "驗屍判定為他殺",
+      "detail": "州法醫辦公室的驗屍結果將死亡方式列為他殺，由德拉瓦郡警長辦公室與愛荷華州刑事調查局（DCI）共同偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "November Death of Earlville Woman Now Ruled Homicide",
+          "publisher": "98.1 KHAK",
+          "url": "https://khak.com/november-death-of-earlville-woman-now-ruled-homicide/",
+          "publishedAt": "2018-12-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-28",
+      "datePrecision": "day",
+      "title": "丈夫以一級謀殺罪被捕",
+      "detail": "警方對42歲的丈夫托德·穆利斯執行一級謀殺罪逮捕令。新聞稿指出，艾美背部有多處由玉米耙（corn rake）造成的刺傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "NE Iowa Farmer Now Charged with Wife's Death",
+          "publisher": "98.1 KHAK",
+          "url": "https://khak.com/ne-iowa-farmer-now-charged-with-wifes-death/",
+          "publishedAt": "2019-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-23",
+      "datePrecision": "day",
+      "title": "陪審團裁定一級謀殺罪成立",
+      "detail": "案件移至杜比克郡（Dubuque County）審理，陪審團經約7個半小時評議後裁定托德一級謀殺罪成立。檢方主張他因妻子外遇及擔心離婚會失去農場而行兇；該罪名依法須判終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jurors convict Iowa farmer in corn rake killing of wife",
+          "publisher": "The Garden Island (Associated Press)",
+          "url": "https://www.thegardenisland.com/2019/09/23/news/jurors-convict-iowa-farmer-in-corn-rake-killing-of-wife/",
+          "publishedAt": "2019-09-23",
+          "lang": "en"
+        },
+        {
+          "title": "Todd Mullis convicted of murdering wife with corn rake",
+          "publisher": "WeAreIowa",
+          "url": "https://weareiowa.com/article/news/local/todd-mullis-convicted-of-murdering-wife-with-corn-rake/524-2da7fe4d-7609-4fb6-bbea-69efb5cb9069",
+          "publishedAt": "2019-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-01",
+      "datePrecision": "day",
+      "title": "CBS《48 Hours》專題報導此案",
+      "detail": "CBS新聞發表專題，回顧案發經過與審判中的爭議證據，例如四齒玉米耙與背部六處穿刺傷的出入，以及兒子最初的證詞。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A farmer's wife is found impaled on a corn rake — was it a horrible accident or murder?",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/amy-mullis-murder-iowa-farmer-corn-rake",
+          "publishedAt": "2021-12-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02",
+      "datePrecision": "month",
+      "title": "愛荷華州上訴法院維持定罪",
+      "detail": "托德主張證據不足以證明是他攻擊妻子，但愛荷華州上訴法院駁回上訴、維持一級謀殺罪定罪；之後愛荷華州最高法院亦拒絕進一步審查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Appeals Court Upholds Earlville Man Murder Conviction",
+          "publisher": "KOEL",
+          "url": "https://koel.com/corn-rake-murder-denied/",
+          "publishedAt": "2022-02-16",
+          "lang": "en"
+        },
+        {
+          "title": "Judge Rejects Post-Conviction Challenge from Earlville Man Convicted of Murdering Wife",
+          "publisher": "KDST Radio",
+          "url": "https://kdstradio.com/?p=5864",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "datePrecision": "day",
+      "title": "定罪後救濟聲請遭駁回",
+      "detail": "德拉瓦郡地方法院駁回托德的定罪後救濟（post-conviction relief）聲請，在53頁的判決中否定其提出的逾100項主張（包括憲法權利受侵害、律師辯護無效等），認定他獲得公平審判。州檢察總長辦公室表示若他再上訴將繼續捍衛判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge Rejects Post-Conviction Challenge from Earlville Man Convicted of Murdering Wife",
+          "publisher": "KDST Radio",
+          "url": "https://kdstradio.com/?p=5864",
+          "lang": "en"
+        },
+        {
+          "title": "Attorney General Brenna Bird Announces Court Ruling Upholding Finality of Todd Mullis Murder Conviction",
+          "publisher": "Iowa Attorney General's Office",
+          "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-announces-court-ruling-upholding-finality-of-todd-mullis-murder-convict",
+          "publishedAt": "2026-06-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Identified as the Amy Mullis case (Earlville, Delaware County, Iowa). The weapon was a corn rake (影片稱釘耙). cases.json status 'cold' is inaccurate: husband convicted 2019. Sentencing date: KOEL says sentenced Sept 2020 and Court TV (not fetchable, 403) reportedly dated sentencing report 2020-09-04; not independently confirmed, so no sentencing event. KDST article lacks year; the May 29 date is from KDST, year 2026 confirmed by AG release dated 2026-06-04. No info found on whether Mullis appealed the PCR denial."
+}

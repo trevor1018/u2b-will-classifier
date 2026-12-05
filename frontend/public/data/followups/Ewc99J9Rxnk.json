@@ -1,0 +1,27 @@
+{
+  "id": "Ewc99J9Rxnk",
+  "caseName": "長岡京採蕨事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "即1979年京都府長岡京市主婦二人遇害案（長岡京ワラビ採り殺人事件），兇手始終未查明，已因公訴時效完成而成為永久懸案；影片發布後未見任何新進展。",
+  "events": [
+    {
+      "date": "1979-05-23",
+      "datePrecision": "day",
+      "title": "長岡京兩名主婦遇害，案件最終時效完成",
+      "detail": "京都府長岡京市兩名主婦於1979年5月23日遇害，案件列為「京都長岡京主婦二人殺人事件」，始終未破案，已因公訴時效完成而無法追訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "各事件概要",
+          "publisher": "宙の会（殺人事件被害者遺族の会）",
+          "url": "https://www.jikou74.com/case",
+          "publishedAt": "2026",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Case identified confidently (1979-05-23 Nagaokakyo double murder of two supermarket part-timers who went bracken picking; TSV crimeYear 1974 is wrong). Japanese Wikipedia cites only print newspapers (Kyoto Shimbun 1979-05-26, Chunichi 1979-05-31) and a book; no openable reputable news/official page with case details was found - everything else online is blogs/matome/content farms, which were excluded. The only citable source is the victims' families association 宙の会 case list (gives date and 時効成立 only; publishedAt is page access year, no date on page). Statute of limitations expiry on 1994-05-24 is widely stated but not from a reliable opened source, so not given as a separate event. Post-video search (Japanese/English) found no developments after 2021-05-04."
+}

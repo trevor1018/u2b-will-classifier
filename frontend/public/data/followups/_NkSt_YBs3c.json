@@ -1,0 +1,114 @@
+{
+  "id": "_NkSt_YBs3c",
+  "caseName": "義大利排水溝奇案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "此案即艾琳娜・切斯特（Elena Ceste）命案，丈夫米凱萊・布寧孔蒂（Michele Buoninconti）預謀殺人及隱匿屍體罪30年徒刑已於2018年由最高法院定讞；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2014-01-24",
+      "datePrecision": "day",
+      "title": "四個孩子的母親自家中失蹤",
+      "detail": "皮埃蒙特大區科斯蒂廖萊達斯蒂（Costigliole d'Asti）的艾琳娜・切斯特從自家失蹤，丈夫布寧孔蒂之後多次上電視節目呼籲尋人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elena Ceste: Cassazione conferma condanna Buoninconti",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/piemonte/notizie/2018/05/17/elena-ceste-cassazione-conferma-condanna-buoninconti_4fcd51eb-6da4-4975-a9a1-58027d06cfc0.html",
+          "publishedAt": "2018-05-17",
+          "lang": "it"
+        },
+        {
+          "title": "La psicosi, i vestiti e il marito: \"Gli ultimi minuti di Elena Ceste\"",
+          "publisher": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/cronaca-giudiziaria/psicosi-denudamento-e-marito-elena-ceste-non-fu-uccisa-2108347.html",
+          "publishedAt": "2023-01-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2014-10-18",
+      "datePrecision": "day",
+      "title": "遺體在住家附近排水溝尋獲",
+      "detail": "整治工程期間，工人在距住家約一公里的 Rio Mersa 溪排水涵管中意外發現遺骸，經法醫及DNA鑑定確認為切斯特；法醫排除溺斃，認為窒息致死的可能性較高。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Elena Ceste uccisa in casa\". Le motivazioni dell'arresto",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/piemonte/notizie/2015/01/29/elena-ceste-uccisa-in-casa.-le-motivazioni-dellarresto_348ce937-db5c-40e9-a48e-f0fbef6ffa82.html",
+          "publishedAt": "2015-01-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-29",
+      "datePrecision": "day",
+      "title": "丈夫以預謀殺人罪被捕",
+      "detail": "阿斯蒂預審法官應檢察官請求下令羈押，憲兵在孩子上學後於家中逮捕布寧孔蒂，罪名為預謀殺人及隱匿屍體；檢方認為切斯特是在夫妻臥床上遇害，遺體被脫去衣物後丟入溪中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Elena Ceste uccisa in casa\". Le motivazioni dell'arresto",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/piemonte/notizie/2015/01/29/elena-ceste-uccisa-in-casa.-le-motivazioni-dellarresto_348ce937-db5c-40e9-a48e-f0fbef6ffa82.html",
+          "publishedAt": "2015-01-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-04",
+      "datePrecision": "day",
+      "title": "一審判處30年徒刑",
+      "detail": "阿斯蒂預審法官以簡易程序審理，判處布寧孔蒂30年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elena Ceste: Cassazione conferma condanna Buoninconti",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/piemonte/notizie/2018/05/17/elena-ceste-cassazione-conferma-condanna-buoninconti_4fcd51eb-6da4-4975-a9a1-58027d06cfc0.html",
+          "publishedAt": "2018-05-17",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-15",
+      "datePrecision": "day",
+      "title": "杜林上訴法院維持原判",
+      "detail": "杜林重罪上訴法院維持30年徒刑，並下令保全扣押被告財產；辯方主張切斯特並非他殺，宣布上訴最高法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elena Ceste, Michele Buoninconti condannato a 30 anni anche nel processo d'appello per omicidio",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2017/02/15/elena-ceste-michele-buoninconti-condannato-30-anni-anche-nel-processo-dappello-per-omicidio/3392975/",
+          "publishedAt": "2017-02-15",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-17",
+      "datePrecision": "day",
+      "title": "最高法院定讞",
+      "detail": "義大利最高法院駁回辯方上訴，布寧孔蒂30年徒刑確定，他在薩盧佐監獄服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elena Ceste: Cassazione conferma condanna Buoninconti",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/piemonte/notizie/2018/05/17/elena-ceste-cassazione-conferma-condanna-buoninconti_4fcd51eb-6da4-4975-a9a1-58027d06cfc0.html",
+          "publishedAt": "2018-05-17",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Identified as the Elena Ceste case (Costigliole d'Asti, 2014). Disappearance date: ANSA 2015 article says 23 Jan 2014, ANSA 2018 and il Giornale say 24 Jan 2014 (used 24). Post-video search (after 2026-09-18, Italian/English): only a Leggo recap dated 2026-10-26 (fetch blocked) and a private-investigator site entry (not reliable); no new court development found. Non-reliable/unfetchable outlets (fanpage, ilsussidiario, blitzquotidiano) report Buoninconti graduated in economics in prison (May 2024, Alghero) and defence pursued a revision request with private detectives (2019-2020) — not included for lack of an opened reliable source. Video metadata status 'partial', city unknown."
+}

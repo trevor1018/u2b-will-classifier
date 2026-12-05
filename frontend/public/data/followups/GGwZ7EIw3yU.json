@@ -1,0 +1,59 @@
+{
+  "id": "GGwZ7EIw3yU",
+  "caseName": "活魚酒店冰箱慘劇與茂原市少女失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "茂原市女高中生失蹤77天後於神社小祠內尋獲，警方認定無犯罪性質並結案；「活魚酒店」2004年殺人案據報主犯已判無期徒刑，但未能找到可靠新聞來源佐證。影片發布後未見兩案新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2013-07-11",
+      "datePrecision": "day",
+      "title": "茂原市高三女生放學途中失蹤",
+      "detail": "千葉縣茂原市一名17歲高中三年級女生於2013年7月11日放學途中失蹤，最後身影出現在住家附近車站的監視器畫面。家長兩天後報案，警方於8月7日公開其照片。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女子高生は77日間「神社」に住んでいた？　ネットでは「絶対に神隠しだ」と盛り上がる",
+          "publisher": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2013/09/27184883.html",
+          "publishedAt": "2013-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-09-26",
+      "datePrecision": "day",
+      "title": "失蹤77天後於神社小祠內尋獲",
+      "detail": "9月26日中午，一名70歲男子在距其住家約400公尺的神社小祠（約三張榻榻米大）內發現穿著制服的少女並報警。少女體重約減半、輕度脫水但無外傷；小祠上鎖，她是拆下門下木板出入。她向警方表示並未被人帶走，並點頭承認一直待在祠內、吃附近田裡的蔬菜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女子高生は77日間「神社」に住んでいた？　ネットでは「絶対に神隠しだ」と盛り上がる",
+          "publisher": "J-CASTニュース",
+          "url": "https://www.j-cast.com/2013/09/27184883.html",
+          "publishedAt": "2013-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-01-20",
+      "datePrecision": "day",
+      "title": "警方以無犯罪性質結案",
+      "detail": "東京體育報導，警方已認定此事無犯罪性質而結案，並拒絕說明少女離家原因及近況。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「高３女子神隠し」の衝撃背景",
+          "publisher": "東京スポーツ",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/27699",
+          "publishedAt": "2014-01-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Video covers two Mobara stories. (1) 'Hotel Katsugyo' (former Yui Grand Hotel, actually in Togane-shi Yui) murder: 17-year-old abducted near Mobara Station on 2004-12-22, strangled, body left in a large refrigerator; Chiba District Court reportedly sentenced two adults to life and two juveniles to 14/13 years on 2005-11-16, one juvenile suicide in custody. Only blogs/ghost-spot sites/a livedoor piece summarizing a YouTuber were found; no mainstream news/court page accessible, so no events added for it. Fridge vs freezer detail conflicts across sites. (2) 2013 shrine case sourced via J-CAST and Tokyo Sports; Tokyo Sports also reports parental religious background (speculative, private) - omitted. Post-May-2026 search (JA) found nothing for either case, including no demolition news for the hotel ruin."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "VoOt89siZhk",
+  "caseName": "京都11歲男孩安達結希失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "養父安達優季已於2026年5月28日以殺人及遺棄屍體罪遭京都地檢起訴，案件進入審前程序，首次公審日期未定。",
+  "events": [
+    {
+      "date": "2026-03-23",
+      "datePrecision": "day",
+      "title": "男孩在學校附近失蹤",
+      "detail": "京都府南丹市園部小學11歲學生安達結希，據稱當天上午8時左右在學校附近下了父親的車後下落不明，學校的監視器未拍到他。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "男児遺棄容疑、３７歳父親逮捕　殺害認める供述、本格捜査へ―遺体を複数回移動か・京都府警",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026041600113&g=soc",
+          "publishedAt": "2026-04-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-13",
+      "datePrecision": "day",
+      "title": "山林中發現遺體",
+      "detail": "警方在學校西南約2公里的山林中發現結希的遺體，外觀無明顯外傷、也無掩埋痕跡，司法解剖未能確定死因。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "男児遺棄容疑、３７歳父親逮捕　殺害認める供述、本格捜査へ―遺体を複数回移動か・京都府警",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026041600113&g=soc",
+          "publishedAt": "2026-04-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-16",
+      "datePrecision": "day",
+      "title": "養父以遺棄屍體嫌疑被捕",
+      "detail": "京都府警以遺棄屍體嫌疑逮捕37歲的父親（養父）安達優季，他承認犯行，據報在逮捕前的任意偵訊中已供稱勒死男孩；行車記錄器影像有部分遭刪除，警方認為遺體曾被多次移動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "男児遺棄容疑、３７歳父親逮捕　殺害認める供述、本格捜査へ―遺体を複数回移動か・京都府警",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026041600113&g=soc",
+          "publishedAt": "2026-04-16",
+          "lang": "ja"
+        },
+        {
+          "title": "「学校寄った後、首絞め殺害」　父親、逮捕前の任意聴取に―京都男児遺棄・府警",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026041700776&g=soc",
+          "publishedAt": "2026-04-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-06",
+      "datePrecision": "day",
+      "title": "以殺人嫌疑再度逮捕",
+      "detail": "京都府警以殺人嫌疑再度逮捕安達優季。據報他因男孩說「你不是我爸爸」而動怒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【速報】京都府南丹市の男児遺棄事件で、府警は殺人容疑で父親の安達優季容疑者を再逮捕した",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026050600467&g=flash",
+          "publishedAt": "2026-05-06",
+          "lang": "ja"
+        },
+        {
+          "title": "再逮捕の父「父親じゃない」に立腹、京都・南丹の男児殺害疑い",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF071RK0X00C26A5000000/",
+          "publishedAt": "2026-05-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "datePrecision": "day",
+      "title": "以殺人及遺棄屍體罪起訴",
+      "detail": "京都地檢起訴安達優季。起訴內容指他於3月23日上午在南丹市內公共廁所以雙手勒死男孩，之後數度開車移動遺體，3月29日棄屍山林；據報他供稱事先未決定棄屍地點。檢方未公開其認罪與否。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "京都男児殺害、父親を起訴　遺棄場所「あらかじめ決めず」―地検",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026052800521&g=soc",
+          "publishedAt": "2026-05-28",
+          "lang": "ja"
+        },
+        {
+          "title": "京都府南丹市の11歳男児殺害、父親を殺人・死体遺棄罪で起訴",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2830T0Y6A520C2000000/",
+          "publishedAt": "2026-05-28",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Search snippets (Kyodo via Tokyo Shimbun/Yahoo, Kyoto Shimbun article 1782088) indicate the first pretrial arrangement procedure (公判前整理手続き) was held at Kyoto District Court on 2026-08-31 with the defendant attending, next session 11/12, first trial date undetermined; but all those URLs returned 404 when fetched, so no event was added. Backpack found by relatives on 3/29 reported mainly by weekly magazines (Bunshun) and KTV (403) - not included as separate event. Nikkei pages are headline-only (paywall) but headlines support the events."
+}

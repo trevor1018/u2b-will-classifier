@@ -1,0 +1,130 @@
+{
+  "id": "1j9OGQe744Y",
+  "caseName": "樓梯懸案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Michael Peterson於2017年以Alford答辯承認故意殺人罪（voluntary manslaughter），並以已服刑期抵刑獲釋，至今仍堅稱清白；影片發布後的進展主要是2022年HBO Max改編劇及他公開批評該劇，司法上沒有新發展。",
+  "events": [
+    {
+      "date": "2001-12-09",
+      "datePrecision": "day",
+      "title": "Kathleen Peterson陳屍自家樓梯底",
+      "detail": "Kathleen Peterson被發現倒臥在北卡羅來納州達勒姆自宅樓梯底部身亡。數日後，丈夫、小說家Michael Peterson被控謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Two decades later, Mike Peterson murder case still fascinates many",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/amp/story/two-decades-later-michael-peterson-murder-case-still-fascinates-many/20025237/",
+          "publishedAt": "2021-12-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "謀殺罪成立，判終身監禁",
+      "detail": "經過三個月審判，陪審團判Michael Peterson謀殺罪成立，他被判終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mike Peterson walks free as 15-year murder case ends with plea deal",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/michael-peterson-walks-free-after-15-year-murder-case-ends-with-plea-deal/16546848/",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-12",
+      "datePrecision": "month",
+      "title": "鑑識證人作偽證，法官下令重審",
+      "detail": "法官Orlando Hudson裁定檢方關鍵證人、州犯罪實驗室血跡分析員Duane Deaver在原審中作偽證，下令重新審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mike Peterson walks free as 15-year murder case ends with plea deal",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/michael-peterson-walks-free-after-15-year-murder-case-ends-with-plea-deal/16546848/",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Two decades later, Mike Peterson murder case still fascinates many",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/amp/story/two-decades-later-michael-peterson-murder-case-still-fascinates-many/20025237/",
+          "publishedAt": "2021-12-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-24",
+      "datePrecision": "day",
+      "title": "以Alford答辯認罪，當庭獲釋",
+      "detail": "Peterson在重審前以Alford答辯承認故意殺人罪（voluntary manslaughter），即維持清白但承認證據足以定罪。他被判64至86個月，因已服刑89個月抵刑而當庭獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mike Peterson walks free as 15-year murder case ends with plea deal",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/michael-peterson-walks-free-after-15-year-murder-case-ends-with-plea-deal/16546848/",
+          "publishedAt": "2017-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05",
+      "datePrecision": "month",
+      "title": "HBO Max推出改編劇《The Staircase》",
+      "detail": "HBO Max推出八集改編劇《The Staircase》，由柯林．佛斯飾演Michael Peterson、東妮．克莉蒂飾演Kathleen，改編自同名Netflix紀錄片與本案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Staircase",
+          "publisher": "The Week",
+          "url": "https://theweek.com/arts-life/culture/tv-radio/956724/the-staircase-hbo-max-review",
+          "publishedAt": "2022-05-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-10",
+      "datePrecision": "day",
+      "title": "Peterson公開抨擊HBO劇集「捏造事實」",
+      "detail": "Peterson以電子郵件向Variety表示，HBO劇集有「嚴重捏造與扭曲事實」，超出藝術創作的範圍，並指紀錄片導演Jean-Xavier de Lestrade未告知家屬就把素材賣給劇方。de Lestrade承認應事先告知Peterson家人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'The Staircase': Michael Peterson Blasts 'Egregious Fabrications' in HBO Series, Claims Doc Director 'Pimped Us Out' (EXCLUSIVE)",
+          "publisher": "Variety Australia",
+          "url": "https://au.variety.com/2022/tv/news/michael-peterson-staircase-hbo-series-3394",
+          "publishedAt": "2022-06-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-31",
+      "datePrecision": "day",
+      "title": "Peterson受訪首度詳談2003年審判",
+      "detail": "將滿80歲的Peterson接受法律雜誌專訪，首度公開談論2003年審判，表示後悔當年沒有出庭作證，認為若重審很可能獲判無罪，選擇Alford答辯是為了讓子女免於再經歷一次審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Michael Peterson: 'What Happened in That Trial Could Not Happen Today'",
+          "publisher": "Attorney at Law Magazine",
+          "url": "https://attorneyatlawmagazine.com/stories/michael-peterson-what-happened-in-that-trial-could-not-happen-today",
+          "publishedAt": "2023-08-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片為Q+A集（2020-04-25），比對為Michael Peterson「樓梯案」（The Staircase）。來源分歧：下令重審的時間，WRAL寫2011年12月，Attorney at Law Magazine寫2010年，此處採用WRAL。HBO Max劇集首播日（2022-05-05）只見於搜尋摘要；已開啟的The Week評論（2022-05-13）沒寫首播日，故以月份表示。搜尋摘要提到2026年有柯林．佛斯主演的新劇與25週年報導，查證後並非新的司法進展，且未找到可開啟的可靠來源，未採用。未找到2024–2026年的司法動態或Peterson死亡報導。"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "SyFwiG7MxuA",
+  "caseName": "埼玉連續失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "即「埼玉愛犬家連續殺人事件」：關根元與風間博子夫婦均被判死刑定讞，關根元已於2017年在押期間病死；風間博子仍主張冤罪，向埼玉地方法院聲請再審中，收押於東京拘置所，截至2026年未見再審裁定報導。",
+  "events": [
+    {
+      "date": "1993",
+      "datePrecision": "year",
+      "title": "犬隻繁殖業者夫婦連續毒殺四人",
+      "detail": "以埼玉縣熊谷市為據點經營犬貓繁殖販賣的關根元與風間博子，因金錢糾紛於1993年4月至8月間毒殺顧客等4人，並肢解焚燒遺體；同年7月21日以偽裝成營養劑的硝酸士的寧膠囊毒殺黑道幹部及其司機。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「死刑以外にあり得ない」金銭トラブルで4人殺害、インタビューで殺人を否定する姿も…《埼玉県愛犬家連続殺人事件》凶悪夫婦の『驚愕のその後』（平成5年）",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/85329",
+          "publishedAt": "2026-01-19",
+          "lang": "ja"
+        },
+        {
+          "title": "埼玉愛犬家連続殺人事件 冤罪訴え獄中生活30年の女性死刑囚を支える娘「一緒に色んな景色を見たい」",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/370062",
+          "publishedAt": "2025-04-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1995-01",
+      "datePrecision": "month",
+      "title": "共犯自首後夫婦二人被捕",
+      "detail": "共犯Y於1994年12月向警方自首，關根元與風間博子於1995年1月被捕，其後兩人均被判死刑並經最高法院維持。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「バラバラにする前に女性の遺体と…」4人を毒殺しただけじゃない《埼玉・殺人ブリーダー夫婦》常軌を逸した異常行動（平成5年の凶悪事件）",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/85495",
+          "publishedAt": "2026-01-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-03-27",
+      "datePrecision": "day",
+      "title": "關根元在押期間病死",
+      "detail": "關根元未被執行死刑，於2017年3月27日因多重器官衰竭死亡，享年75歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「バラバラにする前に女性の遺体と…」4人を毒殺しただけじゃない《埼玉・殺人ブリーダー夫婦》常軌を逸した異常行動（平成5年の凶悪事件）",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/85495",
+          "publishedAt": "2026-01-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-04",
+      "datePrecision": "day",
+      "title": "報導：風間博子仍聲請再審，女兒持續支持",
+      "detail": "《日刊現代》報導，68歲的風間博子主張冤罪、在獄中已逾30年，目前向埼玉地方法院聲請再審，收押於東京拘置所；其女兒表示母親近況平穩。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "埼玉愛犬家連続殺人事件 冤罪訴え獄中生活30年の女性死刑囚を支える娘「一緒に色んな景色を見たい」",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/370062",
+          "publishedAt": "2025-04-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01",
+      "datePrecision": "month",
+      "title": "文春線上刊出回顧連載",
+      "detail": "文春線上摘錄書籍《世界的殺人情侶》刊出本案連載，記述1993年的犯行經過，並指風間博子屢次聲請再審，截至2025年仍收押於東京拘置所。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「死刑以外にあり得ない」金銭トラブルで4人殺害、インタビューで殺人を否定する姿も…《埼玉県愛犬家連続殺人事件》凶悪夫婦の『驚愕のその後』（平成5年）",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/85329",
+          "publishedAt": "2026-01-19",
+          "lang": "ja"
+        },
+        {
+          "title": "「バラバラにする前に女性の遺体と…」4人を毒殺しただけじゃない《埼玉・殺人ブリーダー夫婦》常軌を逸した異常行動（平成5年の凶悪事件）",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/85495",
+          "publishedAt": "2026-01-23",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Video title/TSV call it 埼玉連續失蹤事件 with crimeYear 1982; the actual case is 埼玉愛犬家連続殺人事件 (murders 1993). The 1982 date in TSV likely refers to earlier suspected disappearances and is not supported by sources found. Supreme Court confirmation date (commonly cited as 2009) could not be verified from an opened source and was omitted. Nikkan Gendai article is paywalled after the lead; only the visible lead was used. No retrial decision found as of 2026-12-06."
+}

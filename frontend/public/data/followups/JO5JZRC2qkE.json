@@ -1,0 +1,96 @@
+{
+  "id": "JO5JZRC2qkE",
+  "caseName": "托穆拉希山山難",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2009年托穆拉希山（トムラウシ山）旅行團山難造成8人因低體溫症死亡；警方2017年將旅行社前社長與嚮導函送，2018年3月全數不起訴，刑事程序已終結，影片發布後未見新的可靠進展。",
+  "events": [
+    {
+      "date": "2009-07-16",
+      "datePrecision": "day",
+      "title": "旅行團在暴風雨中遇難",
+      "detail": "東京旅行社Amuse Travel主辦的大雪山系縱走團（旅客15人、男性嚮導3人，共18人）在海拔2,141公尺的托穆拉希山遭遇暴風雨，7名50至60多歲的旅客及1名嚮導共8人因低體溫症死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "トムラウシ山遭難事故（共同通信ニュース用語解説）",
+          "publisher": "共同通信（コトバンク）",
+          "url": "https://kotobank.jp/word/%E3%81%A8%E3%82%80%E3%82%89%E3%81%86%E3%81%97%E5%B1%B1%E9%81%AD%E9%9B%A3%E4%BA%8B%E6%95%85-3193735",
+          "lang": "ja"
+        },
+        {
+          "title": "Japan police raid agency over mountain deaths",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/id/wbna31983866",
+          "publishedAt": "2009-07-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-07-18",
+      "datePrecision": "day",
+      "title": "警方搜索旅行社",
+      "detail": "警方以涉嫌業務過失搜索Amuse Travel東京總公司及北海道辦事處並訊問社長等人。報導指出遇難者分散在山上不同地點，所穿薄雨衣不足以抵禦強風低溫，且有報導稱3名嚮導中有2人從未攀登過該山。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan police raid agency over mountain deaths",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/id/wbna31983866",
+          "publishedAt": "2009-07-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-12-18",
+      "datePrecision": "day",
+      "title": "觀光廳公布事故應對檢討報告",
+      "detail": "日本觀光廳檢討自身對此事故及Amuse Travel的監督應對，在最終報告中提出加強現場檢查、修訂登山旅遊指引與旅行業法處分標準等5項改善措施。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "観光庁、トムラウシ遭難事故対応検証－最終報告で改善策",
+          "publisher": "トラベルボイス",
+          "url": "https://www.travelvoice.jp/20121218-243",
+          "publishedAt": "2012-12-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-12-27",
+      "datePrecision": "day",
+      "title": "前社長與嚮導遭函送",
+      "detail": "北海道警以涉嫌業務過失致死傷，將Amuse Travel時任社長及3名嚮導（其中1人已在山難中死亡）共4人函送檢方；未在現場的公司高層遭函送，在山難事故中極為罕見。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "旅行会社元社長ら書類送検　トムラウシ8人遭難死、業過致死傷の疑い",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO25154460X21C17A2CR8000/",
+          "publishedAt": "2017-12-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-03",
+      "datePrecision": "month",
+      "title": "四人全數不起訴",
+      "detail": "被函送的4人全數獲不起訴處分，刑事程序就此終結。該公司另因2012年在中國發生3名日本旅客死亡的山難而被撤銷旅行業登記。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "トムラウシ山遭難事故（共同通信ニュース用語解説）",
+          "publisher": "共同通信（コトバンク）",
+          "url": "https://kotobank.jp/word/%E3%81%A8%E3%82%80%E3%82%89%E3%81%86%E3%81%97%E5%B1%B1%E9%81%AD%E9%9B%A3%E4%BA%8B%E6%95%85-3193735",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Death toll: 8 tour members (7 clients + 1 guide); some 2009 reports say 9 because a solo climber also died on Tomuraushi (FDMA report lists 9). Non-prosecution reasons (per search snippets: leader guide deceased; president and sub-guide 嫌疑不十分, Kushiro District Prosecutors) not confirmed on an opened reputable page, so omitted. JMGA investigation report PDF (jfmga.com) timed out. Post-video search (after 2026-06-19) found no new developments specific to the 2009 disaster (only routine 2026 police mountain patrol notices)."
+}
