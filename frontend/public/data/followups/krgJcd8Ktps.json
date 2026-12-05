@@ -1,0 +1,159 @@
+{
+  "id": "krgJcd8Ktps",
+  "caseName": "皮特·法爾科尼奧失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手布拉德利·約翰·默多克（Bradley John Murdoch）已於2025年7月在羈押中病逝，至死未透露遺體下落；法爾科尼奧的遺體至今未尋獲，北領地警方維持50萬澳元懸賞，調查仍未結束。",
+  "events": [
+    {
+      "date": "2001-07-14",
+      "datePrecision": "day",
+      "title": "英國背包客法爾科尼奧在斯圖爾特公路遇害",
+      "detail": "28歲的英國背包客皮特·法爾科尼奧與女友喬安妮·李斯（Joanne Lees）在北領地巴羅溪附近的斯圖爾特公路上被一名男子示意停車，隨後傳出槍聲；李斯遭攻擊綑綁後逃入灌木叢，法爾科尼奧的遺體始終未被找到。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted killer Bradley John Murdoch dies 24 years after Peter Falconio's murder",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/top/567045/convicted-killer-bradley-john-murdoch-dies-24-years-after-peter-falconio-s-murder",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "默多克在南澳強暴案獲判無罪後被捕",
+      "detail": "警方在默多克於南澳洲強暴案獲判無罪後不久將他逮捕；關鍵證據包括李斯的指認、現場血跡的DNA，以及在他的小貨車中找到的李斯髮圈。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted killer Bradley John Murdoch dies 24 years after Peter Falconio's murder",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/top/567045/convicted-killer-bradley-john-murdoch-dies-24-years-after-peter-falconio-s-murder",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-12",
+      "datePrecision": "month",
+      "title": "默多克謀殺罪成立，判處終身監禁",
+      "detail": "默多克被判謀殺法爾科尼奧及企圖綁架李斯罪成立，處終身監禁、28年內不得假釋；他其後兩度上訴均失敗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25-year anniversary of the murder of Peter Falconio",
+          "publisher": "Northern Territory Police, Fire and Emergency Services",
+          "url": "https://pfes.nt.gov.au/newsroom/2026/25-year-anniversary-murder-peter-falconio",
+          "publishedAt": "2026-07-14",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted killer Bradley John Murdoch dies 24 years after Peter Falconio's murder",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/top/567045/convicted-killer-bradley-john-murdoch-dies-24-years-after-peter-falconio-s-murder",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016",
+      "datePrecision": "year",
+      "title": "北領地通過「無屍不假釋」法",
+      "detail": "北領地2016年實施「無屍不假釋」（no body, no parole）法律，默多克若不協助尋找遺體，原定2032年起的假釋資格可能被拒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police announce $500k reward in bid to locate British backpacker Peter Falconio's body",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/world/565156/police-announce-500k-reward-in-bid-to-locate-british-backpacker-peter-falconio-s-body",
+          "publishedAt": "2025-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-25",
+      "datePrecision": "day",
+      "title": "警方將尋屍懸賞提高至50萬澳元",
+      "detail": "北領地警方把尋獲遺體的懸賞金由25萬澳元提高到50萬澳元；當時默多克因2019年確診的末期喉癌已在愛麗絲泉醫院接受安寧照護。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Police announce $500k reward in bid to locate British backpacker Peter Falconio's body",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/world/565156/police-announce-500k-reward-in-bid-to-locate-british-backpacker-peter-falconio-s-body",
+          "publishedAt": "2025-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "默多克羈押中病逝，未透露遺體下落",
+      "detail": "67歲的默多克因喉癌在羈押中死亡，據警方所知至死未透露遺體位置；警方表示他的沉默讓法爾科尼奧家屬無法得到解脫，並將持續調查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Northern Territory Police Force Statement",
+          "publisher": "Northern Territory Police, Fire and Emergency Services",
+          "url": "https://pfes.nt.gov.au/node/44892",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted killer Bradley John Murdoch dies 24 years after Peter Falconio's murder",
+          "publisher": "RNZ（轉載 ABC News）",
+          "url": "https://www.rnz.co.nz/news/top/567045/convicted-killer-bradley-john-murdoch-dies-24-years-after-peter-falconio-s-murder",
+          "publishedAt": "2025-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "死因調查認定默多克獲得妥善醫療",
+      "detail": "北領地驗屍官伊麗莎白·阿米蒂奇在愛麗絲泉結束死因調查，認定默多克獲得及時且高品質的醫療與人道對待；調查中也披露他臨終前對前來的警員大喊「出去」，拒絕交談。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Get out': police cop deathbed rant from outback killer",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/notorious-outback-murderer-died-with-secret",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "datePrecision": "day",
+      "title": "命案25週年，警方公開最後勸說影片",
+      "detail": "北領地警方在命案25週年重申50萬澳元懸賞與調查不會結束，並公開默多克死前約三週的隨身攝影機畫面，顯示他拒絕觀看法爾科尼奧父母的懇求影片、堅稱什麼都不知道。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "25-year anniversary of the murder of Peter Falconio",
+          "publisher": "Northern Territory Police, Fire and Emergency Services",
+          "url": "https://pfes.nt.gov.au/newsroom/2026/25-year-anniversary-murder-peter-falconio",
+          "publishedAt": "2026-07-14",
+          "lang": "en"
+        },
+        {
+          "title": "The message Peter Falconio's parents sent his killer on his deathbed",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/peter-falconio-killer-never-revealed-location-of-body/r8dk6e41s",
+          "publishedAt": "2026-07-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 所列年份2012有誤，案發於2001年。默多克死亡日期多數報導為2025年7月16日，但驗屍法庭檔案（搜尋摘要）記為7月15日，故以月份精度標示。AAP 死因調查文章頁面未顯示發布日期，依內容推定為2026年3月。"
+}

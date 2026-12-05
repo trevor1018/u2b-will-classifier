@@ -1,0 +1,146 @@
+{
+  "id": "EX7O1QwbPfk",
+  "caseName": "大阪一斗缶事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫藤森康孝於2013年被大阪地方法院以殺害長男（殺人罪）及對妻子傷害致死、遺棄屍體等罪判處有期徒刑28年，檢方未上訴、被告方提出上訴；其後上訴結果未能從可靠來源確認，影片發布後亦無新進展報導。",
+  "events": [
+    {
+      "date": "2006-04",
+      "datePrecision": "month",
+      "title": "妻子與長男在天王寺區住處死亡",
+      "detail": "據起訴內容，2006年4月9至10日前後，藤森康孝的妻子（當時46歲）與長男（當時21歲）在大阪市天王寺區的公寓內死亡；藤森於同年5月向警方提出家人離家的協尋申請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻と長男の殺人罪で追起訴　大阪の一斗缶事件",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASHC2401H_U1A121C1000000/",
+          "publishedAt": "2011-11-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-08",
+      "datePrecision": "month",
+      "title": "公園與路旁陸續發現裝有遺體的一斗缶",
+      "detail": "2011年8月，自宅附近的公園與路上先後發現三個裝有被分屍遺體的18公升鐵罐（一斗缶），DNA鑑定確認為母子兩人，曾提出協尋申請的丈夫藤森康孝因而浮上檯面，並以遺棄屍體罪嫌被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻と長男の殺人罪で追起訴　大阪の一斗缶事件",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASHC2401H_U1A121C1000000/",
+          "publishedAt": "2011-11-24",
+          "lang": "ja"
+        },
+        {
+          "title": "日本狠心男杀妻儿再分尸 藏于铁罐再弃公园 被捕后狡辩惹众怒",
+          "publisher": "香港01（轉載 Japaholic）",
+          "url": "https://global.hk01.com/sns/article/60368161",
+          "publishedAt": "2026-07-12",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-02",
+      "datePrecision": "day",
+      "title": "以殺害妻子與長男罪嫌再度逮捕",
+      "detail": "大阪府警以殺人罪嫌再度逮捕藤森；他起初稱返家時兩人已死亡，以為是妻子殺死長男後自殺，為隱瞞此事才棄屍。調查人員指出他當時積欠多家消費金融公司數百萬日圓，並擅自解約家人名下保險。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一斗缶遺体、妻と長男殺害容疑で無職の男を再逮捕　複数の借金",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0203X_S1A101C1CC1000/",
+          "publishedAt": "2011-11-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-24",
+      "datePrecision": "day",
+      "title": "大阪地檢追加起訴殺人罪",
+      "detail": "大阪地檢以殺害妻子與長男的殺人罪追加起訴已因遺棄屍體罪被起訴的藤森。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻と長男の殺人罪で追起訴　大阪の一斗缶事件",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASHC2401H_U1A121C1000000/",
+          "publishedAt": "2011-11-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-18",
+      "datePrecision": "day",
+      "title": "裁判員審判首次開庭，被告否認殺人",
+      "detail": "藤森在大阪地方法院首次開庭時承認遺棄屍體，但否認殺人；辯方主張是妻子帶長男自殺，藏屍是為了不讓當時外出校外教學的次男知道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一斗缶事件初公判、被告が殺人罪否認　遺棄は認める",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1801E_Y3A610C1CC0000/",
+          "publishedAt": "2013-06-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-08",
+      "datePrecision": "day",
+      "title": "檢方求處無期徒刑",
+      "detail": "檢方認為若非本人殺害不會長期藏屍，並指其擅自解約保險還債可能與妻子起衝突，求處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一斗缶遺体事件、検察が無期求刑　大阪地裁公判",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0804L_Y3A700C1CC1000/",
+          "publishedAt": "2013-07-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-17",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑28年",
+      "detail": "大阪地方法院認定藤森殺害長男，但對妻子不認定有殺意、改以傷害致死罪論處，判處有期徒刑28年；法官指分屍棄置的行為「極為異常」，最合理的解釋是為了隱匿犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一斗缶事件で懲役28年　大阪地裁、妻への殺意は認めず",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1704T_X10C13A7CC1000/",
+          "publishedAt": "2013-07-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-26",
+      "datePrecision": "day",
+      "title": "檢方放棄上訴，被告方提出上訴",
+      "detail": "大阪地檢與上級檢察廳協商後決定不上訴；被告方已提出上訴，承認遺棄屍體但主張殺人部分無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大阪の一斗缶事件、検察側が控訴見送り",
+          "publisher": "日本經濟新聞",
+          "url": "https://www.nikkei.com/article/DGXNASHC2602U_W3A720C1AC8000/",
+          "publishedAt": "2013-07-27",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2024-07-30）後未找到可靠的新進展；2026年7月香港01的文章屬回顧性質。被告方上訴後的二審及最高法院結果未能以可靠來源確認：香港01稱被告未上訴、判決即定讞，與日經「被告方已上訴」的報導矛盾；另有彙整網站稱最高法院駁回上訴，未予採用。遺體發現（2011-08-14）與首次逮捕（2011-08-23）的確切日期僅見於轉載文章，故以月份精度標示。TSV 所列年份2006為死亡年份，遺體於2011年發現。"
+}

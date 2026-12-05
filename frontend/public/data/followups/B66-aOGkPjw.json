@@ -1,0 +1,185 @@
+{
+  "id": "B66-aOGkPjw",
+  "caseName": "辛普森案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "辛普森已於2024年4月因癌症去世，刑事上仍維持1995年無罪判決；其遺產執行人於2025年11月接受高德曼家屬約5,800萬美元的民事判決債權主張，但遺產價值遠低於此數。",
+  "events": [
+    {
+      "date": "1994-06-12",
+      "datePrecision": "day",
+      "title": "妮可與高德曼遇害",
+      "detail": "辛普森前妻妮可・布朗・辛普森與友人朗・高德曼在洛杉磯妮可住處外遭刺殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1994-06-17",
+      "datePrecision": "day",
+      "title": "白色野馬車慢速追逐後被捕",
+      "detail": "辛普森未依檢方要求投案，乘坐白色福特Bronco引發全美直播的慢速追逐，最終遭逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995-10-03",
+      "datePrecision": "day",
+      "title": "刑事審判獲判無罪",
+      "detail": "經過被稱為「世紀審判」的長期審理，陪審團裁定辛普森所有刑事罪名不成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        },
+        {
+          "title": "OJ Simpson, disgraced football hero who was acquitted of murder in 'trial of the century,' dies at 76",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/arts/oj-simpson-disgraced-football-hero-who-was-acquitted-of-murder-in-trial-of-the-century-dies-at-76",
+          "publishedAt": "2024-04-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997",
+      "datePrecision": "year",
+      "title": "民事訴訟被判須賠償3,350萬美元",
+      "detail": "民事陪審團認定辛普森須為兩人死亡負責，判令其向布朗與高德曼兩家支付共3,350萬美元，該賠償在其生前大多未支付。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "OJ Simpson, disgraced football hero who was acquitted of murder in 'trial of the century,' dies at 76",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/arts/oj-simpson-disgraced-football-hero-who-was-acquitted-of-murder-in-trial-of-the-century-dies-at-76",
+          "publishedAt": "2024-04-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-09-13",
+      "datePrecision": "day",
+      "title": "拉斯維加斯持械搶劫事件",
+      "detail": "辛普森率人闖入拉斯維加斯一間飯店房間，試圖取回運動紀念品，事後被控持械搶劫與綁架等罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-12-05",
+      "datePrecision": "day",
+      "title": "搶劫案判刑最高33年",
+      "detail": "辛普森於2008年被陪審團判定持械搶劫等罪成立，同年12月5日在拉斯維加斯被判處最高33年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-10-01",
+      "datePrecision": "day",
+      "title": "獲假釋出獄",
+      "detail": "辛普森於2017年7月獲准假釋，並於10月1日自內華達州洛夫洛克監獄獲釋，共服刑約九年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-01",
+      "datePrecision": "day",
+      "title": "提前解除假釋，恢復完全自由",
+      "detail": "內華達州假釋委員會於11月30日聽證後批准提前解除假釋，生效日為12月1日，原定解除日為2022年。其律師稱他已是「完全自由的人」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OJ Simpson a 'completely free man'; parole ends in Nevada",
+          "publisher": "KSAT (Associated Press)",
+          "url": "https://www.ksat.com/sports/2021/12/14/oj-simpson-a-completely-free-man-parole-ends-in-nevada/",
+          "publishedAt": "2021-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-10",
+      "datePrecision": "day",
+      "title": "辛普森因癌症去世，享年76歲",
+      "detail": "家屬宣布辛普森於4月10日因癌症病逝，享年76歲；他於2017年假釋後、2021年解除假釋。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OJ Simpson, disgraced football hero who was acquitted of murder in 'trial of the century,' dies at 76",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/arts/oj-simpson-disgraced-football-hero-who-was-acquitted-of-murder-in-trial-of-the-century-dies-at-76",
+          "publishedAt": "2024-04-11",
+          "lang": "en"
+        },
+        {
+          "title": "A timeline of OJ Simpson's life and sensational trial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/key-moments-oj-simpsons-life/story?id=48724637",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11",
+      "datePrecision": "month",
+      "title": "遺產接受高德曼家屬約5,800萬美元債權",
+      "detail": "辛普森遺產執行人馬爾科姆・拉韋爾涅在內華達州克拉克郡法院文件中同意高德曼之父弗雷德的債權主張，金額為57,997,858.12美元加利息；弗雷德・高德曼曾於2024年7月提出約1.17億美元的債權主張。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "O.J. Simpson's estate agrees to pay Ron Goldman's father nearly $58 million",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/oj-simpson-estate-pay-ron-goldman-father",
+          "publishedAt": "2025-11-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片為辛普森案下集（夢幻辯護團），本時間軸涵蓋整體案件。癌症類型家屬未正式說明，部分媒體稱為前列腺癌。遺產實際價值據報遠低於5,800萬美元，接受債權不等於實際支付。ABC News時間軸頁面為2025年更新版本。"
+}

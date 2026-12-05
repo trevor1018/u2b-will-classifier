@@ -1,0 +1,185 @@
+{
+  "id": "uAJW9NriR8U",
+  "caseName": "法國穆然地下密室案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "園丁奧馬・哈達德（Omar Raddad）1994年被判有罪、1996年獲部分特赦但從未被宣告無罪；其第二次再審請求於2022年被駁回，截至2026年12月未見新的司法進展。",
+  "events": [
+    {
+      "date": "1991-06-24",
+      "datePrecision": "day",
+      "title": "富孀陳屍別墅地下室",
+      "detail": "富有的寡婦吉絲蘭・馬夏爾（Ghislaine Marchal）被發現死於法國東南部穆然（Mougins）別墅的地下室，現場有以血寫成、帶拼寫錯誤的「Omar m'a tuer」字樣，矛頭指向其摩洛哥籍園丁奧馬・哈達德。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rejette la requête en révision",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/societe/affaire-omar-raddad-la-justice-francaise-rejette-la-requete-en-revision-268534/",
+          "publishedAt": "2022-10-13",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1994",
+      "datePrecision": "year",
+      "title": "哈達德被判18年徒刑",
+      "detail": "哈達德被判處18年刑期；當時法國重罪審判尚無上訴制度，他無法上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Révision du procès d'Omar Raddad ? \"Quatre empreintes génétiques inconnues découvertes sur cette scène de crime !\"",
+          "publisher": "Sud Radio",
+          "url": "https://www.sudradio.fr/faits-divers/revision-du-proces-domar-raddad-quatre-empreintes-genetiques-inconnues-decouvertes-sur-cette-scene-de-crime",
+          "publishedAt": "2021-06-24",
+          "lang": "fr"
+        },
+        {
+          "title": "Affaire Omar Raddad: la justice française rouvre le dossier",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/monde/affaire-omar-raddad-la-justice-francaise-rouvre-le-dossier-251372/",
+          "publishedAt": "2021-12-16",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1996",
+      "datePrecision": "year",
+      "title": "獲席哈克總統部分特赦",
+      "detail": "時任總統席哈克給予哈達德部分特赦，但特赦並未撤銷定罪，也不代表宣告無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rejette la requête en révision",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/societe/affaire-omar-raddad-la-justice-francaise-rejette-la-requete-en-revision-268534/",
+          "publishedAt": "2022-10-13",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1998",
+      "datePrecision": "year",
+      "title": "服刑逾七年後獲釋",
+      "detail": "哈達德在服刑七年多後獲有條件釋放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rejette la requête en révision",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/societe/affaire-omar-raddad-la-justice-francaise-rejette-la-requete-en-revision-268534/",
+          "publishedAt": "2022-10-13",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1999-01-27",
+      "datePrecision": "day",
+      "title": "首次提出再審請求",
+      "detail": "律師雅克・韋爾熱斯（Jacques Vergès）提出第一次再審請求；再審委員會下令重新進行筆跡與基因鑑定，鑑定發現少量不屬於哈達德的男性DNA。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Révision du procès d'Omar Raddad ? \"Quatre empreintes génétiques inconnues découvertes sur cette scène de crime !\"",
+          "publisher": "Sud Radio",
+          "url": "https://www.sudradio.fr/faits-divers/revision-du-proces-domar-raddad-quatre-empreintes-genetiques-inconnues-decouvertes-sur-cette-scene-de-crime",
+          "publishedAt": "2021-06-24",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2002-11-20",
+      "datePrecision": "day",
+      "title": "再審法院駁回首次請求",
+      "detail": "再審法院以無法判定DNA痕跡留下的時間與命案的先後關係為由，拒絕重新審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Révision du procès d'Omar Raddad ? \"Quatre empreintes génétiques inconnues découvertes sur cette scène de crime !\"",
+          "publisher": "Sud Radio",
+          "url": "https://www.sudradio.fr/faits-divers/revision-du-proces-domar-raddad-quatre-empreintes-genetiques-inconnues-decouvertes-sur-cette-scene-de-crime",
+          "publishedAt": "2021-06-24",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "門上血字處發現未知基因圖譜",
+      "detail": "調查人員在寫有「Omar m'a tuer」與「Omar m'a t」的兩扇門上發現四組未知基因圖譜；2019年專家報告認為部分DNA很可能是在案發時留下，而非事後污染。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Révision du procès d'Omar Raddad ? \"Quatre empreintes génétiques inconnues découvertes sur cette scène de crime !\"",
+          "publisher": "Sud Radio",
+          "url": "https://www.sudradio.fr/faits-divers/revision-du-proces-domar-raddad-quatre-empreintes-genetiques-inconnues-decouvertes-sur-cette-scene-de-crime",
+          "publishedAt": "2021-06-24",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-24",
+      "datePrecision": "day",
+      "title": "第二次再審請求提出",
+      "detail": "在屍體被發現整整30年後，律師西爾維・諾阿肖維奇（Sylvie Noachovitch）依據新的DNA證據及2014年放寬再審條件的法律，代表哈達德提出第二次再審請求。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rejette la requête en révision",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/societe/affaire-omar-raddad-la-justice-francaise-rejette-la-requete-en-revision-268534/",
+          "publishedAt": "2022-10-13",
+          "lang": "fr"
+        },
+        {
+          "title": "Révision du procès d'Omar Raddad ? \"Quatre empreintes génétiques inconnues découvertes sur cette scène de crime !\"",
+          "publisher": "Sud Radio",
+          "url": "https://www.sudradio.fr/faits-divers/revision-du-proces-domar-raddad-quatre-empreintes-genetiques-inconnues-decouvertes-sur-cette-scene-de-crime",
+          "publishedAt": "2021-06-24",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-16",
+      "datePrecision": "day",
+      "title": "再審委員會下令補充調查",
+      "detail": "再審法院調查委員會下令進行補充調查，被視為邁向可能再審的第一步。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rouvre le dossier",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/monde/affaire-omar-raddad-la-justice-francaise-rouvre-le-dossier-251372/",
+          "publishedAt": "2021-12-16",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-13",
+      "datePrecision": "day",
+      "title": "第二次再審請求被駁回",
+      "detail": "再審法院調查委員會宣告哈達德的第二次再審請求不受理；其律師表示震驚，並稱將訴諸歐洲人權法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Omar Raddad: la justice française rejette la requête en révision",
+          "publisher": "Le360",
+          "url": "https://fr.le360.ma/societe/affaire-omar-raddad-la-justice-francaise-rejette-la-requete-en-revision-268534/",
+          "publishedAt": "2022-10-13",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2024-10-29）後未找到可靠的新司法進展報導；律師2022年表示將訴諸歐洲人權法院，但未能證實是否已實際提出。2026年5月法國電視二台《13h15 le dimanche》播出四集紀錄片《Les secrets de l'affaire Omar Raddad》，僅見於電視節目資訊網站，無法確認是否為新製作或重播，故未列入事件。"
+}

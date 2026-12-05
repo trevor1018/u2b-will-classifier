@@ -1,0 +1,194 @@
+{
+  "id": "yny2_10K4ZU",
+  "caseName": "新亭洞連環事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "首爾警察廳已於2025年11月以DNA比對特定2005年新亭洞兩起殺人案的兇手為已於2015年病逝的大樓管理員，案件以「無公訴權」不移送結案；常被併談的2006年「獵奇兔子」綁架未遂案經警方認定與此人無關，仍未破案。",
+  "events": [
+    {
+      "date": "2005-06-06",
+      "datePrecision": "day",
+      "title": "第一起殺人案",
+      "detail": "一名20多歲女性前往首爾陽川區新亭洞某大樓診所未果，被大樓管理員誘至地下室倉庫遭搶劫、性侵並勒斃，遺體以米袋包裹、繩索綑綁後棄置於小學附近路邊停車場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2005-11-20",
+      "datePrecision": "day",
+      "title": "第二起殺人案",
+      "detail": "約五個月後，一名40多歲女性在同一棟大樓以相同手法遭綁架、性侵並勒斃，遺體以塑膠布與墊子包裹棄置於住宅區停車場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-02",
+      "datePrecision": "month",
+      "title": "兇手另案性侵未遂當場被捕",
+      "detail": "第二起命案約三個月後，該名管理員在同一地點企圖以類似手法性侵時當場被捕，入獄至2009年，但當時未被連結到兩起命案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-05",
+      "datePrecision": "month",
+      "title": "「獵奇兔子」綁架案倖存者逃脫",
+      "detail": "一名女性在新亭站附近遭綁架後從多戶住宅逃出，她作證曾在藏身的二樓樓梯看到貼有「獵奇兔子」貼紙的鞋櫃，此證詞使前兩起命案被合稱為「獵奇兔子殺人事件」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "경찰 '신정동 엽기토끼 살인 사건' 새 첩보 포함해 수사 중",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20200113175942237",
+          "publishedAt": "2020-01-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-28",
+      "datePrecision": "day",
+      "title": "轉為懸案",
+      "detail": "陽川警察署成立38人專案組、發放約9,000份傳單、偵查八年仍未鎖定嫌犯，案件於2013年6月28日轉為未破懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "SBS《想知道真相》報導引發關注",
+      "detail": "SBS節目《그것이 알고 싶다》播出此案，使「獵奇兔子」相關線索重新受到社會關注。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "경찰 '신정동 엽기토끼 살인 사건' 새 첩보 포함해 수사 중",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20200113175942237",
+          "publishedAt": "2020-01-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-07-04",
+      "datePrecision": "day",
+      "title": "日後被特定的嫌犯病逝",
+      "detail": "當時擔任大樓管理員、有同類前科的男子因癌症去世，遺體火化，無法從遺骸或遺物取得DNA。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016",
+      "datePrecision": "year",
+      "title": "懸案專組重啟，驗出混合DNA",
+      "detail": "首爾警方成立懸案專責組，國立科學搜查研究院重新鑑定後，在被害人衣物上驗出無法歸屬單一人的混合DNA。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "確認兩案為同一人所為",
+      "detail": "隨分析技術進步，兩起命案驗出相同基因型，確認為同一連環殺手所為；警方其後將約23萬名相關人士列為偵查對象，採集比對1,500多人的DNA仍無吻合。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-09",
+      "datePrecision": "day",
+      "title": "醫院保存組織檢體DNA吻合",
+      "detail": "警方將範圍擴大至56名已故者，在嫌犯曾就診的醫院找到其石蠟包埋組織檢體，國立科學搜查研究院鑑定結果與現場DNA一致。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-21",
+      "datePrecision": "day",
+      "title": "首爾警察廳宣布特定真兇",
+      "detail": "首爾警察廳廣域搜查團公布，兇手為案發大樓當時的管理員，因嫌犯已死亡，案件以「無公訴權」不移送結案；警方並表示嫌犯2006年5月正在服刑，與「獵奇兔子」案無關。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20년 만에 밝혀진 '신정동 부녀자 연쇄살인' 진범…\"저승까지 추적\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251121_0003412065",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        },
+        {
+          "title": "양천구 연쇄살인범 20년 만에 찾았다...'DNA 일치'",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202511211233431746",
+          "publishedAt": "2025-11-21",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片於2026年1月發布，破案發表（2025年11月）早於影片；影片發布後未找到可靠的新進展報導。嫌犯姓氏各媒體報導不一（뉴시스記為全姓、YTN記為張姓）。影片標題提及的倖存者與貼紙屬2006年「獵奇兔子」綁架案，警方認定與本案兇手無關，據YTN報導該案兇手仍未查明。"
+}

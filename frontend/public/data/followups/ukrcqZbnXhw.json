@@ -1,0 +1,137 @@
+{
+  "id": "ukrcqZbnXhw",
+  "caseName": "女生夜晚獨自在家失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "推定為1984年科羅拉多州格里利市12歲少女喬內爾·馬修斯（Jonelle Matthews）失蹤案；被告史蒂夫·潘基（Steve Pankey）於2022年10月第二次審判被判重罪謀殺與綁架罪成立，處終身監禁（20年後可申請假釋），查無上訴改判的可靠報導。",
+  "events": [
+    {
+      "date": "1984-12-20",
+      "datePrecision": "day",
+      "title": "12歲少女在家中失蹤",
+      "detail": "喬內爾·馬修斯參加聖誕音樂會後，約晚上8點被送回無人的家中，約一小時後父親返家時她已不見蹤影；現場只留下疑似被耙平的雪地足跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Who killed Jonelle Matthews? What her suspected killer said on the witness stand",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jonelle-matthews-murder-kidnapping-steve-pankey-trial-48-hours",
+          "publishedAt": "2022-08-06",
+          "lang": "en"
+        },
+        {
+          "title": "Trial For Steve Pankey, Accused In Jonelle Matthews 1984 Murder, Ends In Mistrial On 3 Charges",
+          "publisher": "CBS Colorado",
+          "url": "https://cbsnews.com/amp/colorado/news/trial-for-steve-pankey-accused-in-jonelle-matthews-1984-murder-ends-in-mistrial",
+          "publishedAt": "2021-11-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-23",
+      "datePrecision": "day",
+      "title": "管線工人意外挖出遺骸",
+      "detail": "韋爾德郡鄉間的管線施工人員挖出人類遺骸，經牙科紀錄比對確認為喬內爾；驗屍顯示頭部有槍傷，案件改列為兇殺案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Who killed Jonelle Matthews? What her suspected killer said on the witness stand",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jonelle-matthews-murder-kidnapping-steve-pankey-trial-48-hours",
+          "publishedAt": "2022-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-09-04",
+      "datePrecision": "day",
+      "title": "警方搜索潘基住所",
+      "detail": "遺骸尋獲約一個月後，當局搜索曾任愛達荷州州長候選人的史蒂夫·潘基位於愛達荷州雙子瀑布市的住所；潘基曾自稱掌握案情並要求豁免起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Timeline: The Jonelle Matthews murder",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/jonelle-matthews-murder-steven-pankey-trial/",
+          "publishedAt": "2022-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-12",
+      "datePrecision": "day",
+      "title": "潘基遭起訴並被捕",
+      "detail": "大陪審團於2020年10月9日起訴潘基，他於10月12日以綁架及一級謀殺罪名被捕，並表示不認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Timeline: The Jonelle Matthews murder",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/pictures/jonelle-matthews-murder-steven-pankey-trial/",
+          "publishedAt": "2022-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-04",
+      "datePrecision": "day",
+      "title": "首次審判部分無效",
+      "detail": "陪審團僅裁定潘基向當局虛假報案罪成立，對兩項一級謀殺及綁架罪無法達成一致，法官就這三項罪名宣告審判無效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Trial For Steve Pankey, Accused In Jonelle Matthews 1984 Murder, Ends In Mistrial On 3 Charges",
+          "publisher": "CBS Colorado",
+          "url": "https://cbsnews.com/amp/colorado/news/trial-for-steve-pankey-accused-in-jonelle-matthews-1984-murder-ends-in-mistrial",
+          "publishedAt": "2021-11-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-01-08",
+      "datePrecision": "day",
+      "title": "CBS《48 Hours》專題播出",
+      "detail": "CBS新聞節目《48 Hours》播出喬內爾案專題，報導潘基出庭作證時承認多年來對案情說謊，以及辯方主張已於2007年死亡的另一名男子才是兇手。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Who killed Jonelle Matthews? What her suspected killer said on the witness stand",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jonelle-matthews-murder-kidnapping-steve-pankey-trial-48-hours",
+          "publishedAt": "2022-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-31",
+      "datePrecision": "day",
+      "title": "重審定罪並判處終身監禁",
+      "detail": "韋爾德郡陪審團在第二次審判中裁定潘基重罪謀殺（felony murder）、二級綁架及虛假報案罪成立，但預謀一級謀殺罪不成立；法官當日判處終身監禁，20年後可申請假釋。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Steve Pankey found guilty in 1984 murder of Jonelle Matthews in second trial",
+          "publisher": "CBS Colorado",
+          "url": "https://www.cbsnews.com/amp/colorado/news/jury-guilty-verdict-steve-pankey-1984-murder-jonelle-matthews",
+          "publishedAt": "2022-10-31",
+          "lang": "en"
+        },
+        {
+          "title": "Former Idaho gubernatorial candidate convicted of killing Colorado girl, 12, who vanished in 1984",
+          "publisher": "NBC News (AP)",
+          "url": "https://www.nbcnews.com/news/us-news/former-idaho-gubernatorial-candidate-convicted-killing-colorado-girl-1-rcna55025",
+          "publishedAt": "2022-11-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV所列1987年有誤；依標題「女生夜晚獨自在家失蹤、34年後真相被意外揭開」與格里利地點，推定為1984年喬內爾·馬修斯案（2019年遺骸意外被發現，相隔約34年半），但未能觀看影片逐一核對。2022年定罪後未找到上訴結果的可靠報導。"
+}

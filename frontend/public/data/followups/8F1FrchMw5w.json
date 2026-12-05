@@ -1,0 +1,174 @@
+{
+  "id": "8F1FrchMw5w",
+  "caseName": "安特衛普鉆石大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主謀李奧納多·諾塔巴托洛（Leonardo Notarbartolo）等四人已於2005年被比利時法院定罪，諾塔巴托洛據報已於2017年服刑期滿獲釋並退居義大利杜林省，被盜鑽石至今大多下落不明；案件近年先後被改編為Prime Video影集及Netflix紀錄片。",
+  "events": [
+    {
+      "date": "2003-02-15",
+      "datePrecision": "day",
+      "title": "安特衛普鑽石中心地下金庫遭盜",
+      "detail": "2003年2月15日至16日週末，竊賊潛入安特衛普鑽石中心大樓地下金庫，撬開160個保險箱中逾123個，盜走估計約1億歐元的原石、拋光鑽石、珠寶等財物，案件於翌週一早上被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court Convicts Four in Antwerp Diamond Center Theft",
+          "publisher": "IDEX Online",
+          "url": "https://idexonline.com/FullArticle?Id=24061",
+          "publishedAt": "2005-05-22",
+          "lang": "en"
+        },
+        {
+          "title": "A Recent History of Diamond Heists",
+          "publisher": "National Geographic",
+          "url": "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief",
+          "publishedAt": "2013-05-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-02-17",
+      "datePrecision": "day",
+      "title": "棄置垃圾成為破案關鍵，主謀隨後被捕",
+      "detail": "2月17日有人在森林中發現被丟棄的垃圾，內有吃剩的薩拉米三明治及印有鑽石中心字樣的信封等並報警；比利時VRT指竊盜集團正是因在維爾福德（Vilvoorde）森林棄置垃圾，其中的名片與超市收據標籤讓警方追查到他們。同月稍後，警方根據垃圾中以其公司名義開立的發票及帶有其DNA的三明治等證據，在安特衛普逮捕從義大利返回的主謀諾塔巴托洛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Megcsinálták a legnagyobb gyémántrablást, aztán egy szalámis szendvicsen elcsúsztak",
+          "publisher": "Telex",
+          "url": "https://telex.hu/kulfold/2023/02/16/az-evszazad-rablasa-evfordulo-antwerpen-gyemant-notarbartolo",
+          "publishedAt": "2023-02-16",
+          "lang": "hu"
+        },
+        {
+          "title": "Bankovervallen en tunnels: ideaal scenario voor Hollywoodfilm, maar het lukt niet altijd",
+          "publisher": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/nl/2019/02/04/bankovervallen-en-tunnels-ideaal-scenario-voor-hollywoodfilm-m/",
+          "publishedAt": "2019-02-04",
+          "lang": "nl"
+        },
+        {
+          "title": "Chi è Leonardo Notarbartolo, il Lupin italiano che ha rubato milioni di euro in diamanti dal caveau più sicuro d'Europa",
+          "publisher": "Forbes Italia",
+          "url": "https://forbes.it/2024/02/16/leonardo-notarbartolo-chi-e-il-ladro-italiano-piu-famoso-di-sempre/",
+          "publishedAt": "2024-02-16",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2005-05",
+      "datePrecision": "month",
+      "title": "比利時法院判處四人有罪",
+      "detail": "比利時法院判處主謀諾塔巴托洛10年徒刑及罰款100萬歐元，共犯Ferdinando Finotto、Elio D'Onorio、Pietro Tavano各判5年徒刑及罰款5,000歐元，四人須共同賠償民事原告450萬歐元；被盜財物未能尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court Convicts Four in Antwerp Diamond Center Theft",
+          "publisher": "IDEX Online",
+          "url": "https://idexonline.com/FullArticle?Id=24061",
+          "publishedAt": "2005-05-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-07-15",
+      "datePrecision": "day",
+      "title": "米蘭警方在諾塔巴托洛車上查獲約一公斤寶石",
+      "detail": "米蘭警方例行截查時，在諾塔巴托洛所乘車輛中查獲分裝成21包、約一公斤的寶石並送驗是否為真鑽；其律師稱這些是合法購入的加工廢料、價值約1萬歐元，且當事人未被逮捕。報道稱其已在比利時服完刑期，但其他來源指他是服刑約四年後獲假釋，說法不一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Milano/ Svolta nelle indagini per lo storico furto al Diamond Center di Anversa. Leonardo Notarbartolo in manette per ricettazione. Sequestrato un chilo di pietre preziose",
+          "publisher": "Blitz Quotidiano",
+          "url": "https://archivio.blitzquotidiano.it/agenzie/milano-svolta-nelle-indagini-per-lo-storico-furto-al-diamond-center-di-anversa-leonardo-notarbartolo-in-manette-per-ricettazione-sequestrato-un-chilo-di-pietre-preziose-58270",
+          "publishedAt": "2009-07-15",
+          "lang": "it"
+        },
+        {
+          "title": "Sai che fine hanno fatto i ladri del più grande furto di diamanti della storia?",
+          "publisher": "Money.it",
+          "url": "https://www.money.it/sai-che-fine-hanno-fatto-ladri-piu-grande-furto-diamanti-storia",
+          "publishedAt": "2025-08-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "諾塔巴托洛逃亡兩年後在巴黎再度被捕",
+      "detail": "據義大利媒體報道，諾塔巴托洛在假釋後逃亡約兩年，於2013年在巴黎被捕並回到獄中服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sai che fine hanno fatto i ladri del più grande furto di diamanti della storia?",
+          "publisher": "Money.it",
+          "url": "https://www.money.it/sai-che-fine-hanno-fatto-ladri-piu-grande-furto-diamanti-storia",
+          "publishedAt": "2025-08-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "datePrecision": "year",
+      "title": "諾塔巴托洛服刑期滿獲釋",
+      "detail": "報道指諾塔巴托洛於2017年服完刑期獲釋，其後退居杜林省過退休生活，以自由之身生活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sai che fine hanno fatto i ladri del più grande furto di diamanti della storia?",
+          "publisher": "Money.it",
+          "url": "https://www.money.it/sai-che-fine-hanno-fatto-ladri-piu-grande-furto-diamanti-storia",
+          "publishedAt": "2025-08-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-13",
+      "datePrecision": "day",
+      "title": "改編影集《Everybody Loves Diamonds》上線",
+      "detail": "以2003年安特衛普劫案為靈感的義大利影集《Everybody Loves Diamonds》於Prime Video上線，由金·羅西·史都華（Kim Rossi Stuart）等主演。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Everybody Loves Diamonds: su Prime la storia (vera) del furto più grande di sempre",
+          "publisher": "Libero Magazine",
+          "url": "https://www.libero.it/magazine/news/everybody-loves-diamonds-su-prime-la-vera-storia-sul-colpo-di-anversa-103704",
+          "publishedAt": "2023-10-13",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-08",
+      "datePrecision": "month",
+      "title": "Netflix紀錄片《Stolen: Heist of the Century》上線",
+      "detail": "改編自《Flawless》一書、由Mark Lewis執導的Netflix紀錄片上線，諾塔巴托洛首度在鏡頭前講述案情並否認自己是主謀，片中由執法人員對其說法進行查核；被盜鑽石至今未尋回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Netflix's latest Antwerp-based diamond heist – what's the story?",
+          "publisher": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/1704573/netflixs-latest-antwerp-based-diamond-heist-whats-the-story",
+          "publishedAt": "2025-08-17",
+          "lang": "en"
+        },
+        {
+          "title": "Cel mai mare jaf de diamante din istorie. Dezvăluiri făcute chiar de creierul operațiunii, într-un documentar pe Netflix",
+          "publisher": "HotNews.ro",
+          "url": "https://hotnews.ro/cel-mai-mare-jaf-de-diamante-din-istorie-dezvaluiri-facute-chiar-de-creierul-operatiunii-intr-un-documentar-pe-netflix-2041940",
+          "publishedAt": "2025-08-10",
+          "lang": "ro"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "2005年判決日依IDEX「週四」推算應為5月19日，保守標為月精度。2009年假釋、2011年歐洲逮捕令、2013年於戴高樂機場被捕等細節多見於維基或非主流網站，僅以Money.it（2025）的年份說法收錄；Blitz Quotidiano 2009年稿稱其服刑六年，與他處不符。Netflix紀錄片確切上線日（搜尋稱2025-08-08）因Netflix頁面無法開啟未採用。Gazet van Antwerpen 2024-05-01專訪未能開啟原文，未收錄。"
+}

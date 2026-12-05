@@ -1,0 +1,215 @@
+{
+  "id": "C4N5djKE4WI",
+  "caseName": "札幌情侶酒店無頭男事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "父親田村修與母親田村浩子的二審均於2026年初在札幌高院獲減刑（分別為徒刑1年緩刑3年、徒刑6個月緩刑2年），兩人據報已上訴最高法院但尚未見判決報道；主嫌田村瑠奈的審判因刑事責任能力爭議進行第二次精神鑑定，截至2026年8月報道仍未排定開審。",
+  "events": [
+    {
+      "date": "2023-07-02",
+      "datePrecision": "day",
+      "title": "薄野飯店發現無頭男屍",
+      "detail": "札幌薄野一間飯店客房內發現男性遺體，頭部遭切斷並被帶走，警方翌日認定為殺人案。死者為來自惠庭市的62歲男性公司職員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        },
+        {
+          "title": "ススキノ殺人　両親側が鑑定医の適性を問題視　意見書を札幌地検に提出",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/983441/",
+          "publishedAt": "2024-03-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-24",
+      "datePrecision": "day",
+      "title": "田村瑠奈與父親田村修被捕，自宅發現頭部",
+      "detail": "警方逮捕29歲的田村瑠奈及其59歲、身為精神科醫師的父親田村修，並在兩人位於札幌市厚別區的住處發現人頭。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-25",
+      "datePrecision": "day",
+      "title": "母親田村浩子被捕",
+      "detail": "母親田村浩子以涉嫌損壞屍體等罪名被捕，報道指父女曾事先購買刀具。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-03",
+      "datePrecision": "month",
+      "title": "一家三口經長期鑑定留置後被起訴",
+      "detail": "札幌地檢在約半年的鑑定留置後起訴三人：瑠奈被控殺人、損壞屍體、領得屍體、遺棄屍體罪；父親被控上述罪名的幫助犯；母親被控幫助遺棄及損壞屍體罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「誰も見ていく人がいない」“ススキノ首狩り殺人”田村瑠奈(30)の祖父が初公判後に告白した“家族への想い”",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/71358",
+          "publishedAt": "2024-06-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-04",
+      "datePrecision": "day",
+      "title": "母親田村浩子首次公審否認起訴內容",
+      "detail": "田村浩子在札幌地方法院首次公審中否認起訴內容。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09",
+      "datePrecision": "month",
+      "title": "瑠奈辯方請求第二次精神鑑定",
+      "detail": "瑠奈的審判以刑事責任能力為爭點，其辯護方向札幌地方法院請求再次進行精神鑑定；報道指當時瑠奈的審判連開始時間都未有眉目。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "《ススキノ首切り事件》ここへきて瑠奈被告が「無罪」になる可能性…2回目の精神鑑定が決定、弁護側の「意図」とは",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/140906",
+          "publishedAt": "2024-11-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-12",
+      "datePrecision": "day",
+      "title": "父親一審判處徒刑1年4個月緩刑4年",
+      "detail": "札幌地方法院裁判員審判認定幫助殺人及幫助領得屍體罪不成立，僅以幫助遺棄及損壞屍體罪判處田村修徒刑1年4個月、緩刑4年（檢方求刑10年）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ススキノ殺人　父親に懲役1年4カ月、執行猶予4年の判決　札幌地裁",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1134024/",
+          "publishedAt": "2025-03-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-07",
+      "datePrecision": "day",
+      "title": "母親一審判處徒刑1年2個月緩刑3年",
+      "detail": "札幌地方法院認定田村浩子構成幫助遺棄屍體等罪，但其參與有限、並不知悉殺人計畫，判處徒刑1年2個月、緩刑3年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ススキノ殺人、母親有罪　関与、限定的と認定　裁判長「今後は正しい接し方を」",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1156658/",
+          "publishedAt": "2025-05-07",
+          "lang": "ja"
+        },
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-27",
+      "datePrecision": "day",
+      "title": "父親二審改判徒刑1年緩刑3年",
+      "detail": "札幌高等法院撤銷一審判決，否定幫助遺棄屍體罪，僅認定幫助損壞屍體罪，改判田村修徒刑1年、緩刑3年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        },
+        {
+          "title": "ススキノ首切り事件から3年 ――「瑠奈ファーストだった」田村修被告が瑠奈誕生前に元同僚に語っていた「意外な言葉」",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/170386",
+          "publishedAt": "2026-08-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "datePrecision": "day",
+      "title": "母親二審減為徒刑6個月緩刑2年",
+      "detail": "札幌高等法院撤銷一審判決，改判田村浩子徒刑6個月、緩刑2年。北海道新聞指二審僅維持幫助損壞屍體罪，現代ビジネス則稱高院認定幫助損壞屍體罪不成立，兩者描述不一。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【記事まとめ】ススキノ殺人　タイムラインで振り返る",
+          "publisher": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1074260/",
+          "publishedAt": "2024-10-18",
+          "lang": "ja"
+        },
+        {
+          "title": "ススキノ首切り事件から3年 ――「瑠奈ファーストだった」田村修被告が瑠奈誕生前に元同僚に語っていた「意外な言葉」",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/170386",
+          "publishedAt": "2026-08-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "datePrecision": "day",
+      "title": "事件滿三年：父母上訴最高法院，瑠奈審判仍無期",
+      "detail": "報道指父母主張無罪並已向最高法院上訴；瑠奈的審判仍未排定，起訴前鑑定雖認為可追究刑責，但目前據報正進行第二次精神鑑定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ススキノ首切り事件から3年 ――「瑠奈ファーストだった」田村修被告が瑠奈誕生前に元同僚に語っていた「意外な言葉」",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/170386",
+          "publishedAt": "2026-08-21",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "北海道新聞時間軸頁面初發於2024-10-18、最後更新於2026年2月，2026年兩項高院判決日期取自該頁。搜尋未找到最高法院上訴結果或瑠奈開審的報道，但北海道新聞標籤頁更新停留於2025年5月，且搜尋額度後期用盡，2026年8月以後的發展可能有遺漏。2023年8月以殺人罪再逮捕（約8月14日）與影片同月，未列入。"
+}

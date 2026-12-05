@@ -1,0 +1,169 @@
+{
+  "id": "NERFEBQTU2I",
+  "caseName": "布萊克街住宅火災案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "繼母Kimberly Sullivan否認全部指控並拒絕認罪協商，相關指控尚未經法院認定，案件預計於2027年初進入陪審團審判，受害者另向州政府提出索賠。",
+  "events": [
+    {
+      "date": "2025-02-17",
+      "datePrecision": "day",
+      "title": "布萊克街住宅起火，受困男子獲救",
+      "detail": "康乃狄克州沃特伯里市Blake Street一處住宅晚間起火，救援人員救出一名嚴重消瘦的32歲男子，身高約175公分、體重僅約70磅。他向警方表示，自己以印表機紙、乾洗手液和打火機在樓上房間縱火，因為「想要自由」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman charged with holding 'severely emaciated' stepson in captivity for 20 years: Cops",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/connecticut-stepmom-charged-holding-severely-emaciated-stepson-captivity-20-years-cops/16015683/",
+          "publishedAt": "2025-03-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-12",
+      "datePrecision": "day",
+      "title": "繼母Kimberly Sullivan被捕",
+      "detail": "警方指男子自約11歲起被繼母囚禁逾20年，長期遭虐待、挨餓與忽視。56歲的Kimberly Sullivan被以一級傷害、二級綁架、一級非法拘禁、虐待及一級魯莽危害等罪名逮捕，保釋金30萬美元；其律師稱指控「完全不實」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman charged with holding 'severely emaciated' stepson in captivity for 20 years: Cops",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/connecticut-stepmom-charged-holding-severely-emaciated-stepson-captivity-20-years-cops/16015683/",
+          "publishedAt": "2025-03-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-28",
+      "datePrecision": "day",
+      "title": "Sullivan當庭不認罪並選擇陪審團審判",
+      "detail": "Sullivan在沃特伯里法院對全部指控表示不認罪，並選擇由陪審團審判，以30萬美元保釋金獲釋候審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman accused of holding stepson captive for 20 years pleads not guilty",
+          "publisher": "ABC7 News",
+          "url": "https://abc7news.com/post/kimberly-sullivan-waterbury-woman-accused-holding-stepson-captive-connecticut-20-years-pleads-not-guilty-court/16107135/",
+          "publishedAt": "2025-03-30",
+          "lang": "en"
+        },
+        {
+          "title": "Waterbury stepmother accused of kidnapping, assault set to enter not guilty plea Friday",
+          "publisher": "New Hampshire Public Radio",
+          "url": "https://www.nhpr.org/2025-03-26/waterbury-stepmother-accused-of-kidnapping-assault-set-to-enter-not-guilty-plea-friday",
+          "publishedAt": "2025-03-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-29",
+      "datePrecision": "day",
+      "title": "兒童家庭服務部公布內部檢討摘要",
+      "detail": "康州兒童與家庭服務部（DCF）表示，1996至2005年間曾接獲6次與該家庭相關的通報並多次家訪，但依當時法規「證據不足」，無法證實指控或將孩子帶離。州議員表示將檢討DCF與在家教育監督相關法規。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Connecticut DCF lacked 'sufficient evidence' to remove boy in Waterbury captivity case",
+          "publisher": "Connecticut Public",
+          "url": "https://www.ctpublic.org/news/investigative/2025-07-29/connecticut-dcf-lacked-sufficient-evidence-to-remove-boy-in-waterbury-captivity-case",
+          "publishedAt": "2025-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-12",
+      "datePrecision": "day",
+      "title": "檢方將罪名升級為兩項一級綁架",
+      "detail": "被捕滿一年時，檢方將原本的二級綁架罪升級為兩項一級綁架罪；法官同時下令解封受害者醫療紀錄供雙方使用。Sullivan持續否認所有指控。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Waterbury stepmom faces upgraded kidnapping charges one year after arrest",
+          "publisher": "WFSB",
+          "url": "https://www.wfsb.com/2026/03/12/waterbury-stepmom-faces-upgraded-kidnapping-charges-one-year-after-arrest/?outputType=amp",
+          "publishedAt": "2026-03-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-29",
+      "datePrecision": "day",
+      "title": "法院提出認罪協商方案",
+      "detail": "法院提出認罪協商方案（報導稱為30年徒刑、緩刑10年，另有說法為緩刑20年，外加5年保護管束），辯護律師稱該方案「不可能接受」，預期案件不會以入獄收場。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Waterbury woman accused of holding her stepson captive plans on rejecting plea offer",
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/waterbury-woman-accused-of-holding-her-stepson-captive-for-two-decades-plans-on-rejecting-plea-offer/3759825/",
+          "publishedAt": "2026-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "datePrecision": "day",
+      "title": "Sullivan拒絕認罪協商，案件將進入審判",
+      "detail": "Sullivan當庭拒絕認罪協商，若綁架、傷害、非法拘禁及虐待等罪名成立，最高可判逾45年。報導指陪審團遴選最快於隔年1月開始、2月開庭，受害者「S」計劃出庭作證；法官駁回辯方撤除電子腳鐐的請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Waterbury kidnapping case: Sullivan rejects plea deal, heads to trial",
+          "publisher": "WFSB",
+          "url": "https://www.wfsb.com/2026/09/04/waterbury-kidnapping-case-sullivan-rejects-plea-deal-heads-trial/",
+          "publishedAt": "2026-09-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "datePrecision": "day",
+      "title": "受害者律師獲准取得DCF內部報告",
+      "detail": "受害者「S」於2026年向州索賠委員會提出索賠，尋求起訴DCF的許可；索賠委員裁定在保密協議下向其律師提供DCF內部報告。此前州資訊自由委員會已認定該報告免予公開，州政府則主張索賠已逾三年時效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "DCF to release internal report to Waterbury captivity victim's lawyers",
+          "publisher": "Connecticut Public",
+          "url": "https://www.ctpublic.org/news/investigative/2026-09-23/dcf-to-release-internal-report-to-waterbury-captivity-victims-lawyers",
+          "publishedAt": "2026-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "datePrecision": "day",
+      "title": "法官審閱機密紀錄，裁定審判前稱「控訴人」",
+      "detail": "法官在辦公室內審閱檢方調取的DCF、沃特伯里公立學校及一處治療機構的機密紀錄，以決定可否用於審判；並批准辯方動議，在陪審團裁決前不得稱「S」為受害者。陪審團遴選排定於1月，雙方11月23日再度出庭。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge reviews confidential records in Waterbury stepmom captivity case",
+          "publisher": "WFSB",
+          "url": "https://www.wfsb.com/2026/10/20/woman-accused-holding-stepson-captive-faces-hearing-today/?outputType=amp",
+          "publishedAt": "2026-10-20",
+          "lang": "en"
+        },
+        {
+          "title": "New court documents shed more light on alleged Kimberly Sullivan captivity case",
+          "publisher": "WFSB",
+          "url": "https://www.wfsb.com/2026/10/21/new-court-documents-shed-more-light-kimberly-sullivan-alleged-captivity-case/",
+          "publishedAt": "2026-10-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV所列年份2025為事件曝光年份，囚禁據稱始於受害者約11歲時。Sullivan至今否認所有指控，案件尚未審判，所有指控均未經法院認定。受害者體重各報導有68磅與70磅之別；認罪協商的緩刑年數在NBC報導中有10年與20年兩種說法。未找到11月23日庭期結果的報導。"
+}

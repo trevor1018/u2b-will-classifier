@@ -1,0 +1,121 @@
+{
+  "id": "kxtJrSKn9gc",
+  "caseName": "彌谷麻衣子事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案為2018年千葉縣柏市妻子遇害案（並非香川縣）；東京高等法院2019年12月維持丈夫有期徒刑15年，並將協助殺人的婆婆改判有期徒刑6年，影片發布後查無新進展。",
+  "events": [
+    {
+      "date": "2018-03-04",
+      "datePrecision": "day",
+      "title": "妻子遭丈夫殺害並埋屍",
+      "detail": "丈夫讓30歲的妻子吃下摻有安眠藥的咖哩後，在柏市路邊停放的車內將她勒死，當天與母親一起把遺體埋進茨城縣取手市老家院子裡預先挖好的坑中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和元年(う)第1251号 殺人，死体遺棄、殺人幇助，死体遺棄被告事件 判決",
+          "publisher": "東京高等裁判所（裁判所ウェブサイト）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89141.pdf",
+          "publishedAt": "2019-12-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-06",
+      "datePrecision": "day",
+      "title": "丈夫報案稱妻子失蹤",
+      "detail": "丈夫向警方報案，聲稱妻子3月4日在車內與他爭吵後於我孫子市下車未歸；警方調閱附近監視器，未發現妻子下車的畫面，遂向他進行任意偵訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "《茨城・取手》母子で嫁の死体を遺棄、マザコン銀行員とモンペア母の悪評",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/12962",
+          "publishedAt": "2018-07-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-18",
+      "datePrecision": "day",
+      "title": "丈夫與母親以棄屍罪嫌被捕",
+      "detail": "千葉縣警柏警察署以棄屍罪嫌逮捕36歲的銀行員丈夫及其63歲母親，遺體在取手市老家院子被尋獲；丈夫供述暗示曾勒死妻子，母親則稱「想保護兒子」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "不明妻か遺体埋める　容疑で男と母逮捕　殺害ほのめかす　千葉県警",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/516226",
+          "publishedAt": "2018-07-19",
+          "lang": "ja"
+        },
+        {
+          "title": "《茨城・取手》母子で嫁の死体を遺棄、マザコン銀行員とモンペア母の悪評",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/12962",
+          "publishedAt": "2018-07-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-28",
+      "datePrecision": "day",
+      "title": "以殺人等罪起訴母子",
+      "detail": "千葉地檢署以殺人及棄屍罪起訴丈夫，母親亦被起訴；報導指出丈夫曾讓妻子吃下摻安眠藥的咖哩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻に睡眠剤入りカレー 殺人などで夫と母親起訴",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/527077",
+          "publishedAt": "2018-08-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-22",
+      "datePrecision": "day",
+      "title": "千葉地方法院國民參審審理",
+      "detail": "千葉地方法院自5月22日起進行國民參審審理，丈夫承認殺人與棄屍，母親承認棄屍但否認協助殺人；5月31日檢方求處丈夫有期徒刑17年、母親有期徒刑6年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "嫁殺害後、母と実家に埋めた男の裁判で明かされた「悪辣な偽装工作」",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/15329",
+          "publishedAt": "2019-06-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-10",
+      "datePrecision": "day",
+      "title": "東京高院二審判決",
+      "detail": "一審判處丈夫有期徒刑15年、母親有期徒刑7年（高於檢方求刑），兩人均上訴；東京高等法院駁回丈夫上訴，並認定一審錯認母親有容許殺人的個人動機，撤銷原判改判母親有期徒刑6年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和元年(う)第1251号 殺人，死体遺棄、殺人幇助，死体遺棄被告事件 判決",
+          "publisher": "東京高等裁判所（裁判所ウェブサイト）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89141.pdf",
+          "publishedAt": "2019-12-10",
+          "lang": "ja"
+        },
+        {
+          "title": "凶行の陰にいびつな結束 柏の妻殺害遺棄 親子控訴、審理行方は",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/607723",
+          "publishedAt": "2019-07-03",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV所列地點（香川縣三豊市）與年份（2005）有誤，實為2018年千葉縣柏市／茨城縣取手市案件；案名「彌谷」為加害人姓氏「弥谷」。一審判決確切日期未能取得可開啟來源（推測為2019年6月），故併入二審事件敘述。未查到是否上訴最高法院的報導。"
+}

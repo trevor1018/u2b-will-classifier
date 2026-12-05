@@ -1,0 +1,214 @@
+{
+  "id": "Bo4c4WnjkRA",
+  "caseName": "JR福知山線脫軌事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "JR西日本歷任四名社長的業務上過失致死傷罪均已無罪定讞；事故車輛保存設施於2025年12月在大阪府吹田市啟用（原則不對外開放），2026年4月25日事故屆滿21週年，遺屬與JR西日本於「祈りの杜」舉行追悼。",
+  "events": [
+    {
+      "date": "2005-04-25",
+      "datePrecision": "day",
+      "title": "福知山線塚口至尼崎間快速列車脫軌",
+      "detail": "上午9時18分左右，7節編成快速列車以約116公里時速駛入限速70公里、半徑304米的右彎，首節車廂向左翻覆並撞上路旁公寓，造成乘客106人及司機共107人死亡、562人受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "概要 | 鉄道 | 運輸安全委員会（RA2007-3-1 西日本旅客鉄道株式会社 福知山線塚口駅～尼崎駅間 列車脱線事故）",
+          "publisher": "運輸安全委員会",
+          "url": "https://jtsb.mlit.go.jp/jtsb/railway/detail.php?id=1682",
+          "publishedAt": "2007-06-28",
+          "lang": "ja"
+        },
+        {
+          "title": "西日本旅客鉄道株式会社福知山線列車脱線事故について",
+          "publisher": "国土交通省",
+          "url": "https://www.mlit.go.jp/fukuchiyama/index.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007-06-28",
+      "datePrecision": "day",
+      "title": "航空・鐵道事故調查委員會公布最終報告",
+      "detail": "報告認定司機煞車過遲，原因可能是擔心受「日勤教育」懲處及思考藉口而分心；並指JR西日本對發生事故或隱瞞者施以日勤教育、懲戒等的司機管理方式可能與事故有關。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "概要 | 鉄道 | 運輸安全委員会（RA2007-3-1 西日本旅客鉄道株式会社 福知山線塚口駅～尼崎駅間 列車脱線事故）",
+          "publisher": "運輸安全委員会",
+          "url": "https://jtsb.mlit.go.jp/jtsb/railway/detail.php?id=1682",
+          "publishedAt": "2007-06-28",
+          "lang": "ja"
+        },
+        {
+          "title": "「次ミスしたら辞めさせられる」運転士の焦り、歯車が狂い始めた事故25分前　尼崎JR脱線、報告書で振り返る",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202304/0016279174.shtml",
+          "publishedAt": "2023-04-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-07",
+      "datePrecision": "month",
+      "title": "神戶地檢起訴前社長山崎正夫",
+      "detail": "神戶地檢以業務上過失致死傷罪在宅起訴JR西日本前社長山崎正夫，為當時唯一被起訴的公司高層。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "尼崎ＪＲ脱線事故　歴代３社長に無罪判決",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/rentoku/ama_dassen/201309/0006374148.shtml",
+          "publishedAt": "2013-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-01-11",
+      "datePrecision": "day",
+      "title": "山崎正夫一審無罪並定讞",
+      "detail": "神戶地方法院判決前社長山崎正夫無罪，檢方未上訴，判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan Railway Chief Not Guilty in 2005 Derailment",
+          "publisher": "Claims Journal（美聯社稿）",
+          "url": "https://amp.claimsjournal.com/news/international/2012/01/12/198740.htm",
+          "publishedAt": "2012-01-12",
+          "lang": "en"
+        },
+        {
+          "title": "尼崎ＪＲ脱線事故　歴代３社長に無罪判決",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/rentoku/ama_dassen/201309/0006374148.shtml",
+          "publishedAt": "2013-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-09-27",
+      "datePrecision": "day",
+      "title": "歷代三社長強制起訴案一審無罪",
+      "detail": "經檢察審查會決議強制起訴的井手正敬、南谷昌二郎兩名前會長及垣內剛前社長，被神戶地方法院以無法預見事故為由判決無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "尼崎ＪＲ脱線事故　歴代３社長に無罪判決",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/rentoku/ama_dassen/201309/0006374148.shtml",
+          "publishedAt": "2013-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-03",
+      "datePrecision": "month",
+      "title": "大阪高等法院維持三社長無罪",
+      "detail": "大阪高等法院維持一審判決，三人仍判無罪，指定律師於同年4月上訴最高法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ＪＲ西歴代３社長の無罪確定へ　尼崎ＪＲ脱線事故",
+          "publisher": "神戸新聞（共同通信）",
+          "url": "https://www.kobe-np.co.jp/rentoku/ama_dassen/201706/0010279842.shtml",
+          "publishedAt": "2017-06-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-06-12",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，三社長無罪定讞",
+      "detail": "最高法院第二小法庭裁定駁回指定律師上訴，認為三人並無指示在事故彎道設置ATS的注意義務，無罪確定，與事故相關的刑事追訴至此全部以無罪告終。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ＪＲ西歴代３社長の無罪確定へ　尼崎ＪＲ脱線事故",
+          "publisher": "神戸新聞（共同通信）",
+          "url": "https://www.kobe-np.co.jp/rentoku/ama_dassen/201706/0010279842.shtml",
+          "publishedAt": "2017-06-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-25",
+      "datePrecision": "day",
+      "title": "事故屆滿20週年追悼慰靈式",
+      "detail": "JR西日本於事故現場追悼設施「祈りの杜」舉行追悼慰靈式，遺屬及相關人士約330人出席，社長長谷川一明致歉並誓言防止再發。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "107人死亡のJR脱線事故から20年　教訓継承へ、誓う再発防止　尼崎の事故現場で追悼慰霊式",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/society/202504/0018911923.shtml",
+          "publishedAt": "2025-04-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-12",
+      "datePrecision": "day",
+      "title": "事故車輛保存設施於吹田市啟用",
+      "detail": "JR西日本在大阪府吹田市社員研修中心旁建成保存全部7節事故車廂的設施，地下層以實物比例重現事故現場；設施原則不公開，當日起為有意參觀的遺屬及傷者導覽，首日有20組37人到訪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "尼崎JR脱線事故の車両保存施設、大阪・吹田に開館　原則非公開、遺族や負傷者らへの案内開始",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/society/202512/0019805554.shtml",
+          "publishedAt": "2025-12-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-02",
+      "datePrecision": "month",
+      "title": "全國31家主要鐵路業者安全負責人參訪保存設施",
+      "detail": "報道指保存設施除遺屬、傷者及當年參與救援的警消人員外，2026年2月亦有國內31家主要鐵路業者的安全管理人員前往參觀，用作傳承事故教訓。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "尼崎ＪＲ脱線、２５日で２１年　保存施設活用し、教訓の継承へ",
+          "publisher": "秋田魁新報",
+          "url": "https://www.sakigake.jp/news/article/20260424CO0087/",
+          "publishedAt": "2026-04-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-25",
+      "datePrecision": "day",
+      "title": "事故屆滿21週年",
+      "detail": "JR西日本於「祈りの杜」舉行追悼慰靈式；事故發生時刻前，上行快速列車緩慢通過事故彎道，乘客在車內合掌默禱。報道指JR西日本逾七成員工為事故後入職，傳承教訓仍是課題。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "あの日に思い、電車内から静かに祈り　尼崎JR脱線事故、発生から21年",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/society/202604/0020283823.shtml",
+          "publishedAt": "2026-04-25",
+          "lang": "ja"
+        },
+        {
+          "title": "尼崎ＪＲ脱線、２５日で２１年　保存施設活用し、教訓の継承へ",
+          "publisher": "秋田魁新報",
+          "url": "https://www.sakigake.jp/news/article/20260424CO0087/",
+          "publishedAt": "2026-04-24",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "傷者人數：國交省2005年資料為549人，運輸安全委員會報告為562人，神戶地檢統計為493人，依統計時點不同。山崎正夫無罪判決日期由美聯社「週三」報道推得（2012-01-11）。秋田魁新報文章可能為共同通信稿但頁面未標示。「祈りの杜」2018年整備一事未能找到可開啟的來源，故未列為事件。"
+}

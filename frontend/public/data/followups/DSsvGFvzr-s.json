@@ -1,0 +1,162 @@
+{
+  "id": "DSsvGFvzr-s",
+  "caseName": "倫敦哈頓花園地下金庫失竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "全案主要成員均已定罪，主謀里德已於2023年9月去世、珀金斯死於2018年；最後落網的「巴索」希德被判10年，並被判約600萬英鎊沒收令（2021年經上訴部分調降）；2016年判刑時法院估計僅約三分之一贓物被追回。",
+  "events": [
+    {
+      "date": "2015-04-03",
+      "datePrecision": "day",
+      "title": "復活節長週末金庫遭竊",
+      "detail": "竊賊在復活節長週末鑽穿哈頓花園保險箱公司金庫牆壁，第一晚（4月3日）行動失敗後再度返回，撬開73個保險箱，贓物估值近1,400萬英鎊；4月6日復活節星期一贓物被轉移。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "R v Collins & others sentencing remarks",
+          "publisher": "Judiciary of England and Wales",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf",
+          "publishedAt": "2016-03-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-09-04",
+      "datePrecision": "day",
+      "title": "三名主犯認罪",
+      "detail": "約翰・肯尼思・柯林斯、丹尼爾・瓊斯與泰倫斯・珀金斯在答辯及案件管理聆訊中承認串謀入屋盜竊罪；伍德、林肯與杜伊爾則其後經陪審團審判定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "R v Collins & others sentencing remarks",
+          "publisher": "Judiciary of England and Wales",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf",
+          "publishedAt": "2016-03-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-09",
+      "datePrecision": "day",
+      "title": "伍利奇刑事法院判刑",
+      "detail": "法官金奇判處柯林斯、瓊斯、珀金斯、林肯各7年徒刑，伍德6年，杜伊爾判緩刑；主謀布萊恩・里德另因健康問題分開判刑6年3個月。法院估計約僅三分之一贓物被追回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "R v Collins & others sentencing remarks",
+          "publisher": "Judiciary of England and Wales",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf",
+          "publishedAt": "2016-03-09",
+          "lang": "en"
+        },
+        {
+          "title": "Hatton Garden heist ringleader Brian 'The Guvnor' Reader dies aged 84 after earning more than £200m from criminal raids",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/hatton-garden-heist-ringleader-brian-reader-dies-aged-84/",
+          "publishedAt": "2024-04-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-30",
+      "datePrecision": "day",
+      "title": "四名主謀被判沒收令共2,750萬英鎊",
+      "detail": "法院判令柯林斯、珀金斯、瓊斯與里德合共償還約2,750萬英鎊，若未償還每人須加刑7年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hatton Garden Heist Ringleaders Must Pay £27.5m Or Serve Seven Years More",
+          "publisher": "HuffPost UK",
+          "url": "https://huffingtonpost.co.uk/entry/hatton-garden-heis_uk_5a71725be4b0a6aa48748523",
+          "publishedAt": "2018-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-02",
+      "datePrecision": "month",
+      "title": "珀金斯死於獄中",
+      "detail": "主謀之一泰瑞・珀金斯在沒收令判決約一週後，死於貝爾馬什監獄牢房。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hatton Garden raid ringleader Terry Perkins dies in prison",
+          "publisher": "Yahoo News UK (The Guardian)",
+          "url": "https://uk.news.yahoo.com/hatton-garden-raid-ringleader-terry-134052861.html",
+          "publishedAt": "2018-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-15",
+      "datePrecision": "day",
+      "title": "「巴索」邁克爾・希德被判10年",
+      "detail": "警方於2018年3月搜查其住處後逮捕的警報專家邁克爾・希德（綽號「巴索」）經陪審團定罪，被判處10年徒刑，他始終否認涉案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hatton Garden Ringleader, 'Basil', Jailed For 10 Years Over £14m Heist",
+          "publisher": "HuffPost UK",
+          "url": "https://huffingtonpost.co.uk/entry/michael-seed-sentenced_uk_5c8bbc5de4b03e83bdc03b07",
+          "publishedAt": "2019-03-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-10",
+      "datePrecision": "month",
+      "title": "希德被判沒收令約600萬英鎊",
+      "detail": "希德被命令償還5,997,684.93英鎊，否則須額外服刑7年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Hatton Garden robber 'Basil' wins reduction in £6m confiscation order",
+          "publisher": "Yahoo News UK (PA)",
+          "url": "https://uk.news.yahoo.com/hatton-garden-robber-basil-wins-103600228.html",
+          "publishedAt": "2021-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-30",
+      "datePrecision": "day",
+      "title": "上訴法院部分調降希德沒收令",
+      "detail": "上訴法院認定沒收令高估逾30萬英鎊，因其中318,386英鎊的珠寶已獲同意由警方出售，故應予扣減，違約加刑期相應減少136天。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Hatton Garden robber 'Basil' wins reduction in £6m confiscation order",
+          "publisher": "Yahoo News UK (PA)",
+          "url": "https://uk.news.yahoo.com/hatton-garden-robber-basil-wins-103600228.html",
+          "publishedAt": "2021-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09",
+      "datePrecision": "month",
+      "title": "主謀里德去世",
+      "detail": "據死亡證明，布萊恩・里德於2023年9月在肯特郡達特福德家中去世，享年84歲，生前罹患結腸癌與前列腺癌；消息直到2024年4月才被披露。他曾因病獲裁定不必因未償還沒收令回監，僅償還其份額的約6%。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Hatton Garden heist ringleader Brian 'The Guvnor' Reader dies aged 84 after earning more than £200m from criminal raids",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/hatton-garden-heist-ringleader-brian-reader-dies-aged-84/",
+          "publishedAt": "2024-04-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "另有報導（GB News）稱希德因刑期計算錯誤於2025年8月12日被誤放、2026年2月5日被送回監獄，並曾於2022年因未償還沒收令被加刑約6至6.5年，但相關頁面無法開啟核實，故未列入時間軸。贓物總值各報導為1,360萬至1,400萬英鎊不等。"
+}

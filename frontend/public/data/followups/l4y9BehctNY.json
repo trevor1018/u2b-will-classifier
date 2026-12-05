@@ -1,0 +1,146 @@
+{
+  "id": "l4y9BehctNY",
+  "caseName": "孟加拉國央行黑客入侵案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "孟加拉刑事調查局（CID）調查近十年，2026年6月據報已將列名64名個人與機構（含前央行總裁阿提烏爾·拉赫曼）的起訴書草案送交總檢察長徵詢意見，但CID否認相關報導，正式起訴書尚未提交法院；孟加拉央行在紐約對菲律賓黎剎商業銀行（RCBC）的民事訴訟仍在進行。",
+  "events": [
+    {
+      "date": "2016-02-04",
+      "datePrecision": "day",
+      "title": "駭客以假轉帳指令從紐約聯儲盜走8100萬美元",
+      "detail": "紐約聯邦準備銀行依看似合法的轉帳指令，將孟加拉央行帳戶中的8100萬美元匯至菲律賓四個帳戶；另一筆2000萬美元匯往斯里蘭卡的轉帳因拼字錯誤被攔下。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bangladesh bank governor resigns after $81m hack",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2016/3/15/bangladesh-bank-governor-resigns-after-81m-hack",
+          "publishedAt": "2016-03-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-15",
+      "datePrecision": "day",
+      "title": "央行總裁阿提烏爾·拉赫曼引咎辭職",
+      "detail": "盜款事件約一個月後才因菲律賓媒體報導曝光，總裁阿提烏爾·拉赫曼因未及時通報財政部長而辭職，由法茲勒·卡比爾接任。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bangladesh bank governor resigns after $81m hack",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2016/3/15/bangladesh-bank-governor-resigns-after-81m-hack",
+          "publishedAt": "2016-03-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-10",
+      "datePrecision": "day",
+      "title": "菲律賓RCBC前分行經理洗錢罪成立",
+      "detail": "馬卡蒂地方法院判決RCBC朱比特街分行前經理瑪雅·德吉托（Maia Deguito）八項洗錢罪成立，每項處四至七年徒刑並須支付逾1.09億美元；贓款曾經假名帳戶轉換為披索後流入賭場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-bank manager convicted over $81-M Bangladesh bank heist",
+          "publisher": "GMA News",
+          "url": "https://www.gmanetwork.com/news/money/content/680925/ex-bank-manager-convicted-over-81-m-bangladesh-bank-heist/story",
+          "publishedAt": "2019-01-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-17",
+      "datePrecision": "day",
+      "title": "美國起訴三名北韓軍方駭客",
+      "detail": "美國司法部在洛杉磯公開起訴書，指控北韓偵察總局的朴振赫（Park Jin-hyok）、全昌赫、金日三人涉及索尼影業入侵及多起銀行竊案等網路犯罪；朴振赫此前已因孟加拉央行竊案被起訴，三人均在北韓，難以歸案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "US charges three North Koreans for major hacks and cyber-thefts",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/2/17/us-charges-three-north-koreans-for-major-hacks-and-cyber-thefts",
+          "publishedAt": "2021-02-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-13",
+      "datePrecision": "day",
+      "title": "紐約州法院駁回RCBC等被告撤案聲請",
+      "detail": "紐約州最高法院（初審）駁回RCBC及六名被告要求撤銷孟加拉央行訴訟的聲請，提及RCBC「蓄意參與」盜取款項，並指示雙方進行調解。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Reserve heist: US court rejects RCBC, 6 others' appeal",
+          "publisher": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/reserve-heist-ny-court-dismisses-rcbc-six-others-appeal-against-bangladesh-bank",
+          "publishedAt": "2023-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-06",
+      "datePrecision": "day",
+      "title": "菲律賓上訴法院維持德吉托洗錢罪判決",
+      "detail": "菲律賓上訴法院第一庭駁回德吉托的上訴，維持馬卡蒂地方法院八項洗錢罪的判決；裁定書於2023年4月公開報導。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court junks convicted bank exec's appeal",
+          "publisher": "The Manila Times（菲律賓通訊社）",
+          "url": "https://manilatimes.net/2023/04/21/news/national/court-junks-convicted-bank-execs-appeal/1888031/amp",
+          "publishedAt": "2023-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "datePrecision": "day",
+      "title": "紐約上訴法院維持孟加拉央行可在紐約起訴RCBC",
+      "detail": "紐約州最高法院第一上訴庭維持初審裁定，允許孟加拉央行在紐約對RCBC及其高層追究8100萬美元竊案的責任。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "NY Supreme Court rules in favour of BB in $81m theft case against RCBC",
+          "publisher": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/ny-supreme-court-rules-favour-bb-81m-theft-case-against-rcbc-803370",
+          "publishedAt": "2024-03-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "起訴書草案據報列名64人，含前總裁拉赫曼",
+      "detail": "媒體報導CID已將近萬頁、列名64名個人與機構（包括前央行總裁阿提烏爾·拉赫曼等10名孟加拉人及RCBC、斯里蘭卡、北韓等外國相關人士）的起訴書草案送交總檢察長辦公室徵詢法律意見；CID隨後聲明相關資訊並非其官員提供，案件仍在調查中。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "CID accuses 64 individuals over BB reserve heist",
+          "publisher": "The Asian Age (Bangladesh)",
+          "url": "https://dailyasianage.com/news/353639/cid-accuses-64-individuals-over-bb-reserve-heist",
+          "publishedAt": "2026-06-19",
+          "lang": "en"
+        },
+        {
+          "title": "CID rejects reports on draft chargesheet in Bangladesh Bank reserve heist case",
+          "publisher": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/cid-rejects-reports-draft-chargesheet-bangladesh-bank-reserve-heist-case-1467091",
+          "publishedAt": "2026-06-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "被盜金額各報導有1.01億美元（含被攔下或追回的斯里蘭卡款項）與8100萬美元兩種說法；TBS 稱已追回3460萬美元，2023年報導則稱僅追回1500萬美元，數字不一。起訴書草案內容據匿名消息來源，CID 公開否認，2026年6月後未找到正式提交法院的報導。美國司法部新聞稿頁面無法開啟，改引 Al Jazeera。"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "1hMMUbt9Clw",
+  "caseName": "尼崎事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主謀角田美代子2012年在拘留所自盡，遭起訴的7名親屬已分別判處有期徒刑15年至無期徒刑確定；影片發布後沒有新的司法進展，僅有事件催生的匿名通報專線屆滿10年，以及2025年以本案為題材的小說出版。",
+  "events": [
+    {
+      "date": "2011-11",
+      "datePrecision": "month",
+      "title": "出租倉庫鐵桶內發現女性遺體",
+      "detail": "兵庫縣尼崎市一處出租倉庫內，發現一名女性遺體被塞在鐵桶中，成為揭開整起事件的開端。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「家族」を乗っ取り暴力と恐怖で支配、8人が連続変死　事件を主導した元被告の女が留置所で自死するまで",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202212/0015885497.shtml",
+          "publishedAt": "2022-12-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "陸續發現多具遺體，確認8人死亡",
+      "detail": "2012年警方在尼崎市民宅地板下及岡山縣港口海中等處陸續尋獲遺體，最終確認共8名男女死亡，至少4個家庭遭角田美代子以暴力與恐懼「接管」而崩壞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「家族」を乗っ取り暴力と恐怖で支配、8人が連続変死　事件を主導した元被告の女が留置所で自死するまで",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202212/0015885497.shtml",
+          "publishedAt": "2022-12-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-12-12",
+      "datePrecision": "day",
+      "title": "主謀角田美代子在拘留所自盡",
+      "detail": "主導事件的角田美代子（時年64歲）在神戶市中央區兵庫縣警本部拘留所內自盡，未及受審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「家族」を乗っ取り暴力と恐怖で支配、8人が連続変死　事件を主導した元被告の女が留置所で自死するまで",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202212/0015885497.shtml",
+          "publishedAt": "2022-12-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-07",
+      "datePrecision": "month",
+      "title": "設立匿名通報專線",
+      "detail": "鑑於鄰居曾目擊異常的集體生活卻未能及早發現，兵庫縣與縣警共同開設可匿名通報的「ひょうご地域安全SOSキャッチ電話相談」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "これ事件につながるかも?を匿名で通報「SOSキャッチ電話」開設10年　尼崎連続変死きっかけ　特殊詐欺事案が増加",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://kobe-np.co.jp/news/sougou/202306/0016521361.shtml",
+          "publishedAt": "2023-06-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-09-16",
+      "datePrecision": "day",
+      "title": "三名親屬各判有期徒刑21年",
+      "detail": "神戶地方法院國民參審審判判處角田三枝子、角田健太郎、鄭賴太郎各有期徒刑21年（求刑30年），法院認定其涉入屬從屬性質，此次國民參審選任期間長達140天，創制度實施以來最長紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "尼崎連続変死　三枝子被告ら３人に懲役２１年　神戸地裁判決",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/jiken_amagasaki/201509/0008400823.shtml",
+          "publishedAt": "2015-09-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-06",
+      "datePrecision": "day",
+      "title": "李正則無期徒刑確定",
+      "detail": "最高法院駁回李正則上訴，其無期徒刑確定；截至當時7名被起訴者中已有5人被判處有期徒刑15至23年確定，鄭賴太郎仍在上訴中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "李被告の無期確定へ　最高裁が上告棄却　尼崎連続変死",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/jiken_amagasaki/201803/0011052678.shtml",
+          "publishedAt": "2018-03-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-27",
+      "datePrecision": "day",
+      "title": "匿名通報專線屆滿10年",
+      "detail": "神戶新聞報導，因本案設立的匿名通報專線即將屆滿10年，每年約受理200至300件諮詢，近年與疑似詐騙電話相關的消費生活諮詢增加。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "これ事件につながるかも?を匿名で通報「SOSキャッチ電話」開設10年　尼崎連続変死きっかけ　特殊詐欺事案が増加",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://kobe-np.co.jp/news/sougou/202306/0016521361.shtml",
+          "publishedAt": "2023-06-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-24",
+      "datePrecision": "day",
+      "title": "以本案為題材的小說《家族》出版",
+      "detail": "作家葉真中顕以尼崎連續離奇死亡事件為題材的長篇小說《家族》出版，描寫被控制者為何無法逃離「擬似家族」；作者表示內容貼近真實事件但並非紀實作品。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「なぜ逃げられなかったのか？」小説の力で迫る「尼崎連続変死事件」 葉真中顕『家族』インタビュー",
+          "publisher": "本の話（文藝春秋）",
+          "url": "https://books.bunshun.jp/articles/-/10445",
+          "publishedAt": "2025-11-06",
+          "lang": "ja"
+        },
+        {
+          "title": "「底が抜けた平成の30年」葉真中顕が語る尼崎連続変死事件と社会の闇",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/83687",
+          "publishedAt": "2025-11-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片後未發現新的司法進展；鄭賴太郎最高法院上訴結果未另行查證（神戶新聞2022年報導稱7名親屬判決均已確定）。TSV所列1986年為角田美代子相關家族糾紛早期時間點的推測，未查證。"
+}

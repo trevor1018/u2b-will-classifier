@@ -1,0 +1,192 @@
+{
+  "id": "wanyA1NfL6I",
+  "caseName": "澳洲雪鎮膠桶案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主犯班廷與華格納仍在服不得假釋的無期徒刑；從犯海登已於2024年假釋並受延長監管令約束，最年輕的共犯弗拉薩基斯則在2026年9月經覆核確認獲有條件假釋，已轉入阿德萊德出獄前中心。",
+  "events": [
+    {
+      "date": "1999-05-20",
+      "datePrecision": "day",
+      "title": "雪鎮舊銀行金庫發現膠桶屍體",
+      "detail": "警方在南澳雪鎮一間廢棄銀行金庫內，發現裝在酸液膠桶中的八具遭肢解遺體；這批發生於1992至1999年間的連環謀殺案因此曝光，翌日三名男子被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Snowtown murders: The grim legacy of trauma endures over decades",
+          "publisher": "The Nightly (AAP)",
+          "url": "https://thenightly.com.au/australia/snowtown-murders-the-grim-legacy-of-trauma-endures-over-decades--c-14722169",
+          "publishedAt": "2024-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Snowtown 'bodies-in-barrel' killer Robert Wagner denied non-parole period",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/snowtown-bodies-in-barrel-killer-robert-wagner-denied-non-parole-period/a2ogd9mp8",
+          "publishedAt": "2019-05-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-07",
+      "datePrecision": "month",
+      "title": "弗拉薩基斯認罪並被判無期徒刑",
+      "detail": "共犯詹姆斯・弗拉薩基斯承認參與其中四宗謀殺，被判無期徒刑、最低服刑26年，並成為指證班廷與華格納的關鍵控方證人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Breaking: Snowtown killer wins parole",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/09/15/breaking-snowtown-killer-to-walk",
+          "publishedAt": "2026-09-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "班廷與華格納被判謀殺罪成立",
+      "detail": "約翰・班廷被判11項謀殺罪成立，羅伯特・華格納被判10項，兩人均被判無期徒刑且不設假釋期；針對第12名死者的謀殺控罪被撤回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Snowtown murders: The grim legacy of trauma endures over decades",
+          "publisher": "The Nightly (AAP)",
+          "url": "https://thenightly.com.au/australia/snowtown-murders-the-grim-legacy-of-trauma-endures-over-decades--c-14722169",
+          "publishedAt": "2024-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Snowtown murderer granted parole after decades in jail",
+          "publisher": "InDaily (AAP)",
+          "url": "https://www.indailysa.com.au/news/just-in/2025/08/06/snowtown-vlassakis-parole",
+          "publishedAt": "2025-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-09",
+      "datePrecision": "day",
+      "title": "華格納申請設定假釋期遭駁回",
+      "detail": "華格納自行向南澳最高法院申請設定不得假釋期，法官帕克駁回申請，稱其為毫無悔意的「冷血殺手」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Snowtown 'bodies-in-barrel' killer Robert Wagner denied non-parole period",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/snowtown-bodies-in-barrel-killer-robert-wagner-denied-non-parole-period/a2ogd9mp8",
+          "publishedAt": "2019-05-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05",
+      "datePrecision": "month",
+      "title": "從犯海登假釋出獄",
+      "detail": "協助藏匿屍體的馬克・海登在服刑約25年後離開阿德萊德出獄前中心，刑期屆滿後改受臨時延長監管令約束。海登當年被判五項協助罪犯罪成立，陪審團未能就謀殺罪達成一致。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Snowtown murders: The grim legacy of trauma endures over decades",
+          "publisher": "The Nightly (AAP)",
+          "url": "https://thenightly.com.au/australia/snowtown-murders-the-grim-legacy-of-trauma-endures-over-decades--c-14722169",
+          "publishedAt": "2024-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Fewer conditions on Snowtown accomplice's freedom",
+          "publisher": "InDaily (AAP)",
+          "url": "https://www.indailysa.com.au/news/just-in/2025/05/28/fewer-conditions-on-snowtown-accomplices-freedom",
+          "publishedAt": "2025-05-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-28",
+      "datePrecision": "day",
+      "title": "法院對海登頒布延長監管令",
+      "detail": "南澳最高法院批准對海登為期18個月的高風險罪犯延長監管令，取消電子腳環與宵禁等部分條件，但保留不得接觸被害人家屬等數十項條件。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Fewer conditions on Snowtown accomplice's freedom",
+          "publisher": "InDaily (AAP)",
+          "url": "https://www.indailysa.com.au/news/just-in/2025/05/28/fewer-conditions-on-snowtown-accomplices-freedom",
+          "publishedAt": "2025-05-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-05",
+      "datePrecision": "day",
+      "title": "假釋委員會批准弗拉薩基斯假釋",
+      "detail": "南澳假釋委員會在弗拉薩基斯最低刑期屆滿之際批准其假釋申請，委員會主席認為他不會對社會構成風險；該決定可在60天內被申請覆核。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Snowtown murderer granted parole after decades in jail",
+          "publisher": "InDaily (AAP)",
+          "url": "https://www.indailysa.com.au/news/just-in/2025/08/06/snowtown-vlassakis-parole",
+          "publishedAt": "2025-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "datePrecision": "month",
+      "title": "覆核專員推翻假釋決定",
+      "detail": "南澳律政司於2025年10月申請覆核，假釋行政覆核專員於12月聽證後推翻假釋委員會的決定；案件其後於2026年1月發回重新審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Breaking: Snowtown killer wins parole",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/09/15/breaking-snowtown-killer-to-walk",
+          "publishedAt": "2026-09-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "datePrecision": "day",
+      "title": "重審確認弗拉薩基斯獲有條件假釋",
+      "detail": "新任覆核專員駁回律政司的申請，確認2025年8月的假釋決定，弗拉薩基斯獲有條件假釋，具體條件由假釋委員會訂定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Breaking: Snowtown killer wins parole",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/09/15/breaking-snowtown-killer-to-walk",
+          "publishedAt": "2026-09-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "datePrecision": "day",
+      "title": "弗拉薩基斯在出獄前中心外現身",
+      "detail": "弗拉薩基斯在假釋於9月23日確定後轉入阿德萊德出獄前中心，最多可在該處停留12個月；媒體拍到他離開中心前往矯正部門辦公室後返回。預計條件包括宵禁、行動限制、藥酒檢測及不得接觸被害人家屬等。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Bodies in the barrels' killer James Vlassakis walks from Adelaide pre-release centre",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/south-australia/bodies-in-the-barrels-killer-james-vlassakis-walks-from-adelaide-pre-release-centre--c-22987529",
+          "publishedAt": "2026-10-08",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "班廷與華格納的確切定罪與判刑日期（一般記載為2003年9月定罪、10月判刑）未能以可開啟的來源核實，故僅標示年份。各來源對死者總數表述略有差異（11或12人），因第12名死者的謀殺控罪被撤回。弗拉薩基斯犯案時年齡各報導分別為18或19歲。"
+}

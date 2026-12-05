@@ -1,0 +1,102 @@
+{
+  "id": "icjbo5i9m-U",
+  "caseName": "日本女大學生午夜失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "推定為2004年茨城大學女學生遇害案（地點在茨城縣，並非千葉）：主嫌菲律賓籍男子2018年被判無期徒刑，另一名共犯2019年返日投案，茨城縣警網頁至2026年仍列為追查第三名共犯中，影片發布後未見新的司法進展報導。",
+  "events": [
+    {
+      "date": "2004-01-31",
+      "datePrecision": "day",
+      "title": "女大學生深夜外出後遇害",
+      "detail": "茨城大學農學部二年級的21歲女學生，1月30日深夜約午夜時分離開阿見町的住處，約9小時後被發現陳屍於約6公里外美浦村清明川河口附近，她的自行車則在土浦市被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "美浦村舟子地内における女性被害殺人・死体遺棄事件",
+          "publisher": "茨城県警察",
+          "url": "https://www.pref.ibaraki.jp/kenkei/a04_jiken/atrocious_crime/heisei16/miho.html",
+          "lang": "ja"
+        },
+        {
+          "title": "Filipino national handed life term over '04 slaying of woman in Ibaraki",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/?p=126745",
+          "publishedAt": "2018-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-09",
+      "datePrecision": "month",
+      "title": "13年後憑DNA逮捕菲律賓籍男子",
+      "detail": "警方比對死者手上採得微物的DNA，逮捕當年在美浦村工廠工作的菲律賓籍男子；另兩名共犯已於2007年離開日本，被列入國際刑警組織通緝名單。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Filipino gets life for 2004 rape and murder of student in Japan",
+          "publisher": "Asia Times",
+          "url": "https://asiatimes.com/2018/08/filipino-gets-life-for-2004-rape-and-murder-of-student-in-japan/",
+          "publishedAt": "2018-08-01",
+          "lang": "en"
+        },
+        {
+          "title": "Filipino national handed life term over '04 slaying of woman in Ibaraki",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/?p=126745",
+          "publishedAt": "2018-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-25",
+      "datePrecision": "day",
+      "title": "水戶地方法院判處無期徒刑",
+      "detail": "主嫌於7月18日開庭時認罪，水戶地方法院認定他與兩名共犯綁架、性侵並殺害被害人，殺意強烈，判處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Filipino gets life for 2004 rape and murder of student in Japan",
+          "publisher": "Asia Times",
+          "url": "https://asiatimes.com/2018/08/filipino-gets-life-for-2004-rape-and-murder-of-student-in-japan/",
+          "publishedAt": "2018-08-01",
+          "lang": "en"
+        },
+        {
+          "title": "Filipino national handed life term over '04 slaying of woman in Ibaraki",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/?p=126745",
+          "publishedAt": "2018-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-24",
+      "datePrecision": "day",
+      "title": "第二名共犯自菲律賓返日投案",
+      "detail": "案發時未成年的另一名菲律賓籍嫌犯在國際刑警人員陪同下由馬尼拉搭機抵達成田機場後被捕；第三名嫌犯身分未公開，據報仍藏匿於菲律賓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Filipino to face rape, murder charges in Japan",
+          "publisher": "The Manila Times",
+          "url": "https://manilatimes.net/filipino-to-face-rape-murder-charges-in-japan/501412",
+          "publishedAt": "2019-01-24",
+          "lang": "en"
+        },
+        {
+          "title": "Second Filipino surrenders for 2004 rape-murder in Japan",
+          "publisher": "Asia Times",
+          "url": "https://asiatimes.com/?p=305371",
+          "publishedAt": "2019-01-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片說明（大二女生午夜出門會友、留下紙條、13年後破案）推定為2004年茨城大學女學生遇害案；TSV所列千葉市多部田町及2008年與此不符，且未找到千葉相符案件。東京高院2019年1月維持無期徒刑的報導（Japan Times）無法開啟，未列為事件；第二名嫌犯的起訴與判決結果查無可開啟的可靠來源。Tokyo Reporter為英文社會新聞網站，已以Asia Times交叉佐證。"
+}

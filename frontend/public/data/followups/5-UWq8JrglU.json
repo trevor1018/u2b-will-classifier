@@ -1,0 +1,89 @@
+{
+  "id": "5-UWq8JrglU",
+  "caseName": "澳州竪井洞潛事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1973年南澳甘比爾山附近「豎井」（The Shaft）天坑潛水事故造成四人死亡，事故促成澳洲洞穴潛水員協會成立；該天坑位於私人農地，現僅開放給合格潛水員，影片發布後未見新的相關報導。",
+  "events": [
+    {
+      "date": "1973",
+      "datePrecision": "year",
+      "title": "四名潛水員在豎井天坑罹難",
+      "detail": "南澳甘比爾山（Mount Gambier）以南農場內的「豎井」天坑發生潛水事故，四人失蹤罹難。這座天坑是當地已知最深、最暗的天坑，深度超過120公尺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Underwater world",
+          "publisher": "ABC News（Australia）",
+          "url": "https://www.abc.net.au/news/2022-01-08/sinkholes-of-south-australia-limestone-coast/100701716",
+          "publishedAt": "2022-01-08",
+          "lang": "en"
+        },
+        {
+          "title": "Cave divers flock to South Australian farms to explore what lies beneath",
+          "publisher": "ABC News（Australia）",
+          "url": "https://www.abc.net.au/news/2015-06-19/cave-divers-flock-south-australian-farms-what-lies-beneath/6558140",
+          "publishedAt": "2015-06-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "datePrecision": "year",
+      "title": "澳洲洞穴潛水員協會成立",
+      "detail": "1960年代末至1970年代初甘比爾山一帶天坑接連發生潛水死亡事故，引發輿論反彈；潛水愛好者於1973年成立澳洲洞穴潛水員協會（CDAA），以自律與培訓制度取代禁潛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thai cave rescue diver Richard Harris back in the water teaching art of rescue",
+          "publisher": "ABC News（Australia）",
+          "url": "https://www.abc.net.au/news/2018-11-07/thai-cave-diver-back-in-the-water-teaching-art-of-rescue/10468574",
+          "publishedAt": "2018-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "Underwater world",
+          "publisher": "ABC News（Australia）",
+          "url": "https://www.abc.net.au/news/2022-01-08/sinkholes-of-south-australia-limestone-coast/100701716",
+          "publishedAt": "2022-01-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "豎井仍開放合格潛水員",
+      "detail": "報導指出，豎井位於當地酪農場內，地主家族曾試圖填平未果，現仍開放給具資格的潛水員；CDAA成立並推行訓練標準後，當地約40年間僅發生五起死亡事故。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cave divers flock to South Australian farms to explore what lies beneath",
+          "publisher": "ABC News（Australia）",
+          "url": "https://www.abc.net.au/news/2015-06-19/cave-divers-flock-south-australian-farms-what-lies-beneath/6558140",
+          "publishedAt": "2015-06-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-03",
+      "datePrecision": "day",
+      "title": "CDAA於甘比爾山舉行50週年大會",
+      "detail": "澳洲洞穴潛水員協會於11月3日至5日在甘比爾山舉行成立50週年全國大會。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Researchers and cave divers bring megafauna secrets to the surface to explore causes for their extinction",
+          "publisher": "Griffith University（EurekAlert!）",
+          "url": "https://www.eurekalert.org/news-releases/1008446",
+          "publishedAt": "2023-11-18",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "事故確切日期（多數資料記為1973年5月28日）、八名潛水員中四人生還、遺體於1974年1月至4月間陸續尋回等細節，僅見於維基百科及潛水愛好者網站，可靠新聞來源未載明，故未列為獨立事件。2025年11月附近Tank Cave的潛水死亡事故與本案無關。"
+}

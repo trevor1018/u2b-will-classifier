@@ -1,0 +1,155 @@
+{
+  "id": "_yIrJCqZy_M",
+  "caseName": "帕里亞海底管道事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "針對Paria公司、LMCS及相關主管的15項職安法指控因樞密院六個月時效判決而懸而未決，治安法官預定2026年12月11日就時效問題裁決；遇難潛水員家屬的民事過失訴訟仍在進行中。",
+  "events": [
+    {
+      "date": "2022-02-25",
+      "datePrecision": "day",
+      "title": "五名潛水員被吸入海底輸油管",
+      "detail": "千里達國營Paria燃料貿易公司位於Pointe-a-Pierre的設施進行海底維修時，承包商LMCS的五名潛水員被吸入一條30吋輸油管，四人罹難，僅Christopher Boodram生還。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Paria, LMCS officials deny 15 charges in diving tragedy",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/paria-lmcs-officials-deny-15-charges-in-diving-tragedy-6.2.2105579.f2897cada6",
+          "publishedAt": "2024-09-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-28",
+      "datePrecision": "day",
+      "title": "尋獲罹難者遺體",
+      "detail": "Kazim Ali Jr、Yusuf Henry及Fyzal Kurban三人的遺體於2月28日尋獲，Rishi Nagassar的遺體則於隔日打撈出水。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court to decide if OSH Paria diving tragedy case will continue",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/court-to-decide-if-osh-paria-diving-tragedy-case-will-continue-6.2.2420836.4041ac07ce",
+          "publishedAt": "2025-10-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-19",
+      "datePrecision": "day",
+      "title": "調查委員會報告提交國會，建議追究過失殺人",
+      "detail": "由英國御用大律師Jerome Lynch主持的調查委員會380頁報告由能源部長提交國會，認定Paria的過失構成重大過失，建議檢察總長考慮以「企業過失殺人」起訴Paria；內閣決定將報告轉交檢察總長辦公室。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Trinidad company should be charged with manslaughter over diver deaths – CoE",
+          "publisher": "Stabroek News",
+          "url": "https://stabroeknews.com/2024/01/20/news/regional/trinidad-company-should-be-charged-with-manslaughter-over-diver-deaths-coe",
+          "publishedAt": "2024-01-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-10",
+      "datePrecision": "day",
+      "title": "檢察總長要求警方展開刑事調查",
+      "detail": "檢察總長Roger Gaspard認定唯一可能的非規範性刑事罪名為重大過失殺人，於5月10日致函警察總監要求立案調查（7月底對外公布），警方隨後指派主辦調查官。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DPP advises criminal probe of Paria diving tragedy",
+          "publisher": "Trinidad Guardian",
+          "url": "https://guardian.co.tt/news/dpp-advises-criminal-probe-of-paria-diving-tragedy-6.2.2066770.52a70a6116",
+          "publishedAt": "2024-07-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-11",
+      "datePrecision": "day",
+      "title": "Paria、LMCS及三名主管否認15項職安法指控",
+      "detail": "職業安全與健康局於2024年稍早對Paria、LMCS、Paria總經理Mushtaq Mohammed、碼頭營運經理Collin Piper及LMCS董事Kazim Ali Snr提出共15項職安法指控，被告在第二次出庭時全部表示不認罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Paria, LMCS officials deny 15 charges in diving tragedy",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/paria-lmcs-officials-deny-15-charges-in-diving-tragedy-6.2.2105579.f2897cada6",
+          "publishedAt": "2024-09-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-16",
+      "datePrecision": "day",
+      "title": "樞密院裁定職安法起訴須在六個月內提出",
+      "detail": "英國樞密院在另一宗案件中裁定，職安法起訴須在主管機關知悉違規後六個月內提出，使Paria案的指控因可能逾時而面臨存廢問題，治安法官要求各方就時效問題提交意見。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court to decide if OSH Paria diving tragedy case will continue",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/court-to-decide-if-osh-paria-diving-tragedy-case-will-continue-6.2.2420836.4041ac07ce",
+          "publishedAt": "2025-10-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-01",
+      "datePrecision": "month",
+      "title": "政府向每戶罹難者家屬支付百萬元恩恤金",
+      "detail": "政府在不承認責任的前提下，向每名潛水員的家屬支付100萬千里達元的恩恤金。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "High Court halts workmen's compensation claim over Paria diving tragedy",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/high-court-halts-workmens-compensation-claim-over-paria-diving-tragedy-6.2.2548277.213d38d52d",
+          "publishedAt": "2026-03-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "高等法院暫停勞工賠償求償案",
+      "detail": "高等法院應LMCS請求，暫停Fyzal Kurban遺孀提出的勞工賠償求償，理由是Boodram及Nagassar家屬對LMCS與Paria的過失訴訟仍在審理，宜待過失訴訟判決後再處理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "High Court halts workmen's compensation claim over Paria diving tragedy",
+          "publisher": "Trinidad Guardian",
+          "url": "https://www.guardian.co.tt/news/high-court-halts-workmens-compensation-claim-over-paria-diving-tragedy-6.2.2548277.213d38d52d",
+          "publishedAt": "2026-03-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "職安法起訴仍懸而未決，延至12月裁決",
+      "detail": "事發逾四年後，職安法起訴的存廢仍未定；爭點在於六個月時效應自2022年事發或2024年1月調查報告起算。Paria新任律師改主張撤銷指控，案件延至12月11日，由資深治安法官裁決或進一步釐清。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Paria divers' prosecutions in limbo over six-month time limit",
+          "publisher": "Trinidad Guardian",
+          "url": "https://guardian.co.tt/news/paria-divers-prosecutions-in-limbo-over-sixmonth-time-limit-6.2.2646282.8d21d6a885",
+          "publishedAt": "2026-08-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "事發日期多數來源為2022年2月25日，Stabroek News轉載的報導作2月26日。警方的重大過失殺人調查結果未見報導。Trinidad Express與Newsday部分頁面因連線問題（429/DNS）無法開啟，未引用。8月15日報導日期取自網頁日期標記。"
+}

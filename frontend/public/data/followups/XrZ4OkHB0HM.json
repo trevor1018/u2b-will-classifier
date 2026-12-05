@@ -1,0 +1,98 @@
+{
+  "id": "XrZ4OkHB0HM",
+  "caseName": "神奈川鋼琴噪音殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手死刑判決已於1977年確定，至今未見執行的公開報導，其目前是否在世亦未見可靠報導；2023年有精神科醫師受團體委託重新鑑定，認為其行為時及撤回上訴時欠缺辨識能力。",
+  "events": [
+    {
+      "date": "1974-08-28",
+      "datePrecision": "day",
+      "title": "平塚縣營住宅母女三人遇害",
+      "detail": "神奈川縣平塚市一處縣營住宅中，住在4樓的46歲無業男子以樓下鋼琴聲吵鬧為由，持事先購買的菜刀闖入3樓住戶家中，刺殺33歲母親及8歲、4歲的兩個女兒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "神奈川の団地で母と女児2人がメッタ刺しに…「住人間の悲劇の騒音トラブル」が注目され続けているワケ",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/165969",
+          "publishedAt": "2026-04-08",
+          "lang": "ja"
+        },
+        {
+          "title": "騒音トラブルで起きた最も悲惨な事件とは？ ちなみに、ピアノ殺人事件ではありません",
+          "publisher": "Yahoo!ニュース エキスパート（橋本典久）",
+          "url": "https://news.yahoo.co.jp/expert/articles/8afd6dd86042d6407300e449a6977fcd53168af2",
+          "publishedAt": "2021-12-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1974-08-31",
+      "datePrecision": "day",
+      "title": "兇手逃亡三天後投案",
+      "detail": "兇手犯案後騎機車逃離，在外露宿約三天後，於8月31日深夜向平塚警察署投案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "神奈川の団地で母と女児2人がメッタ刺しに…「住人間の悲劇の騒音トラブル」が注目され続けているワケ",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/165969",
+          "publishedAt": "2026-04-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1975",
+      "datePrecision": "year",
+      "title": "橫濱地方法院小田原支部判處死刑",
+      "detail": "一審橫濱地方法院小田原支部於1975年判處被告死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "騒音トラブルで起きた最も悲惨な事件とは？ ちなみに、ピアノ殺人事件ではありません",
+          "publisher": "Yahoo!ニュース エキスパート（橋本典久）",
+          "url": "https://news.yahoo.co.jp/expert/articles/8afd6dd86042d6407300e449a6977fcd53168af2",
+          "publishedAt": "2021-12-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1977",
+      "datePrecision": "year",
+      "title": "被告自行撤回上訴，死刑確定",
+      "detail": "兩年後東京高等法院二審審理期間，被告自行撤回上訴，死刑判決因而確定。此後長年未見執行的公開報導。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "騒音トラブルで起きた最も悲惨な事件とは？ ちなみに、ピアノ殺人事件ではありません",
+          "publisher": "Yahoo!ニュース エキスパート（橋本典久）",
+          "url": "https://news.yahoo.co.jp/expert/articles/8afd6dd86042d6407300e449a6977fcd53168af2",
+          "publishedAt": "2021-12-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-10",
+      "datePrecision": "day",
+      "title": "精神科醫師發表重新鑑定結論",
+      "detail": "精神科醫師小出將則撰文指出，他受某團體以「重大人權問題遭擱置」為由委託，依審判紀錄重新進行精神鑑定；因死刑犯已九十多歲，未能當面鑑定。他認為被告犯案時患有與思覺失調症同等嚴重的妄想性障礙，犯案時及撤回上訴時均欠缺辨識是非的能力。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "狂気の「ピアノ殺人」はなぜ起きたか 半世紀後、精神鑑定した医師が記す",
+          "publisher": "Forbes JAPAN",
+          "url": "https://forbesjapan.com/articles/detail/67736",
+          "publishedAt": "2023-12-10",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "網路資料多稱兇手為大濱（大浜）松三，但已開啟的引用來源未載其真名（現代ビジネス使用化名）。一審宣判與上訴撤回的確切日期（網路常見1975年10月20日、1977年4月）未能以可靠來源確認，故以年份標示。未找到可靠來源確認其目前是否在世及最新年齡；多數網站稱其為日本最高齡死刑犯，但未經官方或主要媒體證實。重新鑑定的委託團體名稱及是否用於再審請求等法律程序，來源未說明。"
+}

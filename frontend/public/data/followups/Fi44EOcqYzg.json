@@ -1,0 +1,169 @@
+{
+  "id": "Fi44EOcqYzg",
+  "caseName": "新米爾福德卡爾謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "蒙冤的亨寧（Shawn Henning）與伯奇（Ralph Birch）已獲平反，並先後與康乃狄克州（共2,520萬美元）及新米爾福德鎮達成和解或獲陪審團判賠，相關民事訴訟大致落幕。",
+  "events": [
+    {
+      "date": "1985-12-01",
+      "datePrecision": "day",
+      "title": "65歲老翁卡爾遇害",
+      "detail": "65歲的埃弗雷特・卡爾（Everett Carr）在康乃狄克州新米爾福德的家中遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Connecticut agrees to a $25 million settlement in the Henry Lee evidence fabrication case",
+          "publisher": "Connecticut Public（Associated Press）",
+          "url": "https://www.ctpublic.org/news/2023-09-20/connecticut-agrees-to-a-25-million-settlement-in-the-henry-lee-evidence-fabrication-case",
+          "publishedAt": "2023-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989",
+      "datePrecision": "year",
+      "title": "兩名少年被判謀殺罪",
+      "detail": "當時仍是青少年的亨寧與伯奇被判謀殺罪；定罪部分依據李昌鈺關於浴室毛巾上有疑似血跡的證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "CT could be liable for $60M after ruling in case involving Henry Lee",
+          "publisher": "CT Mirror",
+          "url": "https://ctmirror.org/2023/07/26/ct-murder-henry-lee-liable-everett-carr-mark-henning-ralph-birch-fabricate-evidence/",
+          "publishedAt": "2023-07-26",
+          "lang": "en"
+        },
+        {
+          "title": "Jury awards $5.7 million to man who was wrongfully convicted",
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/jury-awards-5-7-million-to-man-who-was-wrongfully-convicted/3524071/",
+          "publishedAt": "2025-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "州最高法院推翻定罪",
+      "detail": "康乃狄克州最高法院推翻兩人的定罪並下令重審，理由之一是李昌鈺就毛巾血跡所作的不實證詞；其後毛巾檢測證實並無血跡，檢方最終撤回謀殺指控。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "CT could be liable for $60M after ruling in case involving Henry Lee",
+          "publisher": "CT Mirror",
+          "url": "https://ctmirror.org/2023/07/26/ct-murder-henry-lee-liable-everett-carr-mark-henning-ralph-birch-fabricate-evidence/",
+          "publishedAt": "2023-07-26",
+          "lang": "en"
+        },
+        {
+          "title": "Man wrongfully convicted as a teen settles with New Milford for $2.5 million",
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/man-wrongfully-convicted-as-a-teen-settles-with-new-milford-for-2-5-million/3432572/",
+          "publishedAt": "2024-11-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07",
+      "datePrecision": "month",
+      "title": "聯邦法官裁定李昌鈺須負個人責任",
+      "detail": "聯邦地區法官維克多・博爾登（Victor Bolden）裁定，無證據顯示李昌鈺曾對該毛巾做過血跡檢測，判定他須就捏造證據負個人責任；州檢察長辦公室表示將上訴並為李昌鈺提供補償擔保。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "CT could be liable for $60M after ruling in case involving Henry Lee",
+          "publisher": "CT Mirror",
+          "url": "https://ctmirror.org/2023/07/26/ct-murder-henry-lee-liable-everett-carr-mark-henning-ralph-birch-fabricate-evidence/",
+          "publishedAt": "2023-07-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-19",
+      "datePrecision": "day",
+      "title": "州政府同意2,520萬美元和解",
+      "detail": "康乃狄克州檢察長同意以2,520萬美元與兩人和解，每人各得1,260萬美元，但仍須州議會批准。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Connecticut agrees to a $25 million settlement in the Henry Lee evidence fabrication case",
+          "publisher": "Connecticut Public（Associated Press）",
+          "url": "https://www.ctpublic.org/news/2023-09-20/connecticut-agrees-to-a-25-million-settlement-in-the-henry-lee-evidence-fabrication-case",
+          "publishedAt": "2023-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-01",
+      "datePrecision": "day",
+      "title": "州議會司法委員會通過和解",
+      "detail": "康乃狄克州議會司法委員會一致通過總額2,520萬美元的兩項和解案；若全院30天內未表決即自動生效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Legislature approves multi-million-dollar settlements for wrongful convictions",
+          "publisher": "NBC Connecticut",
+          "url": "https://nbcconnecticut.com/news/local/legislature-approves-multi-million-dollar-settlements-for-wrongful-convictions/3232185/",
+          "publishedAt": "2024-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-12",
+      "datePrecision": "day",
+      "title": "亨寧與新米爾福德鎮和解",
+      "detail": "新米爾福德鎮議會在特別會議上通過與亨寧的250萬美元和解；伯奇對該鎮的訴訟則排定隔年3月開審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Man wrongfully convicted as a teen settles with New Milford for $2.5 million",
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/man-wrongfully-convicted-as-a-teen-settles-with-new-milford-for-2-5-million/3432572/",
+          "publishedAt": "2024-11-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "陪審團判賠伯奇570萬美元",
+      "detail": "聯邦陪審團認定已故新米爾福德警探大衛・修特（David Shortt）有普通法上的過失，判賠伯奇570萬美元，但認定兩名警探未侵害其公平審判權。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jury awards $5.7 million to man who was wrongfully convicted",
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/jury-awards-5-7-million-to-man-who-was-wrongfully-convicted/3524071/",
+          "publishedAt": "2025-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-21",
+      "datePrecision": "day",
+      "title": "鎮長表示評估支付方案",
+      "detail": "新米爾福德鎮長皮特・巴斯（Pete Bass）受訪表示，鎮方正評估各種選項與資源，以將判賠對納稅人的衝擊降到最低。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mayor Bass on the Future of New Milford's Wrongful Murder Conviction Case",
+          "publisher": "i95 ROCK（Townsquare Media）",
+          "url": "https://i95rock.com/mayor-bass-on-the-future-of-new-milfords-wrongful-murder-conviction-case/",
+          "publishedAt": "2025-03-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "法律媒體Law360報導法官其後加計約200萬美元利息使伯奇判賠總額約770萬美元、鎮方曾聲請撤銷判決，另有轉述稱鎮方於2025年6月通過約766萬美元的支付案，但這些來源因付費牆或屬部落格轉述而無法開啟核實，未列入事件。李昌鈺責任裁定的上訴結果未見報導，州政府和解後該部分訴訟應已終結。"
+}

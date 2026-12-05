@@ -1,0 +1,178 @@
+{
+  "id": "DI3BU4vQXP8",
+  "caseName": "義大利熔爐謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "姪子賈科莫·博佐利（Giacomo Bozzoli）的無期徒刑已於2024年定讞並在獄中服刑，其向歐洲人權法院提出的申訴已通過受理審查；被控共犯的熔爐工人奧斯卡·馬吉（Oscar Maggi）於2025年12月一審獲判無罪，馬里奧·博佐利的遺體至今未尋獲。",
+  "events": [
+    {
+      "date": "2015-10-08",
+      "datePrecision": "day",
+      "title": "鑄造廠老闆馬里奧·博佐利失蹤",
+      "detail": "布雷西亞省馬爾凱諾（Marcheno）家族鑄造廠的共同老闆馬里奧·博佐利，當晚約19時被看見走向公司更衣室，19時15分左右致電妻子後便下落不明，車輛與衣物都留在廠內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Le storie intorno alla lunga inchiesta sull'omicidio di Mario Bozzoli",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2024/07/03/inchiesta-omicidio-mario-bozzoli/",
+          "publishedAt": "2024-07-03",
+          "lang": "it"
+        },
+        {
+          "title": "La scomparsa, la fonderia e il maialino: tutte le tappe dell'omicidio di Mario Bozzoli",
+          "publisher": "il Giornale",
+          "url": "https://www.ilgiornale.it/news/cronaca-nera/scomparsa-fonderia-suicidio-maialino-tappa-tappa-giustizia-l-2341860.html",
+          "publishedAt": "2024-07-02",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2015-10-18",
+      "datePrecision": "day",
+      "title": "熔爐工人吉拉爾迪尼服氰化物身亡",
+      "detail": "失蹤案六天後離家的熔爐工人朱塞佩·吉拉爾迪尼（Giuseppe Ghirardini）被發現陳屍於瓦爾卡莫尼卡蓬泰迪萊尼奧上方的溪邊，胃中發現氰化物膠囊。檢方曾以教唆自殺調查賈科莫與亞歷克斯·博佐利兄弟，後予以簽結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Le storie intorno alla lunga inchiesta sull'omicidio di Mario Bozzoli",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2024/07/03/inchiesta-omicidio-mario-bozzoli/",
+          "publishedAt": "2024-07-03",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-27",
+      "datePrecision": "day",
+      "title": "法院下令以小豬進行熔爐實驗",
+      "detail": "審理期間，布雷西亞重罪法院下令將一隻13公斤的小豬放入另一間鑄造廠的熔爐，以模擬人體在約900°C下的變化；此實驗成為「遺體在熔爐中被銷毀」說法的重要依據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La lunga storia dell'omicidio nella fonderia",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/02/01/omicidio-fonderia-marcheno-indagini/",
+          "publishedAt": "2026-02-01",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-30",
+      "datePrecision": "day",
+      "title": "一審判處姪子賈科莫無期徒刑",
+      "detail": "布雷西亞重罪法院以預謀殺人及毀損屍體罪判處姪子賈科莫·博佐利無期徒刑，並將工人奧斯卡·馬吉、另一名員工及其弟亞歷克斯的相關資料移送檢方，評估偽證等罪嫌。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Uccise lo zio nella fonderia\". Ergastolo al nipote di Bozzoli: distrusse il corpo",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/marcheno-mario-bozzoli-61bb1b63",
+          "publishedAt": "2022-10-01",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-17",
+      "datePrecision": "day",
+      "title": "二審維持無期徒刑",
+      "detail": "布雷西亞重罪上訴法院經約八小時評議，維持賈科莫·博佐利無期徒刑及十二個月日間隔離的判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio di Marcheno: confermato in Appello l'ergastolo per Giacomo, il nipote di Mario Bozzoli",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/omicidio-di-marcheno-confermato-in-appello-lergastolo-per-giacomo-il-nipote-di-mario-bozzoli-i5eg6smb",
+          "publishedAt": "2023-11-17",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-01",
+      "datePrecision": "day",
+      "title": "最高法院定讞，賈科莫隨即潛逃",
+      "detail": "義大利最高法院駁回上訴，無期徒刑定讞；憲兵前往其加爾達湖畔住處執行逮捕時人已不在，他事前帶著伴侶與兒子離開義大利。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gettato nella fonderia di famiglia, la Cassazione: ergastolo al nipote. Ma è irreperibile, caccia all'uomo",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/mario-giacomo-bozzoli-7b08caa9",
+          "publishedAt": "2024-07-01",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-11",
+      "datePrecision": "day",
+      "title": "潛逃11天後在自家別墅落網",
+      "detail": "憲兵在索亞諾（Soiano）的別墅臥室收納櫃中找到藏身的賈科莫，身上帶有5萬歐元現金；調查人員是在監聽到可疑對話後採取行動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "È stato arrestato Giacomo Bozzoli",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2024/07/11/arrestato-giacomo-bozzoli/",
+          "publishedAt": "2024-07-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "歐洲人權法院受理賈科莫的申訴",
+      "detail": "歐洲人權法院認定賈科莫律師提出的申訴可受理，申訴針對一審倒數第二次庭期變更起訴事實（改為在熔爐中殺害）一事；報導強調這僅是形式上的初步審查，並非實體判斷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Zio bruciato nella fonderia di famiglia: la Corte europea dei diritti dell'uomo accoglie il ricorso di Giacomo Bozzoli",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/zio-bruciato-fonderia-corte-europea-diritti-delluom-ricorso-giacomo-bozzoli-t3kx954v",
+          "publishedAt": "2025-07-01",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-17",
+      "datePrecision": "day",
+      "title": "熔爐工人奧斯卡·馬吉獲判無罪",
+      "detail": "被控共同殺人的熔爐工人奧斯卡·馬吉，經布雷西亞初審法官以簡易程序審理，以「未犯下該行為」為由獲判無罪；檢方原求刑30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Bozzoli, assolto l'addetto ai forni Oscar Maggi. Aveva riattivato l'impianto dopo la fumata anomala",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/omicidio-bozzoli-assolto-oscar-maggi-c8yqdg9w",
+          "publishedAt": "2025-12-17",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-23",
+      "datePrecision": "day",
+      "title": "馬吉無罪判決理由公布，質疑小豬實驗",
+      "detail": "法官在118頁判決理由中指出，小豬實驗的條件與2015年10月8日當晚不同，否定了檢方的「熔爐假說」，並稱對馬吉的無辜有「合理的確信」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Bozzoli, ecco perché l'operaio Oscar Maggi è stato assolto: le motivazioni che smontano il \"test del maialino\"",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/omicidio-mario-bozzoli-marcheno-assoluzione-operaio-oscar-maggi-motivazioni-qwj1mydp",
+          "publishedAt": "2026-02-23",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2026-09-25）後未找到可靠的新進展報導。歐洲人權法院受理消息在 Il Giorno 不同頁面顯示的日期不一（2025-06-12 與 2025-07-01），故以月份精度標示。檢方是否對馬吉無罪判決提出上訴、亞歷克斯·博佐利偽證案的結果均未能查證。"
+}
