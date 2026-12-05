@@ -1,0 +1,128 @@
+{
+  "id": "oucoQYQdALE",
+  "caseName": "井口真理子事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手計程車司機劉學強被判無期徒刑定讞，多次申請假釋均未獲准，仍在宜蘭監獄服刑，被稱為台灣服刑最久的無期徒刑殺人犯；被害人頭顱至今未尋獲。影片發布後僅見回顧報導，未見新進展。",
+  "events": [
+    {
+      "date": "1990-04-07",
+      "datePrecision": "day",
+      "title": "日本女大生在高雄車站後失蹤",
+      "detail": "東京女大學生井口真理子於1990年4月2日隻身來台自助旅行，4月7日離開高雄車站後下落不明，未搭上4月18日返日班機。其母透過日本交流協會報案，並於4月底來台尋人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【刑事特搜】日本女大生來台慘遭分屍　索命飛頭讓惡狼凶手認罪",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20250223soc001",
+          "publishedAt": "2025-02-28",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "【刑事特搜】日本女大生來台慘遭分屍　索命飛頭讓惡狼凶手認罪",
+          "publisher": "TVBS新聞網",
+          "url": "https://news.tvbs.com.tw/local/2794220",
+          "publishedAt": "2025-03-01",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "1991-03",
+      "datePrecision": "month",
+      "title": "麵攤證人指認，計程車司機劉學強落網並尋獲遺骨",
+      "detail": "1991年初一名麵攤老闆指認曾見劉學強與井口真理子一起吃麵，警方據此再度偵訊。劉學強供出棄屍地點後，專案小組於3月9日在台南市一棵大樹下挖出百餘塊骨骸，經楊日松、李昌鈺等鑑識確認為井口真理子，但頭顱始終未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【井口真理子命案 2】一碗麵一個證人　讓沉寂一年命案露出破案曙光",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1794051",
+          "publishedAt": "2026-02-12",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "【井口真理子命案3】劉學強計程車牌藏破案密碼　棄屍地傳恐怖靈異",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1794088",
+          "publishedAt": "2026-02-12",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "1992",
+      "datePrecision": "year",
+      "title": "一審判死刑，因精神異常減為無期徒刑",
+      "detail": "1992年一審判處劉學強死刑，其後經精神鑑定認定有精神異常，改判無期徒刑、褫奪公權終身並定讞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【井口真理子命案 2】一碗麵一個證人　讓沉寂一年命案露出破案曙光",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1794051",
+          "publishedAt": "2026-02-12",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "井口真理子命案主嫌劉學強求援信曝光：我恨透了！",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1457370",
+          "publishedAt": "2024-04-22",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "1993",
+      "datePrecision": "year",
+      "title": "母親將女兒骨灰帶回日本",
+      "detail": "1993年，井口真理子的母親井口久子將女兒骨灰帶回日本。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【井口真理子命案3】劉學強計程車牌藏破案密碼　棄屍地傳恐怖靈異",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1794088",
+          "publishedAt": "2026-02-12",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "兇手翻供稱另有真兇，遭法院駁回",
+      "detail": "2011年劉學強多次翻供，聲稱真兇另有其人，均遭法院駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【刑事特搜】日本女大生來台慘遭分屍　索命飛頭讓惡狼凶手認罪",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20250223soc001",
+          "publishedAt": "2025-02-28",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-23",
+      "datePrecision": "day",
+      "title": "為求假釋聲請再審稱要送法官大樓，遭北高行駁回",
+      "detail": "服刑逾32年的劉學強已符合假釋門檻，但家屬拒絕出具同意居住證明。他聲請再審時聲稱若獲假釋將挖出埋在三峽的財產買大樓送法官，台北高等行政法院認定聲請不合法予以駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "台籍運將劉學強殺害日籍井口真理子求假釋 聲請再審竟賄賂法官",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/4560805",
+          "publishedAt": "2024-01-23",
+          "lang": "zh-TW"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV狀態標為cold，但本案已於1991年破案、兇手定讞服刑中。影片發布（2024-05-21）後找到的報導（鏡週刊2025年2月、TVBS轉載2025年3月、三立2026年2月系列）皆為回顧性質，內容稱劉學強仍在宜蘭監獄服刑、家屬反對假釋，未報導新的假釋審查結果或其他新事證，故未列為影片後事件。搜尋摘要提及矯正署共陳報20次假釋皆遭駁回、2024年申請遭拒等說法，但出處（udn、關鍵評論網）無法開啟，未採用。逮捕確切日期各報導不一（三立稱3月4日被捕，年份推定為1991年），故以月精度標示。"
+}

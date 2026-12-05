@@ -1,0 +1,73 @@
+{
+  "id": "hBmIGzeYQ7k",
+  "caseName": "巴黎現代藝術博物館盜竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "竊賊 Vjeran Tomic 與兩名共犯已於2017年被判刑，五幅名畫至今下落不明；2023年 Netflix 推出以 Tomic 本人受訪為主的紀錄片。",
+  "events": [
+    {
+      "date": "2010-05-20",
+      "datePrecision": "day",
+      "title": "五幅名畫自巴黎市立現代藝術博物館失竊",
+      "detail": "2010年5月20日，巴黎市立現代藝術博物館（Musée d'art moderne de la ville de Paris）遭竊，畢卡索、馬諦斯、莫迪利亞尼、布拉克與雷捷的五幅畫作被盜，所有者估價約1.09億歐元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Spider-man' and accomplices sentenced in Paris museum theft",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2017/02/21/spider-man-and-accomplices-sentenced-in-paris-museum-theft",
+          "publishedAt": "2017-02-21",
+          "lang": "en"
+        },
+        {
+          "title": "Casse spectaculaire dans un musée à Paris: le voleur condamné à huit ans",
+          "publisher": "La Libre Belgique (AFP)",
+          "url": "https://www.lalibre.be/international/2017/02/20/casse-spectaculaire-dans-un-musee-a-paris-le-voleur-condamne-a-huit-ans-2FCR2QKF6BCCLDJ3HB5XU2RPCM/",
+          "publishedAt": "2017-02-20",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-20",
+      "datePrecision": "day",
+      "title": "巴黎法院判處「蜘蛛人」Tomic 八年徒刑",
+      "detail": "巴黎法院判處綽號「蜘蛛人」的竊賊 Vjeran Tomic 八年徒刑及20萬歐元罰金，古董商 Jean-Michel Corvez 七年、鐘錶商 Yonathan Birn 六年，三人並須連帶賠償巴黎市1.04億歐元。Birn 聲稱因恐慌已將畫作丟棄，但法院認為無法確定畫作已遭銷毀，畫作仍下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Casse spectaculaire dans un musée à Paris: le voleur condamné à huit ans",
+          "publisher": "La Libre Belgique (AFP)",
+          "url": "https://www.lalibre.be/international/2017/02/20/casse-spectaculaire-dans-un-musee-a-paris-le-voleur-condamne-a-huit-ans-2FCR2QKF6BCCLDJ3HB5XU2RPCM/",
+          "publishedAt": "2017-02-20",
+          "lang": "fr"
+        },
+        {
+          "title": "'Spider-man' and accomplices sentenced in Paris museum theft",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2017/02/21/spider-man-and-accomplices-sentenced-in-paris-museum-theft",
+          "publishedAt": "2017-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10",
+      "datePrecision": "month",
+      "title": "Netflix 推出 Tomic 紀錄片",
+      "detail": "Netflix 於2023年10月推出紀錄片《Vjeran Tomic: The Spider-Man of Paris》，由 Tomic 本人親自受訪講述2010年的博物館竊案，並訪問博物館保全與調查人員。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Vjeran Tomic: The Spider-Man of Paris: 6 Things To Know Before You Watch The Netflix Documentary",
+          "publisher": "CinemaBlend",
+          "url": "https://cinemablend.com/streaming-news/vjeran-tomic-the-spider-man-of-paris-what-to-know-before-you-watch-netflix-documentary",
+          "publishedAt": "2023-10-20",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "本案判決後曾有上訴的說法，但未找到可開啟的可靠報導證實2018年上訴結果，故未列入。Tomic 何時出獄亦無可靠來源。截至2026-12-06未找到畫作尋獲的報導；2025年羅浮宮珠寶竊案相關報導多次提及本案，但無本案新進展。影片將案件類型標為 fraud，實為竊盜。"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "Uhf4wdakEqA",
+  "caseName": "蘇西·維格爾案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "蘇珊娜・維吉耶（Suzanne Viguier）2000年在土魯斯失蹤，遺體至今未尋獲；丈夫賈克・維吉耶兩度獲判無罪且判決已確定，案件在司法上仍未解，影片發布後僅有法國電視台紀錄片播出，未見新的調查進展。",
+  "events": [
+    {
+      "date": "2000-02-27",
+      "datePrecision": "day",
+      "title": "蘇珊娜・維吉耶在土魯斯失蹤",
+      "detail": "2000年2月27日（週日），法學教授賈克・維吉耶的妻子蘇珊娜（Suzanne Blanch-Viguier）在土魯斯失蹤，此後再無音訊，遺體至今未被發現。她當時正想離婚，而丈夫反對。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "JUSTICE - Un homicide sans cadavre",
+          "publisher": "lepetitjournal.com",
+          "url": "https://lepetitjournal.com/justice-un-homicide-sans-cadavre-177999",
+          "publishedAt": "2009-04-21",
+          "lang": "fr"
+        },
+        {
+          "title": "Communiqué de presse du 28/10/2024",
+          "publisher": "France Télévisions (francetvpro)",
+          "url": "https://www.francetvpro.fr/contenu-de-presse/69117227",
+          "publishedAt": "2024-10-28",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2000-05",
+      "datePrecision": "month",
+      "title": "丈夫賈克・維吉耶被羈押",
+      "detail": "賈克・維吉耶被列為殺害妻子的主要嫌疑人，自2000年5月起遭審前羈押九個月，2001年2月獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jacques Viguier, acquitté par la Cour d'appel",
+          "publisher": "Documentissime",
+          "url": "https://www.documentissime.fr/actualites-juridiques/jacques-viguier-acquitte-par-la-cour-d-appel-66.html",
+          "publishedAt": "2010-04-20",
+          "lang": "fr"
+        },
+        {
+          "title": "JUSTICE - Un homicide sans cadavre",
+          "publisher": "lepetitjournal.com",
+          "url": "https://lepetitjournal.com/justice-un-homicide-sans-cadavre-177999",
+          "publishedAt": "2009-04-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2009-04-30",
+      "datePrecision": "day",
+      "title": "一審重罪法院判無罪，檢方上訴",
+      "detail": "2009年4月30日，上加龍省重罪法院判決賈克・維吉耶無罪；同年5月，土魯斯檢察總長提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jacques Viguier, acquitté par la Cour d'appel",
+          "publisher": "Documentissime",
+          "url": "https://www.documentissime.fr/actualites-juridiques/jacques-viguier-acquitte-par-la-cour-d-appel-66.html",
+          "publishedAt": "2010-04-20",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-20",
+      "datePrecision": "day",
+      "title": "阿爾比上訴審再判無罪並確定",
+      "detail": "上訴審在阿爾比的塔恩省重罪法院進行，審理期間出現轉折，保母承認蘇珊娜的情人在她失蹤數天後曾出現在維吉耶家中。2010年3月20日，賈克・維吉耶再度獲判無罪，檢方表明不向最高法院提起撤銷上訴，無罪判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jacques Viguier, acquitté par la Cour d'appel",
+          "publisher": "Documentissime",
+          "url": "https://www.documentissime.fr/actualites-juridiques/jacques-viguier-acquitte-par-la-cour-d-appel-66.html",
+          "publishedAt": "2010-04-20",
+          "lang": "fr"
+        },
+        {
+          "title": "Jacques Viguier livre son témoignage",
+          "publisher": "Livres Hebdo",
+          "url": "https://www.livreshebdo.fr/article/jacques-viguier-livre-son-temoignage",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-06",
+      "datePrecision": "day",
+      "title": "以本案二審為題材的電影《一念之差》上映",
+      "detail": "導演安東尼・雷博（Antoine Raimbault）的電影《Une intime conviction》以維吉耶案上訴審為背景，聚焦辯護律師杜邦－莫雷蒂（Éric Dupond-Moretti）的辯護過程，於2019年2月上映。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Une intime conviction\", avec un Olivier Gourmet royal dans le rôle de Dupond-Moretti",
+          "publisher": "La Libre Belgique",
+          "url": "https://www.lalibre.be/culture/cinema/une-intime-conviction-avec-un-olivier-gourmet-royal-dans-le-role-de-dupond-moretti-5c59726f7b50a607246ebfc4",
+          "publishedAt": "2019-02-06",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-18",
+      "datePrecision": "day",
+      "title": "France 2 播出紀錄片《L'ombre d'un doute》",
+      "detail": "法國電視二台調查節目《Au bout de l'enquête》（主持人 Marie Drucker）於2023年11月18日播出52分鐘紀錄片《Affaire Jacques Viguier, L'ombre d'un doute》，回顧本案調查與兩次審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Communiqué de presse du 30/10/2023",
+          "publisher": "France Télévisions (francetvpro)",
+          "url": "https://www.francetvpro.fr/contenu-de-presse/61987719",
+          "publishedAt": "2023-10-30",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-16",
+      "datePrecision": "day",
+      "title": "紀錄片於 France 2 重播",
+      "detail": "France 2 於2024年11月16日下午再度播出《L'affaire Jacques Viguier : L'ombre d'un doute》，節目簡介指出本案調查歷時八年、歷經兩次充滿轉折的審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Communiqué de presse du 28/10/2024",
+          "publisher": "France Télévisions (francetvpro)",
+          "url": "https://www.francetvpro.fr/contenu-de-presse/69117227",
+          "publishedAt": "2024-10-28",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 標示的城市與年份（里昂、1986）與實際案情不符；依影片標題「法國經典懸案：蘇西·維格爾案」判定為2000年土魯斯的 Suzanne Viguier 失蹤案。Slate.fr、Le Temps、actu-juridique 均回傳403無法開啟，主要審判日期改以 Documentissime（法律資訊網站）與 lepetitjournal.com 佐證；Livres Hebdo 頁面顯示的日期為2015-04-15，疑似網站遷移造成，故未填 publishedAt。2024-11-16 的日期是依新聞稿所寫「11月16日（週六）」及新聞稿年份推定（2024年11月16日確為週六）。影片發布（2022-08-09）後未找到任何新的司法程序、新證據或尋獲遺體的可靠報導；網路上關於賈克・維吉耶近況的頁面多為內容農場，未採用。"
+}

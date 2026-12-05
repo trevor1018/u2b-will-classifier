@@ -1,0 +1,105 @@
+{
+  "id": "3zAd-Rrmjvo",
+  "caseName": "露絲·威爾森失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "露絲·威爾森（Ruth Wilson）自1995年失蹤至今仍下落不明，薩里郡警方表示本案仍以失蹤人口案件處理，未有破案或尋獲的可靠報導。",
+  "events": [
+    {
+      "date": "1995-11-27",
+      "datePrecision": "day",
+      "title": "16歲少女露絲·威爾森在博克斯山失蹤",
+      "detail": "當天露絲沒有去上學，先在多爾金（Dorking）市區的圖書館待了數小時，並訂了一束花指定兩天後送到家中，之後搭計程車前往博克斯山（Box Hill）。約下午4時30分，計程車司機在 Hand in Hand 酒吧附近讓她下車，這是她最後一次被人看見。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Plea to trace missing teenager Ruth Wilson 14 years on",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/2/hi/uk_news/england/surrey/8586941.stm",
+          "publishedAt": "2010-03-25",
+          "lang": "en"
+        },
+        {
+          "title": "'My school friend missed the bus then vanished forever - her dark question haunts me'",
+          "publisher": "The Mirror",
+          "url": "https://www.mirror.co.uk/news/uk-news/my-school-friend-missed-bus-34680299",
+          "publishedAt": "2025-02-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-11",
+      "datePrecision": "month",
+      "title": "失蹤一週年時疑似露絲的身影出現在監視器畫面",
+      "detail": "失蹤將近一年後，距博克斯山約兩英里的多爾金一家書報店監視器拍到一名神似露絲的女孩。家屬當時相信畫面中的人就是露絲，但始終未能證實。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Plea to trace missing teenager Ruth Wilson 14 years on",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/2/hi/uk_news/england/surrey/8586941.stm",
+          "publishedAt": "2010-03-25",
+          "lang": "en"
+        },
+        {
+          "title": "'My school friend missed the bus then vanished forever - her dark question haunts me'",
+          "publisher": "The Mirror",
+          "url": "https://www.mirror.co.uk/news/uk-news/my-school-friend-missed-bus-34680299",
+          "publishedAt": "2025-02-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-25",
+      "datePrecision": "day",
+      "title": "警方在 BBC《Missing Live》重新發起公開呼籲",
+      "detail": "失蹤逾14年後，露絲的同學與薩里郡警方失蹤人口小組透過 BBC 節目重新呼籲民眾提供線索。警方表示多年來追查過許多疑似目擊，但仍不清楚她下車後發生了什麼事。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Plea to trace missing teenager Ruth Wilson 14 years on",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/2/hi/uk_news/england/surrey/8586941.stm",
+          "publishedAt": "2010-03-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-11-14",
+      "datePrecision": "day",
+      "title": "紀錄片《Vanished》宣布重新檢視本案",
+      "detail": "地方媒體報導，一部紀錄片將由前警察與前《觀察家報》記者 Martin Bright 重新檢視此案，預計於隔年初在 YouTube 頻道 Real Stories 播出。警方調查代號為「Operation Scholar」，曾追查遠至加拿大的目擊報告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bizarre disappearance of Betchworth teenager Ruth Wilson to be examined in new documentary",
+          "publisher": "Surrey Live",
+          "url": "https://www.getsurrey.co.uk/news/surrey-news/bizarre-disappearance-betchworth-teenager-ruth-13901083",
+          "publishedAt": "2017-11-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-14",
+      "datePrecision": "day",
+      "title": "媒體回顧本案，警方重申仍為失蹤案件",
+      "detail": "《鏡報》報導露絲的昔日同學回憶，露絲失蹤前一個月得知母親當年並非意外身亡，因此深受困擾。報導指出至今從未尋獲遺體，薩里郡警方表示本案仍以失蹤人口案件處理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'My school friend missed the bus then vanished forever - her dark question haunts me'",
+          "publisher": "The Mirror",
+          "url": "https://www.mirror.co.uk/news/uk-news/my-school-friend-missed-bus-34680299",
+          "publishedAt": "2025-02-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（英國薩里郡、1995年、少女失蹤）確認為 Ruth Wilson（Betchworth，1995-11-27 於 Box Hill 失蹤）。The Guardian／Observer 的報導（2002、2018）因網站阻擋無法開啟，未引用。維基百科提到在採石場邊發現告別信與藥物包裝等細節，但其原始來源（Times 剪報圖檔放在部落格）不符可靠來源要求，故未寫入。影片發布後（2021-03）只找到 2025-02 的媒體回顧與警方重申立場，未見調查實質新進展；2025-11 的30週年沒有找到可開啟的主流媒體報導（只有 Podcast）。"
+}

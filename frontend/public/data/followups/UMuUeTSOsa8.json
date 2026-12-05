@@ -1,0 +1,181 @@
+{
+  "id": "UMuUeTSOsa8",
+  "caseName": "義大利阿萊蓋小鎮連環命案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "阿萊蓋（Alleghe）1933至1946年間的連環命案已於1964年經義大利最高法院判決定讞，達托斯（Da Tos）家族成員等人被判無期徒刑；影片發布後僅有新書出版，無新的司法進展。",
+  "events": [
+    {
+      "date": "1933-05-09",
+      "datePrecision": "day",
+      "title": "旅館女侍艾瑪・德文圖拉割喉身亡",
+      "detail": "1933年5月，19歲的女侍艾瑪・德文圖拉（Emma De Ventura）被發現陳屍於阿萊蓋中央旅館（Albergo Centrale）房內，喉嚨遭剃刀割開，當時醫師與警方認定為自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Morto il maresciallo Cesca, investigò sui delitti di Alleghe",
+          "publisher": "Corriere delle Alpi",
+          "url": "https://www.corrierealpi.it/cronaca/morto-il-maresciallo-cesca-investigo-sui-delitti-di-alleghe-bi3k1cyb",
+          "publishedAt": "2017-08-29",
+          "lang": "it"
+        },
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1933-12",
+      "datePrecision": "month",
+      "title": "旅館老闆媳婦卡羅琳娜陳屍湖中",
+      "detail": "同年12月，旅館老闆之子阿爾多・達托斯新婚的妻子卡羅琳娜・菲納澤（Carolina Finazzer）被發現死在半結冰的湖中，身上有瘀傷卻無溺水跡象，仍以自殺結案；當地法西斯黨書記壓下家屬要求深入調查的聲音。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1946-11-18",
+      "datePrecision": "day",
+      "title": "麵包師德爾莫內戈夫婦遭槍殺",
+      "detail": "1946年11月，麵包師路易吉與路易吉娜・德爾莫內戈（Del Monego）夫婦在夜間遭兩槍射殺；一名當地人一度被起訴但很快獲釋，調查陷入停滯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Morto il maresciallo Cesca, investigò sui delitti di Alleghe",
+          "publisher": "Corriere delle Alpi",
+          "url": "https://www.corrierealpi.it/cronaca/morto-il-maresciallo-cesca-investigo-sui-delitti-di-alleghe-bi3k1cyb",
+          "publishedAt": "2017-08-29",
+          "lang": "it"
+        },
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1952-04",
+      "datePrecision": "month",
+      "title": "記者薩維亞內撰文質疑，反被判誹謗",
+      "detail": "1952年4月，記者塞爾焦・薩維亞內（Sergio Saviane）在週刊《Il lavoro illustrato》發表長文質疑官方結論；達托斯家族提告，1953年2月薩維亞內被判誹謗罪，處緩刑八個月並賠償70萬里拉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1958",
+      "datePrecision": "year",
+      "title": "憲兵切斯卡臥底調查，鎖定達托斯家族",
+      "detail": "1958年，憲兵士官埃齊奧・切斯卡（Ezio Cesca）與同僚多梅尼科・烏達在阿萊蓋臥底調查數月，把歷次死亡串連起來並對達托斯家族立案，家族多名成員遭起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "I rintocchi sommersi. Gli omicidi di Alleghe - Mattia Majerna (recensione)",
+          "publisher": "SoloLibri.net",
+          "url": "https://www.sololibri.net/I-rintocchi-sommersi-Gli-omicidi-di-Alleghe-Mattia-Majerna.html",
+          "publishedAt": "2025-09-04",
+          "lang": "it"
+        },
+        {
+          "title": "Morto il maresciallo Cesca, investigò sui delitti di Alleghe",
+          "publisher": "Corriere delle Alpi",
+          "url": "https://www.corrierealpi.it/cronaca/morto-il-maresciallo-cesca-investigo-sui-delitti-di-alleghe-bi3k1cyb",
+          "publishedAt": "2017-08-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1960-03",
+      "datePrecision": "month",
+      "title": "貝盧諾法院開審",
+      "detail": "1960年3月，案件在貝盧諾開庭審理，揭開這起延宕27年的連環命案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "1964",
+      "datePrecision": "year",
+      "title": "最高法院定讞，三人無期徒刑",
+      "detail": "1964年義大利最高法院維持有罪判決：阿爾多・達托斯、其姊妹阿德莉娜與其夫皮耶特羅・德比亞西奧被判無期徒刑，朱塞佩・加斯佩林被判30年。同年薩維亞內出版《I misteri di Alleghe》（Mondadori）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Morto il maresciallo Cesca, investigò sui delitti di Alleghe",
+          "publisher": "Corriere delle Alpi",
+          "url": "https://www.corrierealpi.it/cronaca/morto-il-maresciallo-cesca-investigo-sui-delitti-di-alleghe-bi3k1cyb",
+          "publishedAt": "2017-08-29",
+          "lang": "it"
+        },
+        {
+          "title": "I rintocchi sommersi. Gli omicidi di Alleghe - Mattia Majerna (recensione)",
+          "publisher": "SoloLibri.net",
+          "url": "https://www.sololibri.net/I-rintocchi-sommersi-Gli-omicidi-di-Alleghe-Mattia-Majerna.html",
+          "publishedAt": "2025-09-04",
+          "lang": "it"
+        },
+        {
+          "title": "Un noir che era tutto vero",
+          "publisher": "Il Foglio",
+          "url": "https://www.ilfoglio.it/cronache/2020/08/24/news/un-noir-che-era-tutto-vero-331866",
+          "publishedAt": "2020-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-22",
+      "datePrecision": "day",
+      "title": "Giunti 出版新書《I rintocchi sommersi》",
+      "detail": "Giunti 出版社「Nero 900」系列於2025年1月22日出版馬蒂亞・馬傑納（Mattia Majerna）的《I rintocchi sommersi. Gli omicidi di Alleghe》，以薩維亞內的追查為主線重述本案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "I rintocchi sommersi. Gli omicidi di Alleghe - Mattia Majerna - Libro - Giunti Editore - Nero 900",
+          "publisher": "IBS.it",
+          "url": "https://www.ibs.it/rintocchi-sommersi-omicidi-di-alleghe-libro-mattia-majerna/e/9788809929265",
+          "publishedAt": "2025-01-22",
+          "lang": "it"
+        },
+        {
+          "title": "I rintocchi sommersi. Gli omicidi di Alleghe - Mattia Majerna (recensione)",
+          "publisher": "SoloLibri.net",
+          "url": "https://www.sololibri.net/I-rintocchi-sommersi-Gli-omicidi-di-Alleghe-Mattia-Majerna.html",
+          "publishedAt": "2025-09-04",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 無年份；依標題「阿萊蓋小鎮27年疑雲」判定為1933–1960年的阿萊蓋連環命案（delitti di Alleghe）。Il Foglio 未列出判決內容；Corriere delle Alpi 確認1964年最高法院定讞但未列刑度；刑度引自 SoloLibri.net 書評（文學書評網站，非新聞媒體，可靠性中等）。各來源對被告姓名、加斯佩林刑期的細節未能以法院文件交叉核對。Corriere delle Alpi 記載德文圖拉陳屍日為1933年5月9日、德爾莫內戈夫婦遇害日為1946年11月18日。另有 Corriere delle Alpi 2017年報導切斯卡以88歲辭世（影片發布前）。影片發布（2021-11-30）後唯一可查證的發展是2025年 Giunti 新書；Giunti 官網回傳429，改用 IBS 商品頁佐證出版日。"
+}

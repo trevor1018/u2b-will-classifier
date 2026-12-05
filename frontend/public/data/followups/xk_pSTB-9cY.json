@@ -1,0 +1,169 @@
+{
+  "id": "xk_pSTB-9cY",
+  "caseName": "愛爾蘭蘇菲度假屋謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "案件在愛爾蘭仍未破案；愛爾蘭警方重大案件複查小組持續以新DNA技術檢驗證物，並於2026年透過《普魯姆條約》向他國資料庫比對靴上不明DNA，至今未有吻合。",
+  "events": [
+    {
+      "date": "1996-12-23",
+      "datePrecision": "day",
+      "title": "法國製片人蘇菲陳屍度假屋外",
+      "detail": "39歲的法國電影製片人蘇菲・托斯坎・杜普蘭提耶（Sophie Toscan du Plantier）被發現陳屍於愛爾蘭科克郡西部斯庫爾（Schull）附近圖爾莫爾（Toormore）的度假屋外小路上，她遭石塊與混凝土塊擊打致死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sophie Toscan du Plantier case: Gardaí will prepare DPP file after new DNA tests",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2025/09/05/dpp-file-set-in-sophie-toscan-du-plantier-case-once-dna-tests-conclude",
+          "publishedAt": "2025-09-05",
+          "lang": "en"
+        },
+        {
+          "title": "Gardaí seek international help to identify DNA found on Sophie Toscan du Plantier boot",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2026/05/30/gardai-enlist-international-help-to-identify-dna-found-in-sophie-toscan-du-plantier-murder-investigation/",
+          "publishedAt": "2026-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "法國法院缺席判決伊恩・貝利有罪",
+      "detail": "英國記者伊恩・貝利（Ian Bailey）在愛爾蘭兩度被捕但從未被起訴；2019年法國法院缺席審判判他有罪並處25年徒刑，但愛爾蘭未將他引渡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Release date announced for Jim Sheridan's Re-Creation film inspired by Sophie Toscan Du Plantier case",
+          "publisher": "Hot Press",
+          "url": "https://www.hotpress.com/film-tv/release-date-announced-for-jim-sheridans-re-creation-film-inspired-by-sophie-toscan-du-plantier-case-23098509",
+          "publishedAt": "2025-07-22",
+          "lang": "en"
+        },
+        {
+          "title": "Gardaí seek international help to identify DNA found on Sophie Toscan du Plantier boot",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2026/05/30/gardai-enlist-international-help-to-identify-dna-found-in-sophie-toscan-du-plantier-murder-investigation/",
+          "publishedAt": "2026-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-29",
+      "datePrecision": "day",
+      "title": "愛爾蘭警方宣布全面複查本案",
+      "detail": "愛爾蘭警方（Garda）宣布由重大案件複查小組（Serious Crime Review Team）對本案進行全面複查，並重申調查仍在進行中，再次呼籲民眾提供線索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Full review of Sophie Toscan du Plantier murder case to take place",
+          "publisher": "Echo Live",
+          "url": "https://www.echolive.ie/corknews/arid-40906880.html",
+          "publishedAt": "2022-06-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01",
+      "datePrecision": "month",
+      "title": "主要嫌疑人伊恩・貝利去世",
+      "detail": "長期被視為主要嫌疑人的伊恩・貝利於2024年1月去世，生前始終未在愛爾蘭被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gardaí seek international help to identify DNA found on Sophie Toscan du Plantier boot",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2026/05/30/gardai-enlist-international-help-to-identify-dna-found-in-sophie-toscan-du-plantier-murder-investigation/",
+          "publishedAt": "2026-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "美國M-Vac公司以新技術重驗兇器等證物",
+      "detail": "複查小組聘請美國M-Vac Systems公司，於2025年7月在都柏林以濕式真空採集技術重新檢驗衣物、石塊與混凝土塊等證物；警方表示待愛爾蘭鑑識科學署（FSI）結果出爐後將向檢察長提交卷宗。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sophie Toscan du Plantier case: Gardaí will prepare DPP file after new DNA tests",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2025/09/05/dpp-file-set-in-sophie-toscan-du-plantier-case-once-dna-tests-conclude",
+          "publishedAt": "2025-09-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-18",
+      "datePrecision": "day",
+      "title": "警方向曾接觸遺體者採集DNA以排除比對",
+      "detail": "為辨識蘇菲靴子上的不明DNA，警方向約12名可能接觸過遺體的人採集DNA樣本，包括退休警員、停屍間人員及已故國家病理學家的家屬；據報導當時約完成一半。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Gardaí take samples to try and identify 'alien DNA' found on Sophie Toscan du Plantier's boot",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2025/08/18/gardai-take-samples-to-try-and-identify-alien-dna-found-on-sophie-toscan-du-plantiers-boot",
+          "publishedAt": "2025-08-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-03",
+      "datePrecision": "day",
+      "title": "以本案為題材的電影《Re-Creation》上映",
+      "detail": "吉姆・謝里丹（Jim Sheridan）執導、以12名虛構陪審員檢視本案真實卷宗為形式的電影《Re-Creation》於2025年10月3日在愛爾蘭Omniplex影院上映。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Release date announced for Jim Sheridan's Re-Creation film inspired by Sophie Toscan Du Plantier case",
+          "publisher": "Hot Press",
+          "url": "https://www.hotpress.com/film-tv/release-date-announced-for-jim-sheridans-re-creation-film-inspired-by-sophie-toscan-du-plantier-case-23098509",
+          "publishedAt": "2025-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-23",
+      "datePrecision": "day",
+      "title": "29週年：家屬盼DNA檢驗帶來突破",
+      "detail": "報導指出複查小組自2022年以來已取得330名證人的陳述，DNA檢驗結果預計2026年才會出爐；家屬透過舅舅讓-皮耶・加佐（Jean Pierre Gazeau）表示仍抱持希望。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sophie Toscan du Plantier's family hopeful DNA experts will lead gardaí to killer",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2025/12/23/sophie-toscan-du-plantiers-family-hopeful-dna-experts-will-lead-gardai-to-killer/",
+          "publishedAt": "2025-12-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-30",
+      "datePrecision": "day",
+      "title": "透過普魯姆條約向他國比對靴上DNA",
+      "detail": "警方委託愛爾蘭鑑識科學署依《普魯姆條約》將蘇菲右靴鞋舌附近採得的不明DNA與他國資料庫比對，截至報導時尚無吻合。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Gardaí seek international help to identify DNA found on Sophie Toscan du Plantier boot",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/2026/05/30/gardai-enlist-international-help-to-identify-dna-found-in-sophie-toscan-du-plantier-murder-investigation/",
+          "publishedAt": "2026-05-30",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "「三塔角」應指科克郡西部米曾半島一帶（Three Castle Head 附近），案發地為 Schull 附近的 Toormore。蘇菲父親 Georges Bouniol 於2024年12月底去世（影片之前），未列入。Southern Star 等付費報導提及2025年在石塊上發現新DNA，但未能開啟全文核實，故未列。截至2026-12-06未找到起訴或檢察長決定的報導；30週年（2026-12-23）尚未到。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "i5IZ4D4IQaA",
+  "caseName": "英國女船員迪士尼遊輪失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "英國籍船員蕾貝卡．科里安（Rebecca Coriam）2011年3月自迪士尼「奇妙號」（Disney Wonder）失蹤後至今下落不明；影片發布後未找到可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2011-03-22",
+      "datePrecision": "day",
+      "title": "24歲船員蕾貝卡．科里安於迪士尼奇妙號上失蹤",
+      "detail": "來自英國切斯特、在迪士尼奇妙號兒童活動部門工作的24歲蕾貝卡．科里安，於船隻航行在墨西哥太平洋沿岸期間失蹤；她清晨被看到用船上電話通話，之後未出現在早班工作崗位。美國海岸防衛隊與墨西哥海軍在周邊海域搜尋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Parents join search for cruise crew member",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2011/03/26/Parents-join-search-for-cruise-crew-member/UPI-40291301163474/",
+          "publishedAt": "2011-03-26",
+          "lang": "en"
+        },
+        {
+          "title": "Missing cruise worker's parents seek answers",
+          "publisher": "ABC11 (Associated Press)",
+          "url": "https://abc11.com/archive/8038182/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-03-27",
+      "datePrecision": "day",
+      "title": "父母赴洛杉磯登船，巴哈馬警方主導調查",
+      "detail": "科里安的父母麥可與安飛抵洛杉磯，登船與調查人員會面並取回女兒遺物。由於奇妙號在巴哈馬註冊，調查由巴哈馬當局主導，迪士尼表示已多次搜索全船；家屬表示官方未告知她失蹤前那通電話的內容。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Disney cruise ship returns, but still no sign of worker",
+          "publisher": "6abc Action News (Associated Press)",
+          "url": "https://6abc.com/archive/8037635/",
+          "publishedAt": "2011-03-28",
+          "lang": "en"
+        },
+        {
+          "title": "Missing cruise worker's parents seek answers",
+          "publisher": "ABC11 (Associated Press)",
+          "url": "https://abc11.com/archive/8038182/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（英國女船員、迪士尼遊輪、2011年、家人質疑調查結果）辨識為Rebecca Coriam案。影片地點標「佛羅里達州」應指迪士尼郵輪公司總部所在地，實際失蹤發生在墨西哥外海、自洛杉磯出發的航程中。家屬與迪士尼後來和解（Hollywood Reporter 2016年4月報導），以及英國議員、私家偵探質疑調查等事項，因Hollywood Reporter、Guardian、Liverpool Echo、Cheshire Live 等頁面無法開啟驗證而未列入事件。影片發布（2021-05-18）後的搜尋只找到Podcast與LADbible等非可靠來源的回顧，沒有找到死因調查（inquest）或新證據的可靠報導；但本次搜尋受工具限制，深度有限。"
+}

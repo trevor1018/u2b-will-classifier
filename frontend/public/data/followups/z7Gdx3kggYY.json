@@ -1,0 +1,153 @@
+{
+  "id": "z7Gdx3kggYY",
+  "caseName": "寶貝傑西卡井道救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1987年在德州米德蘭獲救的潔西卡・麥克盧爾（現名 Jessica McClure Morales）仍住在米德蘭地區；2026年4月她因家庭暴力相關的傷害罪嫌被捕後交保，截至查證時未見案件結果的報導。",
+  "events": [
+    {
+      "date": "1987-10-14",
+      "datePrecision": "day",
+      "title": "18個月大的潔西卡跌入廢棄井道",
+      "detail": "1987年10月14日上午，18個月大的潔西卡・麥克盧爾在德州米德蘭姑姑經營的家庭托兒所後院，從約8英吋寬的開口跌入廢棄乾井，卡在約22英尺深處。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Baby Jessica rescued from a well as the world watches",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/October-16/baby-jessica-rescued-from-a-well-as-the-world-watches",
+          "lang": "en"
+        },
+        {
+          "title": "Deseret News archives: Baby Jessica rescued from well after 58 hours",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/utah/2024/10/16/deseret-news-archives-baby-jessica-rescued-from-well-after-58-hours",
+          "publishedAt": "2024-10-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1987-10-16",
+      "datePrecision": "day",
+      "title": "受困約58小時後獲救，全美直播",
+      "detail": "救援人員、礦業專家與油田工人在旁鑽出平行豎井再橫向挖通，10月16日晚間由醫護員羅伯特・歐唐納（Robert O'Donnell）將她從井中抱出，交給同僚送上地面；救援過程透過電視向全世界直播。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Deseret News archives: Baby Jessica rescued from well after 58 hours",
+          "publisher": "Deseret News",
+          "url": "https://www.deseret.com/utah/2024/10/16/deseret-news-archives-baby-jessica-rescued-from-well-after-58-hours",
+          "publishedAt": "2024-10-16",
+          "lang": "en"
+        },
+        {
+          "title": "Baby Jessica rescued from a well as the world watches",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/October-16/baby-jessica-rescued-from-a-well-as-the-world-watches",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995",
+      "datePrecision": "year",
+      "title": "參與救援的醫護員自殺",
+      "detail": "參與救出潔西卡的一名醫護員於1995年自殺身亡，外界認為可能與創傷後壓力有關；救援人員之間也曾因好萊塢拍片合約產生糾紛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Baby Jessica rescued from a well as the world watches",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/October-16/baby-jessica-rescued-from-a-well-as-the-world-watches",
+          "lang": "en"
+        },
+        {
+          "title": "'Inside the Well' traces ripples after the rescue of Midland's Baby Jessica",
+          "publisher": "Texas Standard",
+          "url": "https://www.texasstandard.org/stories/baby-jessica-midland-texas-well-rescue-book-inside-lunsford/",
+          "publishedAt": "2024-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "25歲時取得各界捐款信託基金",
+      "detail": "2011年潔西卡年滿25歲，依約取得由世界各地民眾捐款成立、據報至少80萬美元的信託基金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Baby Jessica rescued from a well as the world watches",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/October-16/baby-jessica-rescued-from-a-well-as-the-world-watches",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04",
+      "datePrecision": "month",
+      "title": "接受《People》專訪：不記得獲救經過",
+      "detail": "2024年4月潔西卡接受《People》雜誌訪問，表示自己對救援過程毫無記憶，4歲時在繼母家看電視節目《Rescue 911》才第一次得知。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Where Are Baby Jessica's Parents Now? Inside Their Lives Nearly 4 Decades After She Was Rescued from a Texas Well",
+          "publisher": "PEOPLE（AOL 轉載）",
+          "url": "https://www.aol.com/articles/where-baby-jessicas-parents-now-130000893.html",
+          "publishedAt": "2025-10-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-12",
+      "datePrecision": "day",
+      "title": "前記者出版專書《Inside the Well》",
+      "detail": "前《Midland Reporter-Telegram》記者 Lance Lunsford 出版《Inside the Well: The Midland, Texas Rescue of Baby Jessica》，探討救援對參與者（如醫護員歐唐納）、米德蘭當地與有線電視新聞直播文化的長遠影響；德州公共廣播 Texas Standard 於2024年7月12日專訪作者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Inside the Well' traces ripples after the rescue of Midland's Baby Jessica",
+          "publisher": "Texas Standard",
+          "url": "https://www.texasstandard.org/stories/baby-jessica-midland-texas-well-rescue-book-inside-lunsford/",
+          "publishedAt": "2024-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-11",
+      "datePrecision": "day",
+      "title": "潔西卡因家暴相關傷害罪嫌被捕後交保",
+      "detail": "米德蘭郡警長辦公室表示，2026年4月11日晚間約10點員警到一處住宅處理家庭糾紛，40歲的 Jessica McClure Morales 被以「家庭暴力致人身體傷害」罪嫌逮捕，隨後交保獲釋；警方未公布其他細節。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Baby Jessica' accused of domestic abuse nearly 40 years after being rescued from well",
+          "publisher": "WEAR-TV (Sinclair / The National Desk)",
+          "url": "https://weartv.com/news/nation-world/baby-jessica-domestic-violence-assault-abuse-arrest-arrested-fell-into-well-fall-rescue-save-saved-bodily-injury-mcclure-morales-1987-80s-1980s-national-news-disturbance-outlets-tunnel-residence-home",
+          "publishedAt": "2026-04-14",
+          "lang": "en"
+        },
+        {
+          "title": "'Baby Jessica' arrested and charged after domestic disturbance in Midland County, deputies say",
+          "publisher": "ABC13 Houston (KTRK)",
+          "url": "https://abc13.com/post/baby-jessica-arrested-charged-domestic-disturbance-midland-county-deputies-say/18884125/",
+          "publishedAt": "2026-04-14",
+          "lang": "en"
+        },
+        {
+          "title": "'Baby Jessica,' now 40, arrested following domestic disturbance in Texas",
+          "publisher": "KXAN Austin",
+          "url": "https://www.kxan.com/top-stories/baby-jessica-now-40-arrested-following-domestic-disturbance-in-texas/amp/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "2026年4月逮捕案僅為起訴罪嫌，搜尋至2026-12-06未找到撤銷、認罪或判決的報導；應避免暗示有罪。KXAN 頁面標題係依搜尋結果與內文整理，頁面未顯示確切發布日期。HISTORY 未具名自殺的醫護員，Texas Standard 專訪提及歐唐納在成為英雄後陷入困境；一般報導指自殺者為歐唐納，但本檔 detail 僅寫「一名醫護員」以符合來源。井深說法不一（19或22英尺）。KMID 37週年報導（AOL 轉載）已404無法開啟，未採用。"
+}

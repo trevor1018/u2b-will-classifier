@@ -1,0 +1,105 @@
+{
+  "id": "NsVvB-SnKuI",
+  "caseName": "名古屋西區主婦事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "安福久美子2025年10月被捕，2026年3月5日經精神鑑定後以殺人罪起訴；截至2026年10月底初審日期未定，遺族另於2026年9月提起民事求償訴訟。",
+  "events": [
+    {
+      "date": "1999-11-13",
+      "datePrecision": "day",
+      "title": "主婦高羽奈美子在名古屋市西區公寓遇害",
+      "detail": "1999年11月13日，名古屋市西區一處公寓內，主婦高羽奈美子（當時32歲）遭刀刺多處身亡。丈夫高羽悟此後持續支付房租，保存留有疑似兇手血跡的現場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「諦めないで良かった」　逮捕から１年、夫が心境―９９年主婦殺害・名古屋",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026103000705&g=soc",
+          "publishedAt": "2026-10-31",
+          "lang": "ja"
+        },
+        {
+          "title": "被害者の夫「求刑できる一番重い刑を」27年前に名古屋で起きた主婦殺害事件 69歳女を“殺人罪”で起訴",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260305_45099",
+          "publishedAt": "2026-03-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-31",
+      "datePrecision": "day",
+      "title": "丈夫的高中同學安福久美子被捕",
+      "detail": "愛知縣警以殺人罪嫌逮捕被害人丈夫的高中同學安福久美子，決定性證據是遺族保存的現場血跡與其DNA型一致。她被捕之初承認犯行，之後轉為緘默。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「諦めないで良かった」　逮捕から１年、夫が心境―９９年主婦殺害・名古屋",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026103000705&g=soc",
+          "publishedAt": "2026-10-31",
+          "lang": "ja"
+        },
+        {
+          "title": "被害者の夫「求刑できる一番重い刑を」27年前に名古屋で起きた主婦殺害事件 69歳女を“殺人罪”で起訴",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260305_45099",
+          "publishedAt": "2026-03-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "datePrecision": "day",
+      "title": "鑑定留置後以殺人罪起訴",
+      "detail": "檢方對安福進行約3個月的鑑定留置，認定其具有刑事責任能力後，於2026年3月5日以殺人罪起訴。高羽悟表示安心，希望檢方求處最重刑罰。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "被害者の夫「求刑できる一番重い刑を」27年前に名古屋で起きた主婦殺害事件 69歳女を“殺人罪”で起訴",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260305_45099",
+          "publishedAt": "2026-03-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "datePrecision": "month",
+      "title": "遺族對被告提起的民事求償訴訟開庭",
+      "detail": "遺族向安福求償的民事訴訟於2026年9月開庭，爭點在於是否適用侵權行為20年後請求權消滅的「除斥期間」，被告方請求駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「諦めないで良かった」　逮捕から１年、夫が心境―９９年主婦殺害・名古屋",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026103000705&g=soc",
+          "publishedAt": "2026-10-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "datePrecision": "day",
+      "title": "被捕滿一年，刑事初審日期仍未定",
+      "detail": "被捕滿一年時，高羽悟受訪表示「沒有放棄真好」；被告動機仍不明，刑事初審日期尚未決定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「諦めないで良かった」　逮捕から１年、夫が心境―９９年主婦殺害・名古屋",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026103000705&g=soc",
+          "publishedAt": "2026-10-31",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "東海テレビ報導被害人名漢字為「奈美子」（Naomi為英文摘要誤譯，實際讀音應為Namiko）。被告年齡依報導時點為69或70歲。關於動機的被捕初期供述（學生時期懷有好感等）見東海テレビ報導，但未寫入事件以免過度引述未經法庭認定的內容。"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "obo-conAILs",
+  "caseName": "李斯特滅門案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手約翰·李斯特（John List）1989年落網、1990年被判五個無期徒刑，2008年病逝獄中，案件早已終結；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1971-11-09",
+      "datePrecision": "day",
+      "title": "新澤西州韋斯特菲爾德一家五口遭槍殺",
+      "detail": "約翰·李斯特在新澤西州韋斯特菲爾德（Westfield）自宅槍殺妻子海倫、母親阿爾瑪及三名子女派翠西亞、約翰、腓特烈。行兇前他取消報紙、牛奶與郵件投遞，並告訴學校全家外出探視生病親戚；他在屋內過夜後於11月10日將車棄於甘迺迪機場離開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Here is a chronology of the events involving John Emil List, convicted Thursday of murdering his family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1990/04/12/Chronology-of-John-Emil-List/6707639892800/",
+          "publishedAt": "1990-04-12",
+          "lang": "en"
+        },
+        {
+          "title": "A Sunday school teacher murders his family and goes undercover for 18 years",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/november-9/a-sunday-school-teacher-murders-his-family-and-goes-undercover-for-18-years",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971-12",
+      "datePrecision": "month",
+      "title": "近一個月後遺體才被發現，兇手已化名潛逃",
+      "detail": "警方於1971年12月初才在宅中發現五具遺體，此時李斯特早已失蹤；他以化名Robert Clark取得社會安全卡，在他州再婚生活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How John List Hid in Plain Sight After Killing His Family",
+          "publisher": "A&E",
+          "url": "https://www.aetv.com/articles/john-list-family-murders-fugitive",
+          "publishedAt": "2026-11-01",
+          "lang": "en"
+        },
+        {
+          "title": "Here is a chronology of the events involving John Emil List, convicted Thursday of murdering his family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1990/04/12/Chronology-of-John-Emil-List/6707639892800/",
+          "publishedAt": "1990-04-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-05-21",
+      "datePrecision": "day",
+      "title": "《全美通緝令》節目播出本案",
+      "detail": "福斯電視節目《America's Most Wanted》播出本案專題並展示依推測年齡製作的雕塑像，節目後湧入200多通線報。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FBI arrests man wanted for 1971 killing of family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1989/06/02/FBI-arrests-man-wanted-for-1971-killing-of-family/7900612763200/",
+          "publishedAt": "1989-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-06-01",
+      "datePrecision": "day",
+      "title": "FBI在維吉尼亞州里奇蒙逮捕化名會計師",
+      "detail": "FBI依節目線報在維吉尼亞州里奇蒙一家公司逮捕化名Robert Clark、擔任會計師的李斯特，經指紋比對確認身分；他起初堅稱自己是Clark，後被引渡回新澤西受審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Here is a chronology of the events involving John Emil List, convicted Thursday of murdering his family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1990/04/12/Chronology-of-John-Emil-List/6707639892800/",
+          "publishedAt": "1990-04-12",
+          "lang": "en"
+        },
+        {
+          "title": "FBI arrests man wanted for 1971 killing of family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1989/06/02/FBI-arrests-man-wanted-for-1971-killing-of-family/7900612763200/",
+          "publishedAt": "1989-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1990-04-12",
+      "datePrecision": "day",
+      "title": "陪審團裁定五項一級謀殺罪成立",
+      "detail": "陪審團裁定李斯特五項一級謀殺罪成立，他其後被判處五個連續執行的無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Here is a chronology of the events involving John Emil List, convicted Thursday of murdering his family",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/1990/04/12/Chronology-of-John-Emil-List/6707639892800/",
+          "publishedAt": "1990-04-12",
+          "lang": "en"
+        },
+        {
+          "title": "A Sunday school teacher murders his family and goes undercover for 18 years",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/november-9/a-sunday-school-teacher-murders-his-family-and-goes-undercover-for-18-years",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-03-21",
+      "datePrecision": "day",
+      "title": "李斯特病逝獄中",
+      "detail": "李斯特由新澤西州立監獄送往特倫頓聖法蘭西斯醫療中心後，因嚴重肺炎併發雙肺血栓於2008年3月21日死亡，享年82歲；他的上訴均未成功。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "N.J. lifer who killed family in '71 dies of illness",
+          "publisher": "Philadelphia Daily News (Inquirer.com)",
+          "url": "https://www.inquirer.com/dailynews/national/20080325_N_J__lifer_who_killed_family_in_71_dies_of_illness.html",
+          "publishedAt": "2008-03-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "UPI 1989-06-02報導稱於「週三」逮捕（推算為5月31日），UPI 1990年大事記則記為6月1日，此處採大事記日期。遺體發現日一般稱12月7日，但已開啟來源僅載「12月初」，故以月精度標示。A&E頁面為2026-11-01重新發布的回顧文章，非新進展。影片發布（2026-06-12）後搜尋未見任何新事證或相關新聞。"
+}

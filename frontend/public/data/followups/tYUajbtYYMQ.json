@@ -1,0 +1,111 @@
+{
+  "id": "tYUajbtYYMQ",
+  "caseName": "角鯊號潛艇救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "美國海軍潛艇角鯊號（USS Squalus, SS-192）1939年沉沒、33人獲救、26人罹難，艇身打撈後改名旗魚號重新服役；事件早已結案，影片發布後未見新的調查或重大進展，僅有週年紀念性報導。",
+  "events": [
+    {
+      "date": "1939-05-23",
+      "datePrecision": "day",
+      "title": "角鯊號試潛時進水沉沒",
+      "detail": "1939年5月23日，新造潛艇角鯊號在新罕布夏州／緬因州外海淺灘群島（Isles of Shoals）附近進行試潛時，主進氣閥故障導致艇尾各艙進水，沉至約242英尺深海底。艇上59人中，艇尾26人罹難，33人困在艇首艙室。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Memorial Day Heroes: The Rescue of the WWII Sub USS Squalus",
+          "publisher": "The Maritime Executive（轉載美國國防部文章）",
+          "url": "https://maritime-executive.com/article/memorial-day-heroes-the-rescue-of-the-wwii-sub-uss-squalus",
+          "publishedAt": "2024-05-27",
+          "lang": "en"
+        },
+        {
+          "title": "Wandank Aids in Saving Squalus Survivors",
+          "publisher": "Portsmouth Naval Shipyard / DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/565865",
+          "publishedAt": "2026-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1939-05-24",
+      "datePrecision": "day",
+      "title": "首度以麥肯救援艙救出33名倖存者",
+      "detail": "5月24日起，救難艦獵鷹號（USS Falcon）放下麥肯救援艙（McCann Rescue Chamber），潛水員將其對接艇首艙口，分四趟把33名倖存者全部救上海面。第四趟時下拉纜絞住、上拉纜磨損，水兵最後以人力拉起救援艙。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wandank Aids in Saving Squalus Survivors",
+          "publisher": "Portsmouth Naval Shipyard / DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/565865",
+          "publishedAt": "2026-05-21",
+          "lang": "en"
+        },
+        {
+          "title": "Memorial Day Heroes: The Rescue of the WWII Sub USS Squalus",
+          "publisher": "The Maritime Executive（轉載美國國防部文章）",
+          "url": "https://maritime-executive.com/article/memorial-day-heroes-the-rescue-of-the-wwii-sub-uss-squalus",
+          "publishedAt": "2024-05-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1939-09-13",
+      "datePrecision": "day",
+      "title": "歷經113天打撈，角鯊號拖回樸茨茅斯",
+      "detail": "打撈工作由柯爾少將指揮、莫姆森中校主導潛水作業，並採用氦氧混合氣進行深潛。艇身以浮筒分段抬升，8月12日曾拖往淺水處擱淺再重新調整，9月13日終由萬丹克號拖回樸茨茅斯海軍造船廠，隨後尋回罹難者遺體。調查庭認定事故原因為主進氣閥操作機構的機械故障。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wandank Aids in Saving Squalus Survivors",
+          "publisher": "Portsmouth Naval Shipyard / DVIDS",
+          "url": "https://www.dvidshub.net/news/printable/565865",
+          "publishedAt": "2026-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1940-01-19",
+      "datePrecision": "day",
+      "title": "潛水員克蘭德爾等人獲頒榮譽勳章",
+      "detail": "參與救援的士官長潛水員克蘭德爾（Orson Crandall）於1940年1月19日在華府獲頒榮譽勳章，同樣參與救援的巴德斯、米哈洛斯基、麥唐納也獲此殊榮。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Memorial Day Heroes: The Rescue of the WWII Sub USS Squalus",
+          "publisher": "The Maritime Executive（轉載美國國防部文章）",
+          "url": "https://maritime-executive.com/article/memorial-day-heroes-the-rescue-of-the-wwii-sub-uss-squalus",
+          "publishedAt": "2024-05-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1940-05-15",
+      "datePrecision": "day",
+      "title": "改名旗魚號重新服役",
+      "detail": "角鯊號於1939年11月除役、修復後改名旗魚號（USS Sailfish），1940年5月15日重新服役並參與二戰，戰後再度除役。其指揮塔於1946年安置在樸茨茅斯海軍造船廠作為紀念碑，每年5月在此舉行紀念儀式。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Memorial Day Heroes: The Rescue of the WWII Sub USS Squalus",
+          "publisher": "The Maritime Executive（轉載美國國防部文章）",
+          "url": "https://maritime-executive.com/article/memorial-day-heroes-the-rescue-of-the-wwii-sub-uss-squalus",
+          "publishedAt": "2024-05-27",
+          "lang": "en"
+        },
+        {
+          "title": "Shipyard 101: Anchored in Pride",
+          "publisher": "Portsmouth Naval Shipyard / DVIDS",
+          "url": "https://www.dvidshub.net/news/569405/shipyard-101-anchored-pride",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV 標示的國家／城市／年份（阿根廷、馬德普拉塔、1968）與影片標題不符；依標題「角鯊號潛艇救援事件」判定為1939年美國海軍 USS Squalus（SS-192）沉沒與麥肯救援艙救援事件，這是潛艇救援史上最著名的「角鯊號」事件。若影片實際講的是其他潛艇，需重新確認。history.navy.mil（NHHC）頁面多次連線逾時、USCG 文章回傳403，因此改用美國國防部文章（Maritime Executive 轉載）與樸茨茅斯海軍造船廠發布於 DVIDS 的文章。影片發布（2022-04-26）後只找到週年紀念性質的文章（2024年國防部專文、2026年造船廠87週年文章），沒有新事實或新進展，所以 noFollowupFound 設為 true。"
+}

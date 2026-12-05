@@ -1,0 +1,137 @@
+{
+  "id": "2vzf5r59SGM",
+  "caseName": "福岡媽媽友事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "母親碇利恵懲役5年、「媽媽友」赤堀恵美子懲役15年均已確定，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2020-04-18",
+      "datePrecision": "day",
+      "title": "5歲男童翔士郎在篠栗町家中餓死",
+      "detail": "福岡縣篠栗町5歲男童碇翔士郎於2020年4月18日因長期被限制飲食而餓死，飲食限制約自2019年8月開始。檢方認定母親的「媽媽友」赤堀恵美子以謊言支配母親碇利恵並控制其生活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「ママ友」二審も懲役15年　5歳児餓死事件で福岡高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE096630Z00C23A3000000/",
+          "publishedAt": "2023-03-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-02",
+      "datePrecision": "day",
+      "title": "福岡縣警逮捕母親與媽媽友",
+      "detail": "福岡縣警於2021年3月2日以保護責任者遺棄致死嫌疑逮捕碇利恵與赤堀恵美子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【懲役5年判決】「赤堀ユウナ、34歳です」福岡5歳児餓死　逮捕の“虚言大女”は周囲に偽名、10歳年齢詐称も",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/55260",
+          "publishedAt": "2022-06-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-06",
+      "datePrecision": "month",
+      "title": "母親碇利恵一審判處懲役5年",
+      "detail": "碇利恵的裁判員審判自2022年6月6日在福岡地方法院開庭，她承認起訴事實，檢方求刑10年，6月一審判處懲役5年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【懲役5年判決】「赤堀ユウナ、34歳です」福岡5歳児餓死　逮捕の“虚言大女”は周囲に偽名、10歳年齢詐称も",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/55260",
+          "publishedAt": "2022-06-17",
+          "lang": "ja"
+        },
+        {
+          "title": "《5歳児餓死・母親に懲役5年判決》裁判で証言を拒否し続けたママ友・赤堀恵美子被告は「体格も態度もデカイけど…」知人が明かす二面性",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/25963",
+          "publishedAt": "2022-11-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-21",
+      "datePrecision": "day",
+      "title": "赤堀恵美子一審判處懲役15年",
+      "detail": "福岡地方法院判處否認犯行的赤堀恵美子懲役15年，認定她以反覆的謊言使碇利恵與周遭斷絕關係並支配其生活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "5歲童被活活餓死！母遭友洗腦離婚又「上貢」　友人被判15年徒刑",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20220921edi046",
+          "publishedAt": "2022-09-21",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2022-11",
+      "datePrecision": "month",
+      "title": "碇利恵懲役5年確定",
+      "detail": "福岡高等法院駁回碇利恵的上訴，辯方未在期限內上告，懲役5年判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "なぜママ友に洗脳されたのか…福岡5歳児餓死事件「母親の懲役5年が確定」 ”ママカースト”に怯える専業主婦たちの「リアル」",
+          "publisher": "現代ビジネス",
+          "url": "https://gendai.media/articles/-/102925",
+          "publishedAt": "2022-12-11",
+          "lang": "ja"
+        },
+        {
+          "title": "《5歳児餓死・母親に懲役5年判決》裁判で証言を拒否し続けたママ友・赤堀恵美子被告は「体格も態度もデカイけど…」知人が明かす二面性",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/25963",
+          "publishedAt": "2022-11-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-09",
+      "datePrecision": "day",
+      "title": "福岡高院維持赤堀懲役15年",
+      "detail": "福岡高等法院駁回赤堀恵美子的上訴，維持懲役15年，認定碇利恵的證詞有雙方社群訊息等客觀證據佐證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「ママ友」二審も懲役15年　5歳児餓死事件で福岡高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE096630Z00C23A3000000/",
+          "publishedAt": "2023-03-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-24",
+      "datePrecision": "day",
+      "title": "赤堀恵美子懲役15年確定",
+      "detail": "辯方未在2023年3月23日期限前向最高法院上告，赤堀恵美子懲役15年判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福岡５歳児餓死　“ママ友”赤堀被告の懲役１５年判決が確定",
+          "publisher": "TNCテレビ西日本",
+          "url": "https://news.tnc.co.jp/news/articles/NID2023032417263",
+          "publishedAt": "2023-03-24",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "碇利恵懲役5年的確定日期，現代ビジネス與週刊女性PRIME的寫法不一（提及「25日0時確定」及上告期限24日），推定為2022年11月，故以月為精度。碇利恵一審判決日一般報導為2022年6月17日，但開啟的來源僅以發布日推知，故以月為精度。以日文搜尋2025年11月影片發布後的消息（碇利恵出獄、赤堀相關新報導），未找到可靠報導。"
+}

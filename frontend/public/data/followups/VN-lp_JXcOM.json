@@ -1,0 +1,82 @@
+{
+  "id": "VN-lp_JXcOM",
+  "caseName": "邵童謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "愛荷華州立大學中國留學生邵童2014年遇害，前男友李湘楠逃回中國後自首，2016年經浙江溫州市中級人民法院判處無期徒刑；影片發布後未找到可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2014-09",
+      "datePrecision": "month",
+      "title": "邵童失蹤，遺體在車廂中被發現",
+      "detail": "愛荷華州立大學國際學生邵童於9月17日在艾姆斯被報失蹤，9月26日遺體被發現，經驗屍為窒息死亡；警方認為她是與李湘楠在愛荷華州內華達市一家汽車旅館度過週末後遇害。李湘楠在警方約談前已返回中國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chinese student faces prosecution in China for Iowa killing",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/us/chinese-student-faces-prosecution-in-china-for-iowa-killing.amp",
+          "publishedAt": "2015-06-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-06-19",
+      "datePrecision": "day",
+      "title": "李湘楠在溫州自首後被正式逮捕",
+      "detail": "李湘楠於2015年5月13日向溫州警方自首，6月19日以故意殺人罪被逮捕；因中美之間沒有引渡條約，由中國方面追訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chinese student faces prosecution in China for Iowa killing",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/us/chinese-student-faces-prosecution-in-china-for-iowa-killing.amp",
+          "publishedAt": "2015-06-30",
+          "lang": "en"
+        },
+        {
+          "title": "Update: Suspect in Tong Shao death pleads guilty",
+          "publisher": "Iowa State Daily",
+          "url": "https://iowastatedaily.com/68465/news/update-suspect-in-tong-shao-death-pleads-guilty",
+          "publishedAt": "2016-03-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-23",
+      "datePrecision": "day",
+      "title": "溫州中院開庭，李湘楠認罪",
+      "detail": "溫州市中級人民法院開庭審理，李湘楠認罪並向邵童父母鞠躬道歉；邵童父母要求判處死刑，愛荷華州警探與檢察官到場旁聽。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Update: Suspect in Tong Shao death pleads guilty",
+          "publisher": "Iowa State Daily",
+          "url": "https://iowastatedaily.com/68465/news/update-suspect-in-tong-shao-death-pleads-guilty",
+          "publishedAt": "2016-03-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-06",
+      "datePrecision": "month",
+      "title": "李湘楠被判無期徒刑",
+      "detail": "李湘楠被判處無期徒刑。中國檢方未求處死刑；約翰遜郡檢察官指出，依中國法律無期徒刑可能減為至少13年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chinese student sentenced to life in prison",
+          "publisher": "WHO 13 (weareiowa.com)",
+          "url": "https://weareiowa.com/article/news/chinese-student-sentenced-to-life-in-prison/524-d79b90d2-a25b-47ef-815c-0e72d311c511",
+          "publishedAt": "2016-06-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2025-09-26）後以中英文搜尋李湘楠減刑、出獄等消息，未找到任何相關可靠報導。CNN 2016年6月判決報導無法開啟（451），改用WHO 13報導；該報導稱李「在愛荷華市被捕」與其他報導不符，此細節未採用。"
+}

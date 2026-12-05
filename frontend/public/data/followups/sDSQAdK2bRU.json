@@ -1,0 +1,121 @@
+{
+  "id": "sDSQAdK2bRU",
+  "caseName": "瑞秋·巴伯失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手卡洛琳·里德·羅伯森（Caroline Reed Robertson）認罪後被判20年，已於2015年1月假釋出獄；影片發布後未見本案新的可靠報導。",
+  "events": [
+    {
+      "date": "1999-03-01",
+      "datePrecision": "day",
+      "title": "15歲舞者瑞秋·巴伯下課後失蹤",
+      "detail": "1999年3月1日傍晚約5點45分，15歲的舞蹈學生瑞秋·巴伯（Rachel Barber）與同學分開，隨後與曾當過巴伯家保母的卡洛琳·里德·羅伯森同行，原定6點15分與父親會合卻未出現，從此失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caroline Reed Robertson strangled dancer Rachel Barber in 1999.",
+          "publisher": "Mamamia",
+          "url": "https://mamamia.com.au/caroline-reed-robertson-rachel-barber",
+          "publishedAt": "2019-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-03-13",
+      "datePrecision": "day",
+      "title": "遺體在基爾莫爾農地淺墳中尋獲",
+      "detail": "1999年3月13日，瑞秋的遺體在墨爾本北方基爾莫爾（Kilmore）一處屬於羅伯森父親的土地上的淺墳中被發現，頸部纏有黑色電線；報導指羅伯森向警方指出了埋屍地點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vic teen strangler paroled after 15 years",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-teen-strangler-paroled-after-15-years/5ogp7yyy7",
+          "publishedAt": "2014-11-25",
+          "lang": "en"
+        },
+        {
+          "title": "Vic murderer 'shouldn't be harassed'",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-murderer-shouldnt-be-harassed/dhjvilvw8",
+          "publishedAt": "2015-01-20",
+          "lang": "en"
+        },
+        {
+          "title": "Caroline Reed Robertson strangled dancer Rachel Barber in 1999.",
+          "publisher": "Mamamia",
+          "url": "https://mamamia.com.au/caroline-reed-robertson-rachel-barber",
+          "publishedAt": "2019-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000",
+      "datePrecision": "year",
+      "title": "羅伯森認罪，被判20年徒刑",
+      "detail": "羅伯森在維多利亞州最高法院承認謀殺，被判20年徒刑、14年6個月內不得假釋。法庭聽取到她患有憂鬱但並非精神失常，她想「成為」瑞秋，曾計畫誘騙、下藥並殺害對方。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vic teen strangler paroled after 15 years",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-teen-strangler-paroled-after-15-years/5ogp7yyy7",
+          "publishedAt": "2014-11-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "案件改編為電影《In Her Skin》",
+      "detail": "本案被改編為2009年電影《In Her Skin》，由蓋·皮爾斯（Guy Pearce）、米蘭達·奧圖（Miranda Otto）與山姆·尼爾（Sam Neill）主演。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vic murderer 'shouldn't be harassed'",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-murderer-shouldnt-be-harassed/dhjvilvw8",
+          "publishedAt": "2015-01-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-11-25",
+      "datePrecision": "day",
+      "title": "假釋委員會批准羅伯森假釋",
+      "detail": "維多利亞州成人假釋委員會批准羅伯森假釋，定於2015年1月20日出獄，出獄後須受社區矯正服務監督並遵守報到規定，不得離開維多利亞州。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vic teen strangler paroled after 15 years",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-teen-strangler-paroled-after-15-years/5ogp7yyy7",
+          "publishedAt": "2014-11-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-20",
+      "datePrecision": "day",
+      "title": "羅伯森自監獄假釋出獄",
+      "detail": "維多利亞州矯正署證實羅伯森於2015年1月20日上午離開Dame Phyllis Frost Centre女子監獄。瑞秋的母親伊莉莎白·巴伯表示不應騷擾羅伯森，但認為她毫無悔意，並希望她能服刑17至18年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vic murderer 'shouldn't be harassed'",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/vic-murderer-shouldnt-be-harassed/dhjvilvw8",
+          "publishedAt": "2015-01-20",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（墨爾本、1999年、芭蕾/舞蹈少女失蹤、電話成破案關鍵）即為Rachel Barber案，兇手Caroline Reed Robertson。量刑月份各來源不一（多數稱2000年10月，另有稱11月），故僅以年份標示。SBS 2014年報導稱其假釋資格始於2014年8月，2015年報導則稱2013年8月，有出入。The Age、Herald Sun等主要澳洲媒體網站無法開啟，故以SBS（AAP稿）與Mamamia為主。2026年2月影片發布後以英文搜尋Robertson、Barber相關新聞，未發現任何新進展。"
+}

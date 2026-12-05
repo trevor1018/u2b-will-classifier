@@ -1,0 +1,213 @@
+{
+  "id": "TRAskPji8hE",
+  "caseName": "孟買希娜謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "希娜・博拉（Sheena Bora）謀殺案仍在孟買中央調查局（CBI）特別法院審理中，三名被告英德拉妮・穆克吉、彼得・穆克吉與桑吉夫・坎納均已交保；2026年11月底起法院依刑事訴訟法第313條訊問被告，尚未宣判。",
+  "events": [
+    {
+      "date": "2012-04-24",
+      "datePrecision": "day",
+      "title": "希娜・博拉遇害",
+      "detail": "據檢方指控，22歲的希娜・博拉於2012年4月24日在車內遭勒斃，被告事後對外宣稱她已赴美留學。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora case: Mother, step-dads charged with murder",
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/world/asia/india/sheena-bora-case-mother-step-dads-charged-with-murder-1.1963573",
+          "lang": "en"
+        },
+        {
+          "title": "India's 'sister-daughter' murder case darkens as socialite held",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2015/08/27/india-s-sister-daughter-murder-case-darkens-as-socialite-held",
+          "publishedAt": "2015-08-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-05",
+      "datePrecision": "month",
+      "title": "遺體在拉伊加德縣森林被發現",
+      "detail": "希娜的遺體遭澆汽油焚燒後棄置於拉伊加德縣潘恩（Pen）附近林地，2012年5月因村民聞到異味報警而被發現，但當時身分未被確認。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena murder case: Indrani Mukerjea arrested as family murder grips India",
+          "publisher": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/sheena-murder-case-indrani-mukerjea-arrested-as-family-murder-grips-india",
+          "publishedAt": "2015-08-27",
+          "lang": "en"
+        },
+        {
+          "title": "India's 'sister-daughter' murder case darkens as socialite held",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2015/08/27/india-s-sister-daughter-murder-case-darkens-as-socialite-held",
+          "publishedAt": "2015-08-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-08-25",
+      "datePrecision": "day",
+      "title": "母親英德拉妮・穆克吉等人被捕",
+      "detail": "前司機尚瓦爾・拉伊（Shyamvar Rai）向警方供出案情後，前媒體高層英德拉妮・穆克吉於2015年8月25日晚間被孟買警方逮捕，其前夫桑吉夫・坎納亦在加爾各答被捕。其夫彼得・穆克吉表示，他一直被引導相信希娜是妻子的妹妹。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "India's 'sister-daughter' murder case darkens as socialite held",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2015/08/27/india-s-sister-daughter-murder-case-darkens-as-socialite-held",
+          "publishedAt": "2015-08-27",
+          "lang": "en"
+        },
+        {
+          "title": "Former Indian media executive arrested for killing daughter",
+          "publisher": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/amp/1203305",
+          "publishedAt": "2015-08-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-19",
+      "datePrecision": "day",
+      "title": "繼父彼得・穆克吉被捕",
+      "detail": "案件移交中央調查局後，英德拉妮的丈夫、前 Star India 執行長彼得・穆克吉於2015年11月19日被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora murder: Peter Mukerjea released on bail after four years in jail",
+          "publisher": "Scroll.in",
+          "url": "https://amp.scroll.in/latest/956793/sheena-bora-murder-peter-mukerjea-released-on-bail-after-four-years-in-jail",
+          "publishedAt": "2020-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-06",
+      "datePrecision": "month",
+      "title": "司機轉為污點證人，三人被控謀殺",
+      "detail": "前司機拉伊於2016年6月轉為污點證人並獲特別法院赦免。其後 CBI 特別法院對英德拉妮、彼得與坎納提出謀殺、綁架、共謀及湮滅證據等罪名，三人均不認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora case: Mother, step-dads charged with murder",
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/world/asia/india/sheena-bora-case-mother-step-dads-charged-with-murder-1.1963573",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-20",
+      "datePrecision": "day",
+      "title": "彼得・穆克吉交保出獄",
+      "detail": "孟買高等法院於2020年2月6日准許彼得・穆克吉交保，他在羈押逾四年後於3月20日步出亞瑟路監獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora murder: Peter Mukerjea released on bail after four years in jail",
+          "publisher": "Scroll.in",
+          "url": "https://amp.scroll.in/latest/956793/sheena-bora-murder-peter-mukerjea-released-on-bail-after-four-years-in-jail",
+          "publishedAt": "2020-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-18",
+      "datePrecision": "day",
+      "title": "最高法院准英德拉妮交保",
+      "detail": "印度最高法院以英德拉妮已羈押約六年半為由，於2022年5月18日准其交保。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora murder case: India's top court grants bail to Indrani Mukerjea",
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/amp/world/asia/india/sheena-bora-murder-case-indias-top-court-grants-bail-to-indrani-mukerjea-1.87949057",
+          "publishedAt": "2022-05-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-16",
+      "datePrecision": "day",
+      "title": "最高法院給予審判最後九個月期限",
+      "detail": "應 CBI 特別法官請求，最高法院於2026年3月16日將審結期限延長九個月，並表明不再受理延期聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora Murder Case : Supreme Court Grants Final 9-Month Extension To Complete Trial",
+          "publisher": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/sheena-bora-murder-case-supreme-court-grants-final-9-month-extension-to-complete-trial-526868",
+          "publishedAt": "2026-03-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "datePrecision": "day",
+      "title": "法院准檢方傳喚新證人",
+      "detail": "原列證人、坎納當時入住旅館的前總經理已於2022年12月過世，特別法院於2026年7月21日准許 CBI 改傳該旅館員工作證，辯方則以拖延審判為由反對。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheena Bora Murder Case: Special CBI Court Allows Prosecution To Examine New Witness In Ongoing Trial",
+          "publisher": "Free Press Journal",
+          "url": "https://freepressjournal.in/mumbai/sheena-bora-murder-case-special-cbi-court-allows-prosecution-to-examine-new-witness-in-ongoing-tria",
+          "publishedAt": "2026-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "datePrecision": "day",
+      "title": "被告接受第313條訊問，英德拉妮否認希娜生父",
+      "detail": "CBI 特別法院依刑事訴訟法第313條，就檢方證據逐項訊問三名被告。英德拉妮在被提示兒子米哈伊爾・博拉的證詞時表示，前伴侶西達特・達斯並非希娜的生父，並否認米哈伊爾的多項指述。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sheena Bora Murder Case: Indrani Mukerjea Denies Sidharth Das Was Her Daughter's Father In Court",
+          "publisher": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/sheena-bora-murder-case-indrani-mukerjea-denies-sidharth-das-was-her-daughters-father-in-court",
+          "publishedAt": "2026-11-30",
+          "lang": "en"
+        },
+        {
+          "title": "Indrani Mukerjea disputes Siddhartha's paternity of Sheena Bora",
+          "publisher": "UNI (United News of India)",
+          "url": "https://www.uniindia.com/west-india/law-mum-sheena-bora/263094",
+          "publishedAt": "2026-12-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "datePrecision": "day",
+      "title": "法院同意不公開訊問英德拉妮",
+      "detail": "英德拉妮的律師以涉及其過往私人關係為由，請求就達斯證詞部分的訊問不公開進行，法院同意，僅准被告與律師在場。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sheena Bora Murder Case: Indrani Mukerjea Seeks Closed-Door Hearing Over Sidharth Das's Testimony",
+          "publisher": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/sheena-bora-murder-case-indrani-mukerjea-seeks-closed-door-hearing-over-sidharth-dass-testimony",
+          "publishedAt": "2026-12-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Euronews 與 UNI 的來源標題依網址或搜尋結果整理；UNI 報導僅能讀到付費牆前的摘要；標題係依搜尋結果。LiveLaw 報導背景誤寫希娜於2015年遇害（實為2012年），本檔僅引用其最高法院裁定內容。最高法院九個月期限依3月16日起算約於2026年12月中屆滿，但無來源明確寫出日期，故未列入。Gulf News 起訴報導頁面僅顯示2018-11-01更新日，未載明框定罪名的確切日期（一般記載為2017年1月），故併入2016年6月事件描述而不單列日期。有報導稱檢方於2026年11月完成舉證，但未能開啟可靠來源確認（ThePrint、Deccan Herald 皆被阻擋），未列入。urgent.news 等彙整網站未採用。查證截至2026-12-06尚無判決。"
+}

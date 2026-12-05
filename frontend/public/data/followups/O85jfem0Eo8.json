@@ -1,0 +1,115 @@
+{
+  "id": "O85jfem0Eo8",
+  "caseName": "蘇格蘭高中生暴雪徒步事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1971年凱恩戈姆高原山難造成5名學生與1名領隊死亡，死因調查未歸咎任何人；2021年50週年時在拉加尼亞戶外中心設立新紀念碑，此後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1971-11-20",
+      "datePrecision": "day",
+      "title": "愛丁堡中學登山隊在暴風雪中受困",
+      "detail": "愛丁堡安斯利公園中學（Ainslie Park School）登山社成員從金克雷格的拉加尼亞戶外教育中心出發，在凱恩戈姆高原進行兩天的導航訓練。經驗較多的一組由班・比蒂（Ben Beattie）帶領抵達庫蘭避難屋（Curran bothy），經驗較少的一組由凱瑟琳・戴維森（Catherine Davidson）帶領，未能抵達避難屋，只能在暴風雪中挖雪洞避難。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering the children who froze to death on school trip",
+          "publisher": "STV News",
+          "url": "https://news.stv.tv/highlands-islands/remembering-the-children-who-froze-to-death-on-school-trip",
+          "publishedAt": "2021-11-19",
+          "lang": "en"
+        },
+        {
+          "title": "Cairngorm Disaster",
+          "publisher": "Gazetteer for Scotland",
+          "url": "https://www.scottish-places.info/events/eventfirst188.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971-11-22",
+      "datePrecision": "day",
+      "title": "5名學生與1名領隊罹難",
+      "detail": "受困近兩天後，搜救人員找到雪中的隊伍；學生William Kerr、Lorraine Dick、Susan Byrne、Carol Bertram、Diane Dudgeon與領隊Sheelagh Sunderland死亡，戴維森與15歲學生Raymond Leslie生還，被稱為英國最嚴重的山難。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering the children who froze to death on school trip",
+          "publisher": "STV News",
+          "url": "https://news.stv.tv/highlands-islands/remembering-the-children-who-froze-to-death-on-school-trip",
+          "publishedAt": "2021-11-19",
+          "lang": "en"
+        },
+        {
+          "title": "Cairngorm Disaster",
+          "publisher": "Gazetteer for Scotland",
+          "url": "https://www.scottish-places.info/events/eventfirst188.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1971-11-28",
+      "datePrecision": "day",
+      "title": "金克雷格舉行追思禮拜",
+      "detail": "罹難者追思禮拜於1971年11月28日在金克雷格的因什教區教堂（Insh Parish Church）舉行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cairngorm Disaster",
+          "publisher": "Gazetteer for Scotland",
+          "url": "https://www.scottish-places.info/events/eventfirst188.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1972-02",
+      "datePrecision": "month",
+      "title": "死因調查陪審團未究責並提出改革建議",
+      "detail": "1972年2月前，死因調查（Fatal Accident Inquiry）陪審團認定無人須負責，表示不願打擊年輕人的冒險精神，但建議改革帶隊資格並限制未受訓學生的冬季遠征；英國上議院於1972年2月29日討論時表示政府正研究陪審團的建議。有關高海拔避難屋會給缺乏經驗者虛假安全感的爭論，最終導致高原避難屋被拆除，兒童戶外活動的訓練與安全規範也隨之修訂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cairngorm Disaster",
+          "publisher": "Gazetteer for Scotland",
+          "url": "https://www.scottish-places.info/events/eventfirst188.html",
+          "lang": "en"
+        },
+        {
+          "title": "CAIRNGORMS TRAGEDY AND LEADERSHIP (HL Deb 29 February 1972 vol 328 cc929-32)",
+          "publisher": "UK Parliament Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1972/feb/29/cairngorms-tragedy-and-leadership",
+          "publishedAt": "1972-02-29",
+          "lang": "en"
+        },
+        {
+          "title": "Remembering the children who froze to death on school trip",
+          "publisher": "STV News",
+          "url": "https://news.stv.tv/highlands-islands/remembering-the-children-who-froze-to-death-on-school-trip",
+          "publishedAt": "2021-11-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-19",
+      "datePrecision": "day",
+      "title": "50週年：拉加尼亞戶外中心設立新紀念碑",
+      "detail": "山難50週年之際，當年隊伍駐紮的金克雷格拉加尼亞戶外中心（Lagganlia Outdoor Centre）新設紀念碑悼念6名罹難者，並於當週末舉行追思儀式。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Remembering the children who froze to death on school trip",
+          "publisher": "STV News",
+          "url": "https://news.stv.tv/highlands-islands/remembering-the-children-who-froze-to-death-on-school-trip",
+          "publishedAt": "2021-11-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片描述（1971年、蘇格蘭高地、高中生、附近有避難屋）確認為凱恩戈姆高原山難（Cairngorm Plateau disaster）。罹難人數各報導說法不一（有稱6名學生加2名領隊），此處採STV與Gazetteer for Scotland的「5名學生與1名領隊」。死因調查據二手報導於1972年2月在班夫郡法院舉行，Hansard上議院1972-02-29紀錄證實當時陪審團建議已在研究中，故以1972-02（月精度）表示。避難屋拆除的確切年份未於已開啟來源中確認（Hansard 1973-07-24書面答覆提到當時傾向拆除），故併入此事件敘述而不單列日期。50週年時倖存者John Blaikie上高原獻花圈、Patricia Cameron首次公開受訪，但Press and Journal、Edinburgh News等原報導對WebFetch回傳403，未列入。2022年後未找到新的可靠報導。"
+}

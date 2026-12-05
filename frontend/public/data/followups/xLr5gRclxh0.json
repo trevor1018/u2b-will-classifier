@@ -1,0 +1,135 @@
+{
+  "id": "xLr5gRclxh0",
+  "caseName": "大阪府和泉市社長夫婦殺害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告鈴木勝明的死刑判決已於2017年12月由最高法院確定，截至2025年10月的報導，他仍以死刑犯身分關押在大阪拘置所，未見執行或再審開始的報導。",
+  "events": [
+    {
+      "date": "2004-12",
+      "datePrecision": "month",
+      "title": "和泉市前社長夫婦在自宅遇害",
+      "detail": "2004年12月，大阪府和泉市紡織品製造販賣公司的前社長淺井建治（當時74歲）與妻子淺井清（當時73歲）在自宅土地內遭人以鈍器毆打頭部致死，兩支高級手錶與汽車等共14件物品（約值230萬日圓）被奪走。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "被告の死刑確定へ　大阪のドラム缶遺体事件　強盗殺人罪、最高裁が上告棄却",
+          "publisher": "産経ニュース（Internet Archive 保存）",
+          "url": "https://web.archive.org/web/20171208101326/http://www.sankei.com/affairs/news/171208/afr1712080044-n1.html",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-11",
+      "datePrecision": "month",
+      "title": "阪南市出租車庫的鐵桶內發現兩具遺體",
+      "detail": "2009年11月，大阪府阪南市一間出租車庫內被棄置的鐵桶中發現兩具已腐爛的遺體，府警查明就是2004年12月起下落不明的和泉市前社長夫婦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大阪元社長夫婦ドラム缶遺体事件 荒唐無稽な冤罪主張した死刑囚は、死刑を心底恐れていた",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/378416",
+          "publishedAt": "2025-10-03",
+          "lang": "ja"
+        },
+        {
+          "title": "大阪府阪南市のドラム缶夫婦遺体事件 被告の死刑確定へ",
+          "publisher": "ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/14001471/",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-12",
+      "datePrecision": "month",
+      "title": "曾參與夫婦住宅工程的作業員以強盜殺人罪嫌再度被捕",
+      "detail": "曾參與夫婦住宅新建工程的建築作業員鈴木勝明先前已因其他罪嫌被捕，2010年12月再以強盜殺人罪嫌遭逮捕。他後來在審判中主張自己是冤枉的。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "強殺容疑で男を再逮捕　大阪ドラム缶遺体事件",
+          "publisher": "日本経済新聞（Internet Archive 保存）",
+          "url": "https://web.archive.org/web/20171208124320/https://www.nikkei.com/article/DGXNASDG03056_T01C10A2CC1000/",
+          "publishedAt": "2010-12-04",
+          "lang": "ja"
+        },
+        {
+          "title": "大阪元社長夫婦ドラム缶遺体事件 荒唐無稽な冤罪主張した死刑囚は、死刑を心底恐れていた",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/378416",
+          "publishedAt": "2025-10-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-19",
+      "datePrecision": "day",
+      "title": "大阪高等法院維持一審死刑判決",
+      "detail": "大阪地方法院堺支部的裁判員審判判處鈴木勝明死刑，被告主張冤案並提起上訴。大阪高等法院於2014年12月19日維持死刑判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "裁判例結果詳細 平成27(あ)120（大阪ドラム缶遺体事件）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/hanrei/87433/detail2/index.html",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        },
+        {
+          "title": "被告の死刑確定へ　大阪のドラム缶遺体事件　強盗殺人罪、最高裁が上告棄却",
+          "publisher": "産経ニュース（Internet Archive 保存）",
+          "url": "https://web.archive.org/web/20171208101326/http://www.sankei.com/affairs/news/171208/afr1712080044-n1.html",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-12-08",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑確定",
+      "detail": "最高法院第三小法庭駁回上訴，認定被告「殺意強烈、奪走兩條人命的結果重大」，死刑判決確定。本案沒有直接證據，辯方主張兇手另有其人，但法院依據被告事後變賣夫婦手錶、租車庫藏匿鐵桶等情況，認定他就是兇手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "裁判例結果詳細 平成27(あ)120（大阪ドラム缶遺体事件）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/hanrei/87433/detail2/index.html",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        },
+        {
+          "title": "被告の死刑確定へ　大阪のドラム缶遺体事件　強盗殺人罪、最高裁が上告棄却",
+          "publisher": "産経ニュース（Internet Archive 保存）",
+          "url": "https://web.archive.org/web/20171208101326/http://www.sankei.com/affairs/news/171208/afr1712080044-n1.html",
+          "publishedAt": "2017-12-08",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-03",
+      "datePrecision": "day",
+      "title": "報導指鈴木勝明仍以死刑犯身分關押",
+      "detail": "曾在2014年於大阪拘置所與鈴木勝明會面的紀實作家撰文回顧本案，報導指他至今仍以死刑犯身分關押在大阪拘置所。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "大阪元社長夫婦ドラム缶遺体事件 荒唐無稽な冤罪主張した死刑囚は、死刑を心底恐れていた",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/378416",
+          "publishedAt": "2025-10-03",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "確認為「大阪府和泉市元社長夫婦殺害事件」（又稱大阪ドラム缶遺体事件），影片資料的2009年是遺體發現年，實際犯案在2004年12月。被害人姓名依產經2017年報導。一審（大阪地裁堺支部，日文維基記為2013-06-26）的確切日期找不到可開啟的新聞或官方頁面，因此併入2014-12-19的事件中描述。日刊ゲンダイ2025-10報導大部分內容需付費，只能確認他仍關押在大阪拘置所；這是影片後唯一找到的資訊，並非案件本身的實質進展。沒有找到再審請求或執行的可靠報導。"
+}

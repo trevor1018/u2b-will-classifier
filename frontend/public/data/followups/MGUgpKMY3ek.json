@@ -1,0 +1,144 @@
+{
+  "id": "MGUgpKMY3ek",
+  "caseName": "阿爾加維瀑布頭顱案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主犯Maria Malveiro一審判25年後於2021年在獄中自殺；護理師Mariana Fonseca經上訴改判殺人罪、最高法院定為23年，2026年3月在印尼落網遣返入獄，同年9月向歐洲人權法院申請並要求國家賠償50萬歐元。",
+  "events": [
+    {
+      "date": "2020-03",
+      "datePrecision": "month",
+      "title": "21歲IT工程師遇害分屍，頭顱現於瀑布潭",
+      "detail": "21歲的IT工程師Diogo Gonçalves於2020年3月遭下藥、勒斃，兇嫌意圖奪取他因母親車禍身亡所得約7萬歐元賠償金。遺體於3月21日遭肢解，約六天後頭顱在塔維拉（Tavira）Pego do Inferno瀑布附近、軀幹在薩格里什（Sagres）Fortaleza do Beliche附近被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25 anos de prisão para enfermeira absolvida de esquartejar jovem no Algarve",
+          "publisher": "Postal do Algarve",
+          "url": "https://postal.pt/nacional/25-anos-de-prisao-para-enfermeira-absolvida-de-esquartejar-jovem-no-algarve/",
+          "publishedAt": "2023-07-15",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2020-04-02",
+      "datePrecision": "day",
+      "title": "司法警察逮捕兩名女性嫌犯",
+      "detail": "葡萄牙司法警察（PJ）逮捕保全人員Maria Malveiro與護理師Mariana Fonseca，兩人被控加重殺人、褻瀆遺體、電腦詐欺、搶劫等罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25 anos de prisão para enfermeira absolvida de esquartejar jovem no Algarve",
+          "publisher": "Postal do Algarve",
+          "url": "https://postal.pt/nacional/25-anos-de-prisao-para-enfermeira-absolvida-de-esquartejar-jovem-no-algarve/",
+          "publishedAt": "2023-07-15",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-27",
+      "datePrecision": "day",
+      "title": "一審：Malveiro判25年，Fonseca殺人罪獲判無罪",
+      "detail": "波爾蒂芒法院判處Maria Malveiro最高刑期25年；Mariana Fonseca的殺人罪因無法證明參與殺害而獲判無罪，僅以其他罪名判處4年緩刑。Malveiro於同年12月在Tires監獄自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25 anos de prisão para enfermeira absolvida de esquartejar jovem no Algarve",
+          "publisher": "Postal do Algarve",
+          "url": "https://postal.pt/nacional/25-anos-de-prisao-para-enfermeira-absolvida-de-esquartejar-jovem-no-algarve/",
+          "publishedAt": "2023-07-15",
+          "lang": "pt"
+        },
+        {
+          "title": "Novo recurso: Enfermeira homicida exige liberdade e meio milhão ao Estado",
+          "publisher": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3052145/novo-recurso-enfermeira-homicida-exige-liberdade-e-meio-milhao-ao-estado",
+          "publishedAt": "2026-09-16",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "datePrecision": "year",
+      "title": "上訴改判殺人罪，最高法院定讞23年",
+      "detail": "檢方上訴後，埃武拉上訴法院改判Fonseca殺人罪並處25年；最高法院於2024年維持有罪但減為23年。波爾蒂芒法院於2025年7月3日發出拘票時，她已潛逃出境。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-enfermeira condenada por homicídio detida na Indonésia",
+          "publisher": "Observador",
+          "url": "https://observador.pt/2026/03/06/enfermeira-condenada-por-homicidio-foi-detida-na-indonesia",
+          "publishedAt": "2026-03-06",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "datePrecision": "day",
+      "title": "潛逃護理師在雅加達落網並遣返入獄",
+      "detail": "國際刑警與印尼移民當局在雅加達逮捕在咖啡館工作的Fonseca；她遭遣返後由葡萄牙司法警察押回，於3月中旬進入Tires監獄開始服23年刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-enfermeira condenada por homicídio detida na Indonésia",
+          "publisher": "Observador",
+          "url": "https://observador.pt/2026/03/06/enfermeira-condenada-por-homicidio-foi-detida-na-indonesia",
+          "publishedAt": "2026-03-06",
+          "lang": "pt"
+        },
+        {
+          "title": "Enfermeira condenada por homicídio no Algarve e que foi apanhada na Indonésia já está a cumprir pena em Tires",
+          "publisher": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/mariana-fonseca/enfermeira-condenada/enfermeira-condenada-por-homicidio-no-algarve-e-que-foi-apanhada-na-indonesia-ja-esta-a-cumprir-pena-em-tires/20260320/69bd796dd34edcee7c621e5c",
+          "publishedAt": "2026-03-20",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-03",
+      "datePrecision": "day",
+      "title": "勞動訴訟確定：前雇主須賠償3萬歐元",
+      "detail": "埃武拉上訴法院駁回阿爾加維地方衛生單位（ULS do Algarve）的再次上訴，確認其因逾越懲戒法定期限而違法解僱Fonseca，須支付約3萬歐元賠償；法院指出事後的刑事定罪本身不足以重啟已確定的勞動判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Enfermeira homicida do Algarve vai mesmo receber indemnização do hospital",
+          "publisher": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3031301/enfermeira-homicida-do-algarve-vai-mesmo-receber-indemnizacao-do-hospital",
+          "publishedAt": "2026-08-03",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "datePrecision": "day",
+      "title": "向歐洲人權法院申訴並求償50萬歐元",
+      "detail": "Fonseca委任新律師向歐洲人權法院提出申請，主張一審與上級審認定事實矛盾、上級審未公開開庭且她未到場，要求重新審查刑期並向葡萄牙國家求償50萬歐元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Novo recurso: Enfermeira homicida exige liberdade e meio milhão ao Estado",
+          "publisher": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3052145/novo-recurso-enfermeira-homicida-exige-liberdade-e-meio-milhao-ao-estado",
+          "publishedAt": "2026-09-16",
+          "lang": "pt"
+        },
+        {
+          "title": "Enfermeira algarvia condenada a 23 anos de prisão pede liberdade e 500.000€ ao Estado: saiba o que está em causa",
+          "publisher": "Postal do Algarve",
+          "url": "https://postal.pt/algarve/enfermeira-algarvia-condenada-a-23-anos-de-prisao-pede-liberdade-e-500-000e-ao-estado-saiba-o-que-esta-em-causa/",
+          "publishedAt": "2026-09-16",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件即2020年Diogo Gonçalves遇害案。勞動訴訟事件以報導日期（2026-08-03）標示，上訴法院駁回的確切日期報導未載。遣返入獄日期依CNN Portugal（3月20日報導稱「週四晚間」入監）推定為3月19日左右，故併入3月5日落網事件描述。Observador稱最高法院減刑於2024年，確切日期未查到。各報導對Fonseca年齡（24/25歲）不一。歐洲人權法院申請是否受理尚無報導。"
+}
