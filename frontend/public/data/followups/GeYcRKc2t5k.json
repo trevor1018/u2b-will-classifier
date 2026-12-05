@@ -1,0 +1,96 @@
+{
+  "id": "GeYcRKc2t5k",
+  "caseName": "西班牙阿克茨洞潛水事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2014年7月加泰隆尼亞埃斯塔蒂特附近阿克茨洞（Cova dels Arquets）潛水意外造成一人死亡、一人靠洞頂氣穴獲救；2019年加泰隆尼亞高等法院判令內政部補發獎章給參與救援的國民警衛隊潛水員。影片發布後未見新的後續報導。",
+  "events": [
+    {
+      "date": "2014-07-19",
+      "datePrecision": "day",
+      "title": "三名潛水員進入阿克茨洞，兩人受困",
+      "detail": "三名50至60多歲的潛水員在埃斯塔蒂特港以北約一海里的阿克茨洞潛水，其中兩人在幾乎未經探勘的洞穴中受困，另一人脫困後報警求援。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Underwater hell: Man trapped for 20h in cave",
+          "publisher": "The Local Spain",
+          "url": "https://www.thelocal.com/20140721/diver-dies-after-being-trapped-in-cave/",
+          "publishedAt": "2014-07-21",
+          "lang": "en"
+        },
+        {
+          "title": "Court orders government to give frogmen heroes medals",
+          "publisher": "Euro Weekly News",
+          "url": "https://www.euroweeklynews.com/2019/07/19/court-orders-government-to-give-frogmen-heroes-medals/",
+          "publishedAt": "2019-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-20",
+      "datePrecision": "day",
+      "title": "國民警衛隊救出氣穴中的倖存者，另一人已罹難",
+      "detail": "國民警衛隊水下特勤隊（GEAS）潛入能見度極低的洞穴，發現63歲潛水員已死亡，53歲的同伴則靠洞頂氣穴存活二十多小時，經送氧急救後被帶出洞外、送往赫羅納特魯埃塔醫院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Un submarinista mor atrapat en una cova a l'Estartit",
+          "publisher": "El Punt Avui（赫羅納圖書館剪報存檔）",
+          "url": "https://bibgirona.cat/assets/documents/000/170/685/article.pdf",
+          "publishedAt": "2014-07-20",
+          "lang": "ca"
+        },
+        {
+          "title": "Underwater hell: Man trapped for 20h in cave",
+          "publisher": "The Local Spain",
+          "url": "https://www.thelocal.com/20140721/diver-dies-after-being-trapped-in-cave/",
+          "publishedAt": "2014-07-21",
+          "lang": "en"
+        },
+        {
+          "title": "Court orders government to give frogmen heroes medals",
+          "publisher": "Euro Weekly News",
+          "url": "https://www.euroweeklynews.com/2019/07/19/court-orders-government-to-give-frogmen-heroes-medals/",
+          "publishedAt": "2019-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-21",
+      "datePrecision": "day",
+      "title": "救援潛水員尋回罹難者遺體",
+      "detail": "惡劣海況一度迫使搜救暫停，之後同一組四名國民警衛隊潛水員再度入洞，打破氧氣存量等安全規範，將罹難者遺體帶出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court orders government to give frogmen heroes medals",
+          "publisher": "Euro Weekly News",
+          "url": "https://www.euroweeklynews.com/2019/07/19/court-orders-government-to-give-frogmen-heroes-medals/",
+          "publishedAt": "2019-07-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-07",
+      "datePrecision": "month",
+      "title": "法院判令內政部補發救援潛水員獎章",
+      "detail": "四名參與救援的潛水員都曾被推薦授勳，但只有兩人獲頒；加泰隆尼亞高等法院認定此為差別待遇，判令內政部向另外兩名深入洞穴救人的潛水員頒發獎章。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court orders government to give frogmen heroes medals",
+          "publisher": "Euro Weekly News",
+          "url": "https://www.euroweeklynews.com/2019/07/19/court-orders-government-to-give-frogmen-heroes-medals/",
+          "publishedAt": "2019-07-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Identification: '阿克茨洞' matched to Cova dels Arquets (Torroella de Montgrí / L'Estartit, Girona); '巴拉角' could not be matched to a place name, and the video title says four divers while all news reports say three entered the cave (the video may count a surface/support person) - treat identification as probable, not certain. Survival duration differs by source (20h The Local, ~24h EWN, ~30h El Punt Avui/Ara). A Defensa.com page on the same incident could not be loaded and was not cited. A separate 2012 fatal cave dive near Cala Ferriol (Montgrí coast) is a different incident. Post-video search (Spanish/Catalan/English) found nothing new after 2025-04-18."
+}

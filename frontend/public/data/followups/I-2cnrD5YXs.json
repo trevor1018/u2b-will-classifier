@@ -1,0 +1,184 @@
+{
+  "id": "I-2cnrD5YXs",
+  "caseName": "史蒂文冤獄案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Steven Avery仍在威斯康辛州服無期徒刑；州法院體系的定罪後救濟聲請至今全數被駁回；他已於2026年向州長申請減刑，截至查證日尚無結果。",
+  "events": [
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "Avery因性侵案被錯誤定罪",
+      "detail": "Steven Avery於1985年被控在威斯康辛州Two Rivers附近海灘襲擊一名慢跑女子而被定罪，判決主要依據一名目擊證人的指認，儘管有16名不在場證人與商店收據支持他的說法。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Innocence Project Wins 2nd Exoneration",
+          "publisher": "University of Wisconsin Law School",
+          "url": "https://law.wisc.edu/newsletter/Frank_J._Remington_Center/Innocence_Project_Wins_2nd_Exone_2003-09-11",
+          "publishedAt": "2003-09-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-09-10",
+      "datePrecision": "day",
+      "title": "DNA證明清白，服刑18年後獲釋",
+      "detail": "Manitowoc郡法官裁定DNA證據確證Avery清白，現場毛髮與另一名已因類似罪行服刑60年的男子相符。Avery於次日離開監獄，32年刑期已服滿18年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Innocence Project Wins 2nd Exoneration",
+          "publisher": "University of Wisconsin Law School",
+          "url": "https://law.wisc.edu/newsletter/Frank_J._Remington_Center/Innocence_Project_Wins_2nd_Exone_2003-09-11",
+          "publishedAt": "2003-09-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-10-31",
+      "datePrecision": "day",
+      "title": "攝影師Teresa Halbach遇害",
+      "detail": "25歲攝影師Teresa Halbach於2005年萬聖節在Avery家族位於Manitowoc郡的汽車回收場附近遇害，Avery隨後被控謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Exonerated inmate-turned-murderer gets life",
+          "publisher": "NBC News（AP）",
+          "url": "https://www.nbcnews.com/news/amp/wbna18990252",
+          "publishedAt": "2007-06-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-06-01",
+      "datePrecision": "day",
+      "title": "謀殺罪成立，判處終身監禁不得假釋",
+      "detail": "Avery於2007年3月被陪審團判謀殺罪成立，6月1日被判終身監禁不得假釋，另因前科犯持有槍械加判10年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Exonerated inmate-turned-murderer gets life",
+          "publisher": "NBC News（AP）",
+          "url": "https://www.nbcnews.com/news/amp/wbna18990252",
+          "publishedAt": "2007-06-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-28",
+      "datePrecision": "day",
+      "title": "州上訴法院駁回重審聲請",
+      "detail": "威斯康辛州上訴法院一致裁定，律師Kathleen Zellner提出的多項動議不足以取得證據聽證，駁回重審請求；但法院表示，關於送報司機Thomas Sowinski稱目擊有人推動Halbach座車、而檢方未揭露其來電的主張，可另行向初審法院提出新動議。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court nixes new trial for 'Making a Murderer' subject Avery",
+          "publisher": "MPR News（AP）",
+          "url": "https://www.mprnews.org/story/2021/07/28/court-nixes-new-trial-for-making-a-murderer-subject-avery",
+          "publishedAt": "2021-07-28",
+          "lang": "en"
+        },
+        {
+          "title": "Steven Avery from 'Making a Murderer' loses latest appeal attempt as state court rules against him",
+          "publisher": "Appleton Post-Crescent（Yahoo轉載）",
+          "url": "https://ca.finance.yahoo.com/news/steven-avery-making-murderer-loses-130912264.html",
+          "publishedAt": "2021-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-17",
+      "datePrecision": "day",
+      "title": "州最高法院拒絕受理上訴",
+      "detail": "威斯康辛州最高法院駁回Avery的審查聲請，不受理他要求證據聽證或重審的上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Wisconsin Supreme Court denies 'Making a Murderer' Steven Avery's latest appeal",
+          "publisher": "FOX 11 News（CNY Central轉載）",
+          "url": "https://cnycentral.com/news/entertainment/wisconsin-supreme-court-denies-steven-averys-latest-appeal-making-a-murderer",
+          "publishedAt": "2021-11-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-22",
+      "datePrecision": "day",
+      "title": "初審法官駁回「另有真兇」動議",
+      "detail": "Avery在2022年依Sowinski的證詞另提動議，主張另有嫌犯。Sheboygan郡法官Angela Sutkiewicz在31頁的裁定中認為，他未能證明該嫌犯有動機或有能力栽贓，並稱相關指控「純屬臆測」，駁回重審請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge denies new trial for inmate featured in Netflix's 'Making a Murderer'",
+          "publisher": "KOMO News（WLUK FOX 11）",
+          "url": "https://komonews.com/news/nation-world/judge-denies-new-trial-for-inmate-featured-in-netflixs-making-a-murderer-steven-avery-manitowoc-county-brendan-dassey-new-trial-motion-judge-angela-sutkiewicz",
+          "publishedAt": "2023-08-22",
+          "lang": "en"
+        },
+        {
+          "title": "State of Wisconsin, Plaintiff-Respondent, v. Steven A. Avery, Defendant-Appellant. (2025)",
+          "publisher": "FindLaw（Wisconsin Court of Appeals）",
+          "url": "https://caselaw.findlaw.com/court/wi-court-of-appeals/116849779.html",
+          "publishedAt": "2025-01-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-15",
+      "datePrecision": "day",
+      "title": "州上訴法院維持駁回裁定",
+      "detail": "威斯康辛州上訴法院第二區（案號2023AP1556）維持初審裁定，認為Sowinski與Buresh的宣誓證詞未能把Avery的外甥Bobby Dassey與命案或鑑識證據連結起來，動議不足以取得證據聽證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "State of Wisconsin, Plaintiff-Respondent, v. Steven A. Avery, Defendant-Appellant. (2025)",
+          "publisher": "FindLaw（Wisconsin Court of Appeals）",
+          "url": "https://caselaw.findlaw.com/court/wi-court-of-appeals/116849779.html",
+          "publishedAt": "2025-01-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-21",
+      "datePrecision": "day",
+      "title": "州最高法院再度拒絕審查",
+      "detail": "威斯康辛州最高法院駁回Avery的第三次審查聲請，未附理由。辯方原本主張可證明另有第三方嫌犯並要求重審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Wisconsin Supreme Court denies Steven Avery's latest appeal",
+          "publisher": "NBC26",
+          "url": "https://www.nbc26.com/manitowoc/wisconsin-supreme-court-denies-steven-averys-latest-appeal",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "datePrecision": "day",
+      "title": "Avery與Dassey向州長申請減刑",
+      "detail": "Avery與外甥Brendan Dassey向即將卸任的州長Tony Evers申請減刑，由Evers在2026年設立的減刑諮詢委員會審理。Avery仍堅稱清白，目前關在Fox Lake矯正機構；報導時委員會尚未把他的案子排入議程。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Avery, Dassey ask Gov. Evers for commutations of their sentences",
+          "publisher": "FOX 11 News",
+          "url": "https://fox11online.com/news/crime/steven-avery-brendan-dassey-request-sentence-commutations-wisconsin-governor-tony-evers-teresa-halbach-making-a-murderer-case",
+          "publishedAt": "2026-09-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題稱「坐了18年冤獄後又捲入一起案件」，即Netflix《Making a Murderer》主角Steven Avery；影片標的年份1985為冤獄案年份。來源分歧：ABA Journal 2021-07-29報導寫送報司機目擊的是「Brendan Dassey」與一名年長男子，但上訴法院判決與其他報導均為Bobby Dassey；2022年動議的確切提出日期未找到可開啟的來源。關於州最高法院2025年駁回日期，搜尋摘要另有AP「2025-04-23」的說法，但NBC26（頁面無刊登日期，內嵌律師貼文日期為2025-05-21）為已開啟來源，故採用5月21日。搜尋摘要提到Minnesota Lawyer/Wisconsin Law Journal 2025-12報導律師計畫提出聯邦人身保護令，以及2026-09-30報導「預期遭拒」，但網站回傳403無法開啟，未列為事件，也未寫入currentStatus。Dassey減刑案據WPR搜尋摘要排在2026-12-11委員會會議，晚於statusAsOf，未列入。"
+}

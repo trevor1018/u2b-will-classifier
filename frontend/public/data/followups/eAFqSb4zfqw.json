@@ -1,0 +1,98 @@
+{
+  "id": "eAFqSb4zfqw",
+  "caseName": "安德里亞·多利亞號沉沒事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1956年沉沒的義大利郵輪安德里亞·多利亞號殘骸仍躺在南塔克特外海約70公尺深處，持續崩解；2025年潛水隊自艦橋打撈出陀螺羅經複示器，2026年適逢70週年，倖存者公開分享回憶。",
+  "events": [
+    {
+      "date": "1956-07-25",
+      "datePrecision": "day",
+      "title": "濃霧中與斯德哥爾摩號相撞沉沒",
+      "detail": "自熱那亞駛往紐約的義大利郵輪安德里亞·多利亞號，在麻州南塔克特外海約50英里處於濃霧中遭瑞典客輪斯德哥爾摩號撞擊，數小時後沉沒；船上逾1700人中1660人獲救，46人罹難，斯德哥爾摩號另有5名船員死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Survivors of Andrea Doria sinking share memories on 70th anniversary of disaster at sea",
+          "publisher": "KATU (NBC 10 News)",
+          "url": "https://katu.com/news/nation-world/andrea-doria-70th-anniversary-sinking-tragedy-disaster-at-sea-survivors-share-memories-stockholm-nantucket-massachusetts-july-25-2026",
+          "publishedAt": "2026-07-25",
+          "lang": "en"
+        },
+        {
+          "title": "Divers recover significant navigation instrument from wreckage of transatlantic ocean liner",
+          "publisher": "FOX Weather",
+          "url": "https://www.foxweather.com/earth-space/ss-andrea-doria-ms-stockholm-gyro-compass",
+          "publishedAt": "2025-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-25",
+      "datePrecision": "day",
+      "title": "65週年修復霧笛再度鳴響",
+      "detail": "2016年由潛水隊在殘骸桅杆下發現、翌年打撈出水的船上霧笛經修復後，於沉船65週年當天在新澤西海事博物館鳴響，8名倖存者出席。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Andrea Doria's foghorn sounds again",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-news/andrea-dorias-foghorn-sounds-again/",
+          "publishedAt": "2021-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "潛水隊自艦橋打撈出陀螺羅經複示器",
+      "detail": "Atlantic Wreck Salvage潛水隊在2025年7月11日至14日的探勘中，經四次下潛從約70公尺深的殘骸艦橋取出約5英尺高的青銅陀螺羅經複示器，被認為可能有助於了解撞船時的航向；同時打撈出舷窗、燈具與義大利手繪陶瓷。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Divers recover significant navigation instrument from wreckage of transatlantic ocean liner",
+          "publisher": "FOX Weather",
+          "url": "https://www.foxweather.com/earth-space/ss-andrea-doria-ms-stockholm-gyro-compass",
+          "publishedAt": "2025-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "datePrecision": "day",
+      "title": "70週年倖存者分享回憶",
+      "detail": "沉船70週年之際，多名當年仍是孩童或嬰兒的倖存者接受訪問回憶當晚經過；報導指殘骸船艏與船艉已斷裂，歷年約有20名潛水員在探訪殘骸時喪生。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Survivors of Andrea Doria sinking share memories on 70th anniversary of disaster at sea",
+          "publisher": "KATU (NBC 10 News)",
+          "url": "https://katu.com/news/nation-world/andrea-doria-70th-anniversary-sinking-tragedy-disaster-at-sea-survivors-share-memories-stockholm-nantucket-massachusetts-july-25-2026",
+          "publishedAt": "2026-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "datePrecision": "day",
+      "title": "報導：殘骸進入崩解「最後階段」",
+      "detail": "福斯新聞報導，殘骸正持續崩解，資深探勘者形容已進入壓扁的「最後階段」，與殘骸相關的潛水死亡至少18人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Divers brave deadly 'Mount Everest of shipwrecks' as famed wreck breaks apart",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/travel/divers-brave-deadly-mount-everest-shipwrecks-famed-wreck-breaks-apart",
+          "publishedAt": "2026-09-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Wreck depth varies by source (230 ft FOX Weather, 240 ft Fox News, 250 ft KATU). Diver death toll also varies (about 16-20; Fox News says at least 18). The July 2021 foghorn event predates the video (2021-10-19)."
+}

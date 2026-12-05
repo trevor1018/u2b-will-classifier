@@ -1,0 +1,121 @@
+{
+  "id": "wYF7CCJ5EOk",
+  "caseName": "新西蘭女華商失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前生意夥伴孫方（Fang Sun）2022年被判謀殺罪成立、處無期徒刑，最低刑期18年6個月；影片發布後未見上訴改判或新事證的可靠報導。",
+  "events": [
+    {
+      "date": "2020-11-28",
+      "datePrecision": "day",
+      "title": "鍾瑩於奧克蘭東區住宅遇害",
+      "detail": "55歲華人女商人Elizabeth Zhong（鍾瑩）於2020年11月28日凌晨約4時在奧克蘭Sunnyhills住宅臥室遇襲，身中20多刀。好友發現臥室有血跡後報警，警方當晚在附近路邊她的Land Rover後車廂內尋獲遺體，遺體曾以行李箱搬運。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elizabeth Zhong homicide: Murder trial begins for Fang Sun",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crime/elizabeth-zhong-homicide-murder-trial-begins-for-fang-sun/NXYEYK6URSKHBF6NPZQ7QLKSHA/",
+          "publishedAt": "2022-04-26",
+          "lang": "en"
+        },
+        {
+          "title": "Investor found guilty of Elizabeth Zhong murder",
+          "publisher": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/news/national/investor-found-guilty-elizabeth-zhong-murder",
+          "publishedAt": "2022-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02",
+      "datePrecision": "month",
+      "title": "前生意夥伴孫方被控謀殺",
+      "detail": "與鍾瑩因Sunbow公司長期民事糾紛的前生意夥伴孫方，2021年2月以謀殺罪名在Manukau地方法院出庭，其後在高等法院否認控罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elizabeth Zhong homicide: Murder trial begins for Fang Sun",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crime/elizabeth-zhong-homicide-murder-trial-begins-for-fang-sun/NXYEYK6URSKHBF6NPZQ7QLKSHA/",
+          "publishedAt": "2022-04-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-26",
+      "datePrecision": "day",
+      "title": "奧克蘭高等法院開審",
+      "detail": "檢方指孫方以行李箱將遺體搬上車，並以私家偵探裝在她車底的追蹤器資料、監視器畫面及指甲DNA為證據；辯方則稱另有「其他可疑人物」，暗示孫方遭人栽贓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elizabeth Zhong homicide: Murder trial begins for Fang Sun",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crime/elizabeth-zhong-homicide-murder-trial-begins-for-fang-sun/NXYEYK6URSKHBF6NPZQ7QLKSHA/",
+          "publishedAt": "2022-04-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-02",
+      "datePrecision": "day",
+      "title": "陪審團裁定謀殺罪成立",
+      "detail": "經約10小時評議，陪審團裁定48歲的孫方謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elizabeth Zhong homicide: Fang Sun found guilty of murder",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/468378/elizabeth-zhong-homicide-fang-sun-found-guilty-of-murder",
+          "publishedAt": "2022-06-02",
+          "lang": "en"
+        },
+        {
+          "title": "Investor found guilty of Elizabeth Zhong murder",
+          "publisher": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/news/national/investor-found-guilty-elizabeth-zhong-murder",
+          "publishedAt": "2022-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-01",
+      "datePrecision": "day",
+      "title": "判處無期徒刑",
+      "detail": "Neil Campbell法官判處孫方無期徒刑，最低不得假釋刑期18年6個月，稱犯行經過精心策劃、極其殘忍；因孫方堅稱無辜，未給予悔意減刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Elizabeth Zhong murder: Fang Sun jailed for more than 18 years",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/crime/elizabeth-zhong-murder-fang-sun-jailed-for-more-than-18-years/2BDL3DKE2NM3UWJE7WJ3MLCPT4/",
+          "publishedAt": "2022-08-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-23",
+      "datePrecision": "day",
+      "title": "兇手妻子公司向死者公司求償遭駁回",
+      "detail": "孫方妻子的公司向鍾瑩的Sunbow公司追討約170萬紐元，高等法院認定鍾瑩當年是在受脅迫與不當影響下簽署和解協議，協議無效；上訴法院亦拒絕審理新論點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer's wife pursues his victim's business for $1.7m in court",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/522873/killer-s-wife-pursues-his-victim-s-business-for-1-point-7m-in-court",
+          "publishedAt": "2024-07-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Identified as the Elizabeth Zhong homicide (Sunnyhills, Auckland, 28 Nov 2020). Video title mentions 'three men each with their own story'; reporting only confirms defence referred to unnamed 'other suspicious characters'. Searched EN/ZH for appeal or post-Feb-2026 developments (Court of Appeal judgments, news); none found. Arrest date not confirmed; only Feb 2021 court appearance."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "0gSVGmIvPWI",
+  "caseName": "男子神秘字母預言遇害案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2025年4月哈根檢警依新重建與兩份鑑定報告，認定Günter S.之死為自撞單一車禍而非謀殺，全案結案；「YOGTZE」字條含義仍未解。",
+  "events": [
+    {
+      "date": "1984-10-25",
+      "datePrecision": "day",
+      "title": "寫下「YOGTZE」字條後深夜出門，重傷陳屍自家車內",
+      "detail": "34歲、失業的食品技術員Günter S.（來自Anzhausen）據遺孀所述，死前不久在紙條寫下「YOGTZE」，並曾表示有人要加害他。當晚深夜長途貨車司機在A45高速公路旁發現他赤裸重傷坐在自己車子的副駕駛座，不久後死亡。遺孀因當時不以為意已將紙條丟棄，紙條從未成為證物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold Case Yogtze aufgeklärt: Unfall statt Mord",
+          "publisher": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/aktenzeichen-xy-yogtze-fall-mord-aufgeklaert-100.html",
+          "publishedAt": "2025-04-04",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "登上《Aktenzeichen XY… ungelöst》節目",
+      "detail": "警方原推測為他殺，1985年透過德國公視懸案節目《Aktenzeichen XY… ungelöst》公開徵求線索，但未獲突破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold Case Yogtze aufgeklärt: Unfall statt Mord",
+          "publisher": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/aktenzeichen-xy-yogtze-fall-mord-aufgeklaert-100.html",
+          "publishedAt": "2025-04-04",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2025-04",
+      "datePrecision": "month",
+      "title": "檢警宣布為自撞車禍、懸案結案",
+      "detail": "哈根警方與檢察官Gerhard Pauli表示，新的重建與兩份鑑定顯示他未繫安全帶，車輛在哈根附近衝出A45撞樹，傷勢符合碰撞而非遭車輾，撞擊可能將他甩到副駕駛座；車內未發現所謂加害者的外來DNA。當局認為他生前患憂鬱症、可能處於心理危機，案件以單一車禍結案，但字條含義仍無解。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cold Case Yogtze aufgeklärt: Unfall statt Mord",
+          "publisher": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/aktenzeichen-xy-yogtze-fall-mord-aufgeklaert-100.html",
+          "publishedAt": "2025-04-04",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Identified as the YOGTZE case (Günter/Günther Stoll, 1984, Wilnsdorf/Anzhausen, Siegerland). Wikipedia gives XY broadcast date 12 April 1985 and death date 26 Oct 1984 (found ~03:00, died en route to hospital); ZDF gives 25 Oct 1984 for discovery 'in the middle of the night'. Spiegel (3 Apr 2025), Welt, FAZ, t-online also reported the resolution but could not be fetched; only ZDF opened. Wikipedia notes the existence of the note itself is disputed."
+}

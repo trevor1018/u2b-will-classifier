@@ -1,0 +1,121 @@
+{
+  "id": "_n27sNnBsGg",
+  "caseName": "滋賀縣冰櫃藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "大津地方法院2025年10月30日判處死者丈夫有期徒刑1年、協助藏屍的屋主父子（兒子為前長濱簡易法院事務官）各10個月，三人均緩刑3年；死因仍不明，影片發布後未見新的司法進展報導。",
+  "events": [
+    {
+      "date": "2020-09",
+      "datePrecision": "month",
+      "title": "女子死亡後遺體被放入冰櫃",
+      "detail": "法院認定，死者丈夫約於2020年9月7日發現妻子在長濱市親戚家中死亡，卻未予安葬，9月9日左右在遺體放入冰櫃的狀態下離去；屋主父子此後持續支付冰櫃電費並在周圍放置除臭劑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和7年（わ）第225号、第261号 死体遺棄、死体遺棄幇助被告事件 判決",
+          "publisher": "大津地方裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95024.pdf",
+          "publishedAt": "2025-10-30",
+          "lang": "ja"
+        },
+        {
+          "title": "冷凍庫の女性遺体、遺棄ほう助罪で住人の裁判所事務官らを起訴",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1476076",
+          "publishedAt": "2025-05-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-01",
+      "datePrecision": "day",
+      "title": "堺市一對夫妻輕生，留下遺書",
+      "detail": "大阪府堺市一名57歲男性與71歲女性夫妻被發現上吊身亡，現場留有遺書，內容指出長濱市一戶父子住家中藏有遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "冷凍庫に死体を5年隠匿 容疑者父子の“生活の変化”",
+          "publisher": "週刊文春電子版",
+          "url": "https://bunshun.jp/denshiban/articles/b11156",
+          "publishedAt": "2025-04-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-02",
+      "datePrecision": "day",
+      "title": "警方依遺書在長濱民宅冰櫃發現女屍",
+      "detail": "警方依遺書內容前往滋賀縣長濱市一處老民宅，在冰櫃中發現一具完全冰凍、穿著衣服的女性遺體；4月3日以棄屍罪嫌逮捕屋主（72歲）、其任職長濱簡易法院事務官的兒子（49歲）及堺市一名男性親戚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "《遺書を手がかりに遺体を発見》長浜・冷凍庫死体遺棄　数年前に近隣住民が察知していた「容疑者の変化」",
+          "publisher": "文春オンライン（文藝春秋）",
+          "url": "https://bunshun.jp/articles/-/78134",
+          "publishedAt": "2025-04-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-09",
+      "datePrecision": "day",
+      "title": "確認死者為被捕男子之妻",
+      "detail": "滋賀縣警確認死者為堺市一名無業女性，是被捕的63歲清潔工之妻；該男子是屋主前妻的弟弟。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "住宅の冷凍庫から見つかった遺体は容疑者の57歳の妻　滋賀・長浜の死体遺棄事件",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1456416",
+          "publishedAt": "2025-04-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-14",
+      "datePrecision": "day",
+      "title": "屋主父子以協助棄屍罪起訴",
+      "detail": "大津地檢繼4月23日起訴死者丈夫棄屍罪後，於5月14日以協助棄屍罪起訴屋主父子；父子另涉傷害死者的嫌疑則獲不起訴處分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "冷凍庫の女性遺体、遺棄ほう助罪で住人の裁判所事務官らを起訴",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1476076",
+          "publishedAt": "2025-05-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-30",
+      "datePrecision": "day",
+      "title": "大津地院判三人有罪、均獲緩刑",
+      "detail": "大津地方法院判處丈夫有期徒刑1年、屋主父子各10個月，皆緩刑3年，與求刑相同；判決指三人雖難以違逆丈夫已故長姊的意向，但也出於害怕遺體瘀傷曝光而自保，並非走投無路。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和7年（わ）第225号、第261号 死体遺棄、死体遺棄幇助被告事件 判決",
+          "publisher": "大津地方裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-95024.pdf",
+          "publishedAt": "2025-10-30",
+          "lang": "ja"
+        },
+        {
+          "title": "裁判例結果詳細 令和7(わ)225等 死体遺棄・死体遺棄幇助被告事件",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/hanrei/95024/detail4/index.html",
+          "publishedAt": "2025-10-30",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Victim age conflicts: Kyoto Shimbun 2025-04-09 says 57, Kyoto Shimbun 2025-05-14 says 53 (other reports of the verdict also say 当時53). Court judgment is anonymized (A=husband, B=his eldest sister's ex-husband, C=B's eldest son) and matched to the reported defendants by relationships, case number and date. The court text's mention of the deceased eldest sister and fear of bruises being discovered comes from the judgment's sentencing reasons. Reports that the son was dismissed (懲戒免職) from the court could not be verified from an opened source and were omitted. Verdict news articles (Kyoto Shimbun 1590866, Yahoo/ABC/ytv, Kyodo regional reprints) were 404 when opened. No post-video (after 2026-03-06) developments found."
+}

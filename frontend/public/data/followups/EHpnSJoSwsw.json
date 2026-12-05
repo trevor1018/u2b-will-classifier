@@ -1,0 +1,105 @@
+{
+  "id": "EHpnSJoSwsw",
+  "caseName": "尹勢峻失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "南韓男子尹勢峻（윤세준）2023年6月在和歌山縣串本町失蹤後至今下落不明；影片發布後僅見回顧性報導，未發現可靠的新線索或調查進展。",
+  "events": [
+    {
+      "date": "2023-05-09",
+      "datePrecision": "day",
+      "title": "赴日展開背包旅行",
+      "detail": "1996年生、原為首爾社會福利館社工的尹勢峻於4月離職後，以觀光簽證從大阪入境日本，計畫進行約一個月的背包旅行，途經福岡、北九州、下關、大阪、奈良、京都等地後抵達和歌山。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[단독] 일본 배낭여행 간 한국인 실종 48일째…“96년생 윤세준”",
+          "publisher": "KBS（Daum 뉴스）",
+          "url": "https://v.daum.net/v/20230726212910322",
+          "publishedAt": "2023-07-26",
+          "lang": "ko"
+        },
+        {
+          "title": "South Korean Traveler Vanishes in Japan, Last Words Were \"Arriving in 10 Minutes\"",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/society/2026/06/08/south-korean-traveler-vanishes-in-japan-last-words-were",
+          "publishedAt": "2026-06-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-08",
+      "datePrecision": "day",
+      "title": "在串本町夜路上失聯",
+      "detail": "他晚間在串本町潮岬一帶下公車後，邊步行邊與姊姊通話約27分鐘，表示道路漆黑、沒有人行道，並說「10分鐘後就到」；之後傳訊息稱已抵達住處，此後手機關機、再無聯絡。調查發現他並未入住任何旅館，6月8日後也無任何金融交易紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "South Korean Traveler Vanishes in Japan, Last Words Were \"Arriving in 10 Minutes\"",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/society/2026/06/08/south-korean-traveler-vanishes-in-japan-last-words-were",
+          "publishedAt": "2026-06-08",
+          "lang": "en"
+        },
+        {
+          "title": "“숙소 도착” 문자가 마지막…일본서 사라진 20대 한국인 [사건파일]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2025/07/28/20250728500010",
+          "publishedAt": "2025-07-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-16",
+      "datePrecision": "day",
+      "title": "日本警方轉為公開搜索",
+      "detail": "家屬於6月中旬報案後，當地警方轉為公開搜索並出動直升機，但未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[단독] 일본 배낭여행 간 한국인 실종 48일째…“96년생 윤세준”",
+          "publisher": "KBS（Daum 뉴스）",
+          "url": "https://v.daum.net/v/20230726212910322",
+          "publishedAt": "2023-07-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-26",
+      "datePrecision": "day",
+      "title": "SBS《그것이 알고싶다》播出專題",
+      "detail": "SBS節目調查指出，他下車的郵局站附近沒有住宿，一小時路程內的旅館都沒有他的紀錄；當地居民表示串本是釣魚勝地、常有人失足落海，專家則認為若落海可能被黑潮帶往太平洋。節目並批評日本警方兩個月未調取手機位置資料。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고싶다' 윤세준 일본 실종 사건…현지 주민 \"실족 사고 자주 일어나\"",
+          "publisher": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2278475",
+          "publishedAt": "2023-08-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-23",
+      "datePrecision": "day",
+      "title": "洛杉磯身分不明男子經指紋比對排除",
+      "detail": "網路上盛傳洛杉磯衛生當局協尋的一名頭部重傷亞裔男子就是尹勢峻，但駐洛杉磯韓國總領事館表示指紋送回南韓比對後並不相符。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "일본 여행 중 실종된 윤세준 씨가 미국에?...영사관 \"사실 아냐\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0104_202310230905016843",
+          "publishedAt": "2023-10-23",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Identified as Yoon Se-jun (윤세준), missing in Kushimoto, Wakayama since June 2023. The video title claims his sister revealed a new clue in 2026; I could not find any reliable report of a 2026 clue (Korean/Japanese/English searches). Post-video (after 2026-04-10) only retrospective items found (Seoul Economic Daily 'that day' piece 2026-06-08 stating he remains missing, no new info), so noFollowupFound true. Sources differ on date of last contact (June 7 night per Gendai/eToday arrival detail vs June 8 per Seoul Shinmun/Sedaily/eToday call) and on age (26/27, Korean age). GPS last location near Kii-Oshima on June 9 per Sedaily (citing SBS) not included as separate event."
+}

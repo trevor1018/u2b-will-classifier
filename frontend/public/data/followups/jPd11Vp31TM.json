@@ -1,0 +1,188 @@
+{
+  "id": "jPd11Vp31TM",
+  "caseName": "米歇爾·楊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫傑森·楊（Jason Young）於2012年重審被判一級謀殺罪、終身監禁不得假釋，爭取第三次審判的上訴於2018年遭駁回；影片發布後未見新的司法進展，2024年報導顯示他仍在北卡羅來納州監獄服刑。",
+  "events": [
+    {
+      "date": "2006-11-03",
+      "datePrecision": "day",
+      "title": "米歇爾·楊陳屍羅里家中",
+      "detail": "懷孕的米歇爾·楊（Michelle Young）被姊姊發現陳屍於北卡羅來納州羅里市自宅主臥室，2歲女兒在家但未受傷。丈夫傑森前一天出差前往維吉尼亞州，之後未再配合警方調查。驗屍顯示她頭部遭重擊30多下。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The murder of Michelle Young and the trials of Jason Young: A timeline of events",
+          "publisher": "The News & Observer (via AOL)",
+          "url": "https://www.aol.com/murder-michelle-young-trials-jason-191907458.html",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        },
+        {
+          "title": "Jason Young, convicted of killing pregnant wife, seeks third trial",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/jason-young-michelle-murder-raleigh/2102526/",
+          "publishedAt": "2017-06-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-12-05",
+      "datePrecision": "day",
+      "title": "民事判決認定傑森殺妻",
+      "detail": "米歇爾的母親提起過失致死民事訴訟，傑森未出庭回應；法官以缺席判決認定他殺害妻子並禁止其領取壽險，2009年3月再判他須賠償家屬逾1,500萬美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The murder of Michelle Young and the trials of Jason Young: A timeline of events",
+          "publisher": "The News & Observer (via AOL)",
+          "url": "https://www.aol.com/murder-michelle-young-trials-jason-191907458.html",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-12-14",
+      "datePrecision": "day",
+      "title": "大陪審團起訴一級謀殺",
+      "detail": "案發37個月後，大陪審團以一級謀殺罪起訴傑森·楊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The murder of Michelle Young and the trials of Jason Young: A timeline of events",
+          "publisher": "The News & Observer (via AOL)",
+          "url": "https://www.aol.com/murder-michelle-young-trials-jason-191907458.html",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-06",
+      "datePrecision": "month",
+      "title": "首次審判陪審團僵持",
+      "detail": "第一次審判中陪審團以8比4（多數傾向無罪）陷入僵局，法院宣告審判無效。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jason Young, convicted of killing pregnant wife, seeks third trial",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/jason-young-michelle-murder-raleigh/2102526/",
+          "publishedAt": "2017-06-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-03-05",
+      "datePrecision": "day",
+      "title": "重審判決一級謀殺罪成立",
+      "detail": "重審陪審團評議約6小時後裁定傑森一級謀殺罪成立，判處終身監禁不得假釋。檢方主張他從維吉尼亞的旅館偷偷開車返回羅里行兇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jason Young Gets Life in Prison for Wife's Murder",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/jason-young-found-guilty-murdering-wife/story?id=15852520",
+          "publishedAt": "2012-03-05",
+          "lang": "en"
+        },
+        {
+          "title": "New trial ordered for Jason Young in wife's murder",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/archive/9487252/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-04",
+      "datePrecision": "month",
+      "title": "上訴法院一度下令第三次審判",
+      "detail": "北卡上訴法院認定審判中不應讓陪審團得知民事過失致死判決及與岳父母的監護權糾紛，撤銷定罪並下令重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New trial ordered for Jason Young in wife's murder",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/archive/9487252/",
+          "lang": "en"
+        },
+        {
+          "title": "Jason Young, convicted of killing pregnant wife, seeks third trial",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/jason-young-michelle-murder-raleigh/2102526/",
+          "publishedAt": "2017-06-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-08",
+      "datePrecision": "month",
+      "title": "州最高法院推翻重審令",
+      "detail": "北卡最高法院推翻上訴法院的重審決定，但將其他爭點發回審查，案件後續回到威克郡高等法院舉行證據聽證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The murder of Michelle Young and the trials of Jason Young: A timeline of events",
+          "publisher": "The News & Observer (via AOL)",
+          "url": "https://www.aol.com/murder-michelle-young-trials-jason-191907458.html",
+          "publishedAt": "2024-02-21",
+          "lang": "en"
+        },
+        {
+          "title": "No third murder trial for Jason Young",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/no-third-murder-trial-for-jason-young/18015762/",
+          "publishedAt": "2018-11-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-06-15",
+      "datePrecision": "day",
+      "title": "爭取第三次審判的聽證",
+      "detail": "傑森主張原辯護律師未有效阻止民事判決作為證據，威克郡高等法院就其重審聲請舉行聽證，其後高等法院駁回聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jason Young, convicted of killing pregnant wife, seeks third trial",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/jason-young-michelle-murder-raleigh/2102526/",
+          "publishedAt": "2017-06-15",
+          "lang": "en"
+        },
+        {
+          "title": "No third murder trial for Jason Young",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/no-third-murder-trial-for-jason-young/18015762/",
+          "publishedAt": "2018-11-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-11-20",
+      "datePrecision": "day",
+      "title": "上訴法院駁回第三次審判請求",
+      "detail": "北卡上訴法院三人合議庭一致維持高等法院駁回重審的裁定，認為檢察官簡短提及民事判決不太可能改變陪審員的投票，並駁回證據不足及辯護無效等主張。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "No third murder trial for Jason Young",
+          "publisher": "WRAL",
+          "url": "https://www.wral.com/story/no-third-murder-trial-for-jason-young/18015762/",
+          "publishedAt": "2018-11-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Case is in Raleigh, North Carolina (cases.json says 洛杉磯 - incorrect). Status: solved/convicted. 2018-11-20 is inferred from WRAL (published Fri 2018-11-23, ruling 'Tuesday'). Post-video (after 2023-02-21) search found only retrospectives: N&O timeline (2024-02-21) noting he is at Piedmont Correctional Institution, and podcast/blog retellings citing an April 2025 N&O note that he remains incarcerated. No new filings or rulings found. The 2017 ABC11 article puts him at Alexander CI at that time."
+}

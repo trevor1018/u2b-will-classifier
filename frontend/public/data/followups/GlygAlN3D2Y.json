@@ -1,0 +1,105 @@
+{
+  "id": "GlygAlN3D2Y",
+  "caseName": "高槻富婆養子事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被殺的高井直子之養子、殺人嫌犯高井凜於2022年9月在大阪府警福島署拘留室自殺身亡，案件全貌難以釐清；影片發布後未見可靠新報導。",
+  "events": [
+    {
+      "date": "2021-02",
+      "datePrecision": "month",
+      "title": "與28歲男子辦理收養登記",
+      "detail": "據報導，獨居於大阪府高槻市的公司職員高井直子（當時54歲）於2021年2月與男子高井凜辦理養子緣組；她名下總額1億5千萬日圓的壽險，受益人為該養子。警方後來懷疑收養申請書遭偽造。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "養子縁組届の偽造容疑で２８歳男逮捕　殺害女性に１億５千万円の保険、元刑事が指摘「本丸は殺人事件」",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202207/sp/0015490000.shtml?pg=amp",
+          "publishedAt": "2022-07-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-26",
+      "datePrecision": "day",
+      "title": "高井直子被發現陳屍自宅浴缸",
+      "detail": "到訪的親屬發現高井直子死在自宅浴室浴缸中，右手腕纏有束線帶，手腕另有痕跡與瘀傷。警方起初以入浴猝死處理，後依遺體狀況以殺人案偵辦，司法解剖未檢出安眠藥或酒精。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "養子縁組届の偽造容疑で２８歳男逮捕　殺害女性に１億５千万円の保険、元刑事が指摘「本丸は殺人事件」",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202207/sp/0015490000.shtml?pg=amp",
+          "publishedAt": "2022-07-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-20",
+      "datePrecision": "day",
+      "title": "養子以偽造收養文書罪嫌被捕",
+      "detail": "大阪府警以涉嫌偽造並行使有印私文書（偽造收養申請書、捏造證人等）逮捕住在川崎市的養子高井凜（28歲），並朝高井直子死亡經過方向追查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "養子縁組届の偽造容疑で２８歳男逮捕　殺害女性に１億５千万円の保険、元刑事が指摘「本丸は殺人事件」",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202207/sp/0015490000.shtml?pg=amp",
+          "publishedAt": "2022-07-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-25",
+      "datePrecision": "day",
+      "title": "以殺人罪嫌再逮捕",
+      "detail": "大阪府警根據監視器影像等證據，以殺人罪嫌再度逮捕高井凜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "なぜ被害者は命を奪われたのか？ 被疑者死亡で全容解明は困難に…資産家女性殺害事件　過去にも痛恨の幕引き",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_15268/",
+          "publishedAt": "2022-11-22",
+          "lang": "ja"
+        },
+        {
+          "title": "大阪府警が大失態…資産家殺害の被疑者死亡 自殺示唆を把握しながら監視レベル上げず",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/life/310803",
+          "publishedAt": "2022-09-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-01",
+      "datePrecision": "day",
+      "title": "嫌犯在拘留室自殺身亡",
+      "detail": "高井凜清晨被發現在大阪府警福島署拘留室上吊、呈心肺停止，送醫後於當晚宣告死亡。報導指出警署事前已發現其留給家人寫有「先走一步」的信，卻未將其列為最高警戒等級的拘留者，引發批評；因嫌犯死亡，案件全貌難以釐清。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "なぜ被害者は命を奪われたのか？ 被疑者死亡で全容解明は困難に…資産家女性殺害事件　過去にも痛恨の幕引き",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_15268/",
+          "publishedAt": "2022-11-22",
+          "lang": "ja"
+        },
+        {
+          "title": "大阪府警が大失態…資産家殺害の被疑者死亡 自殺示唆を把握しながら監視レベル上げず",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/life/310803",
+          "publishedAt": "2022-09-03",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依標題（單身女性收養年輕男子）、高槻市、2021年比對，即2021年高槻市高井直子死亡案。video caseType 標 mystery，但實為殺人案。被害者在報導中為公司職員（文春等稱「資產家」）。嫌犯名字各報導寫作「凜」或「凛」。弁護士ドットコム報導稱嫌犯死前曾作出承認涉案的供述，未採入正文。日刊ゲンダイ正文為付費內容，僅標題與摘要可見。以日文搜尋「書類送検」「不起訴」及2025年後報導，均未找到可靠的被疑者死亡送檢、處分或其他新進展報導（影片發布於2024-12-31）。"
+}

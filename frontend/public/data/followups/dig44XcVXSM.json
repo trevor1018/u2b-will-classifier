@@ -1,0 +1,121 @@
+{
+  "id": "dig44XcVXSM",
+  "caseName": "申昌源越獄逃亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "申昌源1999年落網後加判22年6個月，與原無期徒刑合併服刑，曾於2011年及2023年5月在獄中自殺未遂，據2026年7月報導仍在大田監獄服刑；影片發布後無新的司法或釋放消息，僅有回顧報導。",
+  "events": [
+    {
+      "date": "1989-03",
+      "datePrecision": "month",
+      "title": "首爾強盜致死案，判處無期徒刑",
+      "detail": "1989年3月，申昌源與同夥在首爾闖入民宅搶劫，同夥持刀殺害屋主，申昌源以強盜致死罪被判無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15㎏ 빼더니 32㎝ 환풍구 탈옥…907일 도주극 끝낸 뜻밖의 제보[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026071511191328000",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        },
+        {
+          "title": "'희대의 탈옥수' 신창원, 2년 6개월간 도피생활 가능했던 이유",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20200212515215",
+          "publishedAt": "2020-02-12",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1997-01-20",
+      "datePrecision": "day",
+      "title": "鋸開通風口鐵條自釜山監獄越獄",
+      "detail": "申昌源在釜山監獄偷藏鋼鋸片，花約兩個月鋸斷囚房通風口鐵條，凌晨鑽出通風口並翻越3公尺高的圍牆逃脫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15㎏ 빼더니 32㎝ 환풍구 탈옥…907일 도주극 끝낸 뜻밖의 제보[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026071511191328000",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1999-07-16",
+      "datePrecision": "day",
+      "title": "逃亡907天後在順天落網",
+      "detail": "一名瓦斯維修工在全羅南道順天的公寓察覺異狀並向警方檢舉，申昌源結束907天的逃亡被捕；他其後被控約百項罪名，加判有期徒刑22年6個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15㎏ 빼더니 32㎝ 환풍구 탈옥…907일 도주극 끝낸 뜻밖의 제보[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026071511191328000",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        },
+        {
+          "title": "'희대의 탈옥수' 신창원, 2년 6개월간 도피생활 가능했던 이유",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20200212515215",
+          "publishedAt": "2020-02-12",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-21",
+      "datePrecision": "day",
+      "title": "在大田監獄自殺未遂",
+      "detail": "法務部表示，大田監獄巡邏的矯正公務員於晚間約8時發現申昌源倒在囚房內，緊急送醫後無生命危險；他在2011年也曾在慶北北部監獄自殺未遂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'희대의 탈옥수' 신창원, 교도소서 극단 선택 시도...\"생명 지장 없어\"",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202305221805557884",
+          "publishedAt": "2023-05-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-11",
+      "datePrecision": "day",
+      "title": "金吉洙脫逃事件使本案再受關注",
+      "detail": "特殊強盜嫌犯金吉洙就醫時脫逃、63小時後落網，媒體因此回顧申昌源案，並指申昌源逃亡期間犯下逾百件竊盜與多起強盜，目前在大田監獄服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "[THE 사건] 탈주범 김길수때문에 다시 떠오른 이 사람…'희대의 탈옥수' 신창원",
+          "publisher": "더팩트",
+          "url": "https://news.tf.co.kr/read/ogmeta/2054826.htm",
+          "publishedAt": "2023-11-11",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "datePrecision": "day",
+      "title": "回顧報導：仍在大田監獄服刑",
+      "detail": "《Money Today》回顧本案，指申昌源2011年8月與2023年5月兩度自殺未遂，目前仍在大田監獄服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "15㎏ 빼더니 32㎝ 환풍구 탈옥…907일 도주극 끝낸 뜻밖의 제보[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026071511191328000",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "After-video items are retrospectives only (no new legal developments, parole or release found as of 2026-12-06). The Fact says life sentence was handed down in December 1989; MT says the crime was March 1989. A reported 5 million won damages ruling over denied back treatment (search snippet) could not be dated from an opened source and was omitted."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "1HNay8fXfDE",
+  "caseName": "韓國昌原母女事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "警方因遺體腐敗嚴重無法查明死因，已於2020年底以「死因不明」結束內查；影片發布後未見重啟調查或新事證的可靠報導。",
+  "events": [
+    {
+      "date": "2020-09-05",
+      "datePrecision": "day",
+      "title": "母女陳屍昌原單人套房",
+      "detail": "2020年9月5日上午約11時30分，52歲母親與22歲女兒被發現陳屍於慶尚南道昌原市馬山會原區一間單人套房，兩人並排整齊躺在房間中央。警方依腐敗程度推估約已死亡20天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“타살도, 극단 선택도 아니다” 창원 모녀 미스터리",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0015383190",
+          "publishedAt": "2021-01-01",
+          "lang": "ko"
+        },
+        {
+          "title": "창원 모녀 사망 원인 '미상 종결'",
+          "publisher": "경남일보（연합뉴스）",
+          "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=464167",
+          "publishedAt": "2021-01-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-01",
+      "datePrecision": "day",
+      "title": "警方以「死因不明」結束內查",
+      "detail": "馬山東部警察署公布，解剖未發現外傷或毒物，也未找到遺書或自殺工具，排除他殺、認為自殺可能性低；屋內有15袋20公斤白米與小菜，餓死可能性也低。但因腐敗嚴重無法檢驗胃內容物，最終以死因不明結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“타살도, 극단 선택도 아니다” 창원 모녀 미스터리",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0015383190",
+          "publishedAt": "2021-01-01",
+          "lang": "ko"
+        },
+        {
+          "title": "창원 모녀 사망 원인 '미상 종결'",
+          "publisher": "경남일보（연합뉴스）",
+          "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=464167",
+          "publishedAt": "2021-01-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-30",
+      "datePrecision": "day",
+      "title": "SBS《그것이 알고 싶다》播出本案",
+      "detail": "SBS《그것이 알고 싶다》於1月30日晚間播出本案，報導發現遺體時大門與房門都以繩子綁住、外人難以進入，屋內牆面則像壁紙一樣貼滿女兒的畫作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다' 창원 모녀 죽음 미스터리 다룬다",
+          "publisher": "한국일보（Daum 뉴스）",
+          "url": "https://v.daum.net/v/cWdRTzUMKw",
+          "publishedAt": "2021-01-30",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（昌原、2020年、密室內母女、牆上貼滿奇怪畫作）比對為2020年9月昌原市馬山會原區母女死亡案。影片稱「公寓」，韓國媒體報導為單人套房（원룸）。結案日期：국민일보2021-01-01報導稱已結束內查，경남일보轉載연합뉴스稱於1月1日公布，結案本身可能在2020年底。以韓文搜尋2025年11月影片發布後的報導（含「창원 모녀 사망 사건 2026」），只找到昌原其他不相關案件，未見本案新進展。"
+}

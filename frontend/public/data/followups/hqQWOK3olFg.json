@@ -1,0 +1,95 @@
+{
+  "id": "hqQWOK3olFg",
+  "caseName": "平尾龍磨越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "平尾龍磨2018年從松山監獄大井造船作業場逃亡23天後落網，同年9月以脫逃及竊盜罪被判4年徒刑；影片發布後僅有以此案為題的紀實書出版，未見其他可靠新進展。",
+  "events": [
+    {
+      "date": "2018-04-08",
+      "datePrecision": "day",
+      "title": "模範囚從開放式作業場逃亡",
+      "detail": "因多起竊盜案服刑的27歲受刑人平尾龍磨，從愛媛縣今治市松山監獄大井造船作業場（無圍牆的開放式設施）逃走，據報當時距刑滿僅剩約半年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jail escapee captured after thousands of police join manhunt in Japan",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/jail-escapee-captured-after-thousands-of-police-join-manhunt-in-japan/utmmgl890",
+          "publishedAt": "2018-04-30",
+          "lang": "en"
+        },
+        {
+          "title": "刑務所内でのヒエラルキー、刑務官との軋轢…元受刑者が抱える塀の中の“ストレス”",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/news-article/4136790",
+          "publishedAt": "2018-05-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-30",
+      "datePrecision": "day",
+      "title": "在廣島車站附近落網",
+      "detail": "警方曾派出約1萬5千人次在廣島縣尾道市向島搜索。平尾在網咖店員通報後於廣島車站附近街頭被捕，並向警方供稱自己是游泳渡海離開向島；逃亡期間共23天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jail escapee captured after thousands of police join manhunt in Japan",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/jail-escapee-captured-after-thousands-of-police-join-manhunt-in-japan/utmmgl890",
+          "publishedAt": "2018-04-30",
+          "lang": "en"
+        },
+        {
+          "title": "Japan inmate recaptured 3 weeks after escape, island manhunt",
+          "publisher": "CTV News (Associated Press)",
+          "url": "https://www.ctvnews.ca/world/japan-inmate-recaptured-3-weeks-after-escape-island-manhunt-1.3907883",
+          "publishedAt": "2018-04-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-09-28",
+      "datePrecision": "day",
+      "title": "松山地方法院判處4年徒刑",
+      "detail": "松山地方法院以脫逃及竊盜罪判處平尾4年徒刑（求刑6年）。審判長指出，他誤以為因違規被撤除受刑人自治會委員職務、想逃避人際壓力的動機自私。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "脱走受刑者に懲役4年 松山地裁「開放的処遇ないがしろ」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO35866900Y8A920C1CC0000/",
+          "publishedAt": "2018-09-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-01",
+      "datePrecision": "day",
+      "title": "紀實書《逃げるが勝ち》出版",
+      "detail": "記者高橋ユキ的小學館新書《逃げるが勝ち 脫走犯たちの告白》出版，以兩章篇幅根據逃亡者本人手記（書中使用化名）與向島實地採訪重建此案，並記錄當地居民對他的印象。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "異色のベストセラー『つけびの村』著者があぶり出す“禁断のスリル” 「逃走犯たちのリアル」に迫る",
+          "publisher": "Real Sound ブック",
+          "url": "https://realsound.jp/book/2022/06/post-1059199.html",
+          "publishedAt": "2022-06-22",
+          "lang": "ja"
+        },
+        {
+          "title": "小学館新書 逃げるが勝ち―脱走犯たちの告白",
+          "publisher": "紀伊國屋書店",
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098254255",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Real event is the 2018 Matsuyama Prison Oi Zosen work-site escape (Ehime/Hiroshima), not 1979/Fukuoka as in cases.json metadata. The only post-video item is the 2022-06-01 book (one day after the video), which uses a pseudonym (野宮信一) for the escapee; Real Sound does not name him but the Matsuyama/Mukaishima/swim details match. No reliable report of his release date or later life found. Japan Times and MOJ report (2018-06-15) pages returned 403; Mainichi not fetchable. Some accounts differ on how he reached Hiroshima after swimming (train per SoraNews24)."
+}

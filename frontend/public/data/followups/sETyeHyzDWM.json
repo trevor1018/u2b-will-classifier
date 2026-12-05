@@ -1,0 +1,146 @@
+{
+  "id": "sETyeHyzDWM",
+  "caseName": "安娜亚·布兰查德案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "嫌犯易卜拉欣・亞齊德（Ibraheem Yazeed）2026年3月被陪審團判定謀殺罪成立（未成立死刑級謀殺），同年5月判處無期徒刑；以被害人命名的「安妮亞法」已於2022年入憲，並於2026年再擴大適用範圍。",
+  "events": [
+    {
+      "date": "2019-10-23",
+      "datePrecision": "day",
+      "title": "19歲大學生在加油站失蹤",
+      "detail": "UFC重量級選手沃特・哈里斯（Walt Harris）的19歲繼女安妮亞・布蘭查德（Aniah Blanchard）最後被目擊出現在阿拉巴馬州奧本市一家便利商店／加油站。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested in connection with kidnapping of UFC fighter's stepdaughter",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/man-arrested-connection-kidnapping-ufc-fighter-s-stepdaughter-n1078616",
+          "publishedAt": "2019-11-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-08",
+      "datePrecision": "day",
+      "title": "嫌犯在佛州落網",
+      "detail": "奧本警方對易卜拉欣・亞齊德發出一級綁架通緝令後數小時，他在佛羅里達州埃斯坎比亞郡被捕；他當時正因另案綁架及殺人未遂罪嫌交保在外。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested in connection with kidnapping of UFC fighter's stepdaughter",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/man-arrested-connection-kidnapping-ufc-fighter-s-stepdaughter-n1078616",
+          "publishedAt": "2019-11-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-25",
+      "datePrecision": "day",
+      "title": "梅肯郡林地發現遺骸",
+      "detail": "搜索人員在梅肯郡 Shorter 附近林地發現遺骸，11月27日經鑑定確認為布蘭查德；另有兩名男子分別以綁架及妨礙偵查罪被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remains in Alabama confirmed to be those of Aniah Blanchard",
+          "publisher": "NBC News",
+          "url": "https://nbcnews.com/news/crime-courts/remains-alabama-confirmed-be-those-aniah-blanchard-n1092921",
+          "publishedAt": "2019-11-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-15",
+      "datePrecision": "day",
+      "title": "州議會通過「安妮亞法」修憲案",
+      "detail": "阿拉巴馬州議會以參議院30比0、眾議院92比0完成表決，將允許拒絕暴力犯罪被告交保的修憲案送交2022年公投。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Alabama legislature sends two constitutional amendments to 2022 ballot",
+          "publisher": "Ballotpedia News",
+          "url": "https://news.ballotpedia.org/2021/04/19/alabama-legislature-sends-two-constitutional-amendments-to-2022-ballot/",
+          "publishedAt": "2021-04-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-08",
+      "datePrecision": "day",
+      "title": "選民公投通過「安妮亞法」",
+      "detail": "阿拉巴馬州第1號修憲案（安妮亞法）以約80.5%贊成票通過，法官可對被控謀殺、一級綁架等重罪者拒絕交保。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Alabama voters approve new constitution, 10 amendments on ballot",
+          "publisher": "Alabama Political Reporter",
+          "url": "https://www.alreporter.com/2022/11/09/alabama-voters-approve-new-constitution-10-amendments-on-ballot/",
+          "publishedAt": "2022-11-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "datePrecision": "day",
+      "title": "陪審團判定謀殺罪成立",
+      "detail": "案件延宕多年後在梅肯郡開審，陪審團判定亞齊德謀殺及重罪謀殺罪成立，但未採死刑級謀殺罪；此案的拖延促使州長艾薇於2025年簽署法案，允許外郡法官審理重大暴力案件以加速審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Guilty verdict in murder case that changed Alabama law",
+          "publisher": "Alabama Public Radio",
+          "url": "https://www.apr.org/2026-03-20/guilty-verdict-in-murder-case-that-changed-alabama-law",
+          "publishedAt": "2026-03-20",
+          "lang": "en"
+        },
+        {
+          "title": "Man convicted of murder for 2019 death of Alabama college student Aniah Blanchard",
+          "publisher": "WTOP (Associated Press)",
+          "url": "https://wtop.com/news/2026/03/man-convicted-of-murder-for-2019-death-of-alabama-college-student-aniah-blanchard/",
+          "publishedAt": "2026-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "datePrecision": "day",
+      "title": "判處無期徒刑",
+      "detail": "法院判處亞齊德無期徒刑，州檢察總長馬歇爾表示這是法律允許的最高刑度。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Attorney General Steve Marshall Comments on Sentencing of Ibraheem Yazeed in the Murder of Aniah Blanchard",
+          "publisher": "Alabama Attorney General's Office",
+          "url": "https://www.alabamaag.gov/attorney-general-steve-marshall-comments-on-sentencing-of-ibraheem-yazeed-in-the-murder-of-aniah-blanchard/",
+          "publishedAt": "2026-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-19",
+      "datePrecision": "day",
+      "title": "公投擴大「安妮亞法」適用範圍",
+      "detail": "選民以約82%贊成通過修憲案，將殺人未遂、共謀殺人及對有人建築物或車輛開槍等罪行納入可拒絕交保的範圍。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Alabama Big 10 Mayors applaud ratification of Aniah's Law expansion",
+          "publisher": "Alabama Political Reporter",
+          "url": "https://www.alreporter.com/2026/05/21/alabama-big-10-mayors-applaud-ratification-of-aniahs-law-expansion/",
+          "publishedAt": "2026-05-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Video metadata is wrong: lists Los Angeles / 2009; the case is Auburn, Alabama, 2019 (Aniah Blanchard, stepdaughter of UFC fighter Walt Harris). Sentencing: some outlets (CBS42) say life with possibility of parole; others say two concurrent life terms; AG says maximum allowed. Yazeed said he would appeal (per search summaries of AOL/People coverage; not separately opened). Capital murder charge upgrade date (Dec 2019) not included — sources conflict between Dec 2 and 3."
+}

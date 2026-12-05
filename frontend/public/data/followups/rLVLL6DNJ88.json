@@ -1,0 +1,112 @@
+{
+  "id": "rLVLL6DNJ88",
+  "caseName": "鄭有貞案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "鄭有貞（정유정）殺人、毀損及遺棄屍體罪，2024年6月經大法院駁回上訴，無期徒刑定讞，目前在監服刑；影片發布後僅見週年回顧報導，無新進展。",
+  "events": [
+    {
+      "date": "2023-05-26",
+      "datePrecision": "day",
+      "title": "假扮家長經家教App殺害同齡女性",
+      "detail": "1999年生的鄭有貞透過家教媒合App，假扮替中學女兒找英文家教的家長，穿上預先購買的二手校服前往釜山金井區獨居的20多歲女大學生家中將其殺害，再肢解遺體並遺棄於慶南梁山洛東江邊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'또래 여성 살인' 정유정, 대법서 무기징역 확정",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20240613_0002771057",
+          "publishedAt": "2024-06-13",
+          "lang": "ko"
+        },
+        {
+          "title": "또래 여성 토막 살해한 정유정, 택시 기사 신고 없었으면 연쇄살인 가능성도",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202502061743464667",
+          "publishedAt": "2025-02-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-01",
+      "datePrecision": "day",
+      "title": "計程車司機報案後被捕、公開身分",
+      "detail": "鄭有貞清晨提著行李箱在偏僻處下車，計程車司機起疑報警後被捕。釜山警方於6月1日公開其身分，6月2日移送檢方。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"과외 해달라\" 교복 입고 집 찾아온 20대...돌연 흉기 꺼내 끔찍 살인[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/05/26/2026052010331166331",
+          "publishedAt": "2026-05-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-24",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "檢方求處死刑。釜山地方法院刑事六部判處無期徒刑並命配戴電子定位裝置30年，認定犯行計畫周密且殘忍，駁回其以雙極性障礙主張心神耗弱及以悔過書求減刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'또래 엽기 살인' 정유정 1심서 무기징역 선고…\"계획적·잔혹·치밀\"",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20231124_0002533534",
+          "publishedAt": "2023-11-24",
+          "lang": "ko"
+        },
+        {
+          "title": "법원, '과외 앱' 살인 정유정에 무기징역형 선고",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0115_202311241419575080",
+          "publishedAt": "2023-11-24",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-27",
+      "datePrecision": "day",
+      "title": "二審維持無期徒刑",
+      "detail": "釜山高等法院刑事二部維持無期徒刑，表示死刑應極例外適用，選擇將其永久隔離、終身贖罪；檢方在二審同樣求處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“반성하고 새사람 되겠다” 호소 안 통했다…또래 살인범 정유정, 항소심도 무기징역",
+          "publisher": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2344833",
+          "publishedAt": "2024-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-13",
+      "datePrecision": "day",
+      "title": "大法院駁回上訴，無期徒刑定讞",
+      "detail": "大法院第二部駁回上訴，維持原審無期徒刑判決，全案定讞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'또래 여성 살인' 정유정, 대법서 무기징역 확정",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20240613_0002771057",
+          "publishedAt": "2024-06-13",
+          "lang": "ko"
+        },
+        {
+          "title": "대법원, '과외 앱 살인' 정유정 무기징역 확정",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202406131141555106",
+          "publishedAt": "2024-06-13",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Identified as the Busan Geumjeong-gu tutoring-app murder by Jung Yoo-jung (정유정), May 2023. Post-video (after 2025-02-18) search in KO found only a Money Today 2026-05-26 'on this day' retrospective stating she is serving her sentence; no new facts, so not added as an afterVideo event. Newsis first-instance article body may state ruling date differently; YTN/Newsis publication date 2023-11-24 used. Psychopathy score reported as 26.3 or 28 in different outlets."
+}

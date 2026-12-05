@@ -1,0 +1,130 @@
+{
+  "id": "Wrew7JLB2Os",
+  "caseName": "義大利馬可謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "義大利最高法院已於2021年判決定讞：Antonio Ciontoli 以間接故意殺人判14年，其妻與子女各判9年4個月；2025年女友Martina獲准白天外出工作，2026年有調查記者出版專書檢視本案疑點。",
+  "events": [
+    {
+      "date": "2015-05-18",
+      "datePrecision": "day",
+      "title": "馬可·瓦尼尼在女友家中中槍身亡",
+      "detail": "2015年5月17日深夜，20歲的Marco Vannini在羅馬近郊拉迪斯波利的女友Martina Ciontoli家中遭槍擊，家人延誤呼救並向急救人員提供不實說法，他於18日凌晨3時許死亡。專家認為若及時送醫，他很可能獲救。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Vannini, condanne confermate per i Ciontoli. I genitori di Marco: fatta giustizia",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/cronaca/omicidio-vannini-cassazione-ciontoli-8c43e561",
+          "publishedAt": "2021-05-03",
+          "lang": "it"
+        },
+        {
+          "title": "Antonio Ciontoli gets 14 years for Vannini homicide",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/amp/english/news/general_news/2020/09/30/antonio-ciontoli-gets-14-years-for-vannini-homicide_6715b8aa-1853-4efd-a302-27a7863ec482.html",
+          "publishedAt": "2020-09-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-29",
+      "datePrecision": "day",
+      "title": "二審改判過失殺人，刑期減為5年",
+      "detail": "羅馬上訴法院將Antonio Ciontoli的罪名改為過失殺人，刑期由一審的14年減為5年，其妻與子女各判3年；被害者家屬在法庭上激動抗議。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto Vannini, pena ridotta per Ciontoli. Tensione in Aula: \"Solo 5 anni, vergogna\"",
+          "publisher": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/delitto-vannini-pena-ridotta-per-ciontoli-tensione-in-aula-solo-5-anni-vergogna-vj1a4sy3",
+          "publishedAt": "2019-01-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2020-02-07",
+      "datePrecision": "day",
+      "title": "最高法院撤銷二審、發回重審",
+      "detail": "義大利最高法院接受檢方與民事當事人上訴，撤銷二審判決，下令另組上訴法庭以故意殺人方向重審Ciontoli一家四口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Vannini, la Cassazione: \"Nuovo processo per omicidio volontario per Ciontoli\"",
+          "publisher": "Agenzia Dire",
+          "url": "https://www.dire.it/07-02-2020/419539-caso-vannini-la-cassazione-nuovo-processo-per-omicidio-volontario-per-ciontoli/",
+          "publishedAt": "2020-02-07",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-30",
+      "datePrecision": "day",
+      "title": "更審改判故意殺人14年",
+      "detail": "更審法院判處Antonio Ciontoli有期徒刑14年，其妻Maria Pezzillo與子女Federico、Martina亦被判刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Antonio Ciontoli gets 14 years for Vannini homicide",
+          "publisher": "ANSA",
+          "url": "https://www.ansa.it/amp/english/news/general_news/2020/09/30/antonio-ciontoli-gets-14-years-for-vannini-homicide_6715b8aa-1853-4efd-a302-27a7863ec482.html",
+          "publishedAt": "2020-09-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-03",
+      "datePrecision": "day",
+      "title": "最高法院判決定讞，一家四口入監",
+      "detail": "最高法院第五刑事庭維持更審判決：Antonio Ciontoli以間接故意殺人判14年，Maria Pezzillo、Martina與Federico以共犯各判9年4個月，一家人當晚入監服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Vannini, condanne confermate per i Ciontoli. I genitori di Marco: fatta giustizia",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/cronaca/omicidio-vannini-cassazione-ciontoli-8c43e561",
+          "publishedAt": "2021-05-03",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-07",
+      "datePrecision": "day",
+      "title": "女友Martina獲准白天出獄工作",
+      "detail": "報導指出，已服刑約三分之一、被形容為模範受刑人的Martina Ciontoli獲准白天離開羅馬Rebibbia監獄，到司法部轄下刑事教育學校的酒吧工作，晚間返回監獄。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Omicidio Marco Vannini, la fidanzata Martina Ciontoli fuori dal carcere per lavorare",
+          "publisher": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/omicidio-marco-vannini-la-fidanzata-federica-ciontoli-fuori-dal-carcere-per-lavorare-h4cnxqb5",
+          "publishedAt": "2025-01-07",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "datePrecision": "month",
+      "title": "調查記者出版專書《馬可的最後一夜》",
+      "detail": "長期追蹤本案的記者Giulio Golia與Francesca Di Stefano出版《L'ultima notte di Marco. Verità e bugie sul caso Vannini》，書中指出Ciontoli一家始終拒絕受訪，並提出住宅從未被查封等未解疑點。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Vannini più ombre che verità",
+          "publisher": "L'Espresso",
+          "url": "https://lespresso.it/c/cultura/2026/09/09/marco-vannini-caso-omicidio-libro/64429",
+          "publishedAt": "2026-09-09",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "被害者年齡：多數報導為20歲，L'Unione Sarda 2019年文寫21歲。一審刑期：Dire與Unione Sarda寫14年（罪名報導不一，有寫故意殺人或超意圖殺人）。ANSA英文稿對其他家人刑期寫法混亂，故以Il Giorno的9年4個月為準。Unione Sarda 2025年文頁面底部誤將Martina寫為Federica。Fanpage有Ciontoli被撤銷共和國功績騎士勳章的報導，但網站拒絕存取（403），日期無法確認，未採用。open.online 2025-01-08報導無法連線。未找到Antonio Ciontoli、Federico或Maria Pezzillo獲假釋或出獄的可靠報導。L'Espresso書評未寫出版日，以書評日期為月份。"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "bgUb7cBjpJQ",
+  "caseName": "布林克金庫大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "此案已於1956年偵破，8名劫匪被判終身監禁，上訴至1959年全數遭駁回；大部分贓款至今未尋回，影片發布後未見新的可靠進展。",
+  "events": [
+    {
+      "date": "1950-01-17",
+      "datePrecision": "day",
+      "title": "波士頓布林克公司金庫遭劫",
+      "detail": "晚間約7時，戴面具持槍的劫匪闖入波士頓北區布林克（Brink's）運鈔公司據點，綑綁員工後劫走約120萬美元現金及150萬美元支票、匯票等證券，總額逾270萬美元，為當時美國史上最大劫案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "This Month in History: The Great Brink's Robbery",
+          "publisher": "Banker & Tradesman",
+          "url": "https://bankerandtradesman.com/this-month-in-history-the-great-brinks-robbery/",
+          "publishedAt": "2022-01-30",
+          "lang": "en"
+        },
+        {
+          "title": "Brink's armored car depot robbed in Boston",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/january-17/brinks-armored-car-depot-robbery-boston-1950",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1956-01-06",
+      "datePrecision": "day",
+      "title": "成員歐基夫轉為污點證人",
+      "detail": "因分贓糾紛並遭同夥派殺手追殺的成員約瑟夫·「眼鏡」·歐基夫（Joseph \"Specs\" O'Keefe）決定與FBI合作，開始供述劫案經過，此時距追訴時效屆滿僅剩數日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        },
+        {
+          "title": "The Brink's Heist: How A Guy Called 'Specs' Spoiled The Perfect Crime",
+          "publisher": "GBH News",
+          "url": "https://www.wgbh.org/news/local/2016-01-22/the-brinks-heist-how-a-guy-called-specs-spoiled-the-perfect-crime",
+          "publishedAt": "2016-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1956-01-12",
+      "datePrecision": "day",
+      "title": "FBI逮捕六名成員",
+      "detail": "FBI探員逮捕主謀皮諾（Anthony Pino）等6名成員；次日薩福克郡大陪審團起訴全部11名涉案者，歐基夫於1月18日認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        },
+        {
+          "title": "Brink's armored car depot robbed in Boston",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/january-17/brinks-armored-car-depot-robbery-boston-1950",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1956-06-04",
+      "datePrecision": "day",
+      "title": "尋獲部分贓款",
+      "detail": "警方在波士頓一處牆後的冷藏箱中搜出5萬7,700美元，其中5萬1,906美元確認為劫案贓款；這是少數被尋回的款項。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1956-10-05",
+      "datePrecision": "day",
+      "title": "八名被告被判有罪",
+      "detail": "8月開審的8名被告經陪審團評議約3個半小時後全數被判有罪；另兩名成員已於審判前死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1956-10-09",
+      "datePrecision": "day",
+      "title": "八人判處終身監禁",
+      "detail": "法官判處8名被告終身監禁；認罪的歐基夫則獲判4年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        },
+        {
+          "title": "The Brink's Heist: How A Guy Called 'Specs' Spoiled The Perfect Crime",
+          "publisher": "GBH News",
+          "url": "https://www.wgbh.org/news/local/2016-01-22/the-brinks-heist-how-a-guy-called-specs-spoiled-the-perfect-crime",
+          "publishedAt": "2016-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1959-11-16",
+      "datePrecision": "day",
+      "title": "上訴全數遭駁回",
+      "detail": "麻州最高法院於1959年7月駁回上訴，美國聯邦最高法院亦於11月16日拒絕受理，判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Brinks Robbery (FBI Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation (via U.S. Government Web Archive)",
+          "url": "https://www.webharvest.gov/peth04/20041017044952/http:/www.fbi.gov/libref/historic/famcases/brinks/brinks.htm",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Great Brink's Robbery, Boston, 1950-01-17. Post-video search (2021-08 onward) found only retrospective/anniversary articles (Banker & Tradesman 2022, People/Yahoo 2024) with no new information; no 75th-anniversary news with new facts found. Loot figures vary by source ($1.2M cash + $1.5M securities; 'more than $2 million' / '$2.7 million'). History.com says only a small part recovered, rest rumored hidden in Minnesota (not included, unverified). Address: Banker & Tradesman says 165 Prince St. cases.json caseType 'fraud' is a misclassification (armed robbery)."
+}

@@ -1,0 +1,231 @@
+{
+  "id": "wzjztQaaG4Q",
+  "caseName": "13年尋找未果懸案（馬德琳·麥肯案 下集）",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "瑪德琳・麥肯至今下落不明；德國嫌疑人布呂克納2020年被公開鎖定、2022年在葡萄牙列為正式嫌疑人，但始終未被起訴，並已於2025年9月刑滿出獄，英國格蘭奇行動仍持續調查。",
+  "events": [
+    {
+      "date": "2007-05-03",
+      "datePrecision": "day",
+      "title": "3歲女童在度假公寓失蹤",
+      "detail": "3歲的瑪德琳・麥肯在葡萄牙盧斯海灘（Praia da Luz）的度假公寓中失蹤，當時父母在附近餐廳用餐。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-09-07",
+      "datePrecision": "day",
+      "title": "父母被列為正式嫌疑人",
+      "detail": "葡萄牙警方在訊問後將凱特與蓋瑞・麥肯夫婦列為正式嫌疑人（arguido），引發外界對父母涉案的大量揣測。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-07-21",
+      "datePrecision": "day",
+      "title": "葡萄牙擱置調查",
+      "detail": "葡萄牙當局擱置此案調查，並撤銷麥肯夫婦及另一名嫌疑人 Robert Murat 的正式嫌疑人身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-05",
+      "datePrecision": "month",
+      "title": "蘇格蘭場展開案件覆查",
+      "detail": "倫敦警察廳（蘇格蘭場）開始覆查此案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-07",
+      "datePrecision": "month",
+      "title": "蘇格蘭場啟動「格蘭奇行動」",
+      "detail": "蘇格蘭場以「格蘭奇行動」（Operation Grange）展開自身調查，並鎖定38名關注對象；同年10月葡萄牙警方也因新線索重啟調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-03",
+      "datePrecision": "day",
+      "title": "德國鎖定43歲德籍囚犯為嫌疑人",
+      "detail": "英、德、葡三國警方聯合公開呼籲，德國布倫瑞克檢方以謀殺罪嫌調查一名在德國服刑的43歲德國男子（媒體稱 Christian B.），並表示推定女童已死亡；該男子2007年曾在阿爾加維地區活動。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Madeleine McCann: A timeline of key dates and developments",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/madeleine-mccann-a-timeline-of-key-dates-and-developments-1.4270588",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        },
+        {
+          "title": "Madeleine McCann's family seeks closure as Germany presumes girl is dead",
+          "publisher": "FOX6 Milwaukee (Associated Press)",
+          "url": "https://fox6now.com/2020/06/04/madeleine-mccanns-family-seeks-closure-as-germany-presumes-girl-is-dead/",
+          "publishedAt": "2020-06-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-21",
+      "datePrecision": "day",
+      "title": "葡萄牙將布呂克納列為正式嫌疑人",
+      "detail": "在15年追訴時效屆滿前，葡萄牙波爾蒂芒檢方宣布將德國男子克里斯蒂安・布呂克納（Christian Brückner）列為正式嫌疑人；他否認涉案，也未被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Suspect named in 2007 disappearance of British toddler Madeline McCann",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2022/04/22/Suspect-named-in-2007-disappearance-of-British-toddler-Madeline-McCann/7201650631697/",
+          "publishedAt": "2022-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-23",
+      "datePrecision": "day",
+      "title": "搜索阿拉德水庫",
+      "detail": "應德國警方要求，葡萄牙當局在距失蹤地約50公里的阿拉德（Arade）水庫展開搜索，德國檢方稱是依據特定線報，英、德、葡三方合作。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Madeleine McCann: Police launch new search for girl in Portugal reservoir",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9716607/madeleine-mccann-search-police-portugal-reservoir",
+          "publishedAt": "2023-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-08",
+      "datePrecision": "day",
+      "title": "布呂克納另案性侵罪名獲判無罪",
+      "detail": "布倫瑞克地方法院審理布呂克納被控2000至2017年間在葡萄牙犯下的3項加重強姦及2項兒童性侵罪名，自2024年2月開審，最終全部判決無罪；檢方原求刑15年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Germany acquits suspect in British toddler disappearance case of unrelated sexual crimes",
+          "publisher": "NBC News (Reuters)",
+          "url": "https://www.nbcnews.com/news/world/germany-acquits-suspect-british-toddler-disappearance-case-unrelated-s-rcna174435",
+          "publishedAt": "2024-10-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-02",
+      "datePrecision": "day",
+      "title": "阿爾加維大規模搜索",
+      "detail": "應德國布倫瑞克檢方請求，葡萄牙司法警察依歐洲偵查令於6月2日至6日在拉各斯市阿塔萊亞（Atalaia）一帶展開搜索，約25名德國調查人員參與，是2008年以來規模最大的一次，未公布重大發現。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Police comb 'vast' area of Portugal's Algarve in Madeleine McCann case",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2025/06/02/german-police-investigating-madeleine-mccann-disappearance-to-start-fresh-searches-in-portugal/",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        },
+        {
+          "title": "New search underway in Portugal for Madeleine McCann, the toddler missing since 2007",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/world/europe/new-searches-underway-portugal-madeleine-mccann-disappeared-rcna210797",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-17",
+      "datePrecision": "day",
+      "title": "布呂克納刑滿出獄",
+      "detail": "布呂克納服完2005年在葡萄牙強姦一名72歲婦女案的7年刑期，從漢諾威附近的塞恩德監獄獲釋；據其律師表示須配戴電子腳環、定期報到並繳交護照。他仍被英國警方列為嫌疑人，但拒絕接受訊問，迄今未因麥肯案被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Suspect in Madeleine McCann disappearance released after serving time in unrelated case",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/world/europe/suspect-madeleine-mccann-disappearance-released-serving-time-unrelated-rcna231818",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        },
+        {
+          "title": "Main suspect in Madeleine McCann disappearance case released from German jail",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2025/09/17/main-suspect-in-madeleine-mccann-disappearance-case-released-from-german-jail",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-07",
+      "datePrecision": "day",
+      "title": "自稱瑪德琳的波蘭女子騷擾罪成立",
+      "detail": "在萊斯特刑事法院經5週審理，自稱是瑪德琳並一再要求麥肯夫婦做DNA檢測的24歲波蘭女子 Julia Wandelt 被判騷擾罪成立、跟蹤罪不成立；共同被告 Karen Spragg 兩項罪名均不成立。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Woman who claimed to be Madeleine McCann found guilty of harassing parents",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/uk/2025/11/07/woman-guilty-of-harassing-madeleine-mccanns-parents",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "Woman found guilty of harassing Madeleine McCann's parents",
+          "publisher": "RTÉ (PA)",
+          "url": "https://www.rte.ie/news/uk/2025/1107/1542737-julia-wandelt-court",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Arguido date: UPI says 'Thursday, April 22' but Thursday was 21 April 2022; other reports say 20 April (German authorities executed Portuguese request) or 22 April (rr.pt). Used 2022-04-21. Not included for lack of an opened reliable source: March 2026 Home Office funding cut for Operation Grange to GBP 86,000 (only AOL/Bored Panda/Radar re-hosts opened), reported 2026 search in Portugal (Yorkshire Post fetch blocked), Wandelt's six-month sentence/restraining order (search summaries only), 2026 Epstein-files claims (unverified). Brueckner's 7-year sentence: NBC says '2019 rape conviction', other outlets say the rape occurred in 2005 (conviction 2019)."
+}
