@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The weekly refresh pushes its data commit with GITHUB_TOKEN, and GitHub
+  # does not start workflows for such pushes, so chain the deploy explicitly.
+  workflow_run:
+    workflows: ["Weekly refresh"]
+    types: [completed]
 
 permissions:
   contents: read
@@ -21,6 +26,8 @@ env:
 
 jobs:
   build-and-deploy:
+    # Only deploy after a successful refresh (pushes/dispatches always run).
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -29,11 +36,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # workflow_run checks out the refresh's trigger SHA by default, which
+          # predates the bot's data commit; build the current main instead.
+          ref: main
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: "npm"
           cache-dependency-path: frontend/package-lock.json
 
