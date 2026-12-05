@@ -1,7 +1,9 @@
 import { create } from "zustand";
 import { useShallow } from "zustand/react/shallow";
+import { fold } from "./fold";
 import type { CaseRecord, CaseStatus, CaseType, CasesPayload } from "./types";
 import type { FollowupIndex } from "./followups";
+import { CASE_TYPE_LABEL, STATUS_LABEL } from "./types";
 
 interface FilterState {
   /** All cases loaded from /data/cases.json */
@@ -21,6 +23,8 @@ interface FilterState {
   /** Single-select country (null = all). When set, the map zooms to it. */
   country: string | null;
   yearRange: [number, number] | null; // by crimeYear; null = all
+  /** With a year range active, also keep cases whose crimeYear is unknown. */
+  includeUndated: boolean;
   searchText: string;
   /** Only show cases with developments after the video (「有後續進展」). */
   onlyFollowups: boolean;
@@ -38,6 +42,7 @@ interface FilterState {
   toggleStatus: (s: CaseStatus) => void;
   toggleCountry: (c: string) => void;
   setYearRange: (r: [number, number] | null) => void;
+  setIncludeUndated: (on: boolean) => void;
   setSearchText: (q: string) => void;
   toggleOnlyFollowups: () => void;
   focusCase: (id: string | null) => void;
@@ -63,12 +68,15 @@ export const useStore = create<FilterState>((set) => ({
   statuses: new Set(),
   country: null,
   yearRange: null,
+  includeUndated: false,
   searchText: "",
   onlyFollowups: false,
   focusedCaseId: null,
   filterPanelOpen: isDesktopViewport(),
 
-  setData: (payload, followupIndex = null) =>
+  setData: (payload, followupIndex = null) => {
+    // Fold every case's search text up front so the first keystroke is cheap.
+    for (const c of payload.cases) searchHaystack(c);
     set({
       payload,
       cases: payload.cases,
@@ -76,7 +84,8 @@ export const useStore = create<FilterState>((set) => ({
       followupCaseIds: casesWithFollowups(payload.cases, followupIndex),
       loading: false,
       error: null,
-    }),
+    });
+  },
   setLoading: (loading) => set({ loading }),
   setError: (error) => set({ error, loading: false }),
 
@@ -95,6 +104,7 @@ export const useStore = create<FilterState>((set) => ({
   toggleCountry: (c) =>
     set((s) => ({ country: s.country === c ? null : c })),
   setYearRange: (r) => set({ yearRange: r }),
+  setIncludeUndated: (on) => set({ includeUndated: on }),
   setSearchText: (q) => set({ searchText: q }),
   toggleOnlyFollowups: () => set((s) => ({ onlyFollowups: !s.onlyFollowups })),
   focusCase: (id) => set({ focusedCaseId: id }),
@@ -105,6 +115,7 @@ export const useStore = create<FilterState>((set) => ({
       statuses: new Set(),
       country: null,
       yearRange: null,
+      includeUndated: false,
       searchText: "",
       onlyFollowups: false,
       focusedCaseId: null,
@@ -119,13 +130,14 @@ export type FilterInputs = Pick<
   | "statuses"
   | "country"
   | "yearRange"
+  | "includeUndated"
   | "searchText"
   | "onlyFollowups"
   | "followupCaseIds"
 >;
 
 /** A filter dimension that `applyFilters` can be told to skip. */
-export type FacetKey = "caseType" | "status" | "country" | "followup";
+export type FacetKey = "caseType" | "status" | "country" | "year" | "followup";
 
 function casesWithFollowups(cases: CaseRecord[], index: FollowupIndex | null): Set<string> {
   const out = new Set<string>();
@@ -141,13 +153,46 @@ function casesWithFollowups(cases: CaseRecord[], index: FollowupIndex | null): S
   return out;
 }
 
+/** Folded search text per case, built once on first use. Keyed by the record
+ *  object, so a fresh payload gets fresh entries. */
+const haystacks = new WeakMap<CaseRecord, string>();
+
+/** Everything free-text search looks at, folded (lowercase, NFKC, and
+ *  traditional/simplified variants unified — see fold.ts). */
+export function searchHaystack(c: CaseRecord): string {
+  let hay = haystacks.get(c);
+  if (hay === undefined) {
+    const parts = [
+      c.title,
+      c.caseName,
+      c.country ?? "",
+      c.city ?? "",
+      CASE_TYPE_LABEL[c.caseType] ?? "",
+      STATUS_LABEL[c.status] ?? "",
+    ];
+    for (const p of c.points ?? []) parts.push(p.country ?? "", p.city ?? "");
+    hay = fold(parts.join(" "));
+    haystacks.set(c, hay);
+  }
+  return hay;
+}
+
 /** Apply all active filters to the case list. Pure (no Zustand deps).
  *  `ignore` skips one dimension, which yields faceted counts: "how many cases
  *  would match if I picked this chip, given every *other* active filter". */
 export function applyFilters(state: FilterInputs, ignore?: FacetKey): CaseRecord[] {
-  const { cases, caseTypes, statuses, country, yearRange, searchText, onlyFollowups, followupCaseIds } =
-    state;
-  const q = searchText.trim().toLowerCase();
+  const {
+    cases,
+    caseTypes,
+    statuses,
+    country,
+    yearRange,
+    includeUndated,
+    searchText,
+    onlyFollowups,
+    followupCaseIds,
+  } = state;
+  const q = fold(searchText.trim());
   return cases.filter((c) => {
     if (ignore !== "caseType" && caseTypes.size > 0 && !caseTypes.has(c.caseType)) return false;
     if (ignore !== "status" && statuses.size > 0 && !statuses.has(c.status)) return false;
@@ -161,13 +206,14 @@ export function applyFilters(state: FilterInputs, ignore?: FacetKey): CaseRecord
     if (ignore !== "followup" && onlyFollowups && !followupCaseIds.has(c.id)) {
       return false;
     }
-    if (yearRange && c.crimeYear) {
-      if (c.crimeYear < yearRange[0] || c.crimeYear > yearRange[1]) return false;
+    if (ignore !== "year" && yearRange) {
+      if (c.crimeYear == null) {
+        if (!includeUndated) return false;
+      } else if (c.crimeYear < yearRange[0] || c.crimeYear > yearRange[1]) {
+        return false;
+      }
     }
-    if (q) {
-      const hay = `${c.title} ${c.caseName} ${c.country ?? ""} ${c.city ?? ""}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
+    if (q && !searchHaystack(c).includes(q)) return false;
     return true;
   });
 }
