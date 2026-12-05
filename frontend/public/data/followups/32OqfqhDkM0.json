@@ -1,0 +1,159 @@
+{
+  "id": "32OqfqhDkM0",
+  "caseName": "傑西卡·錢伯斯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "錢伯斯案仍無人定罪：唯一被起訴的昆頓·泰利斯兩度受審都因陪審團僵持而審判無效，截至查證時未見第三次審判的報導；他2026年7月在路易斯安那州另一宗謀殺案獲判無罪，隨即被控恐嚇證人，並將被送回密西西比州服完其他刑期。",
+  "events": [
+    {
+      "date": "2014-12-06",
+      "datePrecision": "day",
+      "title": "19歲潔西卡·錢伯斯在考特蘭遭焚燒身亡",
+      "detail": "19歲的潔西卡·錢伯斯在密西西比州帕諾拉郡考特蘭一條鄉間道路旁被發現全身嚴重燒傷，車輛起火，數小時後在醫院死亡。檢方指她被淋上易燃液體後點火，燒傷面積達98%；救護人員作證稱她曾說出「Eric」這個名字。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Chambers Case: Grand Jury Indicts Man for Capital Murder in Teen's Death",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/jessica-chambers-case-grand-jury-indicts-man-capital-murder-teen-n525001",
+          "publishedAt": "2016-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Jessica Chambers case: Second mistrial declared for Quinton Tellis in teen's burning death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jessica-chambers-case-quenton-tellis-batesville-mississippi-mistrial-declared-today-2018-10-01",
+          "publishedAt": "2018-10-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-24",
+      "datePrecision": "day",
+      "title": "昆頓·泰利斯被以死刑謀殺罪起訴",
+      "detail": "帕諾拉郡檢察官 John Champion 宣布大陪審團以死刑謀殺罪（capital murder）起訴當時27歲的昆頓·泰利斯（Quinton Tellis）。調查有FBI協助，共訪談約150人、分析約2萬組電話號碼，但檢方未公布動機。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Chambers Case: Grand Jury Indicts Man for Capital Murder in Teen's Death",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/jessica-chambers-case-grand-jury-indicts-man-capital-murder-teen-n525001",
+          "publishedAt": "2016-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-10-16",
+      "datePrecision": "day",
+      "title": "第一次審判因陪審團僵持而無效",
+      "detail": "第一次審判中，陪審團投票為7票有罪、5票無罪，無法達成一致，法官宣告審判無效（mistrial）。檢察官表示將再次起訴審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Chambers Case: Mistrial Declared in Death of Teenager Burned Alive",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/jessica-chambers-case-mistrial-declared-death-teenager-burned-alive-n811371",
+          "publishedAt": "2017-10-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-10-01",
+      "datePrecision": "day",
+      "title": "重審再度審判無效",
+      "detail": "在巴特斯維爾（Batesville）進行的重審，陪審團評議兩天後仍僵持（辯方稱為6比6），帕諾拉郡巡迴法院法官 Gerald Chatham 第二度宣告審判無效。當時泰利斯另在路易斯安那州因2015年台灣籍研究生 Ming-Chen Hsiao 遇害案被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Chambers case: Second mistrial declared for Quinton Tellis in teen's burning death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jessica-chambers-case-quenton-tellis-batesville-mississippi-mistrial-declared-today-2018-10-01",
+          "publishedAt": "2018-10-01",
+          "lang": "en"
+        },
+        {
+          "title": "Judge Declares A Mistrial In Jessica Chambers Murder Case",
+          "publisher": "Oxygen",
+          "url": "https://www.oxygen.com/crime-time/judge-declares-mistrial-jessica-chambers-murder-case",
+          "publishedAt": "2018-10-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11",
+      "datePrecision": "month",
+      "title": "路州法官一度駁回Hsiao案起訴，泰利斯在密州服刑",
+      "detail": "路易斯安那州法官 Larry Jefferson 於2022年11月初駁回泰利斯涉及 Ming-Chen Hsiao 死亡案的起訴，理由與密西西比州要求他先服完刑期有關，是否在路州受審交由上訴法院決定。2023年2月報導指他正在密西西比州服竊盜罪刑期，錢伯斯案兩度僵持後未見再審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jessica Chambers murder suspect Quinton Tellis serving burglary sentence in Mississippi",
+          "publisher": "The News-Star（Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/jessica-chambers-murder-suspect-quinton-173847876.html",
+          "publishedAt": "2023-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-16",
+      "datePrecision": "day",
+      "title": "泰利斯在路易斯安那州因Hsiao案受審",
+      "detail": "路易斯安那州歐瓦奇塔郡（Ouachita Parish）開始以法官審判（bench trial）審理泰利斯涉嫌於2015年刺殺34歲台灣籍研究生 Ming-Chen Hsiao 一案。報導仍稱泰利斯是錢伯斯案主要嫌犯，並提到錢伯斯車鑰匙上的DNA與泰利斯的家族DNA相符。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Man tried for killing Jessica Chambers accused of torture in LA murder trial",
+          "publisher": "Clarion Ledger（Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/articles/man-tried-killing-jessica-chambers-202809876.html",
+          "publishedAt": "2026-03-20",
+          "lang": "en"
+        },
+        {
+          "title": "Judge finds Quinton Tellis not guilty in 2015 killing of Ming Chen Hsiao in Monroe",
+          "publisher": "KNOE",
+          "url": "https://www.knoe.com/2026/07/23/judge-finds-quinton-tellis-not-guilty-2015-killing-ming-chen-hsiao-monroe/",
+          "publishedAt": "2026-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "datePrecision": "day",
+      "title": "Hsiao案判決無罪",
+      "detail": "法官 Larry Jefferson 判泰利斯二級謀殺罪不成立。檢方表示已無其他救濟途徑；泰利斯不會立即獲釋，將被送回密西西比州服完先前帕諾拉郡案件的刑期，報導所載預定出獄日為2027年10月16日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge finds Quinton Tellis not guilty in 2015 killing of Ming Chen Hsiao in Monroe",
+          "publisher": "KNOE",
+          "url": "https://www.knoe.com/2026/07/23/judge-finds-quinton-tellis-not-guilty-2015-killing-ming-chen-hsiao-monroe/",
+          "publishedAt": "2026-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "datePrecision": "day",
+      "title": "無罪隔日被控恐嚇證人",
+      "detail": "獲判無罪隔天，泰利斯被以恐嚇證人罪起訴，指他約在2020年7月30日恐嚇與Hsiao案有關的證人。報導同時回顧錢伯斯案兩次審判皆因陪審團無法一致而未定罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Quinton Tellis faces new charge in Louisiana after being found not guilty in murder of ULM student",
+          "publisher": "WJTV",
+          "url": "https://www.wjtv.com/news/regional-news/quinton-tellis-faces-new-charge-in-louisiana-after-being-found-not-guilty-in-murder-of-ulm-student/amp/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2021-03-30。錢伯斯案本身在影片後沒有新審判；影片後的進展主要是唯一嫌犯泰利斯在路易斯安那州Hsiao案的程序（2022年駁回起訴、2026年受審並獲判無罪、隨即被控恐嚇證人）。WJTV稱泰利斯於「2015年2月」被控謀殺錢伯斯，與NBC News 2016-02-24報導的起訴日期不符，此處採NBC。2022年駁回起訴後如何恢復審理（上訴結果）未找到可開啟的報導。泰利斯在密西西比州服刑的罪名，Monroe News-Star 與 WJTV 稱為竊盜（burglary），KNOE 僅稱帕諾拉郡先前案件。Hsiao 的中文姓名未在可靠來源中確認，故保留英文拼法。WREG 一則標題為「found NOT GUILTY in Jessica Chambers murder」的頁面無法開啟（403），內容未核實，可能是誤植或指Hsiao案，未採用。檢察官是否會對錢伯斯案進行第三次審判，未找到2019年後的明確公告。"
+}

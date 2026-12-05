@@ -1,0 +1,167 @@
+{
+  "id": "dva-bxeoc-c",
+  "caseName": "法國貝尼特斯母女失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "艾莉森·貝尼特斯與母親瑪麗-何塞自2013年7月失蹤後至今下落不明，主要嫌疑人、父親法蘭西斯科·貝尼特斯已於2013年8月自殺；2024年當年採訪此案的記者出版調查記實，媒體仍稱此案未破，未見起訴、結案或尋獲遺體的報導。",
+  "events": [
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "貝尼特斯的情婦在尼姆失蹤",
+      "detail": "法蘭西斯科·貝尼特斯在尼姆駐紮時的巴西籍情婦西蒙娜·德奧利維拉·阿爾維斯（Simone de Oliveira Alves）於2004年失蹤，貝尼特斯當時曾以「令人擔憂的失蹤」案被問話，但未有結果；她至今下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France's beauty queen mystery deepens",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/frances-beauty-queen-mystery-deepens/8wi0gw0fa",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        },
+        {
+          "title": "Un été dans le Gard : le mystère du légionnaire, son épouse, sa fille et sa maîtresse disparues à jamais",
+          "publisher": "Objectif Gard",
+          "url": "https://www.objectifsud.fr/a-la-une/un-ete-dans-le-gard-le-mystere-du-legionnaire-son-epouse-sa-fille-et-sa-maitresse-disparues-a-jamais-51612.php",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-14",
+      "datePrecision": "day",
+      "title": "選美參賽者艾莉森與母親在佩皮尼昂失蹤",
+      "detail": "即將參加「魯西永小姐」選美的19歲艾莉森·貝尼特斯與53歲母親瑪麗-何塞自7月14日起在佩皮尼昂失去音訊。父親法蘭西斯科向警方表示兩人帶著行李離家，夫妻當時正在分居。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Perpignan: le père se pend après un dernier message d'amour à sa fille disparue",
+          "publisher": "L'Avenir",
+          "url": "https://www.lavenir.net/actu/monde/2013/08/05/perpignan-le-pere-se-pend-apres-un-dernier-message-damour-a-sa-fille-disparue-GCOCX72C65BJLA4MEWRKRC7CRI/",
+          "publishedAt": "2013-08-05",
+          "lang": "fr"
+        },
+        {
+          "title": "Cops open murder probe over missing beauty queen",
+          "publisher": "The Local France",
+          "url": "https://www.thelocal.fr/20130904/cops-open-murder-probe-over-missing-beauty-queen",
+          "publishedAt": "2013-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "Un été dans le Gard : le mystère du légionnaire, son épouse, sa fille et sa maîtresse disparues à jamais",
+          "publisher": "Objectif Gard",
+          "url": "https://www.objectifsud.fr/a-la-une/un-ete-dans-le-gard-le-mystere-du-legionnaire-son-epouse-sa-fille-et-sa-maitresse-disparues-a-jamais-51612.php",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2013-08-05",
+      "datePrecision": "day",
+      "title": "父親在外籍兵團營區上吊身亡",
+      "detail": "外籍兵團士官長法蘭西斯科·貝尼特斯於8月5日早上被發現在佩皮尼昂營區內上吊身亡。他生前曾透過《巴黎競賽》發布影片表示愛女兒，並留下遺書聲稱自己無辜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Perpignan: le père se pend après un dernier message d'amour à sa fille disparue",
+          "publisher": "L'Avenir",
+          "url": "https://www.lavenir.net/actu/monde/2013/08/05/perpignan-le-pere-se-pend-apres-un-dernier-message-damour-a-sa-fille-disparue-GCOCX72C65BJLA4MEWRKRC7CRI/",
+          "publishedAt": "2013-08-05",
+          "lang": "fr"
+        },
+        {
+          "title": "France's beauty queen mystery deepens",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/frances-beauty-queen-mystery-deepens/8wi0gw0fa",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        },
+        {
+          "title": "Cops open murder probe over missing beauty queen",
+          "publisher": "The Local France",
+          "url": "https://www.thelocal.fr/20130904/cops-open-murder-probe-over-missing-beauty-queen",
+          "publishedAt": "2013-09-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-08-09",
+      "datePrecision": "day",
+      "title": "尼姆檢方重啟2004年情婦失蹤案（8月9日見報）",
+      "detail": "貝尼特斯自殺後，媒體揭露他曾因2004年情婦失蹤案被問話；據8月9日法新社報導，尼姆檢察官艾瑞克·埃馬努埃利迪斯表示已以「綁架與非法拘禁」正式重啟該失蹤案，但當局未正式將兩案連結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France's beauty queen mystery deepens",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/frances-beauty-queen-mystery-deepens/8wi0gw0fa",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        },
+        {
+          "title": "Un été dans le Gard : le mystère du légionnaire, son épouse, sa fille et sa maîtresse disparues à jamais",
+          "publisher": "Objectif Gard",
+          "url": "https://www.objectifsud.fr/a-la-une/un-ete-dans-le-gard-le-mystere-du-legionnaire-son-epouse-sa-fille-et-sa-maitresse-disparues-a-jamais-51612.php",
+          "lang": "fr"
+        },
+        {
+          "title": "南仏母娘失踪、20年前の事件も関係か 娘はミスコン出場予定",
+          "publisher": "AFPBB News",
+          "url": "https://www.afpbb.com/articles/-/2961499",
+          "publishedAt": "2013-08-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-09",
+      "datePrecision": "month",
+      "title": "營區冷凍櫃、洗衣機驗出女兒血跡，改以謀殺案偵辦",
+      "detail": "鑑識在家中冷凍櫃與貝尼特斯任職營區的洗衣機中驗出艾莉森的血跡DNA，警方也在家中找到兩人的護照。佩皮尼昂檢方表示「謀殺是最可能的推論」，原本8月初為查明失蹤原因而開啟的司法調查改以謀殺罪偵辦，調查重點轉為尋找遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cops open murder probe over missing beauty queen",
+          "publisher": "The Local France",
+          "url": "https://www.thelocal.fr/20130904/cops-open-murder-probe-over-missing-beauty-queen",
+          "publishedAt": "2013-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "Disparues de Perpignan : l'information judiciaire est désormais ouverte pour assassinat",
+          "publisher": "ICI (France Bleu Roussillon)",
+          "url": "https://www.ici.fr/disparues-de-perpignan-l-information-judiciaire-est-desormais-ouverte-pour-assassinat-1378216275",
+          "publishedAt": "2013-09-03",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-15",
+      "datePrecision": "day",
+      "title": "記者寶琳·拉勒蒙出版調查記實《貝尼特斯案的失蹤者》",
+      "detail": "當年以《巴黎競賽》實習記者身分採訪此案、取得貝尼特斯自殺前最後影片證詞的寶琳·拉勒蒙（Pauline Lallement），由Flammarion出版《Les disparues de l'affaire Benitez》，回顧案件與她自己的反向調查，並追溯包括2004年在尼姆失蹤情婦在內、與貝尼特斯有關的女性。法國廣播ICI於5月21日專訪作者，稱此案「從未破案」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Les disparues de l'affaire Benitez : récit - Pauline Lallement",
+          "publisher": "Librairie Mollat",
+          "url": "https://www.mollat.com/livres/3080452/pauline-lallement-les-disparues-de-l-affaire-benitez-recit",
+          "publishedAt": "2024-05-15",
+          "lang": "fr"
+        },
+        {
+          "title": "\"Les disparues de l'affaire Benitez\" à Perpignan : 11 ans après, une journaliste au cœur de l'enquête témoigne",
+          "publisher": "ICI (Radio France)",
+          "url": "https://www.ici.fr/infos/faits-divers-justice/les-disparues-de-l-affaire-benitez-a-perpignan-11-ans-apres-une-journaliste-au-coeur-de-l-enquete-temoigne-2388441",
+          "publishedAt": "2024-05-21",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（2013年、法國、選美小姐賽前與母親失蹤）確認為佩皮尼昂貝尼特斯母女失蹤案。各來源對失蹤日期寫7月14日或15日（法文維基）不一，採多數新聞與ICI的7月14日；鑑識血跡位置The Local寫冷凍櫃與洗衣機，ICI寫家中冷凍櫃與營區洗衣機，英文維基寫冷凍櫃與烘衣機。尼姆重啟2004年情婦失蹤案：原檔案以「2013-08」月精度排在8月5日自殺之前，經查SBS／法新社（2013-08-09）、AFPBB（2013-08-12）都是在自殺之後才報導重啟，故改以首次見報日2013-08-09（日精度）標示，確切重啟日不明。影片發布（2022-09-06）後：找到Flammarion 2024年出版Pauline Lallement著《Les disparues de l'affaire Benitez》（Mollat書目載2024-05-15出版、317頁；ICI 2024-05-21專訪），列為影片後事件。法文維基另列RTL《L'Heure du crime》（2024-05-14）、France Inter《Affaires sensibles》（2024-05-15）兩檔廣播，但RTL與Radio France網站無法開啟，未列為事件；Flammarion官網、Decitre拒絕連線。司法現況：搜尋「non-lieu」「pôle cold cases」「clôture」等均未找到可靠報導，ICI 2024年只稱此案「從未破案」，未說明預審是否仍在進行或已不起訴，亦無證據顯示移交南泰爾懸案專庭（PCSNE）。2016年9月在巴卡雷斯發現的骨頭經查為動物骨（維基無出處；Ouest-France、Europe 1報導回傳403），故未列入；Europe 1另有2016年家屬三週年呼籲報導亦無法開啟。L'Indépendant、L'Express、La Dépêche、Sud Ouest、Le Figaro、Paris Match網站均無法開啟。本次補查中途網路搜尋額度兩度用完，影片後搜尋已涵蓋法文書籍／廣播／司法狀態關鍵字。"
+}

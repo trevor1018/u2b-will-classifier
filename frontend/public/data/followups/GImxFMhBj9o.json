@@ -1,0 +1,98 @@
+{
+  "id": "GImxFMhBj9o",
+  "caseName": "霍格斯貝克湖畔女子失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "麥迪森·史考特（Madison Scott）的遺骸已於2023年5月在范德胡夫（Vanderhoof）鄉間土地尋獲，但死因與涉案者仍未公開，卑詩省RCMP重案組表示調查持續中、尚無人被起訴。",
+  "events": [
+    {
+      "date": "2011-05-28",
+      "datePrecision": "day",
+      "title": "20歲女子在霍格斯貝克湖露營派對後失蹤",
+      "detail": "當時20歲的麥迪森·史考特在卑詩省范德胡夫東南約25公里的霍格斯貝克湖（Hogsback Lake）參加朋友生日派對，約凌晨3點後最後一次被看見；家人於5月29日報警，現場只留下她的卡車和帳篷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Search for missing Vanderhoof woman continues two years after her disappearance",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/590384/search-for-missing-vanderhoof-woman-continues-two-years-after-her-disappearance",
+          "publishedAt": "2013-05-25",
+          "lang": "en"
+        },
+        {
+          "title": "Remains of B.C. woman missing for 12 years found on rural Vanderhoof property",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9730630/madison-scott-remains-found-missing-vanderhoof/amp",
+          "publishedAt": "2023-05-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-05-25",
+      "datePrecision": "day",
+      "title": "失蹤近兩年，家屬與友人再度搜索",
+      "detail": "失蹤將滿兩年之際，家人和朋友再次到她失蹤的湖區搜尋，警方仍呼籲知情者提供線索，但除卡車和帳篷外仍未找到其他蹤跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Search for missing Vanderhoof woman continues two years after her disappearance",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/590384/search-for-missing-vanderhoof-woman-continues-two-years-after-her-disappearance",
+          "publishedAt": "2013-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-29",
+      "datePrecision": "day",
+      "title": "RCMP宣布在范德胡夫鄉間土地尋獲其遺骸",
+      "detail": "RCMP宣布，在范德胡夫東側一處鄉間土地執行搜索令時發現遺骸，經卑詩省驗屍官確認為麥迪森·史考特。RCMP重案組主導調查，表示不排除他殺，當時尚無人被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Remains of B.C. woman missing for 12 years found on rural Vanderhoof property",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9730630/madison-scott-remains-found-missing-vanderhoof/amp",
+          "publishedAt": "2023-05-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-31",
+      "datePrecision": "day",
+      "title": "家屬發表聲明：雖鬆一口氣但仍有許多疑問",
+      "detail": "家屬透過RCMP發表聲明，表示麥迪森被找到讓他們稍感寬慰，但仍有許多疑問，決心查明真相，並呼籲知情者向RCMP專線提供資訊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Madison Scott family statement (Global News)",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9736286/madison-scott-family-statement/amp",
+          "publishedAt": "2023-05-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-28",
+      "datePrecision": "day",
+      "title": "失蹤13週年，RCMP重申調查仍在進行",
+      "detail": "RCMP發布新聞稿，表示由卑詩省RCMP重案組特別專案小組協同范德胡夫分局調查，案件「仍在積極進行中」；家屬持續提供10萬加元懸賞，徵求可導致起訴涉案者的線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Madison Scott investigation remains active",
+          "publisher": "BC RCMP (archived news release)",
+          "url": "https://bc-archives.rcmp.ca/ViewPage6afe.html",
+          "publishedAt": "2024-05-28",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（2011年、加拿大霍格斯貝克湖、女子露營後失蹤）比對，確認為卑詩省范德胡夫的麥迪森·史考特（Madison Scott）案。各來源對失蹤日期（5月27/28/29日）、距范德胡夫距離（約20-25公里）、遺骸距失蹤地點距離（約16或18公里）說法不一；此處採Global News與RCMP的說法（5月28日凌晨最後被看見、29日報案）。遺骸實際尋獲日期未見官方公布，僅知為2023年5月、RCMP於5月29日宣布。CBC相關報導（含2024年13週年報導）與CTV報導無法開啟，故未引用。以英文搜尋2025-2026年的新進展（14週年、起訴、死因）均未找到可靠報導。"
+}

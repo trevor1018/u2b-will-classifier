@@ -1,0 +1,135 @@
+{
+  "id": "l0KGf983lEU",
+  "caseName": "西澳背包客失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "德國背包客卡羅莉娜・威爾加（Carolina Wilga，26歲）失蹤12天後於2025年7月11日被當地民眾發現生還，警方認定她是迷路而非遭犯罪；她已返回德國，並於2026年9月出版德文回憶錄。",
+  "events": [
+    {
+      "date": "2025-06-29",
+      "datePrecision": "day",
+      "title": "最後現身於小鎮比肯的雜貨店",
+      "detail": "26歲德國背包客威爾加駕駛1995年份三菱廂型車獨自旅行，6月29日中午過後被監視器拍到出現在珀斯東北方約300公里的麥帶小鎮比肯（Beacon）雜貨店，之後與親友失聯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "WA police find vehicle belonging to missing German backpacker Carolina Wilga",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/566571/wa-police-find-vehicle-belonging-to-missing-german-backpacker-carolina-wilga",
+          "publishedAt": "2025-07-10",
+          "lang": "en"
+        },
+        {
+          "title": "Carolina Wilga, German woman who went missing in Australia's remote Outback, found alive after 12 days",
+          "publisher": "CBS News / AP",
+          "url": "https://www.cbsnews.com/news/carolina-wilga-german-backpacker-found-australia-missing-12-days-outback",
+          "publishedAt": "2025-07-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-10",
+      "datePrecision": "day",
+      "title": "警方在卡龍山自然保護區尋獲她的廂型車",
+      "detail": "西澳警方在卡龍山（Karroun Hill）一帶的灌木林中找到她被棄置的廂型車，車輛疑似故障、陷入泥地，但人不在車上。警方表示該車具備長時間自給能力，並出動直升機與飛機擴大搜索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "WA police find vehicle belonging to missing German backpacker Carolina Wilga",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/566571/wa-police-find-vehicle-belonging-to-missing-german-backpacker-carolina-wilga",
+          "publishedAt": "2025-07-10",
+          "lang": "en"
+        },
+        {
+          "title": "Carolina Wilga, German woman who went missing in Australia's remote Outback, found alive after 12 days",
+          "publisher": "CBS News / AP",
+          "url": "https://www.cbsnews.com/news/carolina-wilga-german-backpacker-found-australia-missing-12-days-outback",
+          "publishedAt": "2025-07-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-11",
+      "datePrecision": "day",
+      "title": "失蹤12天後被民眾發現生還",
+      "detail": "威爾加在偏遠林道上被一名路過民眾發現，身體虛弱但無重傷，被送往珀斯的醫院治療。警方稱她在非常惡劣的環境中撐了過來，並認為她是迷路而非犯罪受害者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Carolina Wilga, German woman who went missing in Australia's remote Outback, found alive after 12 days",
+          "publisher": "CBS News / AP",
+          "url": "https://www.cbsnews.com/news/carolina-wilga-german-backpacker-found-australia-missing-12-days-outback",
+          "publishedAt": "2025-07-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-15",
+      "datePrecision": "day",
+      "title": "本人發表聲明：翻車撞傷頭部後迷失方向",
+      "detail": "威爾加首度發表聲明，表示她在斜坡上失控翻車、頭部嚴重撞傷而神智混亂，離開車輛後迷路；她感謝警方、搜救人員、德國領事館、醫護人員，以及發現她的農場主人塔妮亞・亨利（Tania Henley）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Carolina Wilga releases statement after being found alive in WA's outback",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/566923/carolina-wilga-releases-statement-after-being-found-alive-in-wa-s-outback",
+          "publishedAt": "2025-07-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "datePrecision": "day",
+      "title": "出版德文回憶錄《逃離內陸》",
+      "detail": "威爾加的德文回憶錄《Dem Outback entkommen – Mein Überlebenskampf in der australischen Wildnis》於2026年9月4日在德國上市，描述她在荒野中尋找食物與水、出現幻覺與恐懼死亡的經過；她表示至今仍無法完全解釋自己為何離開車輛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Brink of madness': German backpacker Carolina Wilga details her 12-day WA outback nightmare in tell-all book",
+          "publisher": "Manjimup-Bridgetown Times (PerthNow)",
+          "url": "https://www.mbtimes.com.au/news/wa/brink-of-madness-german-backpacker-carolina-wilga-details-her-12-day-wa-outback-nightmare-in-tell-all-book-c-22817051",
+          "publishedAt": "2026-09-03",
+          "lang": "en"
+        },
+        {
+          "title": "Im Buch \"Dem Outback entkommen\"",
+          "publisher": "Joyn newstime",
+          "url": "https://newstime.joyn.de/themen/panorama/carolina-wilga-ueberlebenskampf-outback-australien-181015",
+          "publishedAt": "2026-09-09",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-11",
+      "datePrecision": "month",
+      "title": "在德國舉辦新書朗讀並接受媒體訪問",
+      "detail": "2026年11月上旬，威爾加在德國普福爾茨海姆的PZ論壇朗讀新書（由Malik出版社出版），並接受瑞士媒體訪問，談到撞車後在只穿洋裝與披肩的情況下靠雨水求生，以及最怕「遺體永遠不被找到」；她表示如今過得很好。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Carolina Wilga in Pforzheim: Wie sie zwölf Tage im australischen Outback überlebte",
+          "publisher": "Pforzheimer Zeitung",
+          "url": "https://www.pz-news.de/pforzheim_artikel,-Carolina-Wilga-in-Pforzheim-Wie-sie-zwoelf-Tage-im-australischen-Outback-ueberlebte-_arid,2377050.html",
+          "publishedAt": "2026-11-11",
+          "lang": "de"
+        },
+        {
+          "title": "Zwölf Tage allein im australischen Outback",
+          "publisher": "Tierwelt",
+          "url": "https://www.tierwelt.ch/artikel/unterwegs/zwoelf-tage-allein-im-australischen-outback-carolina-wilgas-ueberlebenskampf",
+          "publishedAt": "2026-11-12",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依標題（26歲女子、西澳、找到露營車但人不見）與2025年比對，即德國背包客Carolina Wilga案；本案並非懸案，當事人已於2025年7月11日生還獲救，CSV中的status「ongoing」不符實情。RNZ文中最後現身日期正文寫6月29日、圖說寫6月30日，以CBS/AP的6月29日為準。最後一則事件（普福爾茨海姆朗讀與瑞士媒體專訪）發生於2026年11月10至12日間，早於影片發布（2026-11-13），故afterVideo為false，屬邊界情況。以英文、德文搜尋2026年11月13日之後的新發展（訪談、改編、法律或其他報導）均未找到可靠資料；部分英文搜尋結果為內容農場（tstik.com、mikewoodham.com），未採用。關於她獲救後住在哪家醫院，各報導說法不一（Royal Perth / Fiona Stanley），未寫入。"
+}

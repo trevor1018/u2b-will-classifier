@@ -1,0 +1,181 @@
+{
+  "id": "kv2yKRPIydg",
+  "caseName": "3歲女孩失蹤案（馬德琳·麥肯案 上集）",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "馬德琳·麥肯仍下落不明；德國檢方自2020年起將德國籍性犯罪者克里斯蒂安·布魯克納（Christian Brückner）列為主要嫌疑人，但從未就此案起訴他。他已於2025年9月刑滿出獄，2026年5月有報導指倫敦警察廳正研究讓他在英國受審。",
+  "events": [
+    {
+      "date": "2007-05-03",
+      "datePrecision": "day",
+      "title": "3歲的馬德琳在葡萄牙度假公寓失蹤",
+      "detail": "2007年5月3日，與家人在葡萄牙阿爾加維地區盧斯海灘（Praia da Luz）度假的3歲英國女童馬德琳·麥肯從度假公寓失蹤，至今未被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "German suspect in Madeleine McCann case freed from prison",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-09-17/christian-brueckner-released-madeleine-mccann-suspect/105785722",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        },
+        {
+          "title": "Madeleine McCann disappearance: Police search reservoir in Portugal",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/madeleine-mccann-disappearance-police-search-reservoir-portugal/",
+          "publishedAt": "2023-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06",
+      "datePrecision": "month",
+      "title": "德國檢方宣布以謀殺嫌疑調查德籍男子",
+      "detail": "2020年6月，德國檢方表示正以涉嫌謀殺調查一名與本案有關的德國男子，媒體指出其為當時在德國服刑的克里斯蒂安·布魯克納。他曾長年住在葡萄牙，案發期間也住在盧斯海灘一帶；他否認涉案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "German suspect in Madeleine McCann disappearance is released after serving time in unrelated case",
+          "publisher": "ABC7 Los Angeles (Associated Press)",
+          "url": "https://abc7.com/post/german-suspect-madeleine-mccann-disappearance-is-released-serving-time-unrelated-case/17834177/",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        },
+        {
+          "title": "German suspect in Madeleine McCann case freed from prison",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-09-17/christian-brueckner-released-madeleine-mccann-suspect/105785722",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "datePrecision": "year",
+      "title": "布魯克納被列為正式嫌疑人，另因葡萄牙性犯罪被起訴",
+      "detail": "2022年，布倫瑞克（Braunschweig）檢方將布魯克納列為本案正式嫌疑人；同年德國檢方另以他在2000年至2017年間於葡萄牙涉嫌的多起性犯罪起訴他（與麥肯案無關）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Madeleine McCann search launched in Portugal",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-06-03/new-madeleine-mccann-search-launched-in-portugal/105369844",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        },
+        {
+          "title": "Madeleine McCann disappearance: Police search reservoir in Portugal",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/madeleine-mccann-disappearance-police-search-reservoir-portugal/",
+          "publishedAt": "2023-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-23",
+      "datePrecision": "day",
+      "title": "葡、德、英警方搜索阿拉德水庫",
+      "detail": "應德國當局請求，葡萄牙警方在德、英警員協助下，於距盧斯海灘約50公里的西爾維什附近阿拉德水庫（Arade）一帶展開搜索，德國檢察官表示是根據「某些線報」行動，並將土壤樣本交給德方，但警方未說明是否有收穫。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Madeleine McCann disappearance: Police search reservoir in Portugal",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/madeleine-mccann-disappearance-police-search-reservoir-portugal/",
+          "publishedAt": "2023-05-23",
+          "lang": "en"
+        },
+        {
+          "title": "New Madeleine McCann search launched in Portugal",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-06-03/new-madeleine-mccann-search-launched-in-portugal/105369844",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10",
+      "datePrecision": "month",
+      "title": "布魯克納在無關的性犯罪審判中獲判無罪",
+      "detail": "布魯克納在德國因在葡萄牙涉嫌的多起性犯罪受審，2024年10月法院以證據不足、部分證人受媒體報導影響而不可靠為由判他無罪。此案與麥肯案無關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "German suspect in Madeleine McCann disappearance is released after serving time in unrelated case",
+          "publisher": "ABC7 Los Angeles (Associated Press)",
+          "url": "https://abc7.com/post/german-suspect-madeleine-mccann-disappearance-is-released-serving-time-unrelated-case/17834177/",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        },
+        {
+          "title": "New Madeleine McCann search launched in Portugal",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-06-03/new-madeleine-mccann-search-launched-in-portugal/105369844",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06",
+      "datePrecision": "month",
+      "title": "德國請求下，葡萄牙在拉戈什再度搜索",
+      "detail": "應布倫瑞克檢方依歐洲調查令提出的請求，葡萄牙司法警察於2025年6月初在拉戈什市盧斯海灘與布魯克納昔日住所之間的區域搜索，所得證物交由德國聯邦刑事警察局（BKA）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Madeleine McCann search launched in Portugal",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-06-03/new-madeleine-mccann-search-launched-in-portugal/105369844",
+          "publishedAt": "2025-06-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-17",
+      "datePrecision": "day",
+      "title": "布魯克納刑滿出獄，拒絕英國警方約談",
+      "detail": "布魯克納因2005年在葡萄牙強暴一名72歲美國女子所判的7年徒刑服滿，於2025年9月17日從漢諾威附近的塞恩德（Sehnde）監獄獲釋，其律師稱他須配戴電子腳鐐並交出護照。倫敦警察廳於9月15日表示曾要求約談他，但遭拒絕。他至今未就麥肯案被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "German suspect in Madeleine McCann disappearance is released after serving time in unrelated case",
+          "publisher": "ABC7 Los Angeles (Associated Press)",
+          "url": "https://abc7.com/post/german-suspect-madeleine-mccann-disappearance-is-released-serving-time-unrelated-case/17834177/",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        },
+        {
+          "title": "German suspect in Madeleine McCann case freed from prison",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-09-17/christian-brueckner-released-madeleine-mccann-suspect/105785722",
+          "publishedAt": "2025-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "datePrecision": "month",
+      "title": "報導指倫敦警察廳研究在英國審判布魯克納",
+      "detail": "據《國際商業時報》引述《每日電訊報》的警方消息人士，倫敦警察廳希望將布魯克納引渡至英國受審；但德國憲法原則上限制引渡本國公民，實際可行性存疑。此說僅來自匿名消息人士，未獲官方證實。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Metropolitan Police Push For British Trial Of Madeleine McCann Suspect Christian Brueckner Ahead Of 20th Anniversary",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/metropolitan-police-push-british-trial-madeleine-mccann-suspect-christian-brueckner-ahead-20th-1795222",
+          "publishedAt": "2026-05-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片為上集，發布於2020-01-20，早於2020年6月德國檢方公布嫌疑人，因此之後各事件均屬後續進展。BBC、Guardian、Reuters、AP官網在本環境無法開啟，改用ABC News（澳洲）、ABC7（轉載AP）、CBS News等來源。2020年德國檢方宣布日期維基百科記為6月3/4日，此處標月精度。2022年「正式嫌疑人」身分：ABC（澳洲）寫為布倫瑞克檢方於2022年列為正式嫌疑人，維基百科等資料則常指葡萄牙於2022年4月將其列為arguido，兩者表述不同，未逐一核實。2023年水庫搜索距離CBS寫約30英里、ABC寫約50公里。2025年拉戈什搜索ABC寫預定6月2-6日，維基百科寫6月3-5日，故標月精度。2026年5月倫敦警察廳尋求英國審判一事僅來自匿名消息人士，ITV同期報導無法開啟，屬未經官方證實的報導。另據維基百科，2026年1月公開的艾普斯坦檔案中有一封2019年電郵提及馬德琳之名、自稱是馬德琳的Julia Wandelt於2025年因騷擾麥肯家被判刑，但均未能開啟可靠來源核實，故未列入。 2026年5月事件：IBTimes UK標題提及「20週年前」，但內文引述的消息人士未設期限，故未寫入；「至今無國家起訴布魯克納」見ABC7（AP）報導，不由IBTimes支持，故自該事件刪除。IBTimes UK可靠性一般，列為未證實報導。"
+}

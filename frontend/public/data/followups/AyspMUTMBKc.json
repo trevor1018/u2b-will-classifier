@@ -1,0 +1,160 @@
+{
+  "id": "AyspMUTMBKc",
+  "caseName": "教堂山1502公寓案件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "殺害北卡大學生費絲·赫奇佩斯（Faith Hedgepeth）的米格爾·薩爾格羅-奧利瓦雷斯（Miguel Salguero-Olivares）於2026年10月23日被陪審團判一級謀殺等罪成立，處終身監禁不得假釋；被告已提出上訴通知並聲請重新審判，截至查核日未見裁定。",
+  "events": [
+    {
+      "date": "2012-09-07",
+      "datePrecision": "day",
+      "title": "北卡大學生在公寓遇害",
+      "detail": "19歲的北卡羅來納大學教堂山分校二年級生費絲·赫奇佩斯被發現在校外公寓遭毆打致死，室友外出數小時返家後發現遺體。案件此後懸宕多年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "After 9 years, Chapel Hill police arrest Durham suspect in murder of UNC student Faith Hedgepeth",
+          "publisher": "WUNC",
+          "url": "https://www.wunc.org/news/2021-09-16/9-years-chapel-hill-police-arrest-durham-suspect-murder-unc-student-faith-hedgebeth",
+          "publishedAt": "2021-09-16",
+          "lang": "en"
+        },
+        {
+          "title": "Jury convicts man of rape, murder 14 years after UNC student’s death",
+          "publisher": "News4JAX (Associated Press)",
+          "url": "https://www.news4jax.com/news/national/2026/10/23/jury-convicts-man-of-rape-murder-14-years-after-unc-students-death/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-16",
+      "datePrecision": "day",
+      "title": "DNA比對吻合，嫌犯落網",
+      "detail": "教堂山警方宣布逮捕28歲的杜倫居民米格爾·薩爾格羅-奧利瓦雷斯，以一級謀殺罪起訴。州檢察總長表示，執法單位提交的DNA樣本與2012年現場採集的DNA相符；據報樣本取自他酒駕被攔查時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "After 9 years, Chapel Hill police arrest Durham suspect in murder of UNC student Faith Hedgepeth",
+          "publisher": "WUNC",
+          "url": "https://www.wunc.org/news/2021-09-16/9-years-chapel-hill-police-arrest-durham-suspect-murder-unc-student-faith-hedgebeth",
+          "publishedAt": "2021-09-16",
+          "lang": "en"
+        },
+        {
+          "title": "Jury convicts man of rape, murder 14 years after UNC student’s death",
+          "publisher": "News4JAX (Associated Press)",
+          "url": "https://www.news4jax.com/news/national/2026/10/23/jury-convicts-man-of-rape-murder-14-years-after-unc-students-death/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-06",
+      "datePrecision": "day",
+      "title": "法官排定審判日期",
+      "detail": "高等法院法官Keith O. Gregory將審判日定於2026年9月28日，稱本案「拖得夠久了」；辯方另指警方2012年採集的浴室門血跡樣本已不在警方手中，法官要求檢方說明。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Faith Hedgepeth murder suspect gets trial date more than a decade after her death",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/post/faith-hedgepeth-nc-miguel-olivares-accused-killing-unc-chapel-hill-student-gets-trial-date-13-years-death/18121717/",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "審前聽證，被告不認罪",
+      "detail": "2026年8月初一輪審前聽證結束，處理陪審團可審酌的證據範圍；被告律師代為提出不認罪答辯，審判仍定於9月28日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "More pretrial hearings draw murder trial closer in killing of UNC student Faith Hedgepeth",
+          "publisher": "WFAE (WUNC)",
+          "url": "https://www.wfae.org/2026-08-06/pretrial-hearings-murder-trial-killing-unc-student-faith-hedgepeth",
+          "publishedAt": "2026-08-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "datePrecision": "day",
+      "title": "審判進行開審陳述",
+      "detail": "杜倫郡法院審判進行開審陳述。檢方指被告DNA出現在被害人身上、寫有字句的速食紙袋及沾血的蘭姆酒瓶（被認定為凶器）上；辯方則質疑警方辦案「隧道視野」及部分DNA證據的可靠性。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jury convicts man of rape, murder 14 years after UNC student’s death",
+          "publisher": "News4JAX (Associated Press)",
+          "url": "https://www.news4jax.com/news/national/2026/10/23/jury-convicts-man-of-rape-murder-14-years-after-unc-students-death/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "datePrecision": "day",
+      "title": "陪審團判有罪，處終身監禁",
+      "detail": "陪審團歷經兩天約六小時評議，裁定被告一級謀殺、強姦、性侵犯及入室竊盜等罪成立；他被判終身監禁不得假釋，其他罪名另加45至65年。被告未出庭作證，辯方未傳喚證人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jury convicts man of rape, murder 14 years after UNC student’s death",
+          "publisher": "News4JAX (Associated Press)",
+          "url": "https://www.news4jax.com/news/national/2026/10/23/jury-convicts-man-of-rape-murder-14-years-after-unc-students-death/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        },
+        {
+          "title": "Man sentenced to life in prison after guilty verdict in Faith Hedgepeth murder trial",
+          "publisher": "ABC11 (WTVD)",
+          "url": "https://abc11.com/story/faith-hedgepeth-murder-trial-jury-reaches-verdict-miguel-salguero-olivares-man-accused-killing-unc-student-2012/19973477/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "datePrecision": "day",
+      "title": "被告提出上訴通知",
+      "detail": "據法院電子案卷，薩爾格羅-奧利瓦雷斯提出上訴通知。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Miguel Salguero Olivares files appeal in Faith Hedgepeth murder case",
+          "publisher": "ABC13 (KTRK)",
+          "url": "https://abc13.com/post/miguel-salguero-olivares-files-appeal-conviction-2012-faith-hedgepeth-murder-case/20001194/",
+          "publishedAt": "2026-10-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "datePrecision": "day",
+      "title": "辯方聲請重新審判",
+      "detail": "報導指辯方在判決後不到兩週提出220頁的重新審判聲請，主張檢方在判決後才交出一份使被告在另一毒品案中洗清嫌疑的鑑識報告，影響他是否作證的決定，另指州調查局探員證詞逾越範圍等。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Miguel Olivares' defense team seeks new trial after guilty verdict in Faith Hedgepeth's murder",
+          "publisher": "ABC13 (KTRK)",
+          "url": "https://abc13.com/post/faith-hedgepeth-verdict-defense-seeks-new-trial-olivares-salguero-jury-finds-guilty-first-degree-murder/20012630/",
+          "publishedAt": "2026-11-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（教堂山、2012年、1502公寓）判定為Faith Hedgepeth命案。TSV狀態為cold，但嫌犯其實在影片發布（2022-08-02）前的2021年9月已被捕。上訴通知日期由ABC13頁面日期（2026-10-31，週六）推定為前一天週五10月30日。重新審判聲請的確切遞交日未見報導，事件日期採報導日2026-11-04。罪名表述各報導略有差異（ABC11列兩項入室竊盜，AP稱謀殺、強姦、性侵犯與入室竊盜）。截至查核日未找到重新審判聲請的裁定或上訴審進度。"
+}

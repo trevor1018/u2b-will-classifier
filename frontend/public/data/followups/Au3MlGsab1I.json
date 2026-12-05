@@ -1,0 +1,253 @@
+{
+  "id": "Au3MlGsab1I",
+  "caseName": "袴田巖事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "袴田巖已於2024年9月再審獲判無罪、同年10月確定；2025年3月獲約2億1700萬日圓刑事補償，並就檢事總長談話等對國家提起賠償訴訟（2026年3月國家表明應訴，未見判決）；2026年7月日本國會通過再審制度修法，其姊袴田秀子表示失望；10月以他為題材的紀錄片上映。",
+  "events": [
+    {
+      "date": "1966-06-30",
+      "datePrecision": "day",
+      "title": "清水市味噌公司專務一家四口遇害",
+      "detail": "靜岡縣清水市（今靜岡市）一名味噌製造公司專務的住宅發生火災，一家四口遇害。前職業拳擊手、該公司員工袴田巖被捕，起初否認，後在偵訊中自白，之後翻供稱遭警方逼供。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        },
+        {
+          "title": "袴田巌さんに刑事補償２億１７００万円、世界で最も長く死刑囚として服役",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35230975.html",
+          "publishedAt": "2025-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1968",
+      "datePrecision": "year",
+      "title": "一審判處死刑",
+      "detail": "袴田巖於1968年被判處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "袴田巌さんに刑事補償２億１７００万円、世界で最も長く死刑囚として服役",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35230975.html",
+          "publishedAt": "2025-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1980",
+      "datePrecision": "year",
+      "title": "最高法院維持死刑，判決確定",
+      "detail": "最高法院維持死刑判決而定讞；1981年起提出再審聲請，第一次再審聲請歷時約27年後遭駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        },
+        {
+          "title": "日本史上最高冤獄賠償金 袴田巖獲賠4千多萬台幣",
+          "publisher": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/743948",
+          "publishedAt": "2025-03-26",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2014",
+      "datePrecision": "year",
+      "title": "靜岡地院裁定開始再審，羈押約48年後獲釋",
+      "detail": "靜岡地方法院裁定開始再審，袴田巖在被羈押約48年後獲釋。新證據顯示作為定罪關鍵的帶血衣物是在案發後被放置。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        },
+        {
+          "title": "袴田巌さんに刑事補償２億１７００万円、世界で最も長く死刑囚として服役",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35230975.html",
+          "publishedAt": "2025-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-03",
+      "datePrecision": "month",
+      "title": "東京高院維持開始再審，檢方放棄特別抗告",
+      "detail": "2023年3月東京高等法院認可開始再審，檢方未向最高法院提出特別抗告，再審確定展開。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-10",
+      "datePrecision": "month",
+      "title": "再審開庭",
+      "detail": "靜岡地方法院於2023年10月開始再審審理，至結審共開庭16次。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-26",
+      "datePrecision": "day",
+      "title": "再審判決無罪，法院認定證據遭捏造",
+      "detail": "靜岡地方法院（審判長國井恒志）判袴田巖無罪，認定「5件衣物」等三項證據係偵查機關捏造、自白係強制偵訊取得，並為審理耗時向他致歉。這是日本第5件死刑定讞案再審無罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田さん再審無罪、死刑事件で5例目　地裁｢証拠は捏造｣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE011VY0R00C24A9000000/",
+          "publishedAt": "2024-09-26",
+          "lang": "ja"
+        },
+        {
+          "title": "袴田巌さん 再審で無罪判決 裁判長“時間かかり申し訳ない”",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/na-k10014592391000",
+          "publishedAt": "2024-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-10",
+      "datePrecision": "month",
+      "title": "檢方不上訴，無罪確定",
+      "detail": "檢方放棄上訴，無罪判決確定；檢事總長同時發表談話，辯護團事務局長批評其內容，並表示正研議提起國家賠償訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田巌さん無罪確定に検事総長が“負け惜しみ”談話…弁護団事務局長「正直腹が立つ」と苦言",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/life/361755/2",
+          "publishedAt": "2024-10-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "獲約2億1700萬日圓刑事補償",
+      "detail": "靜岡地方法院決定支付約2億1700萬日圓刑事補償，為日本史上最高額。辯護團表示補償金不足以彌補損害，將另行求償。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田巌さんに刑事補償２億１７００万円、世界で最も長く死刑囚として服役",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35230975.html",
+          "publishedAt": "2025-03-26",
+          "lang": "ja"
+        },
+        {
+          "title": "日本史上最高冤獄賠償金 袴田巖獲賠4千多萬台幣",
+          "publisher": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/743948",
+          "publishedAt": "2025-03-26",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-11",
+      "datePrecision": "day",
+      "title": "對國家提起國家賠償請求",
+      "detail": "據報導，袴田巖方面於2025年9月11日提起國家賠償請求訴訟；評論文章並回顧3月的刑事補償決定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「自白」偏重捜査で起きてしまった袴田巌さん冤罪事件…犯罪心理学が示す再発防止の教訓",
+          "publisher": "現代ビジネス（講談社）",
+          "url": "https://gendai.media/articles/-/157333",
+          "publishedAt": "2025-09-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-16",
+      "datePrecision": "day",
+      "title": "國家表明將就檢事總長談話名譽損害訴訟應訴",
+      "detail": "共同社報導，90歲的袴田巖以檢方放棄上訴時檢事總長發表的談話損害其名譽為由向國家求償，國家方面據相關人士表示將在訴訟中爭執、不接受請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "袴田さん名誉毀損訴訟、国が争う方針",
+          "publisher": "共同通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/28ea7992d318ece772cac36a3b27f8b4a8f3b4a5",
+          "publishedAt": "2026-03-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "datePrecision": "day",
+      "title": "再審制度修法通過，袴田秀子表示失望",
+      "detail": "日本國會通過檢討再審制度的刑事訴訟法修正案，限制檢方對開始再審裁定提出抗告（原則禁止而非全面禁止）、新設證據提出命令制度，並規定每5年檢討；但未納入家屬要求的全面證據開示。93歲的姊姊袴田秀子在記者會上表示「本以為會是更像樣的修法，很失望」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "再審見直し法成立　袴田巌さんの姉、改正内容に「がっかり」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD175TD0X10C26A7000000/",
+          "publishedAt": "2026-07-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "datePrecision": "day",
+      "title": "紀錄片《うそがほんとに ほんとがうそに》上映",
+      "detail": "金聖雄導演的「冤罪」系列第5部紀錄片在日本院線上映，片長104分鐘，記錄袴田巖與姊姊秀子、以及狹山事件石川一雄夫婦約15年的生活。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "映画『うそがほんとに ほんとがうそに』作品情報",
+          "publisher": "映画.com",
+          "url": "https://eiga.com/movie/106859/",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2023-01-10，此後再審全程（2023年3月高院裁定、10月開庭、2024年9月無罪、10月確定）皆屬影片後進展。刑事補償決定日：公視稱3月24日（週一），英文維基百科稱3月25日，故採月精度。2025年訴訟：現代ビジネス稱9月11日提起國家賠償請求；英文維基百科則將9月11日的訴訟描述為就檢事總長談話向國家請求550萬日圓的名譽損害訴訟，另有搜尋摘要稱辯護團於2025年10月9日向國家與靜岡縣求償約6億日圓（靜岡新聞、靜岡朝日電視台），但這些頁面無法開啟（405/404），未能核實，故只以現代ビジネス的說法呈現並保持概括。靜岡縣警本部長2024年10月登門道歉、厚勞省2025年11月決定支付年金等事項，相關頁面無法開啟或無出處，未列入。2023-03-13高院裁定、2024-10-09確定等精確日期見維基百科，但所列NHK、朝日原文頁面無法開啟（404或被封鎖），故以月精度呈現。補查（2026-12-06）：網路搜尋額度已用完，改由日、英文維基百科條目的出處逐一開啟。英文維基百科（引共同社英文版，該站無法開啟）稱2025-09-11的訴訟是就檢事總長談話向國家請求550萬日圓並要求在檢察廳網站道歉一年，與共同社2026-03-16「名誉毀損訴訟、国が争う方針」報導相符，但金額與提起日未能由可開啟頁面直接核實，故2025-09-11事件仍維持概括寫法。日文維基百科另記2025-10-09於靜岡地院提起約6億日圓損害賠償訴訟、2025-11-13厚勞省決定依特別法支付年金，但均無出處，無法核實未列入。每日新聞（刑事補償）、BBC、衛報、讀賣（修法）等頁面工具無法開啟。截至2026-12-06未找到上述訴訟判決、靜岡縣警或最高檢新的檢證報告，以及袴田巖健康狀況的可靠新聞（日文維基百科僅稱拘禁反應症狀持續）。"
+}

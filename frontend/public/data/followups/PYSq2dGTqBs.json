@@ -1,0 +1,143 @@
+{
+  "id": "PYSq2dGTqBs",
+  "caseName": "澳洲明信片大盜越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「明信片大盜」布倫登·阿博特（Brenden Abbott）仍在西澳Casuarina監獄服刑；2025年11月西澳最高法院大致駁回他的非法監禁訴訟，假釋資格日改為2028年8月15日、刑期至2030年11月6日，律師表示可能上訴。",
+  "events": [
+    {
+      "date": "1989-11",
+      "datePrecision": "month",
+      "title": "喬裝獄警越獄逃出弗里曼特爾監獄",
+      "detail": "因搶劫銀行入獄的阿博特與另一名囚犯穿著假獄警制服，鋸斷窗框鐵條、翻越圍牆逃出西澳弗里曼特爾監獄，此後長期在逃並涉嫌多起銀行搶案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Postcard Bandit sentenced for jail break",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/postcard-bandit-sentenced-for-jail-break/tfqm6d77o",
+          "publishedAt": "2017-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-05",
+      "datePrecision": "month",
+      "title": "再度越獄後於達爾文落網",
+      "detail": "阿博特曾於1995年在黃金海岸被捕，1997年11月又從布里斯本Sir David Longland監獄越獄，1998年5月在達爾文再次被捕，隨後在昆士蘭因搶劫與越獄等罪服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Postcard Bandit': Notorious bank robber and fugitive Brenden James Abbott in legal bid for freedom from WA jail",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/postcard-bandit-notorious-bank-robber-and-fugitive-brenden-james-abbott-in-legal-bid-for-freedom-from-wa-jail-c-15056628",
+          "publishedAt": "2024-06-18",
+          "lang": "en"
+        },
+        {
+          "title": "Postcard Bandit faces WA court again",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/postcard-bandit-faces-wa-court-again/7gfxcoyu4",
+          "publishedAt": "2016-06-02",
+          "lang": "en"
+        },
+        {
+          "title": "Postcard Bandit in legal bid for freedom from WA jail",
+          "publisher": "AAP News",
+          "url": "https://aapnews.aap.com.au/news/postcard-bandit-in-legal-bid-for-freedom-from-wa-jail",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-04-12",
+      "datePrecision": "day",
+      "title": "昆州假釋出獄即被再捕，引渡回西澳",
+      "detail": "在昆士蘭服刑約18年後獲假釋，出獄當天即被再度逮捕以處理西澳的引渡要求；他反對引渡未果，2016年5月被押回西澳繼續服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Postcard Bandit rearrested, faces extradition to WA",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/postcard-bandit-rearrested-faces-extradition-to-wa/469npfccp",
+          "publishedAt": "2016-04-12",
+          "lang": "en"
+        },
+        {
+          "title": "Postcard Bandit faces WA court again",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/postcard-bandit-faces-wa-court-again/7gfxcoyu4",
+          "publishedAt": "2016-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-16",
+      "datePrecision": "day",
+      "title": "因1989年越獄加判五個月",
+      "detail": "阿博特就1989年弗里曼特爾越獄認罪，被判監禁五個月並與原刑期合併執行。當時報導指他最快2026年可能獲假釋，否則可能服刑至2033年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Postcard Bandit sentenced for jail break",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/postcard-bandit-sentenced-for-jail-break/tfqm6d77o",
+          "publishedAt": "2017-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-18",
+      "datePrecision": "day",
+      "title": "提起司法審查與非法監禁訴訟",
+      "detail": "阿博特透過律師向西澳最高法院聲請司法審查，主張1996年11月施行的量刑法不適用於他、其西澳刑期在昆州羈押期間已失效，並對西澳政府提出非法監禁訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Postcard Bandit': Notorious bank robber and fugitive Brenden James Abbott in legal bid for freedom from WA jail",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/postcard-bandit-notorious-bank-robber-and-fugitive-brenden-james-abbott-in-legal-bid-for-freedom-from-wa-jail-c-15056628",
+          "publishedAt": "2024-06-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-12",
+      "datePrecision": "day",
+      "title": "改編劇集《Run》宣布上線日期",
+      "detail": "串流平台Binge公布以阿博特為原型的六集劇集《Run》預告，宣布於2026年1月1日在Foxtel與Binge一次上線；劇集2025年在弗里曼特爾等西澳地點拍攝，由George Mason主演。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Binge release trailer for new Brenden Abbott ‘Postcard Bandit’ TV show, launching Jan 1",
+          "publisher": "The Nightly (The West Australian)",
+          "url": "https://thenightly.com.au/culture/tv/binge-release-trailer-for-new-brenden-abbott-postcard-bandit-tv-show-launching-jan-1-c-20656096",
+          "publishedAt": "2025-11-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-20",
+      "datePrecision": "day",
+      "title": "西澳最高法院大致駁回其訴訟",
+      "detail": "法官Amanda Forrester認定阿博特的主張大多不成立，憲法論點自始即屬誤解；但其最高刑期被縮短、假釋資格日則延後：須自2016年4月12日起服刑4508天，刑期至2030年11月6日，假釋資格日為2028年8月15日（原為2026年10月23日、刑滿2033年1月12日）。律師表示他可能上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Notorious prison escapee's legal bid for freedom fails",
+          "publisher": "AAP News",
+          "url": "https://aapnews.aap.com.au/news/notorious-prison-escapee-s-legal-bid-for-freedom-fails",
+          "publishedAt": "2025-11-20",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（悉尼、1989年越獄、明信片大盜）判定為Brenden Abbott；越獄地點實為西澳弗里曼特爾監獄，非悉尼。1995年被捕的月份來源不一（AAP/The Nightly稱1995年3月，維基百科稱1995年12月26日），故只寫年份。1989年越獄確切日期（11月24日）僅見於維基百科，故以月份表示。假釋資格日各來源不同（2026年7月、2026年10月、2028年），以2025-11-20 AAP報導最新數字為準。AAP頁面未顯示日期，publishedAt取自頁面中繼資料datePublished。未找到2025年判決後上訴結果的報導；劇集實際於2026-01-01上線及配套紀錄片《The Postcard Bandit》（2026年1月）僅見於Screenhub等無法開啟的頁面，未另列事件。2019年西澳上訴法院駁回其減刑上訴（ABC經inkl轉載）頁面無法開啟，未列入。"
+}

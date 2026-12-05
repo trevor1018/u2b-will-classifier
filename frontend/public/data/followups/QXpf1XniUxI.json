@@ -1,0 +1,156 @@
+{
+  "id": "QXpf1XniUxI",
+  "caseName": "韓國抱川女中學生事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2003年失蹤、2004年在抱川排水溝被發現遺體（指甲被塗紅色指甲油）的女中學生嚴某命案至今未破；殺人罪追訴時效已因「太完法」廢除，京畿北部警察廳曾由長期懸案專責組重新偵查，但未見破案報導。",
+  "events": [
+    {
+      "date": "2003-11-05",
+      "datePrecision": "day",
+      "title": "15歲女中學生放學途中失蹤",
+      "detail": "當時15歲的女中學生嚴某在京畿道抱川放學回家途中失蹤，下午6點18分左右打電話給母親說快到家了，此後下落不明，家人約晚上9點報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라]⑪포천 여중생 살해 사건…붉은 매니큐어 흔적",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201604051103161/amp",
+          "publishedAt": "2016-04-05",
+          "lang": "ko"
+        },
+        {
+          "title": "[True Crime] (3) Vanished on Suneung day: Pocheon kidnapping and murder",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10567916",
+          "publishedAt": "2025-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "포천 여중생 살인사건…빨간 매니큐어는 누가 칠했나[그해 오늘]",
+          "publisher": "이데일리 (Daum 게재)",
+          "url": "https://v.daum.net/v/HX4IHJDgEE",
+          "publishedAt": "2026-02-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2003-11-28",
+      "datePrecision": "day",
+      "title": "遺物在議政府道路工地被發現",
+      "detail": "失蹤23日後，她的書包、鞋子、校服領帶等13件遺物在距失蹤地點約8公里的議政府道路工地垃圾堆中被發現，名牌已被撕掉；她的手機也在議政府被找到。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라]⑪포천 여중생 살해 사건…붉은 매니큐어 흔적",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201604051103161/amp",
+          "publishedAt": "2016-04-05",
+          "lang": "ko"
+        },
+        {
+          "title": "포천 여중생 살인사건…빨간 매니큐어는 누가 칠했나[그해 오늘]",
+          "publisher": "이데일리 (Daum 게재)",
+          "url": "https://v.daum.net/v/HX4IHJDgEE",
+          "publishedAt": "2026-02-08",
+          "lang": "ko"
+        },
+        {
+          "title": "[True Crime] (3) Vanished on Suneung day: Pocheon kidnapping and murder",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10567916",
+          "publishedAt": "2025-09-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-02-08",
+      "datePrecision": "day",
+      "title": "失蹤96天後在抱川排水溝發現遺體，指甲塗紅色指甲油",
+      "detail": "嚴某遺體在抱川市蘇屹邑一處排水管中被發現，距住家約6公里，已嚴重腐爛；她的手指甲與腳指甲被塗上紅色指甲油，但家人表示她平時不擦指甲油。國科搜無法確認死因，也未能證實性侵。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라]⑪포천 여중생 살해 사건…붉은 매니큐어 흔적",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201604051103161/amp",
+          "publishedAt": "2016-04-05",
+          "lang": "ko"
+        },
+        {
+          "title": "[True Crime] (3) Vanished on Suneung day: Pocheon kidnapping and murder",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10567916",
+          "publishedAt": "2025-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "포천 여중생 살인사건…빨간 매니큐어는 누가 칠했나[그해 오늘]",
+          "publisher": "이데일리 (Daum 게재)",
+          "url": "https://v.daum.net/v/HX4IHJDgEE",
+          "publishedAt": "2026-02-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-04",
+      "datePrecision": "month",
+      "title": "太完法廢除殺人罪追訴時效，長期懸案組從頭重查",
+      "detail": "2015年8月「太完法」施行，廢除殺人罪追訴時效。《京鄉新聞》2016年4月報導，京畿北部地方警察廳長期懸案專責組已將本案「從原點重新偵查」，並向前後任警員、家屬及周邊人士蒐集證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라]⑪포천 여중생 살해 사건…붉은 매니큐어 흔적",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201604051103161/amp",
+          "publishedAt": "2016-04-05",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "SBS節目播出後出現新證人與嫌犯畫像",
+      "detail": "2019年初，一名女性在SBS《그것이 알고 싶다》中表示，2003年10月曾有白色車輛男子企圖綁架她，並藉催眠協助製作駕駛人畫像與部分車牌；播出後有人指稱一名已死亡的汽車烤漆工與畫像相似，但始終未獲證實。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[True Crime] (3) Vanished on Suneung day: Pocheon kidnapping and murder",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10567916",
+          "publishedAt": "2025-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "포천 여중생 살인사건…빨간 매니큐어는 누가 칠했나[그해 오늘]",
+          "publisher": "이데일리 (Daum 게재)",
+          "url": "https://v.daum.net/v/HX4IHJDgEE",
+          "publishedAt": "2026-02-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "datePrecision": "day",
+      "title": "《韓國先驅報》回顧：前偵查負責人認為烤漆工涉案可能性低",
+      "detail": "《韓國先驅報》真實罪案系列指出，警方曾清查超過1,500名對象仍未鎖定兇手；當年偵查負責人金福俊認為2019年後被點名的已故烤漆工是兇手的「可能性很低」，並指出證人記憶可能受媒體影響，案件仍未偵破。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "[True Crime] (3) Vanished on Suneung day: Pocheon kidnapping and murder",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10567916",
+          "publishedAt": "2025-09-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（韓國抱川、女中學生、遺體被塗紅色指甲油）確認為2003年11月失蹤、2004年2月發現遺體的「抱川女中學生殺人事件」（被害人嚴某，韓國先驅報寫出全名）。TSV中的crimeYear為2006，與實際年份（2003-2004）不符。影片發布（2021-06-25）後只找到回顧性報導：2025年9月《韓國先驅報》（含前偵查負責人的看法）與2026年2月《이데일리》「그해 오늘」（未有新進展），未找到警方重新鑑定DNA、鎖定嫌犯等新進展的報導。部分報導提到2004年抱川保險業務員命案的嫌犯，警方當時已判斷與本案無關，故未列入。2019年SBS播出的確切日期未能從已開啟的來源確認，因此標年份精度。手機尋獲經過各報導不一：《京鄉新聞》、《이데일리》寫2003年12月22日在議政府（另一工地附近）發現，《韓國先驅報》則寫11月14日由議政府工地負責人撿到、11月28日才交給警方。"
+}

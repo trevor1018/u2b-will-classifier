@@ -1,0 +1,107 @@
+{
+  "id": "b8_Dy0IopVc",
+  "caseName": "東京柴又女子大生放火殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "上智大學學生小林順子遇害及住宅遭縱火案至2026年9月滿30年仍未破案；警視庁龜有署特別搜查本部持續徵求線索，公私懸賞合計最高800萬日圓（期限至2027年9月8日）。",
+  "events": [
+    {
+      "date": "1996-09-09",
+      "datePrecision": "day",
+      "title": "上智大生在家中遇害，住宅遭縱火",
+      "detail": "1996年9月9日下午約3:50至4:39之間，葛飾區柴又三丁目一戶兩層住宅中，上智大學英語系四年級生小林順子（21歲）在母親外出時於二樓房間被刺殺，住宅隨後遭縱火。凶手被認為在行凶時受傷流血，血型為A型，覆蓋遺體的棉被等處檢出疑似凶手的男性DNA型。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "柴又三丁目女子大学生殺人・放火事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_10/kameari.html",
+          "lang": "ja"
+        },
+        {
+          "title": "「無念晴らす」と父ら献花、葛飾 上智大生殺害から30年",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2033975",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "警方獲得新的目擊證詞",
+      "detail": "警視庁公開的資料顯示，2020年獲得一名騎自行車者的證詞：案發當天下午約3:30在現場南側路口看到一名持黑傘、穿黃褐色大衣的瘦小男子；警方認為與約3:55在現場門口凝望門牌或二樓的男子可能為同一人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "柴又三丁目女子大学生殺人・放火事件（不審な男の目撃情報）",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_10/kameari02.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "datePrecision": "day",
+      "title": "案發30週年，遺族與警方獻花",
+      "detail": "遺族與警視庁搜查員等約30人在故居遺址「順子地藏」前獻花，80歲的父親小林賢二表示雖感體力衰退，仍將為洗雪女兒冤屈持續努力；龜有署員在京成柴又站發傳單。同日警察廳與警視庁更新懸賞，公費最高300萬日圓、民間支援團體最高500萬日圓，期限至2027年9月8日。前搜查幹部三浦史雄在退休前也表示已將破案託付後輩。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「無念晴らす」と父ら献花、葛飾 上智大生殺害から30年",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2033975",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        },
+        {
+          "title": "「無念晴らす」と父ら献花、葛飾 上智大生殺害から30年",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20260909CO0050/",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        },
+        {
+          "title": "「事件解決を」後輩に託す 上智大生殺害、9日で30年",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20260904CO0004/",
+          "publishedAt": "2026-09-04",
+          "lang": "ja"
+        },
+        {
+          "title": "捜査特別報奨金に関する広告(令和8年9月9日)",
+          "publisher": "警察庁",
+          "url": "https://www.npa.go.jp/bureau/criminal/reward/contents116.html",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        },
+        {
+          "title": "柴又三丁目女子大学生殺人・放火事件",
+          "publisher": "警視庁",
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/ichiran/ichiran_10/kameari.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "datePrecision": "day",
+      "title": "NHK《未解決事件》專題播出",
+      "detail": "NHK綜合台《未解決事件》File.18以本案為題播出，順子的姊姊接受單獨採訪，談及搜查員曾對她說過的話（文春報導標題引述為「目標可能原本是姊姊」）；節目亦依據警方內部資料與新證詞回顧搜查經過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "21歳上智大生の妹が自宅で殺害…「お姉さんが狙われていたのかもしれないよ」姉が明かす“捜査員の言葉”",
+          "publisher": "文春オンライン（NHK「未解決事件」取材班）",
+          "url": "https://bunshun.jp/articles/-/91911",
+          "publishedAt": "2026-09-11",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（柴又、1996年、女大生、縱火）判定為上智大生殺人放火事件（小林順子）。搜尋摘要稱NHK新聞報導警方在30週年公開「當天目擊可疑男子的新圖像」，但該NHK頁面回傳404無法確認，警視庁頁面雖於2026-09-09更新，未標明有新公開資料，故未寫入。秋田魁新報2026-09-04稿提到「前一年」重新鑑定棉被血跡又檢出男性DNA，所指年份（約2014年）不明確，未列為事件。共同通信稿中龜有署長姓名在兩個轉載版本略有差異（岡本昭夫／岡本正一），未寫入。影片發布（2022-10-18）後至30週年前未找到其他新進展報導。"
+}

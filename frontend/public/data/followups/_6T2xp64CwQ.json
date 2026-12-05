@@ -1,0 +1,89 @@
+{
+  "id": "_6T2xp64CwQ",
+  "caseName": "名古屋卡拉OK店事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "曽我春暉於2026年7月10日經名古屋地方法院裁判員審判，以兩起殺人罪被判處無期徒刑（與求刑相同）；截至查證日未找到可開啟的報導確認是否上訴或判決已確定。",
+  "events": [
+    {
+      "date": "2023-12-26",
+      "datePrecision": "day",
+      "title": "名古屋站附近卡拉OK店女子遭刺死，另一女子陳屍浴缸",
+      "detail": "12月26日上午11時20分左右，名古屋市中村區JR名古屋站附近一家卡拉OK店有人報案稱「殺了人」，一名約20歲女子在包廂內遭刺，送醫後不治；在場的25歲男子承認行刺，以殺人未遂罪嫌被當場逮捕。男子並供稱另將同居女子沉入浴缸殺害，警方在中區大須的公寓內發現一名30多歲女子陳屍浴缸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman stabbed to death in Nagoya; man arrested",
+          "publisher": "Arab News Japan（JIJI Press）",
+          "url": "https://www.arabnews.jp/en/japan/article_111325",
+          "publishedAt": "2023-12-26",
+          "lang": "en"
+        },
+        {
+          "title": "Man fatally stabs woman in karaoke box, drowns another woman in bath",
+          "publisher": "News On Japan",
+          "url": "https://newsonjapan.com/article/139883.php",
+          "publishedAt": "2023-12-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-16",
+      "datePrecision": "day",
+      "title": "曽我春暉因浴缸命案遭再逮捕",
+      "detail": "愛知縣警以殺人罪嫌再逮捕自稱性風俗店員工的曽我春暉（25歲），指他在中區大須兩人同住的公寓將30歲女子壓入浴缸溺斃；他先前已因卡拉OK店刺殺案被捕並起訴。報導指他承認刺殺案，之後保持緘默，並曾稱是「一時氣憤」下手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect Rearrested in Nagoya Karaoke Murder Case",
+          "publisher": "News On Japan（TBS）",
+          "url": "https://newsonjapan.com/article/140193.php",
+          "publishedAt": "2024-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-10",
+      "datePrecision": "day",
+      "title": "名古屋地院判處無期徒刑",
+      "detail": "名古屋地方法院（石川貴司審判長）裁判員審判以兩起殺人罪判處曽我春暉（28歲）無期徒刑，與檢方求刑相同。辯方主張被告受憂鬱症嚴重影響、處於心神耗弱，應判有期徒刑；法院認為即使有憂鬱症影響也只能有限度考量，被告自行決定犯案並挑選對象，基於強烈殺意、手段殘忍。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "女性2人殺害で28歳男に無期懲役　名古屋地裁判決",
+          "publisher": "日本經濟新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUD108R60Q6A710C2000000/",
+          "publishedAt": "2026-07-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "datePrecision": "day",
+      "title": "文春線上披露被告背景與受審狀況",
+      "detail": "文春線上刊出兩篇報導（以化名稱呼被告），指他曾是女性向風俗店的No.1男性從業者，並在該行業結識兩名被害人；報導也提到他有精神科就診紀錄、曾接受約4個月的精神鑑定，以及開庭後坐輪椅出庭、外貌憔悴如老人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「風呂に沈めて殺しました」男のマンションから見つかったのは“風俗嬢の遺体”…女性用風俗の元No.1キャスト（25）はなぜ2人も殺したのか（令和5年の事件）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91309",
+          "publishedAt": "2026-08-28",
+          "lang": "ja"
+        },
+        {
+          "title": "《まるで別人…》裁判が始まってからは「車椅子」「老人のような姿に」風俗嬢2人を殺害した“25歳男の末路”（令和5年の事件）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91310",
+          "publishedAt": "2026-08-28",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "識別依據：影片簡介描述2023年12月聖誕節後、名古屋中村區商場7樓卡拉OK店的騷動，與2023-12-26名古屋站附近卡拉OK店刺殺案一致（文春報導提及712號包廂）；文春稱被告為「女性用風俗の元No.1キャスト」，對應影片標題的「牛郎」。標題中「肥男變小鮮肉」的減重或整形細節，在已開啟的可靠來源中未獲證實（文春僅提到他幼時體格高大）。文春以化名「染谷陽司」稱呼被告，其他媒體用本名曽我春暉。職業描述各報不一（性風俗店員工、元風俗店從業員/經營者等）；大須被害人年齡有「30多歲」與「30歲」兩種說法。2026-06-15初公判認罪、2026-06-26檢方求處無期徒刑等資訊只在搜尋摘要（熊本日日新聞/共同通信、livedoor）看到，原文403或已下架，因此未列為事件。NHK、中京電視、東海電視、名古屋電視、CBC、中日新聞的判決報導連結均404/410。時事通信原始連結404，改用Arab News Japan轉載的時事稿。上訴與否查無可開啟的報導。"
+}

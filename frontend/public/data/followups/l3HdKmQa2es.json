@@ -1,0 +1,86 @@
+{
+  "id": "l3HdKmQa2es",
+  "caseName": "威爾士鑰匙洞潛水事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1974年6月洞穴潛水員羅傑·索拉里（Roger Solari）與馬汀·法爾（Martyn Farr）在威爾士Agen Allwedd（威爾士語「鑰匙孔」）洞穴探勘終端水道時喪生；事件已成歷史，影片發布後未見新的可靠進展。",
+  "events": [
+    {
+      "date": "1974-05",
+      "datePrecision": "month",
+      "title": "法爾突破水道，發現新的乾洞段與未潛水道",
+      "detail": "根據洞穴潛水員馬汀·法爾自述，他於1974年5月在布雷肯比肯斯的Agen Allwedd洞穴突破一段水道，後方是約500公尺的乾洞段，盡頭又是一段尚未有人潛過的水道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Close Shaves (and How To Avoid Them) by Martyn Farr",
+          "publisher": "Darkness Below (Martyn Farr)",
+          "url": "https://darknessbelow.co.uk/?p=6907",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1974-06-15",
+      "datePrecision": "day",
+      "title": "兩人推進終端水道，索拉里未能生還",
+      "detail": "約一個月後，法爾與羅傑·索拉里以各自獨立潛水的方式繼續探索該水道。法爾超過「三分之一氣量」折返原則仍繼續前進，水道卻未如預期通往空氣段，索拉里隨後跟進；法爾折返脫險，索拉里則未能生還。英國洞穴圖書館收錄的法爾口述將事發日期記為6月15日、地點為終端水道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Close Shaves (and How To Avoid Them) by Martyn Farr",
+          "publisher": "Darkness Below (Martyn Farr)",
+          "url": "https://darknessbelow.co.uk/?p=6907",
+          "lang": "en"
+        },
+        {
+          "title": "Martyn Farr | Diving in Agen Allwedd and the death of Roger Solari (podcast episode 2)",
+          "publisher": "British Caving Library",
+          "url": "https://caving-library.org.uk/audio/podcast.php",
+          "publishedAt": "2009-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1974-08",
+      "datePrecision": "month",
+      "title": "洞穴雜誌《Descent》報導這起紀錄潛水中的悲劇",
+      "detail": "英國洞穴雜誌《Descent》1974年8月號以「Tragedy During Record Cave Dive」為題，報導索拉里在Agen Allwedd推進探勘時身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Descent (029) August 1974",
+          "publisher": "Descent magazine",
+          "url": "https://www.descentmagazine.co.uk/?p=130",
+          "publishedAt": "1974-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-02-19",
+      "datePrecision": "day",
+      "title": "法爾在英國洞穴圖書館播客中回顧事件",
+      "detail": "英國洞穴圖書館發布播客，由法爾親述1974年與索拉里在Agen Allwedd的潛水探勘及索拉里之死；法爾另在其著作《The Darkness Beckons》中詳述此事，並表示此後再未違反三分之一氣量原則。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Martyn Farr | Diving in Agen Allwedd and the death of Roger Solari (podcast episode 2)",
+          "publisher": "British Caving Library",
+          "url": "https://caving-library.org.uk/audio/podcast.php",
+          "publishedAt": "2009-02-19",
+          "lang": "en"
+        },
+        {
+          "title": "Close Shaves (and How To Avoid Them) by Martyn Farr",
+          "publisher": "Darkness Below (Martyn Farr)",
+          "url": "https://darknessbelow.co.uk/?p=6907",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "「鑰匙洞」對應威爾士語Ogof Agen Allwedd（意為鑰匙孔洞），位於布雷肯比肯斯（Llangattock），且「兩人結伴探索未知區域、潛水時出事」與1974年Solari/Farr事件吻合，但影片本身未能查看，識別有一定推測成分。維基百科「List of UK caving fatalities」與一些網站稱索拉里遺體從未尋回、洞中有紀念牌，但未能找到可開啟的可靠來源證實，故未寫入事件。各來源對水道編號（Sump 4或終端水道）說法不一。Darkness Below文章無明確發布日期（頁面版權2017年）。影片發布於2024-07-09，搜尋2024–2026年關於遺體尋回、終端水道新探勘或週年報導均無可靠結果；2024年7月UNILAD等網站的重新報導屬內容農場式轉述，不採用。"
+}

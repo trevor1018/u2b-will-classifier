@@ -1,0 +1,234 @@
+{
+  "id": "t5ECoPx5tjg",
+  "caseName": "菲律賓遊客連環綁架案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主犯崔世勇（최세용）與金成坤（김성곤）已於2017年被韓國大法院判處無期徒刑定讞；仍有數名失蹤被害人遺體未尋獲，崔世勇在2025年SBS紀錄片中仍否認涉及其中4起，被報導持續尋求法律救濟。",
+  "events": [
+    {
+      "date": "2007-07",
+      "datePrecision": "month",
+      "title": "安養換錢所殺人搶劫後潛逃海外",
+      "detail": "崔世勇、金成坤、金鍾錫在京畿道安養市一家換錢所殺害一名女職員、搶走約1.8億韓元後，經馬來西亞逃往菲律賓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 여행 중 실종 한국인 2명 시신 발견",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201412172153335",
+          "publishedAt": "2014-12-17",
+          "lang": "ko"
+        },
+        {
+          "title": "필리핀 한국인 연쇄납치 주범 국내 송환",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/busan/view.php?code=20150514000105",
+          "publishedAt": "2015-05-13",
+          "lang": "ko"
+        },
+        {
+          "title": "필리핀에서 온 '죽음의 초대장'... \"너 납치된거야\" 범죄도시, 현실이었다 [사건번호.zip]",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2025083018185154638",
+          "publishedAt": "2025-08-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "在菲律賓專挑韓國遊客綁架勒贖（2008–2012）",
+      "detail": "2008年至2012年間，該團伙在網路上以提供導遊、旅遊協助等名義引誘赴菲律賓旅遊或遊學的韓國人，綁架後向家屬勒贖，未付款時加以殺害。警方統計共5起殺人、19起綁架搶劫，損失約6.5億韓元；2025年SBS紀錄片則估計至少19人被綁、7人遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[문화][영화는실화다] 영화 '범죄도시2' _ 필리핀 연쇄 납치 살인 사건",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0106_202306020744581753",
+          "publishedAt": "2023-06-02",
+          "lang": "ko"
+        },
+        {
+          "title": "충격 다큐 '괴물의 시간', 필리핀 연쇄 납치·살인 사건 주범 최세용 조명…자필편지 최초 공개",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008322554",
+          "publishedAt": "2025-11-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2012-11",
+      "datePrecision": "month",
+      "title": "崔世勇在泰國落網",
+      "detail": "崔世勇在菲律賓的同夥相繼被捕後逃往泰國，2012年11月因護照法違規在泰國被捕，被判處9年10個月徒刑；同夥金鍾錫則於2012年10月在菲律賓被捕當晚死於拘留所。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 여행 중 실종 한국인 2명 시신 발견",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201412172153335",
+          "publishedAt": "2014-12-17",
+          "lang": "ko"
+        },
+        {
+          "title": "[TV토픽] 그알 괴물의 시간, 살인기업 CEO 최세용",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=15868289",
+          "publishedAt": "2025-11-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-10",
+      "datePrecision": "month",
+      "title": "崔世勇被移送回韓國受審",
+      "detail": "經外交交涉，崔世勇於2013年10月從泰國被送回韓國，面臨包括強盜殺人在內的12項罪名。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 여행 중 실종 한국인 2명 시신 발견",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201412172153335",
+          "publishedAt": "2014-12-17",
+          "lang": "ko"
+        },
+        {
+          "title": "필리핀 한국인 연쇄납치 주범 국내 송환",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/busan/view.php?code=20150514000105",
+          "publishedAt": "2015-05-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2014-11",
+      "datePrecision": "month",
+      "title": "在馬尼拉郊區藏身處挖出兩名失蹤韓國人遺體",
+      "detail": "釜山警察廳與菲律賓國家警察合作，在馬尼拉郊外崔世勇一夥曾居住的房屋地下挖出分別於2010年12月與2011年9月失蹤的兩名韓國遊客遺體，兇手曾在埋屍處上方另建房屋掩飾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 여행 중 실종 한국인 2명 시신 발견",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201412172153335",
+          "publishedAt": "2014-12-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-05-13",
+      "datePrecision": "day",
+      "title": "金成坤以韓菲首例「臨時引渡」被送回韓國",
+      "detail": "曾從菲律賓監獄脫逃後又被捕的金成坤，以韓菲之間首例「臨時引渡」方式被押回韓國受審，原定韓國審判結束後再送回菲律賓服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 한국인 연쇄납치 주범 국내 송환",
+          "publisher": "부산일보",
+          "url": "https://www.busan.com/view/busan/view.php?code=20150514000105",
+          "publishedAt": "2015-05-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-04",
+      "datePrecision": "day",
+      "title": "釜山地方法院一審判處兩人無期徒刑",
+      "detail": "釜山地方法院以綁架殺害遊客、搶奪財物等罪名，判處崔世勇與金成坤無期徒刑，並分別命令配戴電子腳鐐10年與30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "필리핀 강도 살인 최세용·김성곤 1심 무기징역 선고",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0115_201611041336472917_",
+          "publishedAt": "2016-11-04",
+          "lang": "ko"
+        },
+        {
+          "title": "필리핀에서 온 '죽음의 초대장'... \"너 납치된거야\" 범죄도시, 현실이었다 [사건번호.zip]",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2025083018185154638",
+          "publishedAt": "2025-08-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "datePrecision": "year",
+      "title": "大法院維持無期徒刑定讞",
+      "detail": "上訴審將菲律賓境內的強盜殺人與多起綁架案合併審理後維持無期徒刑，大法院隨後駁回上訴，崔世勇與金成坤的無期徒刑於2017年確定（톱스타뉴스記為2017年9月）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[문화][영화는실화다] 영화 '범죄도시2' _ 필리핀 연쇄 납치 살인 사건",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0106_202306020744581753",
+          "publishedAt": "2023-06-02",
+          "lang": "ko"
+        },
+        {
+          "title": "[TV토픽] 그알 괴물의 시간, 살인기업 CEO 최세용",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=15868289",
+          "publishedAt": "2025-11-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-12",
+      "datePrecision": "day",
+      "title": "金成坤送回菲律賓計畫無限期延後",
+      "detail": "原定2022年5月將金成坤送回菲律賓服刑的計畫被無限期延後，報導指出他將在韓國服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'필리핀 연쇄 납치살인' 주범, 한국서 죗값 치른다…\"송환 무기한 연기\"",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1006748124",
+          "publishedAt": "2022-05-12",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-09",
+      "datePrecision": "day",
+      "title": "SBS紀錄片《괴물의 시간》披露崔世勇親筆信",
+      "detail": "SBS《그것이 알고싶다》團隊製作的四集紀錄片《괴물의 시간》於2025年11月8、9日播出崔世勇篇，首度公開他寄給製作團隊的親筆信；他仍否認與4名遺體未尋獲的失蹤者有關，並把殺人責任推給已死的同夥金鍾錫，檢察官受訪表示他仍在尋求再審或假釋等法律途徑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "충격 다큐 '괴물의 시간', 필리핀 연쇄 납치·살인 사건 주범 최세용 조명…자필편지 최초 공개",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008322554",
+          "publishedAt": "2025-11-07",
+          "lang": "ko"
+        },
+        {
+          "title": "'범죄도시2' 모티브 최세용, 19명 납치·7명 살해…무기징역 후에도 '법리 다툼' [종합]",
+          "publisher": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2076528",
+          "publishedAt": "2025-11-10",
+          "lang": "ko"
+        },
+        {
+          "title": "[TV토픽] 그알 괴물의 시간, 살인기업 CEO 최세용",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=15868289",
+          "publishedAt": "2025-11-08",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題「團伙犯案後潛逃國外，專挑本國遊客繼續作案」與TSV（菲律賓、馬尼拉）最符合2007年安養換錢所殺人後逃往菲律賓、2008–2012年綁架韓國遊客的崔世勇團伙（電影《犯罪都市2》原型），但影片未能查看，識別屬合理推定。被害人數各來源不一（5死19綁／至少7死19綁／10人以上被搶5人以上推定死亡）。大法院定讞的具體日期與案號未能以官方或通訊社來源核對（僅톱스타뉴스記為2017年9月，YTN記為2017年）。影片發布於2023-12-19，之後唯一可靠的新進展是2025年11月SBS紀錄片；未找到崔世勇實際提出再審的法院報導。"
+}

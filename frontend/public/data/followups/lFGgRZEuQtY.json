@@ -1,0 +1,89 @@
+{
+  "id": "lFGgRZEuQtY",
+  "caseName": "莫爾卡洞穴救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "美國探洞者馬克·迪基（Mark Dickey）已於2023年9月12日被國際救援隊成功救出並在梅爾辛住院康復，事件已結束；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2023-09-02",
+      "datePrecision": "day",
+      "title": "探洞者在莫爾卡洞穴深處胃出血病倒",
+      "detail": "40歲的美國探洞者馬克·迪基在土耳其托魯斯山脈的莫爾卡洞穴（土耳其第三深洞穴）進行測繪考察時，於約1,000公尺深處因胃部出血病倒，無法自行離開。病因當時並不清楚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "American cave researcher safe after rescue from 3,000 feet deep in a Turkish cave",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/american-cave-researcher-safe-after-rescue-from-3000-feet-deep-in-a-turkish-cave",
+          "publishedAt": "2023-09-12",
+          "lang": "en"
+        },
+        {
+          "title": "Explorer thought he would die while trapped 1,000 metres underground in a Turkish cave",
+          "publisher": "Euronews (AP)",
+          "url": "https://www.euronews.com/2023/09/14/explorer-thought-he-would-die-while-trapped-1000-metres-underground-in-a-turkish-cave",
+          "publishedAt": "2023-09-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-12",
+      "datePrecision": "day",
+      "title": "多國救援隊歷時多日將迪基吊運出洞",
+      "detail": "來自土耳其及保加利亞、克羅埃西亞、匈牙利、義大利、波蘭等國約190名救援人員分段將擔架上的迪基運出，他於當地時間9月12日凌晨0時37分抵達洞口，隨後以直升機送往梅爾辛的醫院。各方對救援人數與受困天數的說法不一（例如義大利救援組織稱逾100人、約10國）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "American cave researcher safe after rescue from 3,000 feet deep in a Turkish cave",
+          "publisher": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/american-cave-researcher-safe-after-rescue-from-3000-feet-deep-in-a-turkish-cave",
+          "publishedAt": "2023-09-12",
+          "lang": "en"
+        },
+        {
+          "title": "US researcher Mark Dickey rescued after 9 days trapped deep in Turkish cave",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2023/9/12/us-researcher-mark-dickey-rescued-after-nine-days-trapped-in-deep-turkish-cave",
+          "publishedAt": "2023-09-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-14",
+      "datePrecision": "day",
+      "title": "迪基在梅爾辛醫院首次公開受訪",
+      "detail": "迪基在梅爾辛的醫院向媒體表示，受困時曾認為自己會死，並感謝土耳其政府迅速提供醫療物資，以及未婚妻潔西卡·范歐德（Jessica Van Ord）往返運送藥品；他表示仍會繼續探洞，也希望重返莫爾卡洞穴完成研究。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Explorer thought he would die while trapped 1,000 metres underground in a Turkish cave",
+          "publisher": "Euronews (AP)",
+          "url": "https://www.euronews.com/2023/09/14/explorer-thought-he-would-die-while-trapped-1000-metres-underground-in-a-turkish-cave",
+          "publishedAt": "2023-09-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-18",
+      "datePrecision": "day",
+      "title": "接受NPR訪問稱身體逐日好轉",
+      "detail": "迪基接受NPR訪問時表示身體每天都在好轉，已能在安卡拉外出走動，但內出血的確切原因因延誤就醫與運送途中治療而難以確定；他也表示一定會再進入其他洞穴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rescued American who was seriously ill looks forward to exploring another cave",
+          "publisher": "WUSF (NPR)",
+          "url": "https://www.wusf.org/2023-09-18/rescued-american-who-was-seriously-ill-looks-forward-to-exploring-another-cave",
+          "publishedAt": "2023-09-18",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "事件明確，即2023年9月土耳其梅爾辛省莫爾卡洞穴（Morca）救援美國探洞者Mark Dickey。影片發布於2023-11-21，所有可靠報導都集中在2023年9月。以英文與土耳其文搜尋2024–2026年的後續（重返莫爾卡、週年報導、紀錄片、表揚等）均未找到可靠來源；土耳其文搜尋僅見事件當時報導。救援人數（約150、190、196人）與受困天數（9至12天）各來源說法不同，係因計算起點與統計口徑不同。NPR原始網址開啟逾時，改用WUSF轉載的NPR訪問。"
+}

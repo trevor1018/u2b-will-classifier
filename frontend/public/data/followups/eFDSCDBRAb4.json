@@ -1,0 +1,121 @@
+{
+  "id": "eFDSCDBRAb4",
+  "caseName": "金仁淑失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "金仁淑自2004年5月在首爾江南一家飯店失蹤後，至今下落不明、遺體未尋獲；交往對象南某曾自白殺人後翻供，僅以詐欺等罪受審判刑，影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2004-05-07",
+      "datePrecision": "day",
+      "title": "保險業務員金仁淑在首爾飯店失蹤",
+      "detail": "保險業務員金仁淑（懷孕約5個月）原計畫5月7日飛往中國展開新生活，與一名男子一同進入首爾江南區三成洞一家飯店後就行蹤成謎；有人看到兩人進入飯店，但沒有人看到她離開。她的行李後來出現在京畿道河南市一處物流倉庫，此後查無出入境或就醫紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다' 기묘한 실종, 기이한 죽음 추적",
+          "publisher": "부산일보",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=20170701000033",
+          "publishedAt": "2017-07-01",
+          "lang": "ko"
+        },
+        {
+          "title": "[방송리뷰] '그것이 알고 싶다' 이수정, '남씨, 억울한 피해자거나 대담한 살인자'",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=280272",
+          "publishedAt": "2017-07-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2004-06",
+      "datePrecision": "month",
+      "title": "嫌犯南某自白後翻供獲釋",
+      "detail": "失蹤43天後，交往對象南某自白曾約定與她一起去中國，並承認在浴室將她勒死棄屍；但他多次改口棄屍地點，之後全面翻供，稱是警方逼供。由於找不到遺體與具體物證，他獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다' 기묘한 실종, 기이한 죽음 추적",
+          "publisher": "부산일보",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=20170701000033",
+          "publishedAt": "2017-07-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2008-10",
+      "datePrecision": "month",
+      "title": "法院以詐欺罪判處嫌犯有期徒刑7年",
+      "detail": "首爾中央地方法院以詐欺罪判處金某的交往對象A某（50歲，IT業者）有期徒刑7年，與檢方罕見的重刑求刑相同；他在2004年以一起偽造護照逃往中國為由，向金某拿了3000萬韓元。法院認為金某與腹中胎兒很可能已經死亡；被告否認犯罪並上訴。報導也提到他1999年曾被控在高速公路反覆急煞致繼母死亡，二審與大法院判他無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"사실상 살인\"…3천만원 사기범에 징역7년 중형",
+          "publisher": "경남신문",
+          "url": "https://knnews.co.kr/news/articleView.php?idxno=738930",
+          "publishedAt": "2008-10-02",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "法院宣告金某失蹤",
+      "detail": "據報導，金某失蹤6年後，法院於2010年對她作出失蹤宣告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "그알 미씽, \"중국 간다더니 사라졌다\"…임신 5개월 '김민숙' 호텔 그날 밤→13년째 흔적 없다",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=15839872",
+          "publishedAt": "2025-10-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-01",
+      "datePrecision": "day",
+      "title": "SBS《그것이 알고 싶다》播出本案",
+      "detail": "SBS《그것이 알고 싶다》第1082集「奇妙的失蹤，離奇的死亡」追蹤本案，並揭露南某過去涉及的繼母死亡案（因遺產糾紛被控高速公路急煞致死，最後獲判無罪）。犯罪心理學家李秀晶評論南某「不是冤枉的受害者，就是大膽的殺人犯」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다' 기묘한 실종, 기이한 죽음 추적",
+          "publisher": "부산일보",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=20170701000033",
+          "publishedAt": "2017-07-01",
+          "lang": "ko"
+        },
+        {
+          "title": "[방송리뷰] '그것이 알고 싶다' 이수정, '남씨, 억울한 피해자거나 대담한 살인자'",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=280272",
+          "publishedAt": "2017-07-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-16",
+      "datePrecision": "day",
+      "title": "《그알 미씽》重提本案",
+      "detail": "《그것이 알고 싶다》的「그알 미씽」單元重提本案，報導稱南某最後因挪用她的帳戶等行為被判1年6個月，殺人部分從未被起訴，被害人仍下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "그알 미씽, \"중국 간다더니 사라졌다\"…임신 5개월 '김민숙' 호텔 그날 밤→13년째 흔적 없다",
+          "publisher": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=15839872",
+          "publishedAt": "2025-10-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "識別依據：影片簡介（2004年、首爾五星級飯店、隔天要飛往國外、監視器沒拍到她離開、沒有出境紀錄）與2017年《그것이 알고 싶다》報導的金仁淑案一致，標題「巧合舊案」應指南某的繼母死亡案。來源衝突：1）入住日期，釜山日報寫5月7日入住，慶南新聞寫5月6日入住、預定7日出境；2）刑度，慶南新聞2008年報導一審7年，釜山日報稱「只以詐欺罪判輕刑」，톱스타뉴스 2025年報導稱最終判1年6個月，推測二審以上有改判，但未找到上訴審報導確認；3）톱스타뉴스 2025年報導把被害人寫作「김민숙」，可能是節目使用的化名。慶南新聞報導未寫出被害人全名，是依情節（39歲、懷孕、保險業務員、江南飯店、中國、繼母案）判定為同一案。SBS節目頁面逾時無法開啟。影片發布（2025-11-11）後以韓文搜尋「김인숙 실종」重啟調查、尋獲遺體、2025/2026年等，均未找到新報導。"
+}

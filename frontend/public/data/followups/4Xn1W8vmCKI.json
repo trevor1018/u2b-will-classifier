@@ -1,0 +1,136 @@
+{
+  "id": "4Xn1W8vmCKI",
+  "caseName": "黑色大理花與黃道十二宮連環殺人案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩案都未正式破案、無人被起訴；民間調查者Alex Baber主張兩案兇手同為已故的Marvin Margolis（化名Marvin Merrill），並透過Michael Connelly的Podcast持續公開，但洛杉磯警局未表態，說法遭多方質疑。",
+  "events": [
+    {
+      "date": "1947-01-15",
+      "datePrecision": "day",
+      "title": "「黑色大理花」Elizabeth Short遭殺害棄屍",
+      "detail": "1月15日上午，一名女子在洛杉磯一處街區發現22歲的Elizabeth Short遭肢解的遺體，此案被稱為「黑色大理花」案。案件至今仍未結案，FBI認為因年代久遠可能永遠無法破案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Black Dahlia, 77 years later: Where does the case stand now?",
+          "publisher": "Deseret News（Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/black-dahlia-77-years-later-205323723.html",
+          "publishedAt": "2024-01-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1968-12",
+      "datePrecision": "month",
+      "title": "黃道十二宮殺手開始在北加州犯案",
+      "detail": "1968年12月至1969年10月間，黃道十二宮殺手被認為在舊金山、貝尼西亞、瓦列霍與納帕郡殺害5人，他自稱殺了37人，並寄出多份密碼信給《舊金山紀事報》與警方。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Zodiac Killer's Cipher Solved By Amateur Codebreakers",
+          "publisher": "CBS San Francisco",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/zodiac-killer-cipher-cryptogram-solved-amateur-codebreakers/",
+          "publishedAt": "2020-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-11",
+      "datePrecision": "day",
+      "title": "FBI證實Z340密碼被民間破解",
+      "detail": "FBI證實1969年寄給《舊金山紀事報》的「340密碼」被美國、澳洲、比利時的業餘解碼者破解，但內容沒有揭露兇手身分；FBI表示黃道十二宮案仍在調查中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Zodiac Killer's Cipher Solved By Amateur Codebreakers",
+          "publisher": "CBS San Francisco",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/zodiac-killer-cipher-cryptogram-solved-amateur-codebreakers/",
+          "publishedAt": "2020-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-23",
+      "datePrecision": "day",
+      "title": "Baber主張兩案同一兇手，Connelly Podcast開播",
+      "detail": "《洛杉磯時報》報導，自學解碼的Alex Baber用AI產生約7100萬個13字母人名，並交叉比對公開紀錄，將Z13密碼解讀為「Marvin Merrill」，指出這是黑色大理花案嫌疑人Marvin Margolis（1993年病逝）的化名，主張兩案為同一人所為。前NSA解碼專家、前洛杉磯警局兇殺組警探表示支持，也有批評者質疑他的資歷。同日，作家Michael Connelly的Podcast《Killer in the Code》上架首兩集。洛杉磯警局對Newsweek表示Short案仍未結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Zodiac and Black Dahlia killer may have been same man, amateur codebreaking whiz claims: 'Irrefutable'",
+          "publisher": "New York Post（AOL轉載）",
+          "url": "https://www.aol.com/articles/zodiac-black-dahlia-killer-may-000122780.html",
+          "publishedAt": "2025-12-24",
+          "lang": "en"
+        },
+        {
+          "title": "Michael Connelly's new podcast: Killer In The Code",
+          "publisher": "Murder Book（Spreaker）",
+          "url": "https://www.spreaker.com/episode/michael-connelly-s-new-podcast-killer-in-the-code--69185798",
+          "publishedAt": "2025-12-23",
+          "lang": "en"
+        },
+        {
+          "title": "Were Zodiac Killer and Black Dahlia murderer the same man? What we know",
+          "publisher": "Newsweek",
+          "url": "https://www.newsweek.com/were-zodiac-killer-black-dahlia-murderer-same-man-marvin-margolis-11259702",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-23",
+      "datePrecision": "day",
+      "title": "Defector撰文質疑Baber的推論",
+      "detail": "記者Elon Green在Defector發表評論，指Z13密碼太短、無法得出唯一解（用別的關鍵字也能解出同一名字），而且Podcast沒有證明Merrill案發時人在灣區，所謂素描畫「鐵證」與公共電話距離等說法也有問題；他也提到Merrill家屬的生活因此受到干擾。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Michael Connelly Should Stick To Fake Crime",
+          "publisher": "Defector",
+          "url": "https://defector.com/michael-connelly-should-stick-to-fake-crime",
+          "publishedAt": "2026-01-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "datePrecision": "month",
+      "title": "Baber在東漢普頓公開更多「證據」",
+      "detail": "Baber在東漢普頓圖書館的Hamptons Whodunit活動中發表調查結果，稱Margolis之子提供的手寫樣本在筆跡與拼寫錯誤上與黃道十二宮信件相符，並稱同行審查認定密碼關鍵字為Short的名字「Elizabeth」。洛杉磯警局未立即回應，FBI發言人拒絕評論。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Zodiac Killer may be tied to Black Dahlia case after 'code cracked,' new suspect emerges",
+          "publisher": "930 WFMD（Fox News供稿）",
+          "url": "https://www.wfmd.com/2026/04/24/zodiac-killer-may-be-tied-to-black-dahlia-case-after-code-cracked-new-suspect-emerges/",
+          "publishedAt": "2026-04-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "Connelly在鑑識科學中心公開團隊結論",
+      "detail": "Connelly於8月下旬在Hertzberg-Davis Forensic Science Center的座談中發表《Killer in the Code》團隊的結論，前NSA解碼專家Ed Giorgio稱同行審查確認了解碼方法的內部一致性。洛杉磯警局拒絕評論，舊金山警局未回應；研究者Alan R. Warren提醒不能把AI產出當作事實。報導沒有提到新的DNA、指紋等物證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Did AI crack the Zodiac case? A best-selling novelist thinks so",
+          "publisher": "San Francisco Standard",
+          "url": "https://sfstandard.com/2026/09/02/michael-connelly-zodiac-killer-black-dahlia-podcast/",
+          "publishedAt": "2026-09-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片簡介所說「2025年，黃道十二宮的一組密碼被民間調查者成功破譯」即指Alex Baber的Z13解讀。以上屬民間調查者的主張，警方與FBI均未證實，也未對任何人起訴。Newsweek文章未標日期，內容反映2025年12月《洛杉磯時報》報導後的狀況（latimes.com無法存取）。Hamptons活動日期WFMD只寫「上週末」，搜尋摘要稱是2026-04-17，但該週末的週六應為4月18日，因此用月精度。SF Standard稱座談在「上週」（9月2日報導），推定為8月下旬。Apple Podcasts顯示節目已有第2季（第11-16章），各集日期不明。未經證實的說法：LADbible稱證據交FBI審查、Baber稱警探向嫌犯家屬取DNA，都沒有警方證實，所以未列入。另有Awards Daily（2026-04-29）、Hot Air（2026-08）等評論文章，未列為事件。"
+}
