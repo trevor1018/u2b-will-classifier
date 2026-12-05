@@ -1,0 +1,80 @@
+{
+  "id": "VYfbB2hMk-U",
+  "caseName": "香港新娘潭靈異事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "新娘潭之名源自「新娘乘花轎途經此地墮潭溺斃」的民間傳說（相傳發生於一百多年前），並無可考證的具體事件；該處位於船灣郊野公園內，至今仍被列為漁護署公布的行山高危地點之一，靈異說法屬坊間流傳、無可靠來源支持。",
+  "events": [
+    {
+      "date": "1978",
+      "datePrecision": "year",
+      "title": "船灣郊野公園成立，新娘潭納入園內",
+      "detail": "漁護署資料指船灣郊野公園建於1978年，北面擴建部分於1979年成立；新娘潭位於園內，漁護署並記載「相傳新娘潭因一名新娘不幸溺斃而得名」。港大圖書館資料則稱傳說中新娘由烏蛟騰村乘花轎往鹿頸村，途中遇暴雨被沖下潭中溺斃，時間約在一百多年前。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "船灣郊野公園",
+          "publisher": "漁農自然護理署",
+          "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cou/cou_vis_cou_pc/cou_vis_cou_pc.html",
+          "lang": "zh"
+        },
+        {
+          "title": "Bride’s Pool, Tai Po 大埔新娘潭",
+          "publisher": "香港大學圖書館數碼資源庫",
+          "url": "https://digitalrepository.lib.hku.hk/catalog/qr46r647d",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-01",
+      "datePrecision": "day",
+      "title": "行山男子於新娘潭一帶墮崖身亡",
+      "detail": "一名59歲男子隨16人行山隊於大埔新娘潭步道失足，墮下約30至40米山崖，經直升機送院後不治；報道指數日前另有一名35歲男子在新娘潭燒烤場附近墮下約30米重傷。報道並提及當局於2018年將新娘潭列為意外黑點，2017年亦曾有退休教師於瀑布下拍照時滑倒身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man dies after 40-meter fall at ‘Bride’s Pool’ hiking spot, second incident in recent days",
+          "publisher": "Coconuts Hong Kong",
+          "url": "https://coconuts.co/hongkong/news/man-dies-after-40m-fall-at-brides-pool",
+          "publishedAt": "2020-03-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-27",
+      "datePrecision": "day",
+      "title": "新娘潭路發生致命電單車意外",
+      "detail": "一名47歲女子深夜駕駛電單車沿新娘潭路往鹿頸方向行駛，至橫涌石澗附近疑失控撞向路旁石壆，送院後於翌日凌晨不治，警方交通意外調查隊跟進。此為新娘潭路上的交通意外，並無證據與傳說有關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "大埔新娘潭路女鐵騎士自炒撞壆 昏迷送院不治 地上遺碟鎖及急救包",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/tv/tv-news/3395950/%E5%A4%A7%E5%9F%94%E6%96%B0%E5%A8%98%E6%BD%AD%E8%B7%AF%E5%A5%B3%E9%90%B5%E9%A8%8E%E5%A3%AB%E8%87%AA%E7%82%92%E6%92%9E%E5%A3%86-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB-%E5%9C%B0%E4%B8%8A%E9%81%BA%E7%A2%9F%E9%8E%96%E5%8F%8A%E6%80%A5%E6%95%91%E5%8C%85",
+          "publishedAt": "2024-10-28",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "datePrecision": "day",
+      "title": "新娘潭再被列入漁護署行山黑點名單報道",
+      "detail": "香港01整理漁護署列出的19個行山黑點，新娘潭位列其中，報道指新娘潭瀑布非常濕滑，大雨期間或之後水量及危險性大增，不建議涉水前往，多年來發生過多宗墮崖意外。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "飛鵝山攀石男墮崖！漁護署19大行山黑點　獅子山、新娘潭上榜",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/食玩買/60395861/飛鵝山攀石男墮崖-漁護署19大行山黑點-獅子山-新娘潭上榜",
+          "publishedAt": "2026-10-02",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "都市傳說類主題，無單一刑事案件可追蹤；傳說本身無確切年份，故未列為事件。2018年列為意外黑點及2017年退休教師死亡僅見於Coconuts轉述（引蘋果日報），未能另行開啟原始報道核實。1955年松仔園（猛鬼橋）山洪事件位於大埔滘，與新娘潭無關，未收錄。後續搜尋因工具搜尋額度用盡而未能再擴大。"
+}

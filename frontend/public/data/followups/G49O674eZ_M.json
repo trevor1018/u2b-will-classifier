@@ -1,0 +1,135 @@
+{
+  "id": "G49O674eZ_M",
+  "caseName": "加文·史密斯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手約翰·克里奇（John Lenzie Creech）於2017年被判故意殺人（voluntary manslaughter）罪成、判處11年徒刑，2019年上訴遭駁回、定罪維持；2024年Netflix紀錄影集《Homicide: Los Angeles》收錄本案，未見其他司法新進展。",
+  "events": [
+    {
+      "date": "2012-05",
+      "datePrecision": "month",
+      "title": "福斯電影公司高層加文·史密斯失蹤遇害",
+      "detail": "20世紀福斯發行部門主管加文·史密斯（Gavin Smith）離開文圖拉郡友人住處後失蹤；據其後審訊，克里奇發現分居妻子與史密斯同在史密斯的賓士車內，雙方爆發打鬥，史密斯頭骨兩側碎裂身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Drug dealer guilty of manslaughter in Fox movie exec's slaying",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/gavin-smith-case-drug-dealer-guilty-of-manslaughter-fox-movie-execs-slaying",
+          "publishedAt": "2017-07-03",
+          "lang": "en"
+        },
+        {
+          "title": "John Creech found guilty of voluntary manslaughter in 2012 death of Fox movie executive",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/man-guilty-of-manslaughter-in-death-of-fox-executive/2177988/",
+          "publishedAt": "2017-07-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-10",
+      "datePrecision": "month",
+      "title": "遺骸於安吉利斯國家森林淺墳中尋獲",
+      "detail": "失蹤約兩年半後，史密斯的遺骸在羚羊谷一帶的安吉利斯國家森林一處淺墳中被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Drug dealer guilty of manslaughter in Fox movie exec's slaying",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/gavin-smith-case-drug-dealer-guilty-of-manslaughter-fox-movie-execs-slaying",
+          "publishedAt": "2017-07-03",
+          "lang": "en"
+        },
+        {
+          "title": "John Creech sentenced to 11 years in prison in death of Fox movie executive",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/creech-gets-11-yrs-in-prison-in-death-of-fox-exec/2432658/",
+          "publishedAt": "2017-09-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-03",
+      "datePrecision": "day",
+      "title": "陪審團裁定克里奇故意殺人罪成",
+      "detail": "洛杉磯陪審團裁定克里奇一級及二級謀殺罪不成立，但故意殺人罪成立。檢方指其因史密斯與其妻有染而行兇，辯方則稱是自衛；克里奇承認事後藏匿史密斯的車輛並埋屍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Drug dealer guilty of manslaughter in Fox movie exec's slaying",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/gavin-smith-case-drug-dealer-guilty-of-manslaughter-fox-movie-execs-slaying",
+          "publishedAt": "2017-07-03",
+          "lang": "en"
+        },
+        {
+          "title": "John Creech found guilty of voluntary manslaughter in 2012 death of Fox movie executive",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/man-guilty-of-manslaughter-in-death-of-fox-executive/2177988/",
+          "publishedAt": "2017-07-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-19",
+      "datePrecision": "day",
+      "title": "克里奇被判11年徒刑",
+      "detail": "現年44歲的克里奇因故意殺害史密斯被判處11年州監獄徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "John Creech sentenced to 11 years in prison in death of Fox movie executive",
+          "publisher": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/creech-gets-11-yrs-in-prison-in-death-of-fox-exec/2432658/",
+          "publishedAt": "2017-09-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-12",
+      "datePrecision": "day",
+      "title": "加州上訴法院維持定罪",
+      "detail": "加州第二區上訴法院三人合議庭駁回辯方關於一審法官不當限制質詢死者品格證據的主張，維持克里奇的定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man's Conviction Upheld for Fox Executive's Beating Death",
+          "publisher": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/mans-conviction-upheld-for-fox-executives-beating-death/138369/",
+          "publishedAt": "2019-03-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "datePrecision": "year",
+      "title": "Netflix紀錄影集《Homicide: Los Angeles》收錄本案",
+      "detail": "Netflix於2024年推出的紀錄影集《Homicide: Los Angeles》第四集〈A Hollywood Affair〉講述本案；相關報導指克里奇在2017年被判11年徒刑，未提及其後的假釋或出獄消息。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Who Killed Gavin Smith? Inside the Night He Disappeared and Years-Long Search for His Murderer",
+          "publisher": "People（Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/killed-gavin-smith-inside-night-150112780.html",
+          "publishedAt": "2024-07-17",
+          "lang": "en"
+        },
+        {
+          "title": "A Hollywood executive vanished while having an affair. Two years later, his body was found in a shallow grave",
+          "publisher": "The Independent（Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/hollywood-executive-vanished-while-having-113731514.html",
+          "publishedAt": "2024-07-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題「狗狗散步時突然停下腳步」與遺骸發現經過的關聯未能核實（Fox News頁面僅有連結標題提及遊客發現遺骸）。克里奇的出獄或假釋日期僅見於非可靠網站（說法有2025年1月可假釋、2029年2月出獄等），未採用。影片後的搜尋於2026-12-06補查，僅找到2024年Netflix紀錄影集相關報導（People、The Independent），未見假釋或出獄的可靠報導。"
+}

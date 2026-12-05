@@ -1,0 +1,82 @@
+{
+  "id": "ZMAYC0wSqD0",
+  "caseName": "日本儲物櫃案三則",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "三案中，2015年東京車站投幣櫃高齡女性遺體案至今身分與兇手皆不明；2018年鶯谷投幣櫃死產嬰兒遺體案的母親已被捕；2026年10月愛知縣瀨戶市出租儲物間發現的白骨遺體，截至目前未見身分查明的報導。",
+  "events": [
+    {
+      "date": "2015-04-26",
+      "datePrecision": "day",
+      "title": "東京車站投幣櫃發現裝有高齡女性遺體的行李箱",
+      "detail": "JR東京車站丸之內南口附近一個未上鎖的投幣置物櫃內有一只黃色行李箱，站務人員將其移至站內保管處，保管期滿一個月後開箱才發現約70歲、身高約140公分的女性遺體，5月31日對外公布。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東京駅コインロッカーで「生首発見」　犯人どころか、被害者の身元すら不明の\"未解決事件\"になった理由とは",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/59457",
+          "publishedAt": "2022-12-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-09-24",
+      "datePrecision": "day",
+      "title": "鶯谷站附近投幣櫃尋獲死產嬰兒遺體，母親被捕",
+      "detail": "警方在東京台東區鶯谷站附近的行李置物櫃中找到以塑膠袋包裹的嬰兒遺體；49歲的母親自首稱四、五年前死產後將遺體放入置物櫃並持續支付使用費，9月13日曾把遺體移到另一個置物櫃，警方以此次移置屬新的遺棄行為將她逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese woman kept baby's body in locker 'for up to five years'",
+          "publisher": "The Independent（Yahoo News UK 轉載）",
+          "url": "https://uk.news.yahoo.com/japanese-woman-kept-baby-apos-131339780.html",
+          "publishedAt": "2018-09-25",
+          "lang": "en"
+        },
+        {
+          "title": "Japan woman arrested over keeping baby's body in locker 'for years'",
+          "publisher": "The Express Tribune（法新社）",
+          "url": "https://tribune.com.pk/story/1811035/japan-woman-arrested-keeping-babys-body-locker-years?amp=1",
+          "publishedAt": "2018-09-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-31",
+      "datePrecision": "day",
+      "title": "東京車站案死因與死者身分仍未查明",
+      "detail": "文春回顧報導指出，司法解剖未發現可斷定為他殺的外傷，死因無法確定，也未採得指紋；案發七年多後兇手與死者身分都仍不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東京駅コインロッカーで「生首発見」　犯人どころか、被害者の身元すら不明の\"未解決事件\"になった理由とは",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/59457",
+          "publishedAt": "2022-12-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "datePrecision": "day",
+      "title": "瀨戶市公寓出租儲物間發現白骨化遺體",
+      "detail": "愛知縣瀨戶市城ケ根町一處公寓的出租儲物間內，受管理者委託的清潔業者發現部分白骨化、仍穿著衣物的遺體並報警；警方著手確認身分，並調查是否涉及刑案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "貸トランクルーム内に死体　年齢や性別は不明　一部白骨化し衣服は着た状態　愛知県瀬戸市",
+          "publisher": "テレビ愛知（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/0cdf877d2376e35c7271c36b07812f9d1cf70233",
+          "publishedAt": "2026-10-07",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "三則案件依影片標題與 TSV 地點（東京／鶯谷／瀨戶市）推定為：2015年東京車站投幣櫃案、2018年鶯谷投幣櫃死產嬰兒案、2026年瀨戶市出租儲物間白骨遺體案，影片實際收錄的案件可能略有不同。搜尋摘要顯示瀨戶案司法解剖認為死者為60至80多歲男性、死亡約10年，且該儲物間合約10年多前已終止，但相關報導頁面均已下架無法開啟，未列入事件。鶯谷案起訴與判決結果未能查證。影片發布（2026-11-17）後未找到任何一案的可靠新進展。"
+}

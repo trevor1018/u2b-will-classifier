@@ -1,0 +1,160 @@
+{
+  "id": "ATWwDJCbi-w",
+  "caseName": "火車劫匪比格斯越獄逃亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "比格斯已於2013年去世，火車大劫案最後一名在世成員鮑比・韋爾奇也於2023年辭世；2026年BBC推出以比格斯未公開錄音為素材的紀錄播客。",
+  "events": [
+    {
+      "date": "1963-08-08",
+      "datePrecision": "day",
+      "title": "英國火車大劫案",
+      "detail": "劫匪在倫敦以北的布里德戈橋（Bridego Bridge）改動訊號燈攔下皇家郵政列車，劫走約260萬英鎊；隆尼・比格斯（Ronnie Biggs）是成員之一，落網後被判30年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Great Train Robbery of 1963: Who was in the gang with Ronnie Biggs and how much was stolen?",
+          "publisher": "Evening Standard（Yahoo News）",
+          "url": "https://ca.news.yahoo.com/great-train-robbery-1963-gang-140900036.html",
+          "publishedAt": "2023-08-07",
+          "lang": "en"
+        },
+        {
+          "title": "Great Train Robbery thief Ronnie Biggs dies as TV special was to air",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2013/12/18/Ronnie-Biggs-last-of-Britains-Great-Train-Robbery-thieves-dies/71851387371207/",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1965-07",
+      "datePrecision": "month",
+      "title": "以繩梯翻牆逃出旺茲沃思監獄",
+      "detail": "服刑約15個月後，比格斯以繩梯翻越約30英尺高的圍牆逃出倫敦旺茲沃思監獄，經澳洲（並整容）後定居巴西；因在巴西育有子女，巴西拒絕將他遣返。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Great Train Robbery thief Ronnie Biggs dies as TV special was to air",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2013/12/18/Ronnie-Biggs-last-of-Britains-Great-Train-Robbery-thieves-dies/71851387371207/",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        },
+        {
+          "title": "UK's 'Great Train Robber' dies at 84",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2013/12/18/uks-great-train-robber-dies-at-84",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-05-07",
+      "datePrecision": "day",
+      "title": "逃亡36年後返英入獄",
+      "detail": "比格斯透過英國小報《太陽報》安排自首並返回英國，隨即重新入獄服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Great Train Robbery thief Ronnie Biggs dies as TV special was to air",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2013/12/18/Ronnie-Biggs-last-of-Britains-Great-Train-Robbery-thieves-dies/71851387371207/",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        },
+        {
+          "title": "UK's 'Great Train Robber' dies at 84",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2013/12/18/uks-great-train-robber-dies-at-84",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-08",
+      "datePrecision": "month",
+      "title": "因健康因素獲釋",
+      "detail": "英國政府認為年邁體衰的比格斯已不構成社會威脅，基於健康理由將他釋放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Great Train Robbery thief Ronnie Biggs dies as TV special was to air",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2013/12/18/Ronnie-Biggs-last-of-Britains-Great-Train-Robbery-thieves-dies/71851387371207/",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-12-18",
+      "datePrecision": "day",
+      "title": "比格斯病逝，享年84歲",
+      "detail": "比格斯於倫敦北部的安養院去世，享年84歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK's 'Great Train Robber' dies at 84",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2013/12/18/uks-great-train-robber-dies-at-84",
+          "publishedAt": "2013-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08",
+      "datePrecision": "month",
+      "title": "火車大劫案60週年",
+      "detail": "英國媒體在劫案60週年之際回顧事件，指出以今日幣值計算，劫款約值4,600萬至6,000萬英鎊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Great Train Robbery of 1963: Who was in the gang with Ronnie Biggs and how much was stolen?",
+          "publisher": "Evening Standard（Yahoo News）",
+          "url": "https://ca.news.yahoo.com/great-train-robbery-1963-gang-140900036.html",
+          "publishedAt": "2023-08-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10",
+      "datePrecision": "month",
+      "title": "最後一名在世劫匪韋爾奇去世",
+      "detail": "火車大劫案最後一名在世成員鮑比・韋爾奇（Bobby Welch）在倫敦南部布羅克利家中自然死亡；他當年被判30年，1976年出獄。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bobby Welch dead: Last member of the Great Train Robbery gang dies 60 years after £2.6m Royal Mail swipe",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/news/bobby-welch-dead-last-member-great-train-robbery-gang/",
+          "publishedAt": "2023-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "datePrecision": "day",
+      "title": "BBC推出比格斯紀錄播客",
+      "detail": "BBC Sounds與BBC Radio 5 Live推出六集紀錄播客《Gangster Presents: The Story of Ronnie Biggs》，由曾飾演比格斯的演員丹尼爾・梅斯主持，使用比格斯逃亡巴西期間自錄、從未公開的錄音，並配合其返英25週年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "BBC Sounds launches Ronnie Biggs podcast with new archive audio",
+          "publisher": "PodcastingToday",
+          "url": "https://podcastingtoday.co.uk/?p=41806",
+          "publishedAt": "2026-05-05",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "LBC報導韋爾奇於刊出前一週去世，未給出確切日期，故以2023年10月月份精度標示。影片亦提及同案另一名越獄者，本時間軸以比格斯為主。BBC官方網站無法存取，播客資訊引自業界媒體PodcastingToday。"
+}

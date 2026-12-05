@@ -1,0 +1,169 @@
+{
+  "id": "CenMRabcbT0",
+  "caseName": "克拉科夫人皮命案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "唯一被告羅伯特·J.（Robert Janczewski）於2024年二審改判無罪，波蘭最高法院2026年6月駁回檢方撤銷上訴後無罪判決確定，真兇至今未明；他正向國家求償逾2,250萬茲羅提。",
+  "events": [
+    {
+      "date": "1998-11",
+      "datePrecision": "month",
+      "title": "克拉科夫女大學生失蹤",
+      "detail": "雅蓋隆大學23歲宗教學系學生卡塔日娜·Z.（Katarzyna Zowada）於1998年11月失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sprawca zabójstwa studentki religioznawstwa z Krakowa został zatrzymany",
+          "publisher": "Prokuratura Krajowa",
+          "url": "https://www.gov.pl/web/prokuratura-krajowa/sprawca-zabojstwa-studentki-religioznawstwa-z-krakowa-zostal-zatrzymany",
+          "publishedAt": "2017-10",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "1999-01-07",
+      "datePrecision": "day",
+      "title": "維斯瓦河中尋獲人皮",
+      "detail": "1999年1月7日及14日，在維斯瓦河中先後尋獲死者軀幹與腿部等處的人皮，其中一塊纏在船隻推進器上；DNA鑑定確認屬於失蹤的女大學生。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sprawca zabójstwa studentki religioznawstwa z Krakowa został zatrzymany",
+          "publisher": "Prokuratura Krajowa",
+          "url": "https://www.gov.pl/web/prokuratura-krajowa/sprawca-zabojstwa-studentki-religioznawstwa-z-krakowa-zostal-zatrzymany",
+          "publishedAt": "2017-10",
+          "lang": "pl"
+        },
+        {
+          "title": "Koniec „sprawy Skóry”. Zapadł prawomocny wyrok ws. zabójstwa studentki z Krakowa",
+          "publisher": "Rzeczpospolita",
+          "url": "https://www.rp.pl/prawo-karne/art41376151-koniec-sprawy-skory-zapadl-prawomocny-wyrok-ws-zabojstwa-studentki-z-krakowa",
+          "publishedAt": "2024-10-31",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2017-10-04",
+      "datePrecision": "day",
+      "title": "52歲男子羅伯特·J.被捕",
+      "detail": "經多年調查並借助心理學、法醫與3D重建等鑑定，警方於2017年10月4日依檢方命令在克拉科夫卡齊米日區逮捕52歲的羅伯特·J.，他否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sprawca zabójstwa studentki religioznawstwa z Krakowa został zatrzymany",
+          "publisher": "Prokuratura Krajowa",
+          "url": "https://www.gov.pl/web/prokuratura-krajowa/sprawca-zabojstwa-studentki-religioznawstwa-z-krakowa-zostal-zatrzymany",
+          "publishedAt": "2017-10",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-14",
+      "datePrecision": "day",
+      "title": "一審判處終身監禁",
+      "detail": "克拉科夫地區法院認定羅伯特·J.以特別殘忍手段殺害卡塔日娜·Z.並褻瀆遺體，判處終身監禁；審理不公開進行，辯方隨即表示上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Brutalne zabójstwo studentki z Krakowa. Dożywocie dla Roberta J.",
+          "publisher": "RMF24",
+          "url": "https://www.rmf24.pl/regiony/krakow/news-brutalne-zabojstwo-studentki-z-krakowa-dozywocie-dla-roberta,nId,6285088",
+          "publishedAt": "2022-09-14",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-31",
+      "datePrecision": "day",
+      "title": "克拉科夫上訴法院改判無罪",
+      "detail": "克拉科夫上訴法院以「疑點利益歸於被告」原則撤銷原判、宣告羅伯特·J.無罪，法官表示無罪判決不代表法院確信被告未犯案；檢方當庭表示將提出撤銷上訴（kasacja）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sąd Apelacyjny wydał wyrok ws. \"Skóry\". Skazany na dożywocie został uniewinniony",
+          "publisher": "Radio Kraków",
+          "url": "https://www.radiokrakow.pl/aktualnosci/krakow/sad-apelacyjny-ws-skory/",
+          "publishedAt": "2024-10-31",
+          "lang": "pl"
+        },
+        {
+          "title": "Koniec „sprawy Skóry”. Zapadł prawomocny wyrok ws. zabójstwa studentki z Krakowa",
+          "publisher": "Rzeczpospolita",
+          "url": "https://www.rp.pl/prawo-karne/art41376151-koniec-sprawy-skory-zapadl-prawomocny-wyrok-ws-zabojstwa-studentki-z-krakowa",
+          "publishedAt": "2024-10-31",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-08",
+      "datePrecision": "day",
+      "title": "國家檢察署提出撤銷上訴",
+      "detail": "長約300頁的二審書面判決理由於2025年7月中送達後，波蘭國家檢察署於8月8日向克拉科夫上訴法院遞交撤銷上訴狀，請求最高法院審查無罪判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Do Sądu Apelacyjnego w Krakowie wpłynęła kasacja sprawy „Skóry”",
+          "publisher": "Radio Kraków",
+          "url": "https://www.radiokrakow.pl/aktualnosci/krakow/do-sadu-apelacyjnego-w-krakowie-wplynela-kasacja-sprawy-skory",
+          "publishedAt": "2025-08-08",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-22",
+      "datePrecision": "day",
+      "title": "無罪者準備向國家求償2,250萬茲羅提",
+      "detail": "羅伯特·J.的律師表示將為其約七年的羈押向國家請求2,250萬茲羅提賠償，稱羈押導致他健康狀況不可逆地惡化。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Uniewinniony w sprawie \"Skóry\" chce 22,5 mln zł od państwa",
+          "publisher": "Radio Kraków",
+          "url": "https://www.radiokrakow.pl/aktualnosci/krakow/uniewinniony-w-sprawie-skory-chce-22-5-mln-zl-od-panstwa",
+          "publishedAt": "2025-09-22",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "datePrecision": "day",
+      "title": "卡托維茲法院開審賠償案",
+      "detail": "羅伯特·J.請求逾2,250萬茲羅提賠償的案件於2026年2月19日在卡托維茲地區法院開庭審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Wraca głośna sprawa \"Skóry\". Robert J. domaga się gigantycznej kwoty",
+          "publisher": "Interia Wydarzenia",
+          "url": "https://wydarzenia.interia.pl/kraj/news-wraca-glosna-sprawa-skory-robert-j-domaga-sie-gigantycznej-k,nId,22603157",
+          "publishedAt": "2026-02-20",
+          "lang": "pl"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-25",
+      "datePrecision": "day",
+      "title": "最高法院駁回撤銷上訴，無罪確定",
+      "detail": "波蘭最高法院駁回國家檢察署的撤銷上訴，維持克拉科夫上訴法院的無罪判決，羅伯特·J.的無罪判決最終確定，殺害卡塔日娜·Z.的兇手仍未查明。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Finał głośnej sprawy \"Skóry\". Zapadł ostateczny wyrok",
+          "publisher": "Interia Wydarzenia",
+          "url": "https://wydarzenia.interia.pl/kraj/news-final-glosnej-sprawy-skory-zapadl-ostateczny-wyrok,nId,23505114",
+          "publishedAt": "2026-06-25",
+          "lang": "pl"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV所列年份2005有誤，案件發生於1998年失蹤、1999年尋獲遺骸。最高法院裁定日期依Interia報導發布時間（2026-06-25）推定，最高法院判決原文（III KK 615/25）無法開啟。賠償案原擬向克拉科夫地區法院提出，後移交卡托維茲地區法院，截至查證時尚未見判決。"
+}

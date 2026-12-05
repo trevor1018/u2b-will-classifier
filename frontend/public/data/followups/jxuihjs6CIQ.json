@@ -1,0 +1,119 @@
+{
+  "id": "jxuihjs6CIQ",
+  "caseName": "南非布須曼洞穴潛水員遇難事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "事件已於2005年1月以戴夫・蕭與迪昂・德雷爾兩人遺體一同浮上水面告終，頭盔攝影機分析顯示蕭因二氧化碳累積昏迷溺斃；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1994-12-17",
+      "datePrecision": "day",
+      "title": "20歲潛水員德雷爾在洞中失蹤",
+      "detail": "迪昂・德雷爾在北開普省丹尼爾斯奎爾附近的布須曼洞（Boesmansgat）與父親等人潛水時失去意識下沉，遺體當時未能尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Raising the Dead",
+          "publisher": "Outside",
+          "url": "https://www.outsideonline.com/1922711/raising-dead?scope=anon",
+          "publishedAt": "2005-08-01",
+          "lang": "en"
+        },
+        {
+          "title": "Diver's body to be raised from the deep",
+          "publisher": "Mail & Guardian (Sapa)",
+          "url": "https://mg.co.za/article/2005-01-07-divers-body-to-be-raised-from-the-deep/",
+          "publishedAt": "2005-01-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-10-28",
+      "datePrecision": "day",
+      "title": "戴夫・蕭在約270公尺深處發現遺體",
+      "detail": "澳洲潛水員戴夫・蕭在一次深潛中於洞底近270公尺處意外發現德雷爾遺骸，但因氣瓶卡在泥中無法帶回；他隨後向德雷爾的父親承諾會將遺體帶上岸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Diver's body to be raised from the deep",
+          "publisher": "Mail & Guardian (Sapa)",
+          "url": "https://mg.co.za/article/2005-01-07-divers-body-to-be-raised-from-the-deep/",
+          "publishedAt": "2005-01-07",
+          "lang": "en"
+        },
+        {
+          "title": "Raising the Dead",
+          "publisher": "Outside",
+          "url": "https://www.outsideonline.com/1922711/raising-dead?scope=anon",
+          "publishedAt": "2005-08-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-01-08",
+      "datePrecision": "day",
+      "title": "打撈行動中戴夫・蕭罹難",
+      "detail": "戴夫・蕭下潛試圖打撈遺體，但未能在220公尺處與搭檔唐・雪利會合，未再浮出；雪利下潛至約250公尺尋找時出現減壓症，被送入加壓艙治療。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Boesmansgat: 'Dave's not coming up'",
+          "publisher": "Mail & Guardian",
+          "url": "https://mg.co.za/article/2005-01-09-boesmansgat-daves-not-coming-up/",
+          "publishedAt": "2005-01-09",
+          "lang": "en"
+        },
+        {
+          "title": "Raising the Dead",
+          "publisher": "Outside",
+          "url": "https://www.outsideonline.com/1922711/raising-dead?scope=anon",
+          "publishedAt": "2005-08-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-01-12",
+      "datePrecision": "day",
+      "title": "兩人遺體一同浮上水面",
+      "detail": "1月12日（週三）團隊回收繩索與裝備時，發現蕭與德雷爾的遺體纏在一起漂浮至接近水面處並被尋回。蕭的頭盔攝影機畫面經醫師分析，顯示他在氮醉下纏上繩索、呼吸急促，最終因二氧化碳累積昏迷溺斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Raising the Dead",
+          "publisher": "Outside",
+          "url": "https://www.outsideonline.com/1922711/raising-dead?scope=anon",
+          "publishedAt": "2005-08-01",
+          "lang": "en"
+        },
+        {
+          "title": "Underwater Adventure: Cave Divers Face Death",
+          "publisher": "ABC News",
+          "url": "https://abcnews.go.com/print?id=2963264",
+          "publishedAt": "2007-03-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-11",
+      "datePrecision": "month",
+      "title": "紀錄片《Dave Not Coming Back》上線",
+      "detail": "導演喬納・馬拉克的紀錄片以當年的影像與倖存者唐・雪利的回憶重構這次打撈行動，於多個隨選串流平台上架。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dave Not Coming Back Documentary",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-diving/dave-not-coming-back-documentary-follows-fateful-dive/",
+          "publishedAt": "2020-11-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "遺體浮出日期2005年1月12日係依Outside雜誌所述「1月8日打撈潛水後的週三」推定，另有Mail & Guardian 2005年1月13日報導（未能開啟）亦稱週三尋回。德雷爾遺體深度各報導為270至272公尺不等。ABC News 2007年報導對德雷爾死亡年份敘述前後矛盾，本時間軸採Outside雜誌的1994年12月17日。未找到2022年1月影片發布後的可靠新進展。"
+}

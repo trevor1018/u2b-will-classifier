@@ -1,0 +1,144 @@
+{
+  "id": "lKTJb9j_J7Q",
+  "caseName": "艾雪德列車脫軌事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "艾雪德事故的刑事程序已於2003年以繳納款項為條件終止，無人被定罪；德鐵高層自2013年起多次公開道歉，遺屬團體持續要求維護紀念，2025年德國電視二台仍推出相關紀錄片。",
+  "events": [
+    {
+      "date": "1998-06-03",
+      "datePrecision": "day",
+      "title": "ICE 884列車於艾雪德脫軌",
+      "detail": "從慕尼黑開往漢堡的ICE 884「倫琴號」因車輪輪箍斷裂，於上午10時58分前後在下薩克森州艾雪德以約時速200公里脫軌撞上公路橋，造成101人死亡、逾100人受傷，為德國史上最嚴重的鐵路事故。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Zugunglück von Eschede: \"Es gibt ein Davor und ein Danach\"",
+          "publisher": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/216589/03-06-2023/zugunglueck-von-eschede-es-gibt-ein-davor-und-ein-danach",
+          "publishedAt": "2023-06-03",
+          "lang": "de"
+        },
+        {
+          "title": "Bahnchef Grube entschuldigt sich bei Opfern des Zugunglücks von Eschede",
+          "publisher": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/84313/03-06-2013",
+          "publishedAt": "2013-06-03",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2002-08-28",
+      "datePrecision": "day",
+      "title": "刑事審判開庭",
+      "detail": "針對事故責任的刑事審判在策勒開庭；事故起因為第一節車廂後轉向架的橡膠彈性車輪輪箍失效，其失效機制當時仍有爭議。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ICE-Unglück von Eschede: Ein Gummiring steht unter Verdacht",
+          "publisher": "Deutsches Ärzteblatt",
+          "url": "https://www.aerzteblatt.de/archiv/ice-unglueck-von-eschede-ein-gummiring-steht-unter-verdacht-fbc6b201-5abb-4ca5-9df1-2ccf79957505",
+          "publishedAt": "2002-09",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "刑事程序以繳款為條件終止",
+      "detail": "針對兩名德鐵員工與一名輪箍製造商工程師的刑事程序，以每人繳納1萬歐元為條件終止，無人被定罪；遺屬團體批評司法處理失敗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 Jahre nach der ICE-Katastrophe: Gedenken in Eschede",
+          "publisher": "BRF (dpa)",
+          "url": "https://brf.be/international/1184389",
+          "publishedAt": "2018-06-03",
+          "lang": "de"
+        },
+        {
+          "title": "Bahnchef Grube entschuldigt sich bei Opfern des Zugunglücks von Eschede",
+          "publisher": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/84313/03-06-2013",
+          "publishedAt": "2013-06-03",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-03",
+      "datePrecision": "day",
+      "title": "15週年德鐵總裁首度公開道歉",
+      "detail": "在15週年紀念儀式上，德鐵總裁魯迪格・格魯伯首度公開向受害者道歉；紀念地當時剛完成改建，刻有罹難者姓名的牆面也已更新。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bahnchef Grube entschuldigt sich bei Opfern des Zugunglücks von Eschede",
+          "publisher": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/84313/03-06-2013",
+          "publishedAt": "2013-06-03",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2018-06-03",
+      "datePrecision": "day",
+      "title": "20週年紀念",
+      "detail": "倖存者、遺屬與救援人員在艾雪德舉行20週年紀念，德鐵董事魯茨重申道歉，承認德鐵當天未盡責任。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "20 Jahre nach der ICE-Katastrophe: Gedenken in Eschede",
+          "publisher": "BRF (dpa)",
+          "url": "https://brf.be/international/1184389",
+          "publishedAt": "2018-06-03",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-03",
+      "datePrecision": "day",
+      "title": "25週年紀念儀式",
+      "detail": "艾雪德舉行25週年紀念，德國交通部長維辛與德鐵總裁魯茨出席，魯茨再次鄭重道歉；遺屬團體代表海因里希・勒文要求德鐵長久維護對這場災難的記憶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gedenkveranstaltung erinnert an Zugunglück in Eschede vor 25 Jahren",
+          "publisher": "Sonntagsblatt (epd)",
+          "url": "https://sonntagsblatt.de/artikel/epd/gedenkveranstaltung-erinnert-zugunglueck-eschede-vor-25-jahren",
+          "publishedAt": "2023-06-03",
+          "lang": "de"
+        },
+        {
+          "title": "Zugunglück von Eschede: \"Es gibt ein Davor und ein Danach\"",
+          "publisher": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/216589/03-06-2023/zugunglueck-von-eschede-es-gibt-ein-davor-und-ein-danach",
+          "publishedAt": "2023-06-03",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-11",
+      "datePrecision": "day",
+      "title": "德國電視二台推出紀錄片",
+      "detail": "ZDF與funk的「tatsache」系列發布25分鐘紀錄片《ICE 884: Warum dieser Zug nie hätte fahren dürfen》，探討導致事故的技術疏失與人為決策，以及救援、德鐵與政界的反應。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ICE 884: Warum dieser Zug nie hätte fahren dürfen",
+          "publisher": "ZDF",
+          "url": "https://www.zdf.de/video/dokus/funk-collection-funk-12361-110/funk-ice-884-warum-dieser-zug-nie-haette-fahren-duerfen-102",
+          "publishedAt": "2025-06-11",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "刑事程序終止年份來源不一：evangelisch.de 2013年報導記為2002年，BRF/dpa 2018年報導記為2003年，本時間軸採2003年。Ärzteblatt稱審判在策勒高等地方法院進行，實際管轄法院名稱未能以其他來源核實。受傷人數各報導為88名重傷至119人受傷不等。影片發布後除紀錄片外，未找到其他重大進展報導。"
+}

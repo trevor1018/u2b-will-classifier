@@ -1,0 +1,130 @@
+{
+  "id": "vB7l5A9KOMw",
+  "caseName": "名古屋西區主婦事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "嫌犯安福久美子於2025年10月自首並因DNA相符被捕，2026年3月以殺人罪遭起訴，刑事審判尚待進行；遺族另提起的民事賠償訴訟中，被告主張除斥期間已過並全面行使緘默權。",
+  "events": [
+    {
+      "date": "1999-11-13",
+      "datePrecision": "day",
+      "title": "主婦高羽奈美子在家中遇害",
+      "detail": "32歲的高羽奈美子在名古屋市西區的公寓住處遭利器刺傷頸部身亡，當時2歲的兒子在屋內但未受傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "名古屋主婦26年懸案凶嫌自首 竟是被害者夫高中同學",
+          "publisher": "世界新聞網（中央社）",
+          "url": "https://www.worldjournal.com/wj/amp/story/121480/9110415",
+          "publishedAt": "2025-10-31",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "殺人罪公訴時效修法",
+      "detail": "日本2010年修正《刑事訴訟法》，廢除殺人罪等的公訴時效；被害人丈夫高羽悟是推動此修法的遺族團體成員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "名古屋主婦26年懸案凶嫌自首 竟是被害者夫高中同學",
+          "publisher": "世界新聞網（中央社）",
+          "url": "https://www.worldjournal.com/wj/amp/story/121480/9110415",
+          "publishedAt": "2025-10-31",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-30",
+      "datePrecision": "day",
+      "title": "嫌犯獨自到警署自首",
+      "detail": "69歲的兼職員工安福久美子獨自前往警署，在偵訊中坦承犯案；她是被害人丈夫高羽悟的高中同學。高羽悟26年來持續租下案發公寓保存現場。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "名古屋主婦26年懸案凶嫌自首 竟是被害者夫高中同學",
+          "publisher": "世界新聞網（中央社）",
+          "url": "https://www.worldjournal.com/wj/amp/story/121480/9110415",
+          "publishedAt": "2025-10-31",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-31",
+      "datePrecision": "day",
+      "title": "DNA相符，警方以殺人罪嫌逮捕",
+      "detail": "愛知縣警方宣布以殺人罪嫌逮捕安福久美子，關鍵證據是案發時採集的DNA與其相符。26年間警方共動員約10.1萬人次。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "名古屋主婦26年懸案凶嫌自首 竟是被害者夫高中同學",
+          "publisher": "世界新聞網（中央社）",
+          "url": "https://www.worldjournal.com/wj/amp/story/121480/9110415",
+          "publishedAt": "2025-10-31",
+          "lang": "zh"
+        },
+        {
+          "title": "名古屋の主婦殺害　２６年後に逮捕の容疑者の動機「鵜呑みにして発表できる段階ではない？」元刑事が解説",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2025/11/05/0019671966.shtml",
+          "publishedAt": "2025-11-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "datePrecision": "day",
+      "title": "鑑定留置後以殺人罪起訴",
+      "detail": "名古屋地檢經約三個月的鑑定留置，判斷可追究刑事責任，以殺人罪起訴安福久美子；她逮捕初期曾供述，其後轉為緘默。高羽悟表示希望檢方求處最重刑罰。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "被害者の夫「求刑できる一番重い刑を」27年前に名古屋で起きた主婦殺害事件 69歳女を“殺人罪”で起訴",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260305_45099",
+          "publishedAt": "2026-03-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-30",
+      "datePrecision": "day",
+      "title": "遺族提起民事賠償訴訟",
+      "detail": "高羽悟與兒子向名古屋地方法院起訴安福被告，請求逸失利益、精神慰撫金及保存現場公寓的租金等賠償，並主張適用20年除斥期間顯然違反正義與公平。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "９９年主婦殺害、夫の同級生の女提訴　現場のアパート賃料など賠償請求―名古屋地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026033000739&g=soc",
+          "publishedAt": "2026-03-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "datePrecision": "month",
+      "title": "民事訴訟被告主張除斥期間",
+      "detail": "民事訴訟首次言詞辯論排定於9月8日；被告在答辯書中請求駁回，主張不知加害人身分不構成排除除斥期間的理由，並表示對案情事實「全面行使緘默權」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "27年前の名古屋市西区主婦殺人事件　遺族が損害賠償を求めた民事裁判で被告側が争う方針",
+          "publisher": "テレビ愛知（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/b289ab0f24c435c28b4d7e91ede2bed68cbb8f05",
+          "publishedAt": "2026-09-03",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "截至2026年12月未找到刑事案初公判日期的可靠報導。關於動機（如高中時期的感情糾葛）的報導多屬週刊推測或警方消息，未經證實，故未列入。"
+}

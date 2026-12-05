@@ -1,0 +1,121 @@
+{
+  "id": "corAAPSb9gY",
+  "caseName": "高中女子啦啦隊長臥室死亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手、被害人前男友威廉·萊利·高爾（William Riley Gaul）已於2018年被判一級謀殺罪成立並處終身監禁（服刑51年後才可申請假釋），2021年其重審聲請遭駁回，目前仍在田納西州服刑。",
+  "events": [
+    {
+      "date": "2016-11-21",
+      "datePrecision": "day",
+      "title": "16歲啦啦隊員艾瑪·沃克在臥室中彈身亡",
+      "detail": "田納西州諾克斯維爾中央高中（Central High School）16歲的艾瑪·沃克（Emma Walker），被人從屋外隔牆朝她臥室開槍擊中，母親早上發現她已無反應。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "William Riley Gaul given life sentence for guilty verdict",
+          "publisher": "ESPN（美聯社）",
+          "url": "https://www.espn.com/college-football/story/_/id/23444887/william-riley-gaul-former-maryville-college-wr-found-guilty-murder",
+          "publishedAt": "2018-05-08",
+          "lang": "en"
+        },
+        {
+          "title": "How a college football player's friends helped police expose him for killing his high school cheerleader ex-girlfriend",
+          "publisher": "ABC News / Good Morning America",
+          "url": "https://www.goodmorningamerica.com/news/story/college-football-players-friends-helped-police-expose-killing-57776531",
+          "publishedAt": "2018-09-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-22",
+      "datePrecision": "day",
+      "title": "朋友配戴竊聽器設局，尋回兇槍並逮捕前男友",
+      "detail": "前男友高爾的兩名朋友向警方透露他持有祖父「失竊」的手槍，隨後配戴麥克風與隱藏攝影機陪同他去處理槍枝；高爾從繼父住處取出裝有手槍的垃圾袋時，埋伏的警方當場將他逮捕，該槍與現場彈殼吻合。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How a college football player's friends helped police expose him for killing his high school cheerleader ex-girlfriend",
+          "publisher": "ABC News / Good Morning America",
+          "url": "https://www.goodmorningamerica.com/news/story/college-football-players-friends-helped-police-expose-killing-57776531",
+          "publishedAt": "2018-09-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-08",
+      "datePrecision": "day",
+      "title": "陪審團判決一級謀殺罪成立",
+      "detail": "諾克斯郡陪審團經約四小時評議，裁定19歲的高爾一級謀殺、重罪謀殺、跟蹤騷擾、竊盜、湮滅證據等罪成立，法官依法判處終身監禁，須服刑51年後才可申請假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "William Riley Gaul Convicted of First Degree Murder",
+          "publisher": "Knox County District Attorney General's Office",
+          "url": "https://dag.knoxcountytn.gov/press-release/william-riley-gaul-convicted-of-first-degree-murder",
+          "publishedAt": "2018-05-08",
+          "lang": "en"
+        },
+        {
+          "title": "William Riley Gaul given life sentence for guilty verdict",
+          "publisher": "ESPN（美聯社）",
+          "url": "https://www.espn.com/college-football/story/_/id/23444887/william-riley-gaul-former-maryville-college-wr-found-guilty-murder",
+          "publishedAt": "2018-05-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-09-28",
+      "datePrecision": "day",
+      "title": "其餘罪名刑期與終身監禁合併執行",
+      "detail": "法官鮑勃·麥基（Bob McGee）裁定跟蹤騷擾、重罪竊盜、湮滅證據等其餘罪名的刑期與終身監禁同時執行，實際上未再增加刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "No more time added to ex-Division III player's life sentence",
+          "publisher": "KSL.com（美聯社）",
+          "url": "https://www.ksl.com/article/46398086/no-more-time-added-to-ex-division-iii-players-life-sentence",
+          "publishedAt": "2018-09-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06",
+      "datePrecision": "month",
+      "title": "重審聲請遭法院駁回",
+      "detail": "高爾的律師約三年前提出的無罪判決或重新審判聲請，由已退休的麥基法官回任審理後予以駁回；辯護律師表示將繼續上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Riley Gaul denied new trial in 2016 killing of ex-girlfriend Emma Walker",
+          "publisher": "WBIR",
+          "url": "https://www.wbir.com/article/news/crime/riley-gaul-seeks-new-trial-in-killing-of-ex-girlfriend-emma-walker/51-e339b72e-47d9-4698-ba48-9ced932d8c79",
+          "publishedAt": "2021-06-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09",
+      "datePrecision": "month",
+      "title": "Oxygen《Dateline: Secrets Uncovered》專題報導本案",
+      "detail": "Oxygen 頻道在《Dateline: Secrets Uncovered》節目中介紹本案，聚焦兩名少年協助警方破案的經過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Unlikely Teen 'Heroes' Step In To Help Solve Case Of Murdered 16-Year-Old Girl",
+          "publisher": "Oxygen",
+          "url": "https://www.oxygen.com/index%2ephp/dateline-secrets-uncovered/crime-news/emma-watson-murdered-by-teen-boyfriend-as-she-slept",
+          "publishedAt": "2021-09-16",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（啦啦隊長、臥室死亡、設局取得關鍵證據）判定為2016年田納西州諾克斯維爾的艾瑪·沃克案；TSV 所列「洛杉磯」有誤。田納西州刑事上訴法院確有 State v. Gaul（E2021-00734-CCA-R3-CD）上訴案，次級來源稱2023年2月維持謀殺罪判決、2023年10月最後一次上訴遭拒，但法院網站無法開啟驗證，故未列為事件。部分報導稱刑期為「51年內不得假釋」，WBIR 則稱「51年後有假釋機會」，兩者意思相近。WBIR 文章發布日期與「週五」聽證日的對應不明確，故以月份精度標示。 逮捕日期依 ABC 報導「命案後的週二晚上」推定為2016-11-22。"
+}

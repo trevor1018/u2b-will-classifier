@@ -1,0 +1,208 @@
+{
+  "id": "CbLoNnd1ZdU",
+  "caseName": "日本路飛搶劫事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "檢方於2026年12月2日對首腦渡邊優樹求處死刑，判決預定12月14日宣判；幹部小島智信20年徒刑已確定、藤田聖也一審無期徒刑上訴中、今村磨人尚未排定公判，狛江案四名實行犯判決均已確定。",
+  "events": [
+    {
+      "date": "2023-01-19",
+      "datePrecision": "day",
+      "title": "東京狛江市90歲婦人遭搶劫致死",
+      "detail": "實行犯闖入東京都狛江市一處住宅搶劫，對90歲女性屋主拳打腳踢並以鐵撬毆打致死，是這一連串廣域強盜案中唯一出現死者的案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "広域強盗実行役に無期懲役判決 東京・狛江の事件で地裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE078V10X01C24A1000000/",
+          "publishedAt": "2024-11-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-07",
+      "datePrecision": "day",
+      "title": "菲律賓先行遣返今村磨人、藤田聖也",
+      "detail": "被認為是菲律賓據點特殊詐騙集團幹部的今村磨人與藤田聖也，在菲國刑事案件撤銷後先行遣返日本；四人均因2019年特殊詐騙相關的竊盜案遭日本通緝，詐騙損失據稱逾60億日圓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Philippines deports two more Japanese fugitives tagged in robbery ring",
+          "publisher": "Philstar.com",
+          "url": "https://philstar.com/headlines/2023/02/09/2243721/philippines-deports-two-more-japanese-fugitives-tagged-robbery-ring",
+          "publishedAt": "2023-02-09",
+          "lang": "en"
+        },
+        {
+          "title": "ルフィグループ2人は7日先行送還 警視庁、広域強盗巡り捜査員派遣",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE068Q50W3A200C2000000/",
+          "publishedAt": "2023-02-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-08",
+      "datePrecision": "day",
+      "title": "首腦渡邊優樹等兩人亦被遣返",
+      "detail": "菲律賓撤回對另外兩人的告訴後，被認為是集團首腦、化名「路飛」的渡邊優樹與另一名幹部於2月8日深夜搭機離開馬尼拉，四人遣返全部完成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Philippines deports two more Japanese fugitives tagged in robbery ring",
+          "publisher": "Philstar.com",
+          "url": "https://philstar.com/headlines/2023/02/09/2243721/philippines-deports-two-more-japanese-fugitives-tagged-robbery-ring",
+          "publishedAt": "2023-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-07",
+      "datePrecision": "day",
+      "title": "狛江案實行犯首腦永田陸人被判無期徒刑",
+      "detail": "東京地方法院立川支部裁判員審判認定永田陸人為狛江案現場實行犯的領頭者，依求刑判處無期徒刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "広域強盗実行役に無期懲役判決 東京・狛江の事件で地裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE078V10X01C24A1000000/",
+          "publishedAt": "2024-11-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "datePrecision": "day",
+      "title": "幹部小島智信一審判處20年徒刑",
+      "detail": "東京地方法院裁判員審判以強盜致傷幫助等罪判處小島智信有期徒刑20年（求刑23年），為四名被起訴幹部中首個判決；法院認定集團「高度系統化」，小島負責收款與資金管理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "広域強盗、グループ幹部に懲役20年 地裁「高度にシステム化」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD229X60S5A720C2000000/",
+          "publishedAt": "2025-07-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-19",
+      "datePrecision": "day",
+      "title": "東京高等法院維持小島20年徒刑",
+      "detail": "東京高等法院駁回小島智信的上訴，維持一審20年徒刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「ルフィ」幹部、二審も懲役２０年 広域強盗、小島被告の控訴棄却―東京高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2025121901056&g=soc",
+          "publishedAt": "2025-12-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-16",
+      "datePrecision": "day",
+      "title": "幹部藤田聖也一審被判無期徒刑",
+      "detail": "東京地方法院認定藤田聖也於2022年10月至2023年1月間參與一都三縣共7起強盜案，扮演「不可或缺的角色」，並構成共同正犯，依求刑判處無期徒刑；藤田其後提起上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "藤田被告に無期懲役判決 「必要不可欠な役割果たした」―「ルフィ」幹部・東京地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026021600574&g=soc",
+          "publishedAt": "2026-02-16",
+          "lang": "ja"
+        },
+        {
+          "title": "広域強盗、グループ幹部に異例の死刑求刑 東京地裁で検察側",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD309XX0Q6A131C2000000/",
+          "publishedAt": "2026-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "datePrecision": "month",
+      "title": "最高法院駁回上訴，小島20年徒刑確定",
+      "detail": "最高法院駁回小島智信的上訴，其20年有期徒刑判決確定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「ルフィ」強盗事件 幹部の小島智信被告 懲役20年確定へ",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/na-k10015196171000",
+          "publishedAt": "2026-08-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "datePrecision": "day",
+      "title": "狛江案四名實行犯判決全部確定",
+      "detail": "最高法院駁回實行犯野村廣之的上訴，其無期徒刑確定；狛江案四名實行犯中三人無期徒刑、案發時未成年的一人有期徒刑23年，判決均已確定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "５５歳実行役、無期懲役確定へ 「ルフィ」狛江強盗致死―最高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026090900891&g=soc",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "datePrecision": "day",
+      "title": "首腦渡邊優樹首次開庭，否認強盜致死罪",
+      "detail": "渡邊優樹在東京地方法院初次公判中否認強盜致死罪，主張自己「只是幫忙」而僅構成幫助犯，並對部分強盜案主張無罪，但承認12起特殊詐騙案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "渡辺被告、強盗致死罪を否認 「手伝っただけ」主張―「ルフィ」事件・東京地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026111100127&g=soc",
+          "publishedAt": "2026-11-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "datePrecision": "day",
+      "title": "檢方對渡邊優樹求處死刑",
+      "detail": "檢方以渡邊為「指示役的指示役」、從海外驅使25人犯案、極度輕視生命為由求處死刑，為此系列案件首次求處死刑，對強盜致死罪而言屬罕見；辯方請求有期徒刑，判決預定12月14日宣判。另一幹部今村磨人的公判尚未排定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "渡辺被告に死刑求刑 強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026120200645&g=soc",
+          "publishedAt": "2026-12-02",
+          "lang": "ja"
+        },
+        {
+          "title": "広域強盗、グループ幹部に異例の死刑求刑 東京地裁で検察側",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD309XX0Q6A131C2000000/",
+          "publishedAt": "2026-12-02",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Philstar將與渡邊同機遣返的第四人記為「Tomonobu Saito」，日本媒體則為小島智信，推測為同一人但姓氏不一致。最高法院對小島的駁回日期，非主流媒體報導為2026年8月3日，NHK報導日期為8月4日，故以月份標示。12月14日判決尚未宣判。"
+}

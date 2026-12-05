@@ -1,0 +1,137 @@
+{
+  "id": "KoWN7pxjg2s",
+  "caseName": "英格·洛茨案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "英格・洛茨命案至今仍未破案，男友范德維弗已於2007年獲判無罪，其向警方求償的民事訴訟於2013年敗訴定讞；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2005-03-16",
+      "datePrecision": "day",
+      "title": "洛茨在斯泰倫博斯公寓遇害",
+      "detail": "斯泰倫博斯大學數理統計碩士生英格・洛茨被發現陳屍於校園附近Shiraz保全社區的公寓沙發上，遭毆打及刺殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police baffled by mystery Stellenbosch murder",
+          "publisher": "Mail & Guardian",
+          "url": "https://mg.co.za/article/2005-03-18-police-baffled-by-mystery-stellenbosch-murder/",
+          "publishedAt": "2005-03-18",
+          "lang": "en"
+        },
+        {
+          "title": "Inge Lotz murder: Nine years later, two amateur forensic sleuths once again point fingers at Fred van der Vyver",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2014-06-12-inge-lotz-murder-nine-years-later-two-amateur-forensic-sleuths-once-again-point-fingers-at-fred-van-der-vyver",
+          "publishedAt": "2014-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-06",
+      "datePrecision": "month",
+      "title": "男友范德維弗被捕",
+      "detail": "案發約三個月後，警方在找到一把裝飾用鐵鎚及一封信後，逮捕洛茨的男友、保險精算師佛瑞德・范德維弗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inge Lotz murder: Nine years later, two amateur forensic sleuths once again point fingers at Fred van der Vyver",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2014-06-12-inge-lotz-murder-nine-years-later-two-amateur-forensic-sleuths-once-again-point-fingers-at-fred-van-der-vyver",
+          "publishedAt": "2014-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-11-29",
+      "datePrecision": "day",
+      "title": "開普高等法院判范德維弗無罪",
+      "detail": "法官范齊爾指出檢方完全依賴間接證據、無法證明動機，也未能推翻其案發時在公司的不在場證明，判決范德維弗謀殺罪不成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lotz murder: Accused found not guilty",
+          "publisher": "Mail & Guardian",
+          "url": "https://mg.co.za/article/2007-11-29-lotz-murder-accused-found-not-guilty/",
+          "publishedAt": "2007-11-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-08",
+      "datePrecision": "month",
+      "title": "民事訴訟一審認定惡意起訴",
+      "detail": "開普高等法院法官費爾德豪森裁定范德維弗可就惡意起訴向警察部長求償，並指出沒有證據顯示他殺害洛茨；他求償4,600萬蘭特。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Van der Vyver wins civil claim, but would the police ever pay?",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2011-08-16-van-der-vyver-wins-civil-claim-but-will-the-police-ever-pay",
+          "publishedAt": "2011-08-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-03-28",
+      "datePrecision": "day",
+      "title": "最高上訴法院推翻一審，警方勝訴",
+      "detail": "布隆方丹最高上訴法院認為警方雖有錯誤，但對范德維弗的調查無論如何都會繼續，因果關係未獲證明，撤銷一審判決並判警方勝訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State wins appeal against Fred van der Vyver",
+          "publisher": "OFM",
+          "url": "https://ofm.co.za/article/local-news/130124/state-wins-appeal-against-fred-van-der-vyver",
+          "publishedAt": "2013-03-28",
+          "lang": "en"
+        },
+        {
+          "title": "Holding state agencies to account has just become harder",
+          "publisher": "Mail & Guardian",
+          "url": "https://mg.co.za/article/2013-05-24-holding-state-agencies-to-account-has-just-become-harder/",
+          "publishedAt": "2013-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-05",
+      "datePrecision": "month",
+      "title": "憲法法院駁回上訴許可",
+      "detail": "憲法法院以上訴毫無勝訴可能為由駁回范德維弗的上訴許可申請，南非警察總署無須為其被捕與起訴負擔賠償。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Con court ruling in Van der Vywer's case welcomed",
+          "publisher": "SAnews (GCIS)",
+          "url": "https://www.sanews.gov.za/node/17673",
+          "publishedAt": "2013-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-06",
+      "datePrecision": "month",
+      "title": "業餘鑑識人士出書再指范德維弗",
+      "detail": "莫萊特兄弟出版《Bloody Lies》，根據約兩年的證據研究，再度將矛頭指向范德維弗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inge Lotz murder: Nine years later, two amateur forensic sleuths once again point fingers at Fred van der Vyver",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2014-06-12-inge-lotz-murder-nine-years-later-two-amateur-forensic-sleuths-once-again-point-fingers-at-fred-van-der-vyver",
+          "publishedAt": "2014-06-12",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV將本案列為missing，實為2005年命案懸案。洛茨遇害時年齡報導不一（Mail & Guardian記為21歲，部分報導記為22歲）。News24於2021年推出Podcast《The Inge Lotz Story: A Miscarriage of Justice》重新檢視本案，但相關頁面無法開啟，未列入時間軸。范德維弗求償金額各來源為4,600萬或3,000萬蘭特。未找到2023年6月影片發布後的可靠新進展。"
+}

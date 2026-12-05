@@ -1,0 +1,169 @@
+{
+  "id": "E8R85Gtwwj0",
+  "caseName": "普克卡瓦血屋案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1970年克魯（Crewe）夫婦命案至今未破，曾兩度被定罪的亞瑟·艾倫·湯瑪斯（Arthur Allan Thomas）早已獲特赦，警方表示檔案未結案但無進行中的偵查；2023年出版的新書提出新證據，質疑警方當年的關鍵物證。",
+  "events": [
+    {
+      "date": "1970-06-22",
+      "datePrecision": "day",
+      "title": "克魯夫婦失蹤，女嬰獨自在屋內被發現",
+      "detail": "哈維與珍妮特·克魯（Harvey and Jeannette Crewe）約在1970年6月17日於普克卡瓦（Pukekawa）農舍客廳遭槍殺，遺體被拋入懷卡托河；6月22日珍妮特的父親萊納德·德姆勒發現18個月大的女兒羅謝爾獨自在嬰兒床中，雖受忽視但仍存活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        },
+        {
+          "title": "The Crewe murders: 'An unspeakable outrage'",
+          "publisher": "New Zealand Listener / NZ Herald",
+          "url": "https://www.nzherald.co.nz/the-listener/crime/the-crewe-murders-an-unspeakable-outrage/TBTGRHQYKNBVFDWQ2B4KI7KJPY",
+          "publishedAt": "2023-12-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970-09-16",
+      "datePrecision": "day",
+      "title": "哈維·克魯遺體在懷卡托河尋獲",
+      "detail": "珍妮特的遺體先於河中被發現，哈維的遺體於9月16日尋獲；兩人都被發現遭槍擊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "datePrecision": "year",
+      "title": "湯瑪斯於重審中再度被判有罪",
+      "detail": "當地農民亞瑟·艾倫·湯瑪斯於1971年被判謀殺罪成立，1973年重審後再度被定罪，前後共服刑約九年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1980",
+      "datePrecision": "year",
+      "title": "皇家調查委員會認定警方栽贓證據",
+      "detail": "湯瑪斯獲皇家特赦出獄後，皇家調查委員會認定花圃中的彈殼是由偵緝督察哈頓與偵緝警長約翰斯頓栽贓，稱此為「無法形容的暴行」，並指湯瑪斯根本不應被起訴；他獲得95萬紐元賠償，但涉案警員從未被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Crewe murders: 'An unspeakable outrage'",
+          "publisher": "New Zealand Listener / NZ Herald",
+          "url": "https://www.nzherald.co.nz/the-listener/crime/the-crewe-murders-an-unspeakable-outrage/TBTGRHQYKNBVFDWQ2B4KI7KJPY",
+          "publishedAt": "2023-12-05",
+          "lang": "en"
+        },
+        {
+          "title": "Arthur Allan Thomas calls for police apology",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/334712/arthur-allan-thomas-calls-for-police-apology",
+          "publishedAt": "2017-07-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-30",
+      "datePrecision": "day",
+      "title": "警方公布克魯案檔案複查報告並向羅謝爾道歉",
+      "detail": "應羅謝爾·克魯要求於2010年啟動的複查認為，沒有新證據指向任何特定人士，並承認編號350的彈殼證物可能是警方人員捏造；警方就原始調查的缺失向羅謝爾道歉，表示暫不採取進一步行動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police release Crewe file review",
+          "publisher": "New Zealand Police",
+          "url": "https://www.police.govt.nz/node/33947",
+          "publishedAt": "2014-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-12",
+      "datePrecision": "month",
+      "title": "湯瑪斯另因歷史性侵指控被起訴",
+      "detail": "81歲的湯瑪斯遭警方以多項歷史性侵罪名起訴（與克魯命案無關），他否認全部指控並選擇陪審團審判。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas - pardoned for the 1970 Crewe murders - charged with rape, sex offences",
+          "publisher": "1News (TVNZ)",
+          "url": "https://www.1news.co.nz/2019/12/18/arthur-allan-thomas-pardoned-for-the-1970-crewe-murders-charged-with-rape-sex-offences",
+          "publishedAt": "2019-12-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06",
+      "datePrecision": "month",
+      "title": "命案50週年，警方稱檔案未結但無進行中偵查",
+      "detail": "命案屆滿50年之際，偵緝總警司戴夫·林奇表示此案檔案並未關閉，但目前沒有進行中的工作，警方仍歡迎重大且可信的新資訊。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Crewe cold case: Fifty years and no answers in infamous Pukekawa whodunnit",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/crewe-cold-case-fifty-years-and-no-answers-in-infamous-pukekawa-whodunnit/WR65KZTZY4XDCUF23WOVYPA3Y4",
+          "publishedAt": "2020-06-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-28",
+      "datePrecision": "day",
+      "title": "湯瑪斯性侵案陪審團無法達成裁決",
+      "detail": "在曼努考地方法院審理的湯瑪斯歷史性侵案中，陪審團無法達成裁決而被解散；湯瑪斯否認所有指控。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Arthur Allan Thomas rape trial: Jury discharged, unable to reach verdicts",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/445679/arthur-allan-thomas-rape-trial-jury-discharged-unable-to-reach-verdicts",
+          "publishedAt": "2021-06-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11",
+      "datePrecision": "month",
+      "title": "新書提出新證據，質疑車軸物證與目擊證詞遭忽視",
+      "detail": "記者柯絲蒂·約翰斯頓與詹姆斯·霍林斯的新書指出，綁住哈維遺體的車軸序號只對應1929年款納什（Nash）汽車，「很可能」不是來自湯瑪斯的拖車，並披露一名當年16歲少年曾目擊克魯家的車在命案後駛過，卻被警探斥為博取關注。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Crewe Murders: New evidence in book on New Zealand's most infamous cold case",
+          "publisher": "NZ Herald",
+          "url": "https://nzherald.co.nz/nz/the-crewe-murders-new-evidence-in-book-on-new-zealands-most-infamous-cold-case/7GIVS5BS3BD25DFMX42W3RA4QA",
+          "publishedAt": "2023-11-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 所列年份1970正確。湯瑪斯獲特赦的年份各來源不一（部分稱1979年12月，RNZ 稱1980年），故併入1980年事件且未標特赦確切日期；賠償金額有95萬紐元與約100萬紐元兩種說法。珍妮特遺體尋獲時間各報導不一（約一至兩個月後），未單列。據報導檢方於2022年決定不再重審湯瑪斯性侵案，但相關來源（PressReader）無法開啟，未列入。2024年後未找到可靠的新進展報導。"
+}
