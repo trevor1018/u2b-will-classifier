@@ -1,0 +1,128 @@
+{
+  "id": "POpJJKgY6Wk",
+  "caseName": "大阪岡田里香事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "嫌犯日裔巴西籍女子大石Ketty Yuri（Oishi Ketty Yuri）2017年由中國移交日本，2019年3月大阪地方法院以強盜殺人等罪判處無期徒刑，同年12月大阪高等法院駁回上訴；影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2014-03-22",
+      "datePrecision": "day",
+      "title": "准看護師岡田里香在大阪住處遇害",
+      "detail": "據大阪地方法院判決認定，被告因無日本在留資格，想取得他人名義護照前往中國，遂於2014年3月22日上午在大阪市被害人住處，以水果刀多次刺殺小學、國中同學A（當時29歲），並奪走現金、信用卡等物。媒體報導被害人為在大阪市西成區醫院工作的岡田里香，3月21日起被通報失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成31年3月26日 大阪地方裁判所第13刑事部 判決（強盗殺人、有印私文書偽造・同行使、詐欺）",
+          "publisher": "裁判所（Courts in Japan）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88651.pdf",
+          "publishedAt": "2019-03-26",
+          "lang": "ja"
+        },
+        {
+          "title": "Disguising a Corpse as a Sex Doll: A Nearly Perfect Crime in Japan",
+          "publisher": "VICE",
+          "url": "https://vice.com/en/article/disguising-a-corpse-as-a-sex-doll-a-nearly-perfect-crime-in-japan",
+          "publishedAt": "2014-05-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-05",
+      "datePrecision": "month",
+      "title": "遺體在八王子租賃倉庫被發現",
+      "detail": "2014年5月，岡田的遺體裝在標示「人偶」的箱子裡，在東京八王子市一處租賃倉庫被發現，身上有多處刺傷；箱子當初以被害人名義從大阪住處寄出，運費與倉庫費也以其信用卡支付。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Disguising a Corpse as a Sex Doll: A Nearly Perfect Crime in Japan",
+          "publisher": "VICE",
+          "url": "https://vice.com/en/article/disguising-a-corpse-as-a-sex-doll-a-nearly-perfect-crime-in-japan",
+          "publishedAt": "2014-05-29",
+          "lang": "en"
+        },
+        {
+          "title": "日媒：中日无罪犯引渡条约和国籍问题致嫌疑人引渡受阻",
+          "publisher": "环球网",
+          "url": "https://huanqiu.com/article/9CaKrnK04eS",
+          "publishedAt": "2017-01-26",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2014-05-28",
+      "datePrecision": "day",
+      "title": "嫌犯持被害人護照赴上海後在中國被拘",
+      "detail": "嫌犯為被害人的老同學、29歲日裔巴西籍女子，被指將自己照片貼在岡田的護照上飛往上海，後到上海日本總領事館投案，遭當地警方以涉嫌非法居留拘押；大阪府警以違反入管法取得逮捕令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan police get arrest warrant over body-in-post killing",
+          "publisher": "Yahoo News (AFP)",
+          "url": "https://sg.news.yahoo.com/japan-police-arrest-warrant-over-body-post-killing-075628075.html",
+          "publishedAt": "2014-05-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-25",
+      "datePrecision": "day",
+      "title": "嫌犯由中國移交日本並被捕",
+      "detail": "因中日之間無引渡條約、巴西憲法禁止引渡本國人，大阪府警改以盜用信用卡詐欺取得逮捕令，2016年6月再取得強盜殺人逮捕令，並在巴西發給嫌犯護照後，促成移交。判決書記載被告於2017年1月25日以偽造文書、詐欺嫌疑被捕，3月3日改以強盜殺人罪嫌逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日媒：中日无罪犯引渡条约和国籍问题致嫌疑人引渡受阻",
+          "publisher": "环球网",
+          "url": "https://huanqiu.com/article/9CaKrnK04eS",
+          "publishedAt": "2017-01-26",
+          "lang": "zh"
+        },
+        {
+          "title": "平成31年3月26日 大阪地方裁判所第13刑事部 判決（強盗殺人、有印私文書偽造・同行使、詐欺）",
+          "publisher": "裁判所（Courts in Japan）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88651.pdf",
+          "publishedAt": "2019-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-26",
+      "datePrecision": "day",
+      "title": "大阪地方法院判處無期徒刑",
+      "detail": "大阪地方法院認定強盜殺人及3起冒用被害人信用卡的偽造文書、詐欺罪成立，判處無期徒刑。辯方以精神鑑定認定的解離性身分障礙主張心神耗弱，法院認為被告具完全責任能力；被告在庭上稱對犯行沒有記憶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成31年3月26日 大阪地方裁判所第13刑事部 判決（強盗殺人、有印私文書偽造・同行使、詐欺）",
+          "publisher": "裁判所（Courts in Japan）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88651.pdf",
+          "publishedAt": "2019-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-12",
+      "datePrecision": "day",
+      "title": "大阪高等法院駁回上訴，維持無期徒刑",
+      "detail": "大阪高等法院第2刑事部駁回辯方以心神耗弱及量刑過重為由的上訴，維持一審無期徒刑判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和元年12月12日 大阪高等裁判所第2刑事部 判決（令和元年（う）第526号）",
+          "publisher": "裁判所（Courts in Japan）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89116.pdf",
+          "publishedAt": "2019-12-12",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2025-04-01，所有已知里程碑均在影片之前；以日文、中文、英文搜尋2025年4月後的新報導，未找到。TSV城市「東京都八王子市下柚木」應為遺體發現的租賃倉庫所在地附近，案件本身發生於大阪市。法院公開判決書已匿名化（被害人A、被告未具名），本檔將之對應到本案是依據事實完全吻合：2014年3月、大阪市、29歲同學、為取得他人名義護照赴中國、2017年1月25日先以詐欺嫌疑被捕、3月3日改以強盜殺人逮捕（與環球網/共同社報導的2017年1月移交時點一致）。失蹤日：媒體報導3月21日被通報失蹤，判決認定殺害時間為3月22日上午。被害人英文報導多作Rika Okada，VICE誤作Mika Okada。是否上訴至最高法院及最終確定時間未能查證。Japan Times 2017年移交報導（403）未能開啟，故以環球網轉述共同社報導代替。"
+}

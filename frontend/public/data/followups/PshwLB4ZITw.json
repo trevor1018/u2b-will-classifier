@@ -1,0 +1,89 @@
+{
+  "id": "PshwLB4ZITw",
+  "caseName": "漢普郡少女失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "15歲少女海倫·戈里（Helen Gorrie）1992年遇害一案，唯一被定罪的約翰·科克倫（John Corcoran）已於2003年上訴獲撤銷定罪，檢方未申請重審，案件至今未破，影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "1992-07",
+      "datePrecision": "month",
+      "title": "15歲少女深夜離家後遇害",
+      "detail": "15歲的海倫·戈里在漢普郡霍恩迪恩（Horndean）家中準備就寢時，告訴家人只出去幾分鐘，之後失蹤；隔天她半裸的遺體在Merchistoun Hall社區中心外的灌木叢中被發現，遭勒斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Schoolgirl's killer jailed for life",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/uk/558166.stm",
+          "publishedAt": "1999-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "Conviction for murder of girl overturned",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/england/2662965.stm",
+          "publishedAt": "2003-01-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-05",
+      "datePrecision": "month",
+      "title": "警方重新逮捕當年的嫌疑人",
+      "detail": "失業的約翰·科克倫在案發數天後就因名片出現在海倫房間、手臂有抓痕而被警方訊問，但因證據不足獲釋；1998年5月，警方取得新證據後再度將他逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Schoolgirl's killer jailed for life",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/uk/558166.stm",
+          "publishedAt": "1999-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "Conviction for murder of girl overturned",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/england/2662965.stm",
+          "publishedAt": "2003-01-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-12-10",
+      "datePrecision": "day",
+      "title": "科克倫被判謀殺罪成立，處終身監禁",
+      "detail": "溫徹斯特刑事法院陪審團經九小時評議，以多數決裁定科克倫謀殺海倫罪成立，法官判處終身監禁；科克倫當庭否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Schoolgirl's killer jailed for life",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/uk/558166.stm",
+          "publishedAt": "1999-12-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-01-15",
+      "datePrecision": "day",
+      "title": "上訴法院撤銷定罪，科克倫當庭獲釋",
+      "detail": "英格蘭上訴法院三名法官認為原審法官對三名關鍵證人證詞的引導有誤，裁定定罪「不安全」予以撤銷，科克倫當庭獲釋，檢方未申請重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Conviction for murder of girl overturned",
+          "publisher": "BBC News",
+          "url": "https://news.bbc.co.uk/1/hi/england/2662965.stm",
+          "publishedAt": "2003-01-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題（漢普郡少女深夜回家後不知所蹤、警方層層篩查鎖定嫌疑人）與TSV年份1992比對，判定為Helen Gorrie案：她深夜在家中說要出去幾分鐘後失蹤，隔天被發現遇害，警方鎖定並起訴John Corcoran。但影片標題強調「失蹤」，而本案隔天即尋獲遺體，無法完全排除影片講的是其他案件，故記錄此不確定性。日期有出入：BBC 1999年報導說她7月30日約23:30離家、8月2日發現遺體；維基百科則寫7月31日離家、8月1日發現，故發生日期只標到月份。維基百科提到2003年後警方表示沒有重啟調查的計畫、案件官方上仍未破，另有紀錄片將本案列為可能與連環殺手Peter Tobin有關的案件之一，但這些內容的出處（The News、ITV節目）無法開啟查證，未列為事件。Independent、Herald Scotland等來源無法抓取。以英文搜尋2021-08-10影片發布後的報導（含30週年），沒有找到任何可靠的新消息。"
+}

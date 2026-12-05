@@ -1,0 +1,105 @@
+{
+  "id": "LmXInnq9-6c",
+  "caseName": "日本伊勢市女記者失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "辻出紀子（失蹤時24歲）至今下落不明、案件未破；2026年11月失蹤滿28年時，父母仍與三重縣警在伊勢市發傳單徵求線索。",
+  "events": [
+    {
+      "date": "1998-11-24",
+      "datePrecision": "day",
+      "title": "雜誌記者辻出紀子下班後失蹤",
+      "detail": "任職伊勢市出版社「伊勢文化舍」的雜誌記者辻出紀子（24歲）於1998年11月24日晚上11點多離開公司後未再返家。隔天早上，她的日產March被發現停在距公司約1公里的損害保險公司停車場，車門上鎖、斜停壓線，車內無翻動痕跡，但她的肩背包不見了。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "毎年11月24日は情報提供のチラシ配りをしている辻出さん夫妻",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/16733",
+          "publishedAt": "2019-12-13",
+          "lang": "ja"
+        },
+        {
+          "title": "情報提供を、伊勢で両親ビラ配り　女性雑誌記者、行方不明２８年",
+          "publisher": "神戸新聞（共同通信配信）",
+          "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021067521.shtml",
+          "publishedAt": "2026-11-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999",
+      "datePrecision": "year",
+      "title": "與她見面的男子以另案被捕，後獲判無罪",
+      "detail": "通聯紀錄顯示，一名當地自營業男子（報導稱A氏）失蹤當天曾多次與她通話，並在深夜於停車場與她見面，其說法前後不一。案發約兩個半月後，三重縣警以他涉嫌在東京監禁另一名女性將其逮捕起訴，但津地方法院判決無罪；他從未因辻出案被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "辻出紀子さん。好奇心旺盛で屈託なく笑う笑顔に、惹かれていた男性も周囲には多かったという",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/17996",
+          "publishedAt": "2020-05-27",
+          "lang": "ja"
+        },
+        {
+          "title": "毎年11月24日は情報提供のチラシ配りをしている辻出さん夫妻",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/16733",
+          "publishedAt": "2019-12-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999-09",
+      "datePrecision": "month",
+      "title": "三重縣警公開徵求線索",
+      "detail": "失蹤約10個月後，三重縣警研判她可能捲入事件並公開徵求線索。據2019年報導，警方累計投入約3萬1900人次警力、接獲88則線索，但沒有有力進展。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "毎年11月24日は情報提供のチラシ配りをしている辻出さん夫妻",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/16733",
+          "publishedAt": "2019-12-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-24",
+      "datePrecision": "day",
+      "title": "父母在失蹤紀念日發放4500張傳單",
+      "detail": "父親泰晴與母親美千代每年11月24日在伊勢市發傳單；2019年在購物中心準備了4500張，提供線索的謝禮上限為300萬日圓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "毎年11月24日は情報提供のチラシ配りをしている辻出さん夫妻",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/print/16733",
+          "publishedAt": "2019-12-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "datePrecision": "day",
+      "title": "失蹤滿28年，父母與縣警再度發傳單",
+      "detail": "2026年11月24日，79歲的父親泰晴與77歲的母親美千代和三重縣警在伊勢市商業設施發放附照片的傳單徵求線索。母親表示「不希望大家忘記她至今仍未被找到」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "情報提供を、伊勢で両親ビラ配り　女性雑誌記者、行方不明２８年",
+          "publisher": "神戸新聞（共同通信配信）",
+          "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021067521.shtml",
+          "publishedAt": "2026-11-24",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（伊勢市女記者深夜下班後失蹤）與TSV年份1998比對，確認為辻出紀子失蹤案。A氏被捕時間據週刊女性PRIME推算為案發約兩個半月後（約1999年2月），無罪判決日期來源未載，故以年份精度標示，判決年份可能晚於1999年。2009年曾被列入北韓拉致「特定失蹤者」名單，報導認為屬未經證實的說法之一，未列為事件。影片發布（2021-02）後僅找到2026年28週年發傳單的報導，2021-2025年的週年報導未能找到可開啟的來源；伊勢市官網傳單PDF無法解析，未採用。"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "wXJKyskcUvc",
+  "caseName": "漢·凡·米格倫名畫偽造案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "米格倫1947年以偽造及詐欺罪被判刑1年，不久即病逝，此案早已終結；影片發布後的主要相關動態是以他為題材的電影《最後的維梅爾》上映，未發現新的鑑定或司法進展。",
+  "events": [
+    {
+      "date": "1937",
+      "datePrecision": "year",
+      "title": "博伊曼斯美術館以鉅資購入假維梅爾《以馬忤斯的晚餐》",
+      "detail": "米格倫偽造的《以馬忤斯的晚餐》被當作新發現的維梅爾作品，經專家布雷迪烏斯背書後，由鹿特丹博伊曼斯·范伯寧根美術館以約54萬荷蘭盾購入。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        },
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1942",
+      "datePrecision": "year",
+      "title": "假維梅爾《基督與行淫時被捉的婦人》賣給戈林",
+      "detail": "戰時米格倫透過中間人，把假維梅爾《基督與行淫時被捉的婦人》以約165萬荷蘭盾賣給納粹高官赫爾曼·戈林。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        },
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1945-05",
+      "datePrecision": "month",
+      "title": "以通敵嫌疑被捕，自承偽造維梅爾並當場作畫證明",
+      "detail": "盟軍在奧地利發現戈林的藝術品收藏後，循畫作來源查到米格倫，他在阿姆斯特丹以通敵、叛國嫌疑被捕。為免叛國重罪，他供稱戈林那幅畫及《以馬忤斯的晚餐》等多幅「維梅爾」都是自己偽造的。為證明自己確實是偽造者，他之後在荷蘭政府租用的房屋中，於六名證人監看下花約六週畫出《耶穌在博士之間》。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        },
+        {
+          "title": "Meestervervalser lichtte Göring op met nep-Vermeer",
+          "publisher": "NOS（「het bevrijdingsjaar」系列）",
+          "url": "https://nos.nl/bevrijdingsjaar/bericht/2340937",
+          "lang": "nl"
+        },
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1947-11",
+      "datePrecision": "month",
+      "title": "以偽造罪定罪，判刑一年",
+      "detail": "1947年11月，米格倫被判偽造罪而非叛國罪，刑期一年。他在庭上稱偽造是為了「考驗掌控藝術市場的專家」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        },
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1947-12",
+      "datePrecision": "month",
+      "title": "米格倫心臟病發去世",
+      "detail": "判決後約六週，米格倫心臟病發去世，享年58歲，未實際入監服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        },
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-05",
+      "datePrecision": "month",
+      "title": "博伊曼斯美術館舉辦米格倫假畫特展",
+      "detail": "博伊曼斯·范伯寧根美術館舉辦「Van Meegeren's Fake Vermeers」特展，展出他賣出的假畫、工作室試作及偽造技法，展期至同年8月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dutch museum honours famed forger",
+          "publisher": "SBS News (AFP)",
+          "url": "https://www.sbs.com.au/news/article/dutch-museum-honours-famed-forger/evelc6vkb",
+          "publishedAt": "2010-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-05",
+      "datePrecision": "month",
+      "title": "荷蘭國家博物館購入米格倫死亡面具",
+      "detail": "阿姆斯特丹國家博物館以300歐元購入米格倫的石膏死亡面具，館長表示館方本就收藏他的假畫與素描，面具也應列入館藏。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rijksmuseum buys death mask of master Vermeer forger, for €300",
+          "publisher": "DutchNews.nl",
+          "url": "https://dutchnews.nl/2014/05/rijksmuseum_buys_death_mask_of",
+          "publishedAt": "2014-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-03",
+      "datePrecision": "month",
+      "title": "電影《最後的維梅爾》上映",
+      "detail": "改編自Jonathan Lopez著作、由蓋·皮爾斯飾演米格倫的電影《The Last Vermeer》於2021年3月在澳洲上映，評論認為片中對真實事件有所改寫。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Guy Pearce shines, but The Last Vermeer paints over the remarkable true story of the world's most successful art forger",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/guy-pearce-shines-but-the-last-vermeer-paints-over-the-remarkable-true-story-of-the-worlds-most-successful-art-forger-157401",
+          "publishedAt": "2021-03-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2020-01-11。電影曾以《Lyrebird》之名於2019年影展放映，2020年11月20日在美國上映（搜尋結果提及，但Roger Ebert等頁面無法開啟驗證），這裡只採用已驗證的澳洲上映時間（2021年3月）。購畫價格與年份各來源不一：SBS寫1937年、54萬盾；Blankert的Routledge章節摘要寫1938年、52萬盾；NOS寫1938年、逾50萬盾。戈林那幅畫的售價，NOS寫160萬盾，SBS寫165萬盾。定讞日（1947-11-12）與死亡日（1947-12-30）常見於百科資料，但已開啟的可靠來源只提到「1947年11月」與「判決後約六週」，因此降低日期精度（死亡月份是依「11月判決後約六週」推定為1947年12月）。當場作畫一事發生在1945年被捕之後，確切月份未在來源中確認，所以併入被捕事件。NOS那篇是2020年「解放之年」系列以1945-07-17為情境日期撰寫的回顧報導，頁面未標示實際發布日期。搜尋2020年後的新研究或展覽，未找到可靠的新消息。"
+}

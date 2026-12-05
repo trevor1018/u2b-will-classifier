@@ -1,0 +1,115 @@
+{
+  "id": "uuct3t1_dTE",
+  "caseName": "利物浦華萊士案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1931年茱莉亞·華萊士（Julia Wallace）遇害案至今未破，丈夫William Herbert Wallace的定罪已於1931年遭上訴法院撤銷，此後無人被起訴；影片後僅見相關著作再版，未有新的官方調查進展。",
+  "events": [
+    {
+      "date": "1931-01-19",
+      "datePrecision": "day",
+      "title": "神秘來電「R. M. Qualtrough」相約",
+      "detail": "1931年1月19日晚間，一名自稱「R. M. Qualtrough」的男子致電利物浦中央棋社，留言請保險員William Herbert Wallace隔晚前往一個談保險業務的地址。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chess and the Wallace Murder Case",
+          "publisher": "Chess Notes by Edward Winter",
+          "url": "https://www.chesshistory.com/winter/extra/wallace.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1931-01-20",
+      "datePrecision": "day",
+      "title": "茱莉亞·華萊士在家中遇害",
+      "detail": "Wallace依約外出卻找不到該地址，當晚約20時45分返回利物浦安菲爾德區沃爾弗頓街住處，發現妻子茱莉亞遭重擊身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chess and the Wallace Murder Case",
+          "publisher": "Chess Notes by Edward Winter",
+          "url": "https://www.chesshistory.com/winter/extra/wallace.html",
+          "lang": "en"
+        },
+        {
+          "title": "The Wallace Case",
+          "publisher": "Hachette UK",
+          "url": "https://www.hachette.co.uk/titles/roger-wilkes/the-wallace-case/9781472145215",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1931-04-25",
+      "datePrecision": "day",
+      "title": "利物浦巡迴法庭判處Wallace死刑",
+      "detail": "Wallace於2月2日被捕，4月22日至25日受審，陪審團僅商議約一小時即裁定謀殺罪成立，判處絞刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chess and the Wallace Murder Case",
+          "publisher": "Chess Notes by Edward Winter",
+          "url": "https://www.chesshistory.com/winter/extra/wallace.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1931-05-19",
+      "datePrecision": "day",
+      "title": "刑事上訴法院撤銷定罪，Wallace獲釋",
+      "detail": "英國刑事上訴法院以證據不足撤銷Wallace的謀殺定罪並將其釋放；6月8日下議院質詢其訟費補償，檢察總長答覆依1907年《刑事上訴法》上訴不得判給訟費、亦無補償基金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chess and the Wallace Murder Case",
+          "publisher": "Chess Notes by Edward Winter",
+          "url": "https://www.chesshistory.com/winter/extra/wallace.html",
+          "lang": "en"
+        },
+        {
+          "title": "CROWN v. WALLACE (COSTS). HC Deb 08 June 1931 vol 253 cc622-3",
+          "publisher": "UK Parliament (Hansard)",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1931/jun/08/crown-v-wallace-costs",
+          "publishedAt": "1931-06-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1933-02-26",
+      "datePrecision": "day",
+      "title": "William Herbert Wallace病逝",
+      "detail": "Wallace獲釋不到兩年即因腎臟疾病去世，案件始終未能另行起訴任何人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chess and the Wallace Murder Case",
+          "publisher": "Chess Notes by Edward Winter",
+          "url": "https://www.chesshistory.com/winter/extra/wallace.html",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-03",
+      "datePrecision": "day",
+      "title": "Roger Wilkes專書《The Wallace Case》再版",
+      "detail": "Hachette旗下出版Roger Wilkes《The Wallace Case: Britain's Most Baffling Unsolved Murder》新版。作者稱在為利物浦Radio City製作廣播紀錄片時發現警方忽略的關鍵證人與掩蓋跡象，並提出真兇的證據。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Wallace Case",
+          "publisher": "Hachette UK",
+          "url": "https://www.hachette.co.uk/titles/roger-wilkes/the-wallace-case/9781472145215",
+          "publishedAt": "2021-06-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2019-06-03。影片後唯一可確認的事件是Wilkes舊作（初版1984年）於2021年再版，屬出版而非調查新進展；Wilkes指向的嫌疑人Richard Gordon Parry在Hachette頁面未具名，故未寫入。Liverpool Echo曾多次報導本案是默西賽德警方懸案檔案中最古老的未破謀殺案（含90週年報導），但原站封鎖抓取、inkl轉載回傳403，無法開啟查證，因此未引用。主要日期依Edward Winter的西洋棋史料文章（引用Goodman等著作），紐西蘭Papers Past的1931年報紙版面無法開啟（403）。"
+}

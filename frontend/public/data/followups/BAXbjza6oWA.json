@@ -1,0 +1,134 @@
+{
+  "id": "BAXbjza6oWA",
+  "caseName": "西部監獄越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1997年挖地道越獄的6名囚犯數週內即在德州全數落網；西部監獄（SCI Pittsburgh）已於2017年永久關閉，州政府計畫2027年前拆除，2026年賓州交通廳也在評估接手再利用。",
+  "events": [
+    {
+      "date": "1997-01",
+      "datePrecision": "month",
+      "title": "6名囚犯挖地道逃出匹茲堡西部監獄",
+      "detail": "1997年1月，匹茲堡的州立監獄（俗稱西部監獄）6名囚犯從監獄內挖掘地道穿過圍牆下方，通到牆外的監獄倉庫而逃脫；據報他們使用監獄藍圖、手提鑽、電鋸、電鑽、對講機與附燈安全帽等工具。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "News in Brief (March 1997)",
+          "publisher": "Prison Legal News",
+          "url": "https://www.prisonlegalnews.org/news/1997/mar/15/news-in-brief/",
+          "publishedAt": "1997-03-15",
+          "lang": "en"
+        },
+        {
+          "title": "Once called Western Pen, SCIP is shutting down",
+          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/local/city/2004/12/19/once-called-western-pen-scip-is-shutting-down/stories/200412190214",
+          "publishedAt": "2004-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-01",
+      "datePrecision": "month",
+      "title": "6人在德州休士頓全數落網",
+      "detail": "逃犯在數週內於德州被捕，Prison Legal News記載6人均在休士頓被和平逮捕。事後的調查報告認定這次越獄原本可以避免，起因是保安不足。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "News in Brief (March 1997)",
+          "publisher": "Prison Legal News",
+          "url": "https://www.prisonlegalnews.org/news/1997/mar/15/news-in-brief/",
+          "publishedAt": "1997-03-15",
+          "lang": "en"
+        },
+        {
+          "title": "Once called Western Pen, SCIP is shutting down",
+          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/local/city/2004/12/19/once-called-western-pen-scip-is-shutting-down/stories/200412190214",
+          "publishedAt": "2004-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-10",
+      "datePrecision": "month",
+      "title": "州議會撥款興建新監獄",
+      "detail": "越獄事件加深關閉西部監獄的壓力，賓州議會於1997年10月通過1.354億美元預算，在賓州西南部興建新監獄（2003年8月啟用的SCI Fayette）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Once called Western Pen, SCIP is shutting down",
+          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/local/city/2004/12/19/once-called-western-pen-scip-is-shutting-down/stories/200412190214",
+          "publishedAt": "2004-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "datePrecision": "year",
+      "title": "SCI Pittsburgh永久關閉",
+      "detail": "2004年底報導曾指最後一批囚犯預定於2005年1月移出；據賓州總務廳資料，這座前身為西部州立監獄的設施最終於2017年永久關閉（報導指是為填補州預算缺口），之後成為《Mayor of Kingstown》《Mindhunter》等影視作品的取景地。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Once called Western Pen, SCIP is shutting down",
+          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/local/city/2004/12/19/once-called-western-pen-scip-is-shutting-down/stories/200412190214",
+          "publishedAt": "2004-12-19",
+          "lang": "en"
+        },
+        {
+          "title": "SCI-Pittsburgh Land Use Feasibility Study",
+          "publisher": "Pennsylvania Department of General Services",
+          "url": "https://www.pa.gov/agencies/dgs/programs-and-services/real-estate/sci-pittsburgh-land-use-feasibility-study",
+          "lang": "en"
+        },
+        {
+          "title": "PennDOT considers repurposing site of old Western Penitentiary",
+          "publisher": "Mon Valley Independent（TribLive）",
+          "url": "https://www.monvalleyindependent.com/2026/06/06/penndot-considers-repurposing-site-of-old-western-penitentiary/",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-03",
+      "datePrecision": "day",
+      "title": "州政府維持拆除計畫，預計2027年完成",
+      "detail": "賓州總務廳表示，最快2025年11月影視拍攝結束後動工，預計2027年完成全部42棟建築的拆除與整地後出售；退休開發商呼籲州長夏皮羅保留監獄改建旅館，州府未改變計畫。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Retired developer makes 11th-hour appeal to Gov. Shapiro to save former Western Penitentiary",
+          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://post-gazette.com/business/development/2025/01/03/tom-tripoli-pittsburgh-shapiro-western-pen/stories/202501030038",
+          "publishedAt": "2025-01-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-06",
+      "datePrecision": "day",
+      "title": "賓州交通廳評估再利用舊監獄用地",
+      "detail": "報導指賓州交通廳第11區已就這塊21.7英畝用地的未來用途進行初步討論；《Mayor of Kingstown》第五季也是最後一季預計2026年7月在此殺青，之後的去向仍未定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "PennDOT considers repurposing site of old Western Penitentiary",
+          "publisher": "Mon Valley Independent（TribLive）",
+          "url": "https://www.monvalleyindependent.com/2026/06/06/penndot-considers-repurposing-site-of-old-western-penitentiary/",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題與TSV（賓州、1997年、6名囚犯），判定為1997年1月匹茲堡西部監獄（Western Penitentiary／SCI Pittsburgh）6名囚犯挖地道越獄案。來源說法不一：越獄日期Pittsburgh Post-Gazette與賓州眾議院紀錄（搜尋摘要）記為1997年1月8日，Prison Legal News記為1月5日；落網時間Post-Gazette記為兩週內在德州，PLN記為三週後在休士頓；地道長度PLN記70英尺，Pittsburgh City Paper（403無法開啟）記40英尺。因此越獄與落網皆用月精度，落網時間若在2月初也可能，屬保守處理。6名逃犯姓名及其後續刑期未找到可開啟的可靠來源，故未列出。影片（2024-02-20）之後與越獄本身相關的新進展未找到，後續事件皆為監獄用地的處置。"
+}

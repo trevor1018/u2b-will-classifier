@@ -1,0 +1,144 @@
+{
+  "id": "mBmDLXgUyDc",
+  "caseName": "娜塔莉·霍洛威失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "范德斯洛特已於2023年在美國法院承認殺害娜塔莉，但因阿魯巴追訴時效已過未被起訴；2026年母親在荷蘭提告，阿魯巴檢方已將卷宗移交阿姆斯特丹檢方評估，遺體至今未尋獲。",
+  "events": [
+    {
+      "date": "2005-05-30",
+      "datePrecision": "day",
+      "title": "美國高中畢業生娜塔莉在阿魯巴失蹤",
+      "detail": "18歲的娜塔莉·霍洛威參加高中畢業旅行，與荷蘭青年喬蘭·范德斯洛特離開酒吧後失蹤。日後法官宣告她已死亡，但遺體始終未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News / Associated Press",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "范德斯洛特勒索娜塔莉家屬，並在秘魯殺人",
+      "detail": "2010年范德斯洛特在FBI誘捕行動中向娜塔莉母親索取25萬美元，聲稱可交換遺體下落，遭美國阿拉巴馬州聯邦大陪審團起訴。同年他在秘魯殺害Stephany Flores，後被判刑28年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Joran van der Sloot, suspect in Natalee Holloway disappearance, loses appeal; will be extradited Thursday",
+          "publisher": "ABC News (Good Morning America)",
+          "url": "https://www.goodmorningamerica.com/news/story/natalee-holloway-suspect-extradited-us-saturday-sources-99799720",
+          "publishedAt": "2023-06-06",
+          "lang": "en"
+        },
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News / Associated Press",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-08",
+      "datePrecision": "day",
+      "title": "秘魯將范德斯洛特暫時引渡至美國",
+      "detail": "秘魯最高法院駁回范德斯洛特的人身保護令聲請後，他於2023年6月8日自利馬被暫時引渡至美國，面對勒索與電匯詐欺罪名。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Joran van der Sloot, suspect in Natalee Holloway disappearance, loses appeal; will be extradited Thursday",
+          "publisher": "ABC News (Good Morning America)",
+          "url": "https://www.goodmorningamerica.com/news/story/natalee-holloway-suspect-extradited-us-saturday-sources-99799720",
+          "publishedAt": "2023-06-06",
+          "lang": "en"
+        },
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News / Associated Press",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-18",
+      "datePrecision": "day",
+      "title": "認罪協商中承認殺害娜塔莉，判刑20年",
+      "detail": "范德斯洛特在阿拉巴馬州伯明罕聯邦法院承認勒索及電匯詐欺罪，並供稱因娜塔莉拒絕其求歡，在海灘將她毆打致死後推入海中。他被判20年徒刑，與秘魯刑期同時執行；因阿魯巴追訴時效已過，未被以謀殺罪起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News / Associated Press",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "娜塔莉母親在荷蘭對范德斯洛特提告",
+      "detail": "2026年3月中旬，娜塔莉的母親向阿姆斯特丹檢察署提告，指控范德斯洛特涉犯謀殺及（或）故意殺人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OM Aruba draagt dossier verdwijningszaak Natalee Holloway over aan OM Amsterdam",
+          "publisher": "Openbaar Ministerie",
+          "url": "https://www.om.nl/actueel/nieuws/2026/04/02/om-aruba-draagt-dossier-verdwijningszaak-natalee-holloway-over-aan-om-amsterdam",
+          "publishedAt": "2026-04-02",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-02",
+      "datePrecision": "day",
+      "title": "阿魯巴檢方將卷宗移交阿姆斯特丹檢方",
+      "detail": "阿魯巴檢方2023年10月19日向美國司法部請求司法互助，2026年1月取得相關文件，審閱後認為目前證據不足以認定謀殺，且故意殺人罪在阿魯巴已過追訴時效。由於荷蘭的時效尚未屆滿，阿魯巴檢方將完整卷宗交給阿姆斯特丹檢方評估該告訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OM Aruba draagt dossier verdwijningszaak Natalee Holloway over aan OM Amsterdam",
+          "publisher": "Openbaar Ministerie",
+          "url": "https://www.om.nl/actueel/nieuws/2026/04/02/om-aruba-draagt-dossier-verdwijningszaak-natalee-holloway-over-aan-om-amsterdam",
+          "publishedAt": "2026-04-02",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片《Taken: Natalee Holloway》上線",
+      "detail": "以母親貝絲·霍洛威視角講述本案的三集Netflix紀錄片上線。報導指出范德斯洛特仍在秘魯服刑，2026年8月曾因遭其他受刑人死亡威脅而要求轉監。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Netflix reopens the Natalee Holloway murder case: a crime with a confession - but no conviction",
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/06/taken-natalee-holloway-netflix-true-crime-review-joran/",
+          "publishedAt": "2026-11-06",
+          "lang": "en"
+        },
+        {
+          "title": "Netflix releases trailer for documentary series on Natalee Holloway",
+          "publisher": "NL Times",
+          "url": "https://nltimes.nl/node/92583",
+          "publishedAt": "2026-10-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2020-11-17，引渡、認罪及2026年荷蘭方面的進展都在影片之後。美國司法部新聞稿（justice.gov）抓取失敗，因此改用PBS/AP報導。截至2026-12-06，沒有找到阿姆斯特丹檢方評估結果或起訴決定的報導。網路上另有小報稱范德斯洛特在獄中自殘，來源可靠性不足，未採用。2012年法官宣告死亡的確切日期未在已開啟的來源中確認，因此只寫「日後」。"
+}

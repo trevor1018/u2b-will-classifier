@@ -1,0 +1,148 @@
+{
+  "id": "d3_EAEx2S8I",
+  "caseName": "彭特里奇監獄越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "羅納德·瑞安已於1967年2月3日被處絞刑，成為澳洲最後一名被依法處決者；究竟是誰開槍打死獄警至今仍有爭議，影片發布後未見新的調查或平反進展。",
+  "events": [
+    {
+      "date": "1964-11",
+      "datePrecision": "month",
+      "title": "瑞安因搶劫再度入獄，妻子隨後訴請離婚",
+      "detail": "嗜賭的羅納德·瑞安假釋後重操舊業，1964年11月因一連串搶劫案被判刑並關進墨爾本彭特里奇監獄；妻子桃樂絲在他入獄後不久與他離婚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Ronald Ryan",
+          "publisher": "State Library Victoria（Ergo）",
+          "url": "https://ergo.slv.vic.gov.au/explore-history/rebels-outlaws/city-criminals/ronald-ryan",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1965-12-19",
+      "datePrecision": "day",
+      "title": "與獄友沃克越獄，獄警霍德森中槍身亡",
+      "detail": "1965年12月19日獄警聖誕派對當晚，瑞安與獄友彼得·沃克翻牆越獄，追捕的獄警喬治·霍德森中槍身亡。當時另一名獄警也曾開槍，各方都說只聽到一聲槍響，瑞安的步槍事後也未經檢驗是否擊發過。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ronald Ryan",
+          "publisher": "State Library Victoria（Ergo）",
+          "url": "https://ergo.slv.vic.gov.au/explore-history/rebels-outlaws/city-criminals/ronald-ryan",
+          "lang": "en"
+        },
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1966-01-05",
+      "datePrecision": "day",
+      "title": "逃亡17天後在雪梨落網",
+      "detail": "兩人逃亡期間搶劫銀行，沃克並殺害一名認出他的拖吊車司機；1966年1月5日兩人在雪梨康科德醫院外被捕，隨後引渡回墨爾本。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1966-03-30",
+      "datePrecision": "day",
+      "title": "瑞安謀殺罪成立被判死刑",
+      "detail": "陪審團審議後判沃克過失殺人、瑞安謀殺罪成立；反對死刑的法官約翰·斯塔克受強制量刑規定約束，只能判處瑞安死刑，沃克則被判12年。其後向維州最高法院、澳洲高等法院及英國樞密院上訴均遭駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Who was the last person in Australia to receive the death penalty?",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/who-was-the-last-australian-to-receive-the-death-penalty/egajjlu5e",
+          "publishedAt": "2023-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1967-02-03",
+      "datePrecision": "day",
+      "title": "瑞安被絞死，成為澳洲最後一名被處決者",
+      "detail": "維州州長博爾特內閣拒絕減刑，儘管有陪審員聯名求情與大規模抗議，瑞安仍於1967年2月3日上午8時在彭特里奇監獄被處絞刑，葬於獄中無名墓，家人不得探視。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Ronald Ryan",
+          "publisher": "State Library Victoria（Ergo）",
+          "url": "https://ergo.slv.vic.gov.au/explore-history/rebels-outlaws/city-criminals/ronald-ryan",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1975",
+      "datePrecision": "year",
+      "title": "維多利亞州廢除死刑",
+      "detail": "本案引發的反死刑輿論延續多年，維多利亞州於1975年廢除死刑，新南威爾斯州於1985年成為澳洲最後一個廢除死刑的州。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Who was the last person in Australia to receive the death penalty?",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/who-was-the-last-australian-to-receive-the-death-penalty/egajjlu5e",
+          "publishedAt": "2023-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "遺骸自監獄墓地遷出重新安葬",
+      "detail": "2007年維州政府批准將瑞安遺骸自彭特里奇監獄內墓地挖出，改葬於其前妻墓旁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Defining Moments in Australian History: Last man hanged",
+          "publisher": "Australian Geographic",
+          "url": "https://www.australiangeographic.com.au/?p=352134",
+          "publishedAt": "2024-01-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片未點名，依標題（澳洲男子為挽回妻子越獄、之後捲入另一樁疑案）與caseName比對，判定為1965年12月19日彭特里奇監獄越獄、獄警霍德森被殺而最終被絞死的羅納德·瑞安（Ronald Ryan）案；TSV的crimeYear 1967為處決年份，越獄實為1965年。關於越獄動機，維基百科稱瑞安得知妻子訴請離婚後計畫越獄，但澳洲國家博物館則把離婚放在越獄之後，Australian Geographic稱妻子在他1964年11月入獄後不久離婚，來源說法不一；國家博物館頁面（403）與ADB傳記（內容未能載入）均無法開啟，未引用。逃亡天數有17天與19天兩種說法（SLV記19天，SBS與Australian Geographic記17天）。影片（2021-07-30）之後僅找到SBS（2023）與Australian Geographic（2024）的回顧文章，無新證據、平反或其他實質進展，故noFollowupFound為true。共犯沃克2016年曾因另案再度入獄，其後動向未找到可靠報導。"
+}

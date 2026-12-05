@@ -1,0 +1,74 @@
+{
+  "id": "y1RbjwnkFSk",
+  "caseName": "山頂洞穴救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1959年受困英國德比郡峰洞（Peak Cavern）的牛津學生Neil Moss救援失敗身亡，遺體依其父意願留在洞內並封存，該處改名為「Moss Chamber」；影片發布後僅見紀念性的影音作品，無新事實。",
+  "events": [
+    {
+      "date": "1959-03-22",
+      "datePrecision": "day",
+      "title": "牛津學生Neil Moss卡在峰洞豎井中",
+      "detail": "1959年3月22日，20歲的牛津大學貝利奧爾學院哲學系學生Neil Moss隨英國洞穴學會一行8人探勘德比郡卡斯爾頓的峰洞，在距地表約1000英尺深的洞室首先下探一處未探勘的豎井，搬動石塊時軟梯被壓在身下，整個人卡在一道僅約18英寸寬的岩縫中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering Neil Moss… sixty years after the tragedy of his death in a Peak District cavern",
+          "publisher": "Mountain Rescue England and Wales",
+          "url": "https://www.mountain.rescue.org.uk/2019/03/remembering-neil-moss-sixty-years-after-the-tragedy-of-his-death-in-a-peak-district-cavern/",
+          "publishedAt": "2019-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1959-03-24",
+      "datePrecision": "day",
+      "title": "三天救援失敗，Moss因二氧化碳累積死亡",
+      "detail": "皇家空軍、皇家海軍、國家煤炭局與各地洞穴社團參與救援，但繩索屢屢斷裂，豎井內二氧化碳累積，3名救援者一度昏迷。死因調查認定Moss於3月24日凌晨3點死亡。其父要求將遺體留在原處以免再有人冒險，豎井下段以洞室地面的碎石封住，該洞室後改稱「Moss Chamber」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering Neil Moss… sixty years after the tragedy of his death in a Peak District cavern",
+          "publisher": "Mountain Rescue England and Wales",
+          "url": "https://www.mountain.rescue.org.uk/2019/03/remembering-neil-moss-sixty-years-after-the-tragedy-of-his-death-in-a-peak-district-cavern/",
+          "publishedAt": "2019-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1959-08",
+      "datePrecision": "month",
+      "title": "救援者獲頒勳章，洞穴救援制度改革",
+      "detail": "1959年8月，救援者Ron Peters獲頒喬治勳章，另有3人獲頒大英帝國勳章。這起悲劇促成洞穴救援通報與協調程序的改革，並推動德比郡洞穴救援組織重組。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering Neil Moss… sixty years after the tragedy of his death in a Peak District cavern",
+          "publisher": "Mountain Rescue England and Wales",
+          "url": "https://www.mountain.rescue.org.uk/2019/03/remembering-neil-moss-sixty-years-after-the-tragedy-of-his-death-in-a-peak-district-cavern/",
+          "publishedAt": "2019-03-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09",
+      "datePrecision": "month",
+      "title": "雪菲爾冒險影展首映Moss救援的影音故事",
+      "detail": "雪菲爾冒險影展（ShAFF）於2022年9月在雪菲爾大教堂地下室首映影音作品《The Honour Of Being Human》，改編自George Cooper於1984年刊登在《Descent》雜誌的文章，講述1959年的救援行動，之後在影展YouTube頻道公開。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Honour Of Being Human",
+          "publisher": "Sheffield Adventure Film Festival (ShAFF)",
+          "url": "https://shaff.co.uk/shaff24/honour-of-being-human",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的國家／城市（美國肯塔基州）與年份（1950）為機器誤判。影片簡介稱「上世紀五十年代」、男子卡在岩石間、受困地下305公尺（約1000英尺）、空氣稀薄，且「山頂洞穴」即Peak Cavern的直譯，比對確認為1959年英國德比郡Neil Moss事件。注意：事件以Moss死亡告終，並非成功救援。影片發布（2021-12）後另見：LADbible於2024-2026年多篇重述文章（屬娛樂性重述且無新事實，未採用）、2025年David Ward自費出版（AuthorHouse）的《Entombed》（僅見書店頁面）、2025年5月Dave Webb將2006年紀錄片上傳YouTube（YouTube不列為來源），均未列為事件。Derbyshire Times、British Pathé解說稿與Time 1959年報導頁面皆無法開啟。"
+}

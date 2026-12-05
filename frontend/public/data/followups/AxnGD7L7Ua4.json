@@ -1,0 +1,105 @@
+{
+  "id": "AxnGD7L7Ua4",
+  "caseName": "斯蒂芬·迪特里希案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已破：被害人友人 Christophe Blind 於2015年認罪，2019年1月被法院以預謀殺人（assassinat）判處20年有期徒刑；未找到上訴審或影片發布後新進展的可靠報導。",
+  "events": [
+    {
+      "date": "1994-07-05",
+      "datePrecision": "day",
+      "title": "大學生斯蒂芬·迪特里希在貝爾福附近林中遇害",
+      "detail": "1994年7月4日至5日夜間，24歲的貝爾福大學生 Stéphane Dieterich 遇害，遺體身中11刀，在貝爾福鄰近市鎮 Essert 的林中被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vesoul : le meurtrier présumé d'un étudiant jugé 25 ans après les faits",
+          "publisher": "macommune.info（AFP）",
+          "url": "https://www.macommune.info/vesoul-le-meurtrier-presume-dun-etudiant-juge-25-ans-apres-les-faits",
+          "publishedAt": "2019-01-14",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2001-10",
+      "datePrecision": "month",
+      "title": "嫌疑人獲不起訴處分",
+      "detail": "最後見到被害人的人之一、其友人 Christophe Blind 當年曾被拘留，但於2001年10月獲不起訴（non-lieu）；家屬提出抗告，最高法院於2003年維持原決定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vesoul : le meurtrier présumé d'un étudiant jugé 25 ans après les faits",
+          "publisher": "macommune.info（AFP）",
+          "url": "https://www.macommune.info/vesoul-le-meurtrier-presume-dun-etudiant-juge-25-ans-apres-les-faits",
+          "publishedAt": "2019-01-14",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "電視節目與新鑑識促成重啟調查",
+      "detail": "2013年1月，法國電視二台懸案節目《Non élucidé》播出本案並出現 Blind 的模糊照片，有昔日學生認出他並提供線索；同年未曾檢驗的證物以新技術分析，2月指派預審法官，在追訴時效屆滿前數個月重啟調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "« Non élucidé » permet de résoudre une enquête sur un meurtre",
+          "publisher": "Puremédias (ozap.com)",
+          "url": "https://www.ozap.com/actu/-non-elucide-permet-de-resoudre-une-enquete-sur-un-meurtre/485787",
+          "publishedAt": "2015-12-17",
+          "lang": "fr"
+        },
+        {
+          "title": "Vesoul : le meurtrier présumé d'un étudiant jugé 25 ans après les faits",
+          "publisher": "macommune.info（AFP）",
+          "url": "https://www.macommune.info/vesoul-le-meurtrier-presume-dun-etudiant-juge-25-ans-apres-les-faits",
+          "publishedAt": "2019-01-14",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-15",
+      "datePrecision": "day",
+      "title": "案發21年後嫌疑人認罪",
+      "detail": "調查人員於2015年12月15日傳喚 Christophe Blind，他在拘留期間承認犯案，被控謀殺並收押，其後罪名改為預謀殺人。動機說法不一：辯方主張案情涉及性侵犯，家屬則懷疑是金錢糾紛；2015年另有報導引述消息稱動機屬「感情因素」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "« Non élucidé » permet de résoudre une enquête sur un meurtre",
+          "publisher": "Puremédias (ozap.com)",
+          "url": "https://www.ozap.com/actu/-non-elucide-permet-de-resoudre-une-enquete-sur-un-meurtre/485787",
+          "publishedAt": "2015-12-17",
+          "lang": "fr"
+        },
+        {
+          "title": "Vesoul : le meurtrier présumé d'un étudiant jugé 25 ans après les faits",
+          "publisher": "macommune.info（AFP）",
+          "url": "https://www.macommune.info/vesoul-le-meurtrier-presume-dun-etudiant-juge-25-ans-apres-les-faits",
+          "publishedAt": "2019-01-14",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-18",
+      "datePrecision": "day",
+      "title": "重罪法院判處20年徒刑",
+      "detail": "在 Vesoul 開庭的貝爾福地區重罪法院經不到四小時評議，以預謀殺人罪判處49歲的 Blind 20年有期徒刑，與檢方求刑相同；辯護律師稱刑期「相當重」，保留上訴權利。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Dieterich : 20 ans de réclusion criminelle pour Christophe Blind",
+          "publisher": "macommune.info（AFP）",
+          "url": "https://www.macommune.info/affaire-dieterich-25-ans-de-reclusion-criminelle-pour-christophe-blind",
+          "publishedAt": "2019-01-18",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV機器擷取的城市（里昂）與年份（1986）有誤：實際案發地在貝爾福地區的 Essert，時間是1994年；1994年加21年即2015年認罪，與影片標題「21年後冷案告破」相符。macommune.info 的報導來自法新社（AFP）稿件。法文搜尋未找到上訴審（例如貝桑松或第戎重罪上訴法院）的報導，無法確認是否上訴；影片（2022-09-20）發布後也未找到任何可靠新報導。部分報導把被害人姓氏拼作 Dietrich。"
+}

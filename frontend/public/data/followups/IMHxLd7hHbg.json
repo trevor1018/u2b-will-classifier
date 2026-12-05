@@ -1,0 +1,130 @@
+{
+  "id": "IMHxLd7hHbg",
+  "caseName": "印度裔夫妻南非蜜月謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "安妮·德瓦尼（Anni Dewani）遇害案中，丈夫施里恩·德瓦尼（Shrien Dewani）已於2014年被判無罪；計程車司機宗戈（Zola Tongo）於2022年6月假釋出獄，開槍者夸貝（Mziwamadoda Qwabe）仍在服25年刑期；2025年英國Prime Video宣布推出本案新紀錄片。",
+  "events": [
+    {
+      "date": "2010-11",
+      "datePrecision": "month",
+      "title": "新娘安妮·德瓦尼在開普敦蜜月期間遇害",
+      "detail": "婚後約兩週，瑞典籍印度裔新娘安妮·德瓦尼與英國籍丈夫施里恩在南非開普敦度蜜月時，所搭計程車在古古雷圖（Gugulethu）遭劫持，安妮頸後中槍身亡，遺體在棄置的車內被發現；警方起初將案件當作搶劫處理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "South African guilty of honeymoon killing",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2012/8/8/south-african-guilty-of-honeymoon-killing",
+          "publishedAt": "2012-08-08",
+          "lang": "en"
+        },
+        {
+          "title": "The Anni Dewani murder: Ten years later",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2020-11-14-the-anni-dewani-murder-ten-years-later/",
+          "publishedAt": "2020-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-08",
+      "datePrecision": "day",
+      "title": "槍手夸貝認罪，判刑25年",
+      "detail": "夸貝（Mziwamadoda Qwabe）承認綁架、搶劫、謀殺與非法持槍，依認罪協議被判25年，並須出庭指證包括施里恩在內的其他被告。計程車司機宗戈此前已認罪，被判18年，並證稱施里恩出錢要他安排把殺人偽裝成劫車。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "South African guilty of honeymoon killing",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2012/8/8/south-african-guilty-of-honeymoon-killing",
+          "publishedAt": "2012-08-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-08",
+      "datePrecision": "day",
+      "title": "施里恩·德瓦尼被判謀殺罪不成立",
+      "detail": "施里恩被引渡回南非受審，開普敦高等法院法官Jeanette Traverso在控方舉證結束後，以控方證人證詞不可靠為由判他無罪，施里恩無須出庭答辯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Shrien Dewani Acquitted in South Africa Honeymoon Murder of Wife Anni",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/world/shrien-dewani-acquitted-south-africa-honeymoon-murder-wife-anni-n263701",
+          "publishedAt": "2014-12-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "宗戈假釋在最後一刻被撤銷",
+      "detail": "宗戈服完一半刑期後原定2020年假釋，但因安妮家屬反對，假釋在最後一刻被撤銷，他繼續在Malmesbury監獄服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Anni Dewani murder: Ten years later",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2020-11-14-the-anni-dewani-murder-ten-years-later/",
+          "publishedAt": "2020-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-18",
+      "datePrecision": "day",
+      "title": "假釋委員會批准宗戈假釋",
+      "detail": "假釋委員會以宗戈表現良好、參加憤怒管理與修復式正義等課程為由批准假釋，假釋期至2028年6月6日，並禁止他接觸被害人家屬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Anni Dewani's murderer Zola Tongo granted parole",
+          "publisher": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/amp/news/south-africa/2022-03-18-anni-dewanis-murderer-zola-tongo-granted-parole/",
+          "publishedAt": "2022-03-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-21",
+      "datePrecision": "day",
+      "title": "宗戈假釋出獄，安妮父親譴責",
+      "detail": "宗戈於2022年6月21日起假釋出獄，須接受居家監禁與12個月監控並接受心理治療。安妮的父親維諾德·辛多查批評他只服了一半刑期，而且從未說出真相。報導同時指出夸貝仍在服25年刑期，另一名被告姆格尼（Xolile Mngeni）已於2014年10月在獄中因癌症去世。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Anni Dewani's father condemns early release of one of her killers",
+          "publisher": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2022-06-23-anni-dewanis-father-condemns-early-release-of-one-of-her-killers",
+          "publishedAt": "2022-06-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-01",
+      "datePrecision": "day",
+      "title": "英國Prime Video宣布推出本案新紀錄片",
+      "detail": "All3Media宣布與英國Prime Video合作，推出Story Films製作的紀錄片《The Honeymoon Murder: Who Killed Anni Dewani?》，收錄安妮家屬與施里恩辯護律師的訪談及監視器、警訊、庭審資料，預定於當年稍後在英國與愛爾蘭上線。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "All3Media partnered with Prime Video in the UK and Ireland on a true crime package from Story Films",
+          "publisher": "Señal News",
+          "url": "https://senalnews.com/en/content/all3media-partnered-with-prime-video-in-the-uk-and-ireland-on-a-true-crime-package-from-story-films",
+          "publishedAt": "2025-07-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV寫的「約翰內斯堡」有誤，案發地在開普敦。案發日期普遍報導為2010年11月13日晚間，但已開啟的來源沒有明寫日期（Daily Maverick只在照片說明提到2014年11月13日的四週年紀念），故只標到月份。遺體發現地點說法不一：Al Jazeera寫古古雷圖，Daily Maverick寫隔天早上在卡雅利沙（Khayelitsha）街上的車內尋獲。開槍者是誰也有出入：Daily Maverick寫夸貝，部分報導則說是姆格尼。Daily Maverick 2022年報導寫宗戈「2014年12月」被判18年，與其他報導（2010年即認罪判刑）不符，可能是誤植，未採用此日期。宗戈假釋獲准（2022-03-18）早於影片發布（2022-05-10），出獄（2022-06-21）在影片之後。2025年紀錄片：非可靠來源的串流指南稱2025-11-16在英國上線，但沒有找到可靠來源確認實際上線日期，因此事件只寫2025-07-01的宣布。未找到夸貝假釋或施里恩近況的可靠新報導。News24、IOL、Advanced Television等頁面無法抓取。"
+}

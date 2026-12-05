@@ -1,0 +1,153 @@
+{
+  "id": "lxPiAvm4VIA",
+  "caseName": "貝恩家庭滅門案（下）",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "大衛·貝恩（David Bain）已於2009年重審獲判五項謀殺罪全部無罪，2016年政府拒絕冤獄賠償，改發92.5萬紐元特惠金作為最終和解；他已改名在懷卡托地區生活，案件在法律上已終結，但真相仍有爭議。",
+  "events": [
+    {
+      "date": "1994-06-20",
+      "datePrecision": "day",
+      "title": "達尼丁貝恩家五人遭槍殺",
+      "detail": "1994年6月20日，紐西蘭達尼丁 Every Street 65號貝恩家中，父親 Robin、母親 Margaret 及三名子女 Arawa、Laniet、Stephen 共五人被發現遭槍殺，長子大衛·貝恩是唯一倖存者；他於6月24日被控五項謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of David Bain's case",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/309979/a-timeline-of-david-bain's-case",
+          "publishedAt": "2016-08-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995-05-29",
+      "datePrecision": "day",
+      "title": "一審五項謀殺罪成立",
+      "detail": "經達尼丁高等法院18天審訊，大衛·貝恩被裁定五項謀殺罪成立，同年6月21日被判終身監禁，最低刑期16年；其後上訴及申請樞密院上訴許可均被駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of David Bain's case",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/309979/a-timeline-of-david-bain's-case",
+          "publishedAt": "2016-08-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-05-10",
+      "datePrecision": "day",
+      "title": "英國樞密院撤銷定罪、下令重審",
+      "detail": "樞密院認定本案出現「重大司法不公」，撤銷全部定罪並下令重審；貝恩於5月15日獲准保釋出獄，6月21日副檢察總長宣布將重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of David Bain's case",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/309979/a-timeline-of-david-bain's-case",
+          "publishedAt": "2016-08-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-05",
+      "datePrecision": "day",
+      "title": "重審判決五項謀殺罪全部無罪",
+      "detail": "經約三個月的重審，陪審團裁定大衛·貝恩五項謀殺罪名全部不成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of David Bain's case",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/309979/a-timeline-of-david-bain's-case",
+          "publishedAt": "2016-08-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-08-02",
+      "datePrecision": "day",
+      "title": "冤獄賠償被拒，改發特惠金和解",
+      "detail": "前澳洲高等法院法官 Ian Callinan 的報告認為貝恩未能以「相對可能性」證明自己無辜，政府據此拒絕冤獄賠償，改以92.5萬紐元特惠金作為雙方同意的最終和解，結束他自2010年起的賠償申請。此前2012年 Ian Binnie 的報告曾認定他「相對可能」無辜，但遭同儕審查指出錯誤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A timeline of David Bain's case",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/309979/a-timeline-of-david-bain's-case",
+          "publishedAt": "2016-08-02",
+          "lang": "en"
+        },
+        {
+          "title": "Bain family murders: 30 years on, case continues to grip the public",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/519710/bain-family-murders-30-years-on-case-continues-to-grip-the-public",
+          "publishedAt": "2024-06-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-11-01",
+      "datePrecision": "day",
+      "title": "TVNZ 改編劇《Black Hands》首播",
+      "detail": "由紐西蘭 NZ On Air 資助、以受害者與被告視角重現案發前歲月的五集電視劇《Black Hands》於TVNZ1首播（2020年3月已宣布開拍），Joel Tobeck 飾演 Robin Bain、Richard Crouchley 飾演大衛·貝恩。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "David Bain case to be made into TV series",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/411230/david-bain-case-to-be-made-into-tv-series",
+          "publishedAt": "2020-03-08",
+          "lang": "en"
+        },
+        {
+          "title": "Review: Black Hands shines very little light on the Bain family murders",
+          "publisher": "The Spinoff",
+          "url": "https://thespinoff.co.nz/culture/01-11-2020/review-black-hands-shines-very-little-light-on-the-bain-family-murders",
+          "publishedAt": "2020-11-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-17",
+      "datePrecision": "day",
+      "title": "案發30週年：貝恩已改名低調生活",
+      "detail": "RNZ 30週年報導指出，貝恩如今改名 William Davies，據報居住在懷卡托的劍橋鎮（Cambridge）；友人 Joe Karam 等表示他希望把案件拋諸腦後。報導並提到整場爭議花費納稅人近700萬紐元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bain family murders: 30 years on, case continues to grip the public",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/national/519710/bain-family-murders-30-years-on-case-continues-to-grip-the-public",
+          "publishedAt": "2024-06-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-17",
+      "datePrecision": "day",
+      "title": "新聞評議會裁定《紐西蘭先驅報》報導其子女違規",
+      "detail": "貝恩透過律師投訴《紐西蘭先驅報》2024年6月20日的30週年報導；紐西蘭新聞評議會裁定，報導點名其一名子女及子女出生年份違反兒童保護原則，但報導他所用姓名、居住地區等並未侵犯隱私。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "NZ Media Council upholds complaint about NZ Herald reporting name of David Bain's child",
+          "publisher": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/waikato-news/news/nz-media-council-upholds-complaint-about-nz-herald-reporting-name-of-david-bains-child/WG3JVSNDTRBIXEZKE6CHUN2Y4U",
+          "publishedAt": "2024-11-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片（2019-12-19）為上下集中的下集，主題為審判。影片發布後沒有新的司法程序；後續進展為2020年TVNZ改編劇、2024年30週年報導及新聞評議會裁決。Media Council 裁決日期未見於報導，此處以《紐西蘭先驅報》報導日期2024-11-17記錄。依兒童保護原則，未記錄其子女任何資訊。"
+}

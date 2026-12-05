@@ -1,0 +1,98 @@
+{
+  "id": "j1kCvmfm2e4",
+  "caseName": "女子在教堂遭遇不測案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "健身教練Missy Bevers 2016年在德州米德洛錫安Creekside Church of Christ遇害，案發滿十年仍無人被捕、兇手身分未明；米德洛錫安警方2026年4月表示案件仍在積極偵辦，不視為懸案。",
+  "events": [
+    {
+      "date": "2016-04-18",
+      "datePrecision": "day",
+      "title": "健身教練Missy Bevers在教堂內遇害",
+      "detail": "45歲、育有三名子女的健身教練Terri \"Missy\" Bevers於4月18日凌晨4點多抵達米德洛錫安Creekside Church of Christ準備晨間健身課，約5點被學員發現已無反應，當場宣告死亡。現場有玻璃破碎與強行闖入跡象；監視器拍到一名身穿仿警察戰術裝備的人在她之前進入建物並撬門。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Homicide Investigation Under Way After Woman Found Dead Inside Midlothian Church",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.nbcdfw.com/news/local/homicide-investigation-under-way-after-woman-found-dead-inside-midlothian-church/2012753/",
+          "publishedAt": "2016-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-04-22",
+      "datePrecision": "day",
+      "title": "警方公開更長的監視器影片",
+      "detail": "警方公開較長的室內監視器片段：身穿黑色戰術裝備的關係人在教堂走廊行走並揮動疑似大鐵鎚。警方起初稱對方為男性，後改口無法確定性別，並呼籲民眾留意此人的特殊走路姿態。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Midlothian Police Release More Surveillance Footage in Bevers Slaying",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.nbcdfw.com/news/local/midlothian-police-to-reveal-unreleased-surveillance-footage-in-bevers-murder-investigation/2101943/",
+          "publishedAt": "2016-04-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-28",
+      "datePrecision": "day",
+      "title": "五週年後懸賞金提高至15萬美元",
+      "detail": "案發五週年後，在兩位Podcast主持人奔走下，懸賞金由4萬美元提高到15萬美元；警方表示仍在積極偵辦，並指派專責調查員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Reward increases to $150,000 dollars in Missy Bevers murder case",
+          "publisher": "KRLD (Audacy)",
+          "url": "https://www.audacy.com/krld/news/local/reward-increases-to-usd150-000-dollars-in-missy-bevers-murder",
+          "publishedAt": "2021-04-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-18",
+      "datePrecision": "day",
+      "title": "六週年仍無嫌犯，步態分析仍無突破",
+      "detail": "NBC 5報導案發六年仍無人被捕、也未確認嫌犯。法醫足科專家Michael Nirenberg比對監視器人物與調查人員提供的影片，認為大多不同，只有一人走路相似。警方表示幾乎每天仍有線索湧入、正追查新線索；Ellis郡犯罪舉報專線維持15萬美元懸賞，Podcast主持人也募款刊登看板廣告。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Who Murdered Missy Bevers? Six Years After Killing, the Question Remains Unanswered",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.nbcdfw.com/news/local/who-murdered-missy-bevers-six-years-after-killing-the-question-remains-unanswered/2943550/",
+          "publishedAt": "2022-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-15",
+      "datePrecision": "day",
+      "title": "十週年：警方稱案件仍在積極偵辦",
+      "detail": "CBS Texas報導案發滿十年兇手仍逍遙法外。米德洛錫安警方表示案件仍在積極偵辦、不視為懸案，過去一年審閱逾百條州內外線索，並否認曾拒絕其他機關協助；監視器人物身高約5呎2吋至5呎7吋，現場未取走任何財物，連婚戒都還在。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A decade after \"Missy\" Bevers was found dead in a North Texas church, her killer remains at large",
+          "publisher": "CBS Texas",
+          "url": "https://www.cbsnews.com/texas/news/terri-missy-bevers-murder-investigation-midlothian-tx-4-15-2026/",
+          "publishedAt": "2026-04-15",
+          "lang": "en"
+        },
+        {
+          "title": "Who Killed Fitness Influencer Missy Bevers?",
+          "publisher": "A&E (aetv.com)",
+          "url": "https://www.aetv.com/articles/missy-bevers-unsolved-murder-april-2016",
+          "publishedAt": "2026-07-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的crimeYear（2015）有誤，案發日期為2016-04-18。影片發布於2021-05-14；2021年4月的懸賞提高在影片之前。嫌犯身高描述不一：KRLD（2021）稱約5呎8吋，CBS Texas（2026）稱約5呎2吋至5呎7吋。維基百科寫2026年警方稱有未具名的關係人（persons of interest），但開啟CBS Texas與A&E原文都沒有這個說法（A&E只寫警方稱沒有人被完全排除），故未採用。2023年6月附近停車場可疑車輛駕駛仍未查明的說法也未能找到可開啟的來源。本工作階段WebSearch額度用盡，以上影片後資料是循維基百科引用連結逐一開啟查證，可能漏掉其他報導。"
+}

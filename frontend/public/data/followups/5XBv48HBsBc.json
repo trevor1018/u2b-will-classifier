@@ -1,0 +1,176 @@
+{
+  "id": "5XBv48HBsBc",
+  "caseName": "女子騎車玉米地失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手James Worley於2018年被判死刑，俄亥俄州最高法院2021年維持原判；原訂2025年5月的處決因州法院暫緩令未執行，2026年3月其定罪後救濟聲請被駁回，目前仍在死囚牢房，尚無新的處決日期。",
+  "events": [
+    {
+      "date": "2016-07-19",
+      "datePrecision": "day",
+      "title": "大學生Sierah Joughin騎單車回家途中失蹤",
+      "detail": "20歲的托雷多大學學生Sierah Joughin於2016年7月19日傍晚與男友在俄亥俄州Metamora附近騎單車後各自返家，之後下落不明。家人當晚報案，她的單車隨後在富爾頓縣鄉間道路旁的玉米田中被發現，周圍玉米有遭踩踏痕跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Sierah Joughin, Who Vanished While Riding Bike, Found",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/dateline/body-sierah-joughin-who-vanished-while-riding-bike-found-n615456",
+          "publishedAt": "2016-07-23",
+          "lang": "en"
+        },
+        {
+          "title": "Arrest made in Ohio college student's disappearance",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/us/arrest-made-in-ohio-college-students-disappearance",
+          "publishedAt": "2016-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-07-22",
+      "datePrecision": "day",
+      "title": "James Worley被捕，遺體尋獲",
+      "detail": "富爾頓縣警長宣布以綁架罪名逮捕57歲的Delta居民James Worley；同日傍晚，警方在County Road 7旁尋獲疑似Joughin的遺體。Worley曾於1990年因綁架一名騎單車的女子被定罪，該女子負傷逃脫，他於1993年假釋出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest made in Ohio college student's disappearance",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/us/arrest-made-in-ohio-college-students-disappearance",
+          "publishedAt": "2016-07-23",
+          "lang": "en"
+        },
+        {
+          "title": "Body of Sierah Joughin, Who Vanished While Riding Bike, Found",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/dateline/body-sierah-joughin-who-vanished-while-riding-bike-found-n615456",
+          "publishedAt": "2016-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-18",
+      "datePrecision": "day",
+      "title": "Worley被判死刑",
+      "detail": "陪審團於2018年3月判定Worley殺害Joughin等罪名成立並建議死刑，富爾頓縣法官於4月18日採納、判處死刑。1990年遭他襲擊的女子也曾出庭作證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man convicted of killing Ohio student gets death sentence",
+          "publisher": "KSL.com (Associated Press)",
+          "url": "https://www.ksl.com/article/news/us/man-convicted-of-killing-ohio-student-gets-death-sentence/46302867",
+          "publishedAt": "2018-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-19",
+      "datePrecision": "day",
+      "title": "州長簽署「Sierah法案」建立暴力犯登記制度",
+      "detail": "俄亥俄州州長Kasich簽署參議院第231號法案「Sierah's Law」，建立暴力犯登記資料庫，民眾可向地方警長辦公室查詢附近暴力犯的姓名、照片、罪行與住址。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kasich signs Sierah's Law, 30 others; vetoes 'Stand Your Ground' bill",
+          "publisher": "WTOL 11",
+          "url": "https://www.wtol.com/article/news/local/kasich-signs-sierahs-law-30-others-vetoes-stand-your-ground-bill/512-90ee1f69-dfe9-4878-9ba1-ef677a048bc4",
+          "publishedAt": "2018-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-01",
+      "datePrecision": "day",
+      "title": "俄亥俄州最高法院維持死刑判決",
+      "detail": "俄亥俄州最高法院駁回Worley的上訴，維持其定罪與死刑，並訂於2025年5月20日執行死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ohio Supreme Court upholds James Worley's death sentence for Sierah Joughin murder",
+          "publisher": "WTOL 11",
+          "url": "https://wtol.com/article/news/crime/ohio-supreme-court-upholds-james-worley-death-sentence-sierah-joughin/512-27e9721c-7e33-4943-a517-557abac4be41",
+          "publishedAt": "2021-07-01",
+          "lang": "en"
+        },
+        {
+          "title": "Death Penalty Affirmed for James Worley in Fulton County Murder from 2016",
+          "publisher": "103.1 WNDH (iHeartMedia)",
+          "url": "https://1031wndh.iheart.com/content/2021-07-01-death-penalty-affirmed-for-james-worley-in-fulton-county-murder-from-2016",
+          "publishedAt": "2021-07-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-30",
+      "datePrecision": "day",
+      "title": "州最高法院暫緩執行死刑",
+      "detail": "俄亥俄州最高法院因Worley仍在進行後續上訴程序，將其死刑執行暫緩；報導指這在死囚用盡救濟途徑的過程中屬常態。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ohio Supreme Court puts James Worley's execution on hold",
+          "publisher": "WTOL 11",
+          "url": "https://wtol.com/article/news/crime/ohio-supreme-court-james-worleys-execution-on-hold/512-1c01e7e5-4aa1-489e-b046-225b1cde84e1",
+          "publishedAt": "2021-09-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-14",
+      "datePrecision": "day",
+      "title": "州最高法院再次駁回Worley的請求",
+      "detail": "俄亥俄州最高法院再度駁回Worley的上訴請求，他仍留在死囚牢房，並仍可向聯邦法院提出救濟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "James Worley's appeal denied by Ohio Supreme Court",
+          "publisher": "WTOL 11",
+          "url": "https://wtol.com/article/news/crime/james-worleys-appeal-denied-ohio-supreme-court/512-edfe9fed-9188-429c-b805-0e89ee2fa991",
+          "publishedAt": "2021-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-20",
+      "datePrecision": "day",
+      "title": "原訂處決日未執行，暫緩令仍有效",
+      "detail": "原訂2025年5月20日的死刑未執行，因2021年9月的暫緩令在州層級定罪後救濟程序結束前持續有效，且尚未訂出新日期。俄亥俄州自2018年以來未再執行死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Worley Execution Delayed Amid Ongoing Legal Proceedings",
+          "publisher": "The Village Reporter",
+          "url": "https://thevillagereporter.com/worley-execution-delayed-amid-ongoing-legal-proceedings/",
+          "publishedAt": "2025-05-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-26",
+      "datePrecision": "day",
+      "title": "法院駁回Worley的定罪後救濟聲請",
+      "detail": "富爾頓縣普通訴訟法院代理法官Janet R. Burnside駁回Worley第三次修正的定罪後救濟聲請。辯方主張原審律師在鑑識與DNA檢驗方面失職，但法院認為未提出足夠新證據，許多主張也因早可提出而遭排除。Worley仍在死囚牢房，尚無處決日期。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge Dismisses New Bid To Overturn Worley Conviction",
+          "publisher": "The Village Reporter",
+          "url": "https://thevillagereporter.com/judge-dismisses-new-bid-to-overturn-worley-conviction/",
+          "publishedAt": "2026-03-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的州別（愛荷華州）有誤。依影片簡介（女子回家途中失蹤、單車在玉米田被發現、目擊者記下可疑車輛車牌、三天破案）比對，確認為2016年俄亥俄州富爾頓縣Sierah Joughin綁架謀殺案。目擊者記下車牌一事見於維基百科（稱目擊者看到一輛超速的廂型車並提供車牌），但未在可開啟的新聞來源中核實，故未寫入事件。逮捕日：Fox/AP稱7月22日（週五）；NBC稱「本週稍早」被捕，兩者略有出入，採AP。2021-12-14的WTOL報導只說最高法院「駁回上訴」，搜尋摘要稱是駁回重開上訴（application to reopen）的聲請，未能開啟判決原文確認。2026-03-26裁定的報導未載年份，依刊出日期（2026-03-31）推定為2026年；報導未提是否再上訴。"
+}
