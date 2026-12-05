@@ -1,0 +1,201 @@
+{
+  "id": "-bPhTgz6YD0",
+  "caseName": "七名囚犯越獄案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「德州七人幫」中一人自殺、四人已處決；藍迪·哈普林（Randy Halprin）因原審法官反猶偏見獲准重審，重審訂於 2027 年 4 月 5 日；派翠克·墨菲（Patrick Murphy）據 2026 年 11 月報導排定於 2027 年 4 月 7 日執行死刑。",
+  "events": [
+    {
+      "date": "2000-12-13",
+      "datePrecision": "day",
+      "title": "七名囚犯從康納利監獄越獄",
+      "detail": "七名重刑犯在德州凱內迪附近的康納利監獄（Connally Unit）制伏維修工場的平民員工與獄方人員，奪取衣物、一輛小貨車與 16 把槍械後逃離。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Texas 7' Chronology",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/texas-7-chronology",
+          "publishedAt": "2001-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Texas Seven prison break",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/december-13/texas-seven-prison-break",
+          "publishedAt": "2009-11-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-12-24",
+      "datePrecision": "day",
+      "title": "搶劫運動用品店，殺害警員",
+      "detail": "逃犯在達拉斯附近厄文市搶劫運動用品店，前來處理的警員奧布里·霍金斯（Aubrey Hawkins）身中 11 槍並遭車輾斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Texas 7' Chronology",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/texas-7-chronology",
+          "publishedAt": "2001-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-01-11",
+      "datePrecision": "day",
+      "title": "官方檢討指獄方錯失防範機會",
+      "detail": "德州刑事司法委員會的檢討報告指出，獄方忽視火警警報、未通報無人看管的囚犯、未要求出示適當身分證明等，錯失阻止越獄的機會；典獄長隨後遭降職。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Texas 7' Chronology",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/texas-7-chronology",
+          "publishedAt": "2001-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-01-22",
+      "datePrecision": "day",
+      "title": "科羅拉多落網，一人自殺",
+      "detail": "觀眾看到《America's Most Wanted》節目後報案，警方在科羅拉多州伍德蘭帕克逮捕首腦喬治·里瓦斯等四人，一人（拉里·哈珀）自殺；剩餘兩人於 1 月 24 日在科羅拉多泉投降。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Texas 7' Chronology",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/texas-7-chronology",
+          "publishedAt": "2001-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Texas Seven prison break",
+          "publisher": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/december-13/texas-seven-prison-break",
+          "publishedAt": "2009-11-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-28",
+      "datePrecision": "day",
+      "title": "最高法院暫停墨菲死刑",
+      "detail": "美國最高法院以德州不准佛教靈性顧問進入行刑室、涉及宗教歧視為由，在預定行刑時間後約兩小時暫停墨菲的死刑；墨菲主張搶案中他僅負責把風、未開槍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Texas 7' prison-break gang member gets execution reprieve",
+          "publisher": "CBS Austin (AP)",
+          "url": "https://cbsaustin.com/news/local/supreme-court-blocks-execution-of-texas-inmate",
+          "publishedAt": "2019-03-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12",
+      "datePrecision": "month",
+      "title": "法官認定原審法官有反猶偏見",
+      "detail": "州地區法官萊拉·梅斯裁定，當年審理哈普林案的法官維克斯·坎寧安未能（或無法）克制其反猶偏見，曾以歧視性稱呼指稱哈普林等人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Texas' highest criminal court orders new trial for death row inmate over judge's alleged antisemitic bias",
+          "publisher": "The Texas Tribune (AP)",
+          "url": "https://www.texastribune.org/2024/11/06/texas-7-death-row-randy-halprin-new-trial/",
+          "publishedAt": "2024-11-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-16",
+      "datePrecision": "day",
+      "title": "死囚墨菲受訪表示悔恨",
+      "detail": "仍在死囚牢房的墨菲接受 KSAT 專訪，表示每天都後悔越獄；當時他尚未被排定新的行刑日期。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'I regret it every day': One of the last remaining members of the Texas 7 talks prison escape, pending execution",
+          "publisher": "KSAT 12",
+          "url": "https://www.ksat.com/news/local/2023/11/16/i-regret-it-every-day-one-of-the-last-remaining-members-of-the-texas-7-talks-prison-escape-pending-execution/",
+          "publishedAt": "2023-11-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-06",
+      "datePrecision": "day",
+      "title": "哈普林定罪遭撤銷、獲准重審",
+      "detail": "德州刑事上訴法院以 6 比 3 撤銷哈普林的死刑定罪並下令重審，認定原審法官因其猶太人身分而存有偏見。報導指出七人中一人自殺、四人已被處決，僅剩墨菲待決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Texas' highest criminal court orders new trial for death row inmate over judge's alleged antisemitic bias",
+          "publisher": "The Texas Tribune (AP)",
+          "url": "https://www.texastribune.org/2024/11/06/texas-7-death-row-randy-halprin-new-trial/",
+          "publishedAt": "2024-11-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-03",
+      "datePrecision": "day",
+      "title": "哈普林重審日期訂為 2027 年 4 月",
+      "detail": "達拉斯郡法官梅斯將哈普林重審日期訂於 2027 年 4 月 5 日；檢方要求取消一名辯護律師資格的聲請遭駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Retrial date set for Texas 7 member accused of murdering Irving police officer in 2000",
+          "publisher": "FOX 4 Dallas-Fort Worth",
+          "url": "https://www.fox4news.com/news/randy-halprin-texas-7-retrial-date-set",
+          "publishedAt": "2025-10-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "datePrecision": "day",
+      "title": "哈普林重審前狀態聽證",
+      "detail": "哈普林出席重審前的狀態聽證，控辯雙方就證據開示訂出期限；達拉斯郡檢察官辦公室尚未決定是否再次求處死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Texas 7 escapee Randy Halprin marries ahead of new Dallas trial",
+          "publisher": "FOX 4 Dallas-Fort Worth",
+          "url": "https://www.fox4news.com/news/texas-7-escapee-randy-halprin-marries-ahead-new-dallas-trial",
+          "publishedAt": "2026-08-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11",
+      "datePrecision": "month",
+      "title": "墨菲排定 2027 年 4 月 7 日行刑",
+      "detail": "FOX 報導所附的德州 2027 年預定死刑名單列出墨菲於 2027 年 4 月 7 日執行，並指他在搶案中負責把風、未開槍，係依「共犯法則」被判死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Texas man put to death for decapitating his three children",
+          "publisher": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/texas-man-who-decapitated-his-three-children-set-be-executed-thursday",
+          "publishedAt": "2026-11-09",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（七名囚犯、從監獄大門離開）、crimeYear 2000 判定為 2000 年 12 月德州「Texas Seven」越獄案；TSV 的城市「雷克斯堡」與本案無關（越獄地點為德州凱內迪，落網地點為科羅拉多州），疑為分類器錯誤。各來源對越獄經過細節（是否經後門崗哨、使用何種車輛）描述不一，未找到可靠來源證實「警衛揮手告別」的情節。墨菲行刑日期的設定時間與裁定法官未能查證，僅見 2026 年 11 月報導所附的排程名單。FOX 4 於 2026-08 的報導稱哈普林「現年 47 歲」，與 2024 年報導相同，年齡數字可能未更新。"
+}

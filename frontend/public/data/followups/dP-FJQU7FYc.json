@@ -1,0 +1,114 @@
+{
+  "id": "dP-FJQU7FYc",
+  "caseName": "東京十字焦屍事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "共7人被以殺人罪起訴；居中傳達指示的佐佐木光、平山綾拳於2026年7月一審各被判有期徒刑30年，被視為主謀的關根誠端及被害人長女寶島真奈美、實行犯若山耀人、姜光紀等人的審判結果截至調查時尚未查得。",
+  "events": [
+    {
+      "date": "2024-04-16",
+      "datePrecision": "day",
+      "title": "上野餐飲業夫婦遇害，遺體在那須町被焚燒",
+      "detail": "據起訴內容，經營東京上野餐廳的寶島龍太郎（55歲）與妻子幸子（56歲）於4月15日深夜至16日遭下安眠藥後在品川區被勒斃、以鐵鎚毆打致死，遺體被運至栃木縣那須町淋上汽油焚燒，於16日清晨被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "夫婦殺害、2被告に無期懲役求刑　検察「落ち度ない人の命奪った」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD303940Q6A630C2000000/",
+          "publishedAt": "2026-06-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-30",
+      "datePrecision": "day",
+      "title": "前童星若山耀人等人落網",
+      "detail": "警視廳以損壞屍體嫌疑逮捕曾演出NHK大河劇《軍師官兵衛》童年官兵衛的前童星若山耀人（20歲）與韓國籍姜光紀（20歲），若山於4月30日深夜在千葉市友人住處被找到。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "栃木2遺体事件で元俳優「キラト」を逮捕　知人宅に潜伏　NHK大河「軍師官兵衛」に出演",
+          "publisher": "東京スポーツ",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/300879?page=1",
+          "publishedAt": "2024-05-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-07",
+      "datePrecision": "day",
+      "title": "第6名嫌犯被捕",
+      "detail": "警視廳與栃木縣警聯合搜查本部逮捕36歲不動產業者前田亮，為本案第6名被捕者；此前關根誠端、佐佐木光、平山綾拳、若山耀人及姜光紀已因損壞屍體嫌疑被捕，警方認為關根策劃整起犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "6th person arrested over burned bodies found in eastern Japan",
+          "publisher": "Arab News Japan",
+          "url": "https://www.arabnews.jp/en/japan/article_120779",
+          "publishedAt": "2024-05-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-18",
+      "datePrecision": "day",
+      "title": "包括被害人長女在內7人以殺人罪起訴",
+      "detail": "東京地檢以殺人罪起訴7人，包括被害人長女寶島真奈美、其同居男友兼主謀關根誠端，以及前童星若山耀人與姜光紀等人；起訴指7人共謀讓夫婦喝下摻安眠藥的飲料後加以殺害。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "《宝島夫妻殺害事件》「逮捕時は女性3人に囲まれて…」韓流イケメン実行犯・姜光紀21歳が捨てた「野球」と愛した「金、女、酒」【7人を殺人罪で起訴】",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/72191",
+          "publishedAt": "2024-07-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "datePrecision": "day",
+      "title": "檢方對兩名仲介角色求處無期徒刑",
+      "detail": "東京地方法院裁判員審判中，檢方對佐佐木光（30歲）與平山綾拳（27歲）求處無期徒刑，辯方主張各20年，審理終結。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "夫婦殺害、2被告に無期懲役求刑　検察「落ち度ない人の命奪った」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD303940Q6A630C2000000/",
+          "publishedAt": "2026-06-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-03",
+      "datePrecision": "day",
+      "title": "佐佐木光、平山綾拳一審各判30年",
+      "detail": "東京地方法院認定兩人雖非發起人或主謀，但主動承擔將關根誠端的指示轉達給實行犯的必要角色，判處有期徒刑上限30年；平山主張僅屬幫助犯被駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "那須２遺体、２被告に懲役３０年　実行役仲介「主体的に関与」―飲食店経営の夫妻殺害・東京地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026070300740&g=soc",
+          "publishedAt": "2026-07-03",
+          "lang": "ja"
+        },
+        {
+          "title": "那須の夫婦焼損遺体事件、男２人に懲役30年",
+          "publisher": "下野新聞",
+          "url": "https://www.shimotsuke.co.jp/articles/-/1377895",
+          "publishedAt": "2026-07-03",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片稱「東京十字焦屍事件」，實際為2024年4月東京上野餐飲業者寶島龍太郎夫婦遇害、遺體於栃木縣那須町被焚燒的案件（那須2遺体事件）；影片標題的「華裔夫婦」說法未見於本次引用的來源，未予核實。被害人長女年齡各報導因時間不同記為31歲或33歲。搜尋結果顯示另有報導（熊本日日新聞轉載）指佐佐木光已上訴、平山綾拳未上訴而判決確定，以及關根誠端於2026年6月24日的羈押理由開示程序中否認犯行、主張無罪，但這些原文網頁無法開啟，故未列為事件。長女被捕日期（2024年6月27日）亦因原文無法開啟而未單列。若山耀人、姜光紀、關根誠端、寶島真奈美等人的判決截至調查日未查得。"
+}

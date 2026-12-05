@@ -1,0 +1,130 @@
+{
+  "id": "YsDHxzjPogE",
+  "caseName": "林家滅門案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "林家五口的姻親謝連斌（Robert Xie）2017年被判五項謀殺罪成立、處五個終身監禁不得假釋，2021年新南威爾斯州刑事上訴法院駁回其上訴；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2009-07-18",
+      "datePrecision": "day",
+      "title": "雪梨北艾坪林家五口遇害",
+      "detail": "書報店店主林暋（Min Lin）、妻子 Lily、兩名兒子 Henry 與 Terry，以及 Lily 的妹妹 Irene 被發現在北艾坪住宅內遭鈍器毆打致死；長女 Brenda 當時在海外參加學校旅行而倖免。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lin family murder case: how it's unfolded",
+          "publisher": "Pilbara News (AAP)",
+          "url": "https://pilbaranews.com.au/news/crime/lin-family-murder-case-how-its-unfolded-ng-s-2049556",
+          "publishedAt": "2021-02-15",
+          "lang": "en"
+        },
+        {
+          "title": "Man charged over Epping killings",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/man-charged-over-epping-killings/hau7id0tz",
+          "publishedAt": "2011-05-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-05-05",
+      "datePrecision": "day",
+      "title": "姻親謝連斌被捕並被控五項謀殺罪",
+      "detail": "經過近兩年調查，警方逮捕林暋的妹夫 Robert Xie（謝連斌），以五項謀殺罪起訴，法院拒絕保釋；警方形容此案為新州史上最大規模的單一兇殺案之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man charged over Epping killings",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/man-charged-over-epping-killings/hau7id0tz",
+          "publishedAt": "2011-05-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-01",
+      "datePrecision": "day",
+      "title": "第三次審判陪審團無法達成裁決",
+      "detail": "2014年的兩次審判分別因法律原因及法官生病而解散陪審團；2015年第三次審判的陪審團未能達成裁決而被解散，謝連斌於同月11日在羈押近五年後獲保釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lin family murder case: how it's unfolded",
+          "publisher": "Pilbara News (AAP)",
+          "url": "https://pilbaranews.com.au/news/crime/lin-family-murder-case-how-its-unfolded-ng-s-2049556",
+          "publishedAt": "2021-02-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-12",
+      "datePrecision": "day",
+      "title": "第四次審判裁定五項謀殺罪成立",
+      "detail": "2016年6月開始的第四次審判中，陪審團最終裁定謝連斌謀殺林家五人罪名成立；其保釋已於2016年12月被撤銷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lin family murder case: how it's unfolded",
+          "publisher": "Pilbara News (AAP)",
+          "url": "https://pilbaranews.com.au/news/crime/lin-family-murder-case-how-its-unfolded-ng-s-2049556",
+          "publishedAt": "2021-02-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02",
+      "datePrecision": "month",
+      "title": "倖存的長女 Brenda Lin 首度公開受訪",
+      "detail": "Brenda Lin 在 Seven Network《Sunday Night》節目中受訪，表示叔叔謝連斌曾對她性侵；案發後她曾與謝連斌及姑姑同住。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer Robert Xie abused me, niece Brenda Lin says",
+          "publisher": "SBS Chinese",
+          "url": "https://www.sbs.com.au/language/chinese/en/article/killer-robert-xie-abused-me-niece-brenda-lin-says/84d1ax7ca",
+          "publishedAt": "2017-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-13",
+      "datePrecision": "day",
+      "title": "判處五個終身監禁",
+      "detail": "新州最高法院法官 Elizabeth Fullerton 判處謝連斌五個終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lin family murder case: how it's unfolded",
+          "publisher": "Pilbara News (AAP)",
+          "url": "https://pilbaranews.com.au/news/crime/lin-family-murder-case-how-its-unfolded-ng-s-2049556",
+          "publishedAt": "2021-02-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-15",
+      "datePrecision": "day",
+      "title": "刑事上訴法院駁回上訴",
+      "detail": "謝連斌以審判中的 DNA 證據具誤導性等理由上訴；新州刑事上訴法院首席法官 Tom Bathurst 等三名法官駁回上訴，認定並無審判不公。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lin family murder case: how it's unfolded",
+          "publisher": "Pilbara News (AAP)",
+          "url": "https://pilbaranews.com.au/news/crime/lin-family-murder-case-how-its-unfolded-ng-s-2049556",
+          "publishedAt": "2021-02-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2025-09-23）後未找到可靠媒體或法院的新進展報導。搜尋結果顯示澳洲高等法院有 Xie v The King [2024] HCASL 154（2024年6月）延長上訴期限／特別上訴許可的裁定，據摘要為拒絕，但高等法院網站在研究期間無法連線，未能開啟確認，故未列入時間軸。另有支持謝連斌無罪的部落格及2025年出版的書籍，非可靠新聞來源，未採用。"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "C6Wo8xmmhac",
+  "caseName": "大阪民宿近藤早紀事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "美國籍男子拜拉克塔爾（Yevgeniy Bayraktar）於2019年1月被神戶地方法院以傷害致死及損壞、遺棄屍體罪判處有期徒刑8年；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2018-02-16",
+      "datePrecision": "day",
+      "title": "兵庫縣三田市女子與交友軟體認識的男子進入民宿後失聯",
+      "detail": "27歲的三田市女性上班族深夜在大阪森之宮站附近與透過Tinder認識的美國籍男子會面，監視器拍到兩人一同走進大阪市東成區的民宿公寓，此後她的手機斷訊、下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大阪民泊殺人、米国人容疑者の過去と優秀だった被害女性",
+          "publisher": "NEWSポストセブン（女性セブン）",
+          "url": "https://news-postseven.com/archives/20180309_658046.html?DETAIL=",
+          "publishedAt": "2018-03-09",
+          "lang": "ja"
+        },
+        {
+          "title": "US Citizen Yevgeniy Bayraktar Facing 13 Years In Japan Prison For Murder",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/us-citizen-yevgeniy-bayraktar-facing-13-years-japan-prison-murder-2754837",
+          "publishedAt": "2019-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-24",
+      "datePrecision": "day",
+      "title": "西成區住宿處發現行李箱中的頭部，美籍男子被捕",
+      "detail": "警方在大阪市西成區的住宿設施房間內，於行李箱中發現遭切下的頭部；26歲的美國籍男子先以監禁嫌疑被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大阪民泊殺人、米国人容疑者の過去と優秀だった被害女性",
+          "publisher": "NEWSポストセブン（女性セブン）",
+          "url": "https://news-postseven.com/archives/20180309_658046.html?DETAIL=",
+          "publishedAt": "2018-03-09",
+          "lang": "ja"
+        },
+        {
+          "title": "Reports: New York tourist suspected in murder of dismembered Japanese woman",
+          "publisher": "ABC7 New York (AP)",
+          "url": "https://abc7ny.com/amp/post/reports-ny-tourist-suspected-in-murder-of-dismembered-woman-in-japan/3144995/",
+          "publishedAt": "2018-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-25",
+      "datePrecision": "day",
+      "title": "大阪、京都山區尋獲軀幹與四肢",
+      "detail": "兵庫縣警依嫌犯供述，在大阪府與京都府三處地點找到軀幹、雙臂與雙腿，警方研判屬於2月中旬失蹤的三田市女子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Reports: New York tourist suspected in murder of dismembered Japanese woman",
+          "publisher": "ABC7 New York (AP)",
+          "url": "https://abc7ny.com/amp/post/reports-ny-tourist-suspected-in-murder-of-dismembered-woman-in-japan/3144995/",
+          "publishedAt": "2018-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-22",
+      "datePrecision": "day",
+      "title": "神戶地院裁判員審判判處有期徒刑8年",
+      "detail": "檢方因無法證明殺意未以殺人罪起訴，改以傷害致死及損壞、遺棄屍體罪起訴並求刑13年；神戶地方法院判處被告有期徒刑8年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "民泊女性遺体で懲役8年判決 神戸地裁、米国籍男に",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO40347150T20C19A1CC1000/",
+          "publishedAt": "2019-01-22",
+          "lang": "ja"
+        },
+        {
+          "title": "New York man jailed for eight years for strangling, beheading woman he met on dating app in Japan",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/world/new-york-man-jailed-for-eight-years-for-strangling-beheading-woman-he-met-on-dating-app-in-japan",
+          "publishedAt": "2019-01-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-04",
+      "datePrecision": "month",
+      "title": "本案被視為民泊新法施行前「黑民宿」殺人事件代表",
+      "detail": "報導大阪市違法民宿取締團隊時指出，民泊新法施行前的2018年2月，三田市女性上班族在黑民宿內遭美國籍男子殺害，此後大阪市內未再發生黑民宿殺人事件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大阪で“ヤミ民泊”4200件撃退！ 悪質業者と闘い続ける「撲滅チーム」の正体（3/4 ページ）",
+          "publisher": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/1904/17/1190417014/3",
+          "publishedAt": "2019-04-17",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件依標題與地點判定為2018年2月大阪「民泊」女性遺體事件。被害人姓名英文報導為 Saki Kondo，「近藤早紀」的漢字寫法未在主要日本媒體中確認（日媒多以「三田市の女性会社員（当時27）」稱之）。發現頭部的地點有報導稱為民泊，也有稱為西成區簡易住宿設施；英文報導對罪名的描述不一（manslaughter／murder），日經確認罪名為傷害致死及損壞、遺棄屍體。影片發布（2023-09-26）後未找到可靠的新進展報導（例如受刑人出獄或遣返等）。"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "7VsWhRB11MY",
+  "caseName": "意大利教堂閣樓隱藏遺體案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手達尼洛·雷斯蒂沃（Danilo Restivo）在義大利已判決確定 30 年徒刑、在英國服無期徒刑；2026 年 7 月披露波坦察檢方自約 2024 年起以「共犯殺人」重啟偵查（對象未明），同年 BBC 調查亦指他可能涉及英國另一宗命案。",
+  "events": [
+    {
+      "date": "1993-09-12",
+      "datePrecision": "day",
+      "title": "16 歲少女艾莉莎·克拉普斯失蹤",
+      "detail": "艾莉莎·克拉普斯（Elisa Claps）在波坦察前往至聖三一教堂與達尼洛·雷斯蒂沃見面後失蹤；雷斯蒂沃當晚帶著沾血外套與手部傷口返家。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Elisa Claps, dalla scomparsa al ritrovamento del corpo 17 anni dopo. La storia",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2023/08/28/caso-elisa-claps-storia",
+          "publishedAt": "2023-08-29",
+          "lang": "it"
+        },
+        {
+          "title": "Caso Claps, Danilo Restivo condannato a 30 anni di carcere per omicidio",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2011/11/11/caso-claps-danilo-restivo-condannato-anni-carcere-omicidio/170086/",
+          "publishedAt": "2011-11-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2002-11-12",
+      "datePrecision": "day",
+      "title": "英國伯恩茅斯希瑟·巴尼特遇害",
+      "detail": "移居英國的雷斯蒂沃之鄰居、裁縫希瑟·巴尼特（Heather Barnett）在伯恩茅斯家中遇害，英國警方之後蒐集到指向雷斯蒂沃的證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Elisa Claps, dalla scomparsa al ritrovamento del corpo 17 anni dopo. La storia",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2023/08/28/caso-elisa-claps-storia",
+          "publishedAt": "2023-08-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-17",
+      "datePrecision": "day",
+      "title": "教堂閣樓發現遺體",
+      "detail": "工人在至聖三一教堂閣樓進行整修時發現人體遺骸及隨身物品，經確認為失蹤 17 年的艾莉莎。曾多次拒絕家屬查看閣樓的本堂神父已於 2008 年去世。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Elisa Claps, dalla scomparsa al ritrovamento del corpo 17 anni dopo. La storia",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2023/08/28/caso-elisa-claps-storia",
+          "publishedAt": "2023-08-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-30",
+      "datePrecision": "day",
+      "title": "英國法院判雷斯蒂沃無期徒刑",
+      "detail": "溫徹斯特刑事法院以殺害希瑟·巴尼特罪判處雷斯蒂沃無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Elisa Claps, dalla scomparsa al ritrovamento del corpo 17 anni dopo. La storia",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2023/08/28/caso-elisa-claps-storia",
+          "publishedAt": "2023-08-29",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-11",
+      "datePrecision": "day",
+      "title": "義大利一審判處 30 年",
+      "detail": "薩萊諾法院以簡易程序判處雷斯蒂沃殺害艾莉莎罪成立，處 30 年徒刑；DNA 等鑑識證據為關鍵，雷斯蒂沃始終未認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Claps, Danilo Restivo condannato a 30 anni di carcere per omicidio",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2011/11/11/caso-claps-danilo-restivo-condannato-anni-carcere-omicidio/170086/",
+          "publishedAt": "2011-11-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2014-10-23",
+      "datePrecision": "day",
+      "title": "最高法院維持 30 年判決定讞",
+      "detail": "義大利最高法院確認 2013 年 4 月二審判決，維持 30 年徒刑（僅排除殘忍加重情節），判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Omicidio Claps, 20 anni di indagini",
+          "publisher": "Panorama",
+          "url": "https://www.panorama.it/news/omicidio-claps-20-anni-indagini",
+          "publishedAt": "2014-10-23",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-24",
+      "datePrecision": "day",
+      "title": "陳屍教堂關閉 13 年後重新開放",
+      "detail": "至聖三一教堂在關閉 13 年後恢復宗教用途；教宗方濟各致函主教，希望其成為靜默祈禱之地並保存艾莉莎的記憶。克拉普斯家屬強烈反對，批評教會從未解釋遺體如何被藏匿。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "È stata riaperta la chiesa di Potenza dove fu trovato il corpo di Elisa Claps",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2023/08/24/riaperta-chiesa-potenza-elisa-claps/",
+          "publishedAt": "2023-08-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-24",
+      "datePrecision": "day",
+      "title": "Rai 1 播出改編影集《Per Elisa – Il caso Claps》",
+      "detail": "義大利國家電視台 Rai 1 播出改編自本案的迷你影集，首集約 300 萬人收看、收視占有率 16.91%。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ascolti del 24 ottobre: Union Berlino – Napoli e “Per Elisa”",
+          "publisher": "TV Sorrisi e Canzoni",
+          "url": "https://www.sorrisi.com/tv/ascolti/ascolti-del-24-ottobre-union-berlino-napoli-e-per-elisa/",
+          "publishedAt": "2023-10",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-05",
+      "datePrecision": "day",
+      "title": "教堂重開首場彌撒遭民眾抗議",
+      "detail": "反黑手黨團體 Libera 號召數百人在教堂外抗議重開後的首場彌撒；艾莉莎之兄吉爾多·克拉普斯要求教區承認責任並道歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"Il destino di quella chiesa lo decideranno i cittadini\"",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2023/11/06/il-destino-di-quella-chiesa-lo-decideranno-i-cittadini-cosi-gildo-claps-durante-la-protesta-contro-la-riapertura-delledificio-in-cui-fu-uccisa-e-nascosta-sua-sorella-elisa/7344738/",
+          "publishedAt": "2023-11-06",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-20",
+      "datePrecision": "day",
+      "title": "BBC 調查指雷斯蒂沃可能涉英國另一命案",
+      "detail": "BBC《Panorama》調查質疑 2002 年伯恩茅斯南韓留學生申貞玉（Jong-Ok Shin）命案判錯人，並稱取得的監視器畫面中兇嫌外貌與雷斯蒂沃相似；上述為媒體調查指控，雷斯蒂沃未因此案被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The shadow of Danilo Restivo lies behind a 2002 murder in the United Kingdom",
+          "publisher": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/en/world/the-shadow-of-danilo-restivo-lies-behind-a-2002-murder-in-the-united-kingdom-e19s0rrf",
+          "publishedAt": "2026-02-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-02",
+      "datePrecision": "day",
+      "title": "披露檢方以共犯殺人重啟偵查",
+      "detail": "吉爾多·克拉普斯在節目《Chi l'ha visto?》披露，波坦察檢方約自 2024 年起以「共犯殺人」對不明人士立案偵查，憲兵隊 RIS 已以新技術在教堂閣樓等處重新鑑識；檢察長法爾沃未否認，稱有些案件值得追求完整真相。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "L'inchiesta su Elisa Claps riaperta per concorso in omicidio",
+          "publisher": "il Nord Est (ANSA)",
+          "url": "https://www.ilnordest.it/italia-ed-esteri/linchiesta-su-elisa-claps-riaperta-per-concorso-in-omicidio-idpp3uxy",
+          "publishedAt": "2026-07-02",
+          "lang": "it"
+        },
+        {
+          "title": "Perché la procura ha riaperto il caso Elisa Claps?",
+          "publisher": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/cronaca/caso-elisa-claps-nuove-indagini-dwl81l3f",
+          "publishedAt": "2026-07-02",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 的 crimeYear（2004）有誤：案件發生於 1993 年，遺體 2010 年發現。雷斯蒂沃在英國被判刑的年份，Panorama（2014）寫為 2010 年，Sky TG24 寫為 2011 年 6 月 30 日，此處採後者；其英國刑期報導有「無期徒刑」與「最低服刑 40 年」等不同表述。2026 年重啟偵查為對不明人士立案，未見公開具名的新嫌疑人；截至 2026-12 未查到偵查結果。BBC 對申貞玉案的說法為媒體調查指控，非司法認定。"
+}

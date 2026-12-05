@@ -1,0 +1,128 @@
+{
+  "id": "cTVWfoHGT7M",
+  "caseName": "空姐離奇失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手理查·克拉夫茨服刑約30年後，於2020年初依舊法的「善行減刑」提前出獄、入住布里奇波特的退伍軍人過渡住所，50年刑期於2020年年中屆滿；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1986-11-18",
+      "datePrecision": "day",
+      "title": "泛美空服員海勒·克拉夫茨失蹤",
+      "detail": "39歲的泛美航空空服員海勒·克拉夫茨最後一次被目擊是在1986年11月18日左右。警方認為她遭丈夫、東方航空機師理查·克拉夫茨殺害，屍體以鏈鋸和碎木機處理後丟棄在佐爾湖（Lake Zoar）岸邊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Notorious Crafts Murder Shook Newtown Ten Years Ago",
+          "publisher": "The Newtown Bee",
+          "url": "https://www.newtownbee.com/?p=24711",
+          "publishedAt": "1996-11-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1987",
+      "datePrecision": "year",
+      "title": "丈夫理查·克拉夫茨被捕",
+      "detail": "有目擊者指1986年11月深夜在紐敦看到碎木機，警方在現場一帶找到骨骼與組織碎片。理查·克拉夫茨在妻子失蹤一個多月後於家中被捕，保釋金定為75萬美元，此後一直在押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Notorious Crafts Murder Shook Newtown Ten Years Ago",
+          "publisher": "The Newtown Bee",
+          "url": "https://www.newtownbee.com/?p=24711",
+          "publishedAt": "1996-11-22",
+          "lang": "en"
+        },
+        {
+          "title": "Richard Crafts, 'Wood Chipper Killer,' Released From Prison",
+          "publisher": "Patch",
+          "url": "https://patch.com/connecticut/newtown/richard-crafts-wood-chipper-killer-released-prison",
+          "publishedAt": "2020-02-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-11",
+      "datePrecision": "month",
+      "title": "第二次審判裁定謀殺罪成",
+      "detail": "首次在丹伯里高等法院的審判以無效審判告終；移至新倫敦的第二次審判於1989年11月裁定謀殺罪成。據報這是康乃狄克州首宗在未尋獲完整屍體下作出的謀殺定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Notorious Crafts Murder Shook Newtown Ten Years Ago",
+          "publisher": "The Newtown Bee",
+          "url": "https://www.newtownbee.com/?p=24711",
+          "publishedAt": "1996-11-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1990",
+      "datePrecision": "year",
+      "title": "判處50年徒刑",
+      "detail": "理查·克拉夫茨於1990年被判處50年有期徒刑，不附緩刑監督。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Wood Chipper Killer\" set to be free",
+          "publisher": "FOX61",
+          "url": "https://fox61.com/2020/01/31/wood-chipper-killer-set-to-be-free",
+          "publishedAt": "2020-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1993-07",
+      "datePrecision": "month",
+      "title": "州最高法院維持定罪",
+      "detail": "康乃狄克州最高法院駁回上訴，維持理查·克拉夫茨的謀殺定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Notorious Crafts Murder Shook Newtown Ten Years Ago",
+          "publisher": "The Newtown Bee",
+          "url": "https://www.newtownbee.com/?p=24711",
+          "publishedAt": "1996-11-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-01",
+      "datePrecision": "month",
+      "title": "服刑約30年後提前出獄，入住過渡住所",
+      "detail": "因依舊法適用「法定善行減刑」，83歲的理查·克拉夫茨在服刑約30年後獲釋，入住布里奇波特一處退伍軍人過渡住所，州懲教局表示他遵守釋放條件，刑期最遲於2020年7月20日屆滿。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Wood Chipper Killer\" set to be free",
+          "publisher": "FOX61",
+          "url": "https://fox61.com/2020/01/31/wood-chipper-killer-set-to-be-free",
+          "publishedAt": "2020-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Richard Crafts, 'Wood Chipper Killer,' Released From Prison",
+          "publisher": "Patch",
+          "url": "https://patch.com/connecticut/newtown/richard-crafts-wood-chipper-killer-released-prison",
+          "publishedAt": "2020-02-03",
+          "lang": "en"
+        },
+        {
+          "title": "Man who put wife in wood chipper released from prison early",
+          "publisher": "WHDH 7News (Associated Press)",
+          "url": "https://whdh.com/news/man-who-put-wife-in-wood-chipper-released-from-prison-early/",
+          "publishedAt": "2020-02-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2021-03-05，此時克拉夫茨已出獄。以英文搜尋2021年後的消息（死亡、再犯、紀錄片等），未找到可靠報導。報導間有出入：首次審判無效的年份，《Newtown Bee》記為1987年，其他資料記為1988年；出獄日期各報導不一，FOX61於2020-01-31報導時他已住在布里奇波特的Isaiah House，Patch稱是2月初的週六獲釋；刑期屆滿日AP記為2020年6月，Patch記為最遲7月20日。《Newtown Bee》該文頁面標示的日期（1999）與內文日期（1996-11-22）不一致。"
+}

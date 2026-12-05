@@ -1,0 +1,145 @@
+{
+  "id": "pevmo-URpJM",
+  "caseName": "佛羅里達局中局案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "達莉亞·迪波利托（Dalia Dippolito）2017年第三次審判被判教唆一級謀殺罪成立、處16年徒刑，上訴遭駁回，目前在佛州服刑；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2009-08",
+      "datePrecision": "month",
+      "title": "警方佈置假命案現場後逮捕新婚妻子",
+      "detail": "博因頓海灘（Boynton Beach）警方接獲線報後由臥底警員假扮殺手，並在迪波利托家外佈置假兇案現場、錄下她得知丈夫「死訊」的反應，隨後以教唆一級謀殺罪將她逮捕；她交保後被軟禁於母親家中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cops: House Arrest for Newlywed Who Plotted to Kill Husband at Home",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/blogs/2009/08/07/crimesider/entry5224316.shtml",
+          "publishedAt": "2009-08-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-16",
+      "datePrecision": "day",
+      "title": "首次審判定罪，判處20年",
+      "detail": "陪審團於2011年5月裁定她教唆一級謀殺罪成立，法官 Jeffrey Colbath 於6月16日判處20年徒刑；辯方主張她只是在拍攝真人秀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fla. woman Dalia Dippolito sought hit man to kill husband, gets 20 years in prison",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/fla-woman-dalia-dippolito-sought-hit-man-to-kill-husband-gets-20-years-in-prison/",
+          "publishedAt": "2011-06-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07",
+      "datePrecision": "month",
+      "title": "上訴法院推翻定罪、下令重審",
+      "detail": "佛州第四區上訴法院認為原審法院拒絕剔除聽到其曾企圖下毒指控的陪審員候選名單等程序有誤，撤銷定罪並下令重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court Orders New Trial for Dalia Dippolito",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/dateline/court-orders-new-trial-dalia-dippolito-n168886",
+          "publishedAt": "2014-07-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-12-14",
+      "datePrecision": "day",
+      "title": "重審陪審團3比3僵持，宣告審判無效",
+      "detail": "第二次審判的六人陪審團討論九小時後仍3比3僵持，法官 Glenn Kelley 宣告審判無效，檢方表示將再次起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mistrial Declared in Dalia Dippolito Newlywed Murder-for-Hire Case as Jury Deadlocked",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/mistrial-declared-dalia-dippolito-newlywed-murder-hire-case-jury-locked-n696031",
+          "publishedAt": "2016-12-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-06",
+      "datePrecision": "month",
+      "title": "第三次審判再度定罪",
+      "detail": "第三次審判的陪審團僅討論約90分鐘即裁定她教唆一級謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-Escort Dalia Dippolito Gets 16 Years for Trying to Have Husband Killed",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/ex-escort-dalia-dippolito-gets-16-years-trying-have-husband-n785621",
+          "publishedAt": "2017-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-21",
+      "datePrecision": "day",
+      "title": "改判16年徒刑",
+      "detail": "法官 Glenn Kelley 判處16年徒刑，並將她八年居家軟禁中的四年折抵刑期；法官認為調查雖不完美，但警探救了她丈夫一命。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-Escort Dalia Dippolito Gets 16 Years for Trying to Have Husband Killed",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/ex-escort-dalia-dippolito-gets-16-years-trying-have-husband-n785621",
+          "publishedAt": "2017-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-13",
+      "datePrecision": "day",
+      "title": "上訴法院維持定罪",
+      "detail": "佛州第四區上訴法院駁回她以警方配合《Cops》節目構成誘捕、以及不應採納先前防凍劑下毒證據等上訴理由，維持2017年的定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Conviction Upheld In Dalia Dippolito Murder-For-Hire Plot",
+          "publisher": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/conviction-upheld-in-dalia-dippolito-murder-for-hire-plot",
+          "publishedAt": "2019-03-13",
+          "lang": "en"
+        },
+        {
+          "title": "Court denies Dalia Dippolito's latest appeal to overturn her 2017 conviction",
+          "publisher": "WPTV",
+          "url": "https://www.wptv.com/news/region-c-palm-beach-county/court-denies-dalia-dippolitos-latest-appeal-to-overturn-her-2017-conviction",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-05",
+      "datePrecision": "month",
+      "title": "律師團再爭取重審",
+      "detail": "報導指佛州最高法院已於2019年底拒絕受理其上訴，律師團仍尋求重審；她在佛州中部女子監獄服刑，預計2032年出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-Florida Escort, Convicted Of Trying To Arrange Hit On Husband, Seeks New Trial",
+          "publisher": "Oxygen",
+          "url": "https://www.oxygen.com/crime-news/dalia-dippolito-seeks-new-trial-in-murder-for-hire-plot",
+          "publishedAt": "2020-05-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2025-10-14）後未找到可靠的新進展報導（僅有 Podcast 與娛樂性回顧文章）。法院紀錄顯示2023年3月佛州第四區上訴法院就其駁回定罪後救濟（rule 3.850）聲請的上訴作出裁定，但未能開啟可靠來源確認內容，未列入。各來源對預計出獄日期說法不一（2030–2032），以 Oxygen 報導的2032年為準。"
+}

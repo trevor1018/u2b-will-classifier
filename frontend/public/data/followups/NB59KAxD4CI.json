@@ -1,0 +1,128 @@
+{
+  "id": "NB59KAxD4CI",
+  "caseName": "三億日元搶劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1975 年 12 月 10 日公訴時效已過，犯人始終未查明、贓款下落不明；影片發布後僅有回顧性報導與新證言、推理，未見任何新的司法進展。",
+  "events": [
+    {
+      "date": "1968-12-10",
+      "datePrecision": "day",
+      "title": "府中三億日圓搶案發生",
+      "detail": "東京都府中市，一名假扮白機車警察的男子謊稱運鈔車裝有炸藥，騙離日本信託銀行行員後開走運鈔車，奪走東芝府中工廠員工年終獎金約 2 億 9,430 萬日圓；現場遺留的白色機車是以市售機車塗裝偽造。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan heist remains unsolved, 44 years on",
+          "publisher": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/770183",
+          "publishedAt": "2012-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "《公訴時効から50年》3億円事件の本当の犯人は？「担当刑事の説はつじつまが合わない」松本清張が唱えていた“もうひとつの説”",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/84205",
+          "publishedAt": "2025-12-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1968-12-15",
+      "datePrecision": "day",
+      "title": "被列為嫌疑人的 19 歲少年身亡",
+      "detail": "案發後被警方注意、父親為白機車警察的 19 歲少年在案發五天後服氰化鉀身亡，其父堅稱兒子清白；當時未發現贓款。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan heist remains unsolved, 44 years on",
+          "publisher": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/770183",
+          "publishedAt": "2012-12-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1969-12-12",
+      "datePrecision": "day",
+      "title": "26 歲司機遭誤認逮捕",
+      "detail": "《每日新聞》報導「重要參考人」浮現，警視廳同日以別案逮捕一名住在府中的 26 歲司機，但其案發時正在日本橋參加求職考試、不在場證明成立，翌日獲釋，搜查本部因此飽受批評。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3億円事件“本当の真犯人”だけが知る「答え」とは？ 事件現場に発煙筒とともに残された“ある物”の正体",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/45992",
+          "publishedAt": "2021-06-12",
+          "lang": "ja"
+        },
+        {
+          "title": "Japan heist remains unsolved, 44 years on",
+          "publisher": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/770183",
+          "publishedAt": "2012-12-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1975-12-10",
+      "datePrecision": "day",
+      "title": "公訴時效成立，成為懸案",
+      "detail": "歷經數百名刑警投入、約 11 萬 8 千人接受詢問的大規模搜查仍未破案，七年公訴時效屆滿，案件成為未解懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan heist remains unsolved, 44 years on",
+          "publisher": "Dawn (AFP)",
+          "url": "https://www.dawn.com/news/770183",
+          "publishedAt": "2012-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "【1968（昭和43）年12月10日】3億円事件発生",
+          "publisher": "楽天証券 トウシル",
+          "url": "https://media.rakuten-sec.net/articles/-/50864",
+          "lang": "ja",
+          "publishedAt": "2025-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-12",
+      "datePrecision": "day",
+      "title": "前記者回憶：誤認逮捕消息源自搜查幹部",
+      "detail": "文春線上刊出回顧報導，引述已故前每日新聞記者井草隆雄的回憶，稱 1969 年「重要參考人」消息是由搜查幹部平塚八兵衛洩漏，並提及警方曾向五名推理作家徵詢意見。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "3億円事件“本当の真犯人”だけが知る「答え」とは？ 事件現場に発煙筒とともに残された“ある物”の正体",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/45992",
+          "publishedAt": "2021-06-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-10",
+      "datePrecision": "day",
+      "title": "公訴時效屆滿 50 週年回顧",
+      "detail": "時效屆滿 50 週年之際，文春線上刊出宝島社新書摘錄，重新檢視松本清張 1975 年以虛構調查報告形式提出、與承辦刑警不同的犯人推理；案件仍未破。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "《公訴時効から50年》3億円事件の本当の犯人は？「担当刑事の説はつじつまが合わない」松本清張が唱えていた“もうひとつの説”",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/84205",
+          "publishedAt": "2025-12-10",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布（2019-06）後未見任何搜查或司法上的新進展（時效早已屆滿）；列為 afterVideo 的兩則皆為媒體回顧與證言、推理，非官方新事證。被奪金額各來源寫法略有差異（約 2 億 9,430 萬日圓／294,307,500 日圓）。"
+}

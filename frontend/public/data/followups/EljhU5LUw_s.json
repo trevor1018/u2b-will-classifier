@@ -1,0 +1,114 @@
+{
+  "id": "EljhU5LUw_s",
+  "caseName": "張瑋凌失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "嫌犯Ahmad Danial的謀殺控罪獲「不等同無罪釋放」的撤控，2023年3月上訴要求完全無罪遭首席大法官駁回；另一名涉案的印尼籍男子Ragil仍在逃，謀殺案須待取得其協助後才可能重啟。",
+  "events": [
+    {
+      "date": "2007-06-29",
+      "datePrecision": "day",
+      "title": "張瑋凌最後身影出現在馬林台組屋",
+      "detail": "19歲的拉薩爾藝術學院學生張瑋凌（Felicia Teo）於2007年6月29日晚間被監視器拍到進入馬林台（Marine Terrace）組屋電梯前往10樓，之後失蹤；家屬於7月3日報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "35-year-old man who allegedly murdered girl at Marine Terrace 13 years ago charged in court on Dec. 17",
+          "publisher": "Mothership",
+          "url": "https://mothership.sg/2020/12/marine-terrace-felicia-teo-murderer-charged",
+          "publishedAt": "2020-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-06",
+      "datePrecision": "month",
+      "title": "榜鵝工地挖出部分人類頭骨",
+      "detail": "2010年6月，榜鵝24號小徑（Punggol Track 24）一帶施工時挖出一塊部分人類頭骨，當時身分不明；2020年嫌犯被捕後經DNA比對，研判很可能屬於張瑋凌。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jail for man who dumped and burned Felicia Teo's body, lied to police to cover up drug offences",
+          "publisher": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/jail-man-who-dumped-and-burned-felicia-teos-body-lied-police-cover-drug-offences",
+          "publishedAt": "2022-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-15",
+      "datePrecision": "day",
+      "title": "警方重查後逮捕嫌犯",
+      "detail": "此案於2020年7月轉交刑事偵查局重新檢視，警方於12月15日逮捕Ahmad Danial Mohamed Rafa'ee，並於12月17日以謀殺罪起訴；另一名嫌犯印尼籍的Ragil Putra Setia Sukmarahjana不在新加坡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "35-year-old man who allegedly murdered girl at Marine Terrace 13 years ago charged in court on Dec. 17",
+          "publisher": "Mothership",
+          "url": "https://mothership.sg/2020/12/marine-terrace-felicia-teo-murderer-charged",
+          "publishedAt": "2020-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-27",
+      "datePrecision": "day",
+      "title": "謀殺控罪改為「不等同無罪釋放」的撤控",
+      "detail": "因Ragil仍在逃，控方申請撤銷謀殺控罪但保留日後重新起訴的可能；Ahmad Danial改面對棄屍、捏造虛假證據、侵占死者財物等六項較輕控罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man accused of killing Felicia Teo not acquitted of murder charge, but faces charge of disposing body",
+          "publisher": "Mothership",
+          "url": "https://mothership.sg/2022/06/ahmad-danial-mohamed-rafaee-not-charged-felicia-teo-case",
+          "publishedAt": "2022-06-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-14",
+      "datePrecision": "day",
+      "title": "嫌犯認罪，判監26個月",
+      "detail": "Ahmad Danial承認四項控罪，包括非法棄置屍體及向警方提供虛假資訊，被判監禁26個月並追溯至2020年被捕日起算。根據案情陳述，他聲稱三人服用搖頭丸後張瑋凌不明原因死亡，他與Ragil將遺體裝箱運往榜鵝24號小徑掩埋焚燒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man, 37, sentenced to 26 months' jail for disposing of Felicia Teo's body in Punggol among other charges",
+          "publisher": "Mothership",
+          "url": "https://mothership.sg/2022/10/man-sentenced-26-months-jail-felciia-teo/",
+          "publishedAt": "2022-10-14",
+          "lang": "en"
+        },
+        {
+          "title": "Jail for man who dumped and burned Felicia Teo's body, lied to police to cover up drug offences",
+          "publisher": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/jail-man-who-dumped-and-burned-felicia-teos-body-lied-police-cover-drug-offences",
+          "publishedAt": "2022-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-09",
+      "datePrecision": "day",
+      "title": "首席大法官駁回嫌犯要求完全無罪的上訴",
+      "detail": "首席大法官梅達順於2023年3月9日駁回Ahmad Danial要求將撤控改為「等同無罪釋放」的上訴，維持可重啟謀殺控訴的裁決，書面判決理由於4月13日公布。控方表示有理由相信Ragil身在印尼，正設法尋人並取得其協助，並指若無Ragil的證詞將不會以現有證據續控謀殺罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ahmad Danial bin Mohamed Rafa'ee v Public Prosecutor [2023] SGHC 94",
+          "publisher": "Supreme Court of Singapore (eLitigation)",
+          "url": "https://www.elitigation.sg/gd/s/2023_SGHC_94",
+          "publishedAt": "2023-04-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的crimeYear（2010）有誤：失蹤發生於2007年，2010年是頭骨被發現的年份。提示中「Ahmad Danial於2024年定罪」未獲任何可靠來源證實；查得的最新進展為2023年3月上訴遭駁回，之後未找到Ragil落網或謀殺案重啟的可靠報導。部分報導對撤控裁決時間寫作2022年6月或7月（6月27日為控方申請與法官初步准許，裁決理由於8月公布）。 2023年3月上訴駁回一事原僅見於Stomp轉載的《海峽時報》報導，現改以新加坡最高法院公布的判決書（[2023] SGHC 94）為來源。"
+}

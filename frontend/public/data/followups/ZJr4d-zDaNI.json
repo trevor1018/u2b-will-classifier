@@ -1,0 +1,144 @@
+{
+  "id": "ZJr4d-zDaNI",
+  "caseName": "餃子的王將社長被殺事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被控為槍手的工藤會系幹部田中幸雄於 2026 年 10 月 16 日一審被京都地方法院判無罪，京都地檢已於 10 月 29 日上訴至大阪高等法院，判決尚未確定，案件背後關係與動機仍未查明。",
+  "events": [
+    {
+      "date": "2013-12-19",
+      "datePrecision": "day",
+      "title": "王將社長大東隆行遭槍殺",
+      "detail": "清晨，「餃子的王將」經營公司王將食品服務社長大東隆行（時年 72 歲）在京都市山科區公司總部前停車場胸腹中槍身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "餃子の王将社長射殺事件、被告に無罪判決　犯人性に「合理的疑い」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF097IN0Z01C26A0000000/",
+          "publishedAt": "2026-10-16",
+          "lang": "ja"
+        },
+        {
+          "title": "王将社長射殺、組幹部に無罪　現場吸い殻「第三者遺留も」―京都地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026101600141&g=soc",
+          "publishedAt": "2026-10-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-28",
+      "datePrecision": "day",
+      "title": "服刑中的工藤會系幹部被捕",
+      "detail": "京都府警以殺人及違反槍砲刀劍法嫌疑，逮捕因另案在福岡監獄服刑的特定危險指定暴力團工藤會系組織幹部田中幸雄，認定其為槍手，並表示將追查背後關係。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "王将社長射殺容疑で逮捕　服役中の工藤会系組幹部　背後関係解明へ　京都府警",
+          "publisher": "時事通信",
+          "url": "https://sp.m.jiji.com/movie/show/5966",
+          "publishedAt": "2022-10-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-10",
+      "datePrecision": "day",
+      "title": "排除適用國民參審（裁判員）制度",
+      "detail": "京都地方法院以可能危及裁判員人身安全為由，裁定本案排除適用裁判員審判，改由職業法官審理；被告方預定主張無罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「餃子の王将」社長射殺事件､裁判員裁判除外に　京都地裁が決定",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF11DC10R10C24A9000000/",
+          "publishedAt": "2024-09-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-26",
+      "datePrecision": "day",
+      "title": "首次公審，被告否認犯案",
+      "detail": "京都地方法院首次開庭，田中幸雄表示「我絕對不是犯人」，辯方亦主張無罪並稱被告案發當天可能人在福岡縣；檢方則指出現場附近兩枚菸蒂唾液 DNA 與被告一致，主張為埋伏時所吸。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「餃子の王将」社長射殺事件、被告が無罪主張　京都地裁初公判",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2630W0W5A121C2000000/",
+          "publishedAt": "2025-11-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "datePrecision": "day",
+      "title": "檢方求處無期徒刑，辯論終結",
+      "detail": "第 11 次公審中，檢方以「周密準備的組織性、計畫性犯行」求處無期徒刑；被告最後陳述仍喊冤，全案辯論終結。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "王将社長射殺、無期懲役求刑＝検察「周到に準備、組織的犯行」―田中被告、10月判決・京都地裁",
+          "publisher": "時事通信",
+          "url": "https://sp.m.jiji.com/article/show/3811115",
+          "publishedAt": "2026-06-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "datePrecision": "day",
+      "title": "一審判決無罪",
+      "detail": "京都地方法院（審判長西川篤志）判田中幸雄無罪，認定菸蒂雖為被告所吸，但無法排除第三者帶至現場的可能，被告是否為槍手存有合理懷疑；遺族稱判決「極為不當」，要求檢方上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "餃子の王将社長射殺事件、被告に無罪判決　犯人性に「合理的疑い」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF097IN0Z01C26A0000000/",
+          "publishedAt": "2026-10-16",
+          "lang": "ja"
+        },
+        {
+          "title": "王将社長射殺、組幹部に無罪　現場吸い殻「第三者遺留も」―京都地裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026101600141&g=soc",
+          "publishedAt": "2026-10-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "datePrecision": "day",
+      "title": "檢方上訴大阪高等法院",
+      "detail": "京都地檢以原判決有違反法令及事實誤認為由，向大阪高等法院提起上訴，無罪判決尚未確定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「餃子の王将」社長射殺、無罪判決で検察側控訴",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD2942O0Z21C26A0000000/",
+          "publishedAt": "2026-10-29",
+          "lang": "ja"
+        },
+        {
+          "title": "王将社長射殺、吸い殻の「DNA型一致」でもなぜ無罪？犯人は別にいる？ 元検察官が指摘する検察側の誤算",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/c_19/c_1195/n_21148/",
+          "publishedAt": "2026-11-05",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 的 crimeYear（2015）有誤：案發於 2013 年 12 月 19 日。被告年齡各報導依時點不同記為 56 至 60 歲。起訴時間（2022 年 11 月）僅見於搜尋摘要，未能開啟可靠原文確認，故未列為獨立事件。大阪高等法院二審日程截至 2026-12-06 未見報導。"
+}

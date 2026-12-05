@@ -1,0 +1,173 @@
+{
+  "id": "SOZmdxjQxjs",
+  "caseName": "白屋農場謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "傑瑞米．班伯（Jeremy Bamber）仍以終身監禁在韋克菲爾德監獄服刑並堅稱無罪；刑事案件審查委員會（CCRC）2025年7月已駁回其2021年申請十項理由中的四項，其餘理由仍在審查，2026年又有新的鑑識分析送交CCRC。",
+  "events": [
+    {
+      "date": "1985-08-07",
+      "datePrecision": "day",
+      "title": "白屋農場五人遭槍殺",
+      "detail": "艾塞克斯郡托爾斯漢特達西（Tolleshunt D'Arcy）的白屋農場凌晨發生槍擊，班伯的養父母、姊姊希拉．卡菲爾及其6歲雙胞胎兒子共五人死亡。警方起初認定是希拉槍殺家人後自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Forty years on, is Jeremy Bamber innocent of murder?",
+          "publisher": "Colchester Gazette",
+          "url": "https://www.gazette-news.co.uk/news/25362437.forty-years-jeremy-bamber-innocent-murder/",
+          "publishedAt": "2025-08",
+          "lang": "en"
+        },
+        {
+          "title": "New Yorker reporting uncovers possible Bamber alibi",
+          "publisher": "The Justice Gap",
+          "url": "https://www.thejusticegap.com/new-yorker-reporting-uncovers-possible-bamber-alibi/",
+          "publishedAt": "2025-11-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1986-10-28",
+      "datePrecision": "day",
+      "title": "陪審團以10比2多數裁定班伯五項謀殺罪成立",
+      "detail": "班伯被判五項謀殺罪成立並處終身監禁；1988年時任內政大臣對其施以「終身不得假釋」的刑期，他直到1994年才得知。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The White House Farm massacre phone calls: could a single disputed digit set Jeremy Bamber free?",
+          "publisher": "The Guardian (via AOL)",
+          "url": "https://www.aol.co.uk/articles/white-house-farm-massacre-phone-050047000.html",
+          "publishedAt": "2026-10",
+          "lang": "en"
+        },
+        {
+          "title": "Bamber, Jeremy",
+          "publisher": "Criminal Cases Review Commission",
+          "url": "https://ccrc.gov.uk/?p=5252",
+          "publishedAt": "2024-09-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-12",
+      "datePrecision": "month",
+      "title": "CCRC轉介後上訴法院維持定罪",
+      "detail": "CCRC因新的DNA證據顯示滅音器上的血跡未必來自希拉，於2001年3月將案件轉介上訴法院；上訴法院於2002年12月仍維持定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bamber, Jeremy",
+          "publisher": "Criminal Cases Review Commission",
+          "url": "https://ccrc.gov.uk/?p=5252",
+          "publishedAt": "2024-09-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021",
+      "datePrecision": "year",
+      "title": "向CCRC提出第三次申請（十項理由）",
+      "detail": "班伯的律師團隊向CCRC提交含十項理由的新申請，包括主張案發當晚有兩通電話、可構成不在場證明等。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The White House Farm massacre phone calls: could a single disputed digit set Jeremy Bamber free?",
+          "publisher": "The Guardian (via AOL)",
+          "url": "https://www.aol.co.uk/articles/white-house-farm-massacre-phone-050047000.html",
+          "publishedAt": "2026-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09",
+      "datePrecision": "month",
+      "title": "關鍵證人前警員米爾班克去世",
+      "detail": "曾向《紐約客》記者表示案發當天清晨6點09分接到由農舍內撥出的999電話的前警員尼克．米爾班克於2024年去世；艾塞克斯警方稱他於2024年9月10日簽署新聲明否認受訪，支持者質疑此聲明。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Yorker reporting uncovers possible Bamber alibi",
+          "publisher": "The Justice Gap",
+          "url": "https://www.thejusticegap.com/new-yorker-reporting-uncovers-possible-bamber-alibi/",
+          "publishedAt": "2025-11-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "CCRC暫定駁回十項理由中的四項",
+      "detail": "CCRC審查約四年後，認定十項理由中的前四項未達轉介上訴法院的門檻，已向律師團隊發出暫定決定；其餘六項仍在審查中。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jeremy Bamber case not to go to Court of Appeal for now",
+          "publisher": "Colchester Gazette",
+          "url": "https://www.gazette-news.co.uk/news/25294637.jeremy-bamber-case-not-go-court-appeal-now/",
+          "publishedAt": "2025-07",
+          "lang": "en"
+        },
+        {
+          "title": "The White House Farm massacre phone calls: could a single disputed digit set Jeremy Bamber free?",
+          "publisher": "The Guardian (via AOL)",
+          "url": "https://www.aol.co.uk/articles/white-house-farm-massacre-phone-050047000.html",
+          "publishedAt": "2026-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11",
+      "datePrecision": "month",
+      "title": "《紐約客》Podcast《Blood Relatives》提出可能的不在場證明",
+      "detail": "記者海蒂．布萊克（Heidi Blake）的六集Podcast重新調查本案，播出米爾班克的訪談，指警方在班伯與警員一同待在屋外時，仍接到從農舍內撥出的999電話；布萊克認為若重審班伯應會獲判無罪，艾塞克斯警方則表示多次覆核均維持定罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "New Yorker reporting uncovers possible Bamber alibi",
+          "publisher": "The Justice Gap",
+          "url": "https://www.thejusticegap.com/new-yorker-reporting-uncovers-possible-bamber-alibi/",
+          "publishedAt": "2025-11-05",
+          "lang": "en"
+        },
+        {
+          "title": "Journalist: Jeremy Bamber would be not guilty in retrial",
+          "publisher": "Colchester Gazette",
+          "url": "https://www.gazette-news.co.uk/news/25634085.journalist-jeremy-bamber-not-guilty-retrial/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "datePrecision": "day",
+      "title": "《衛報》委託的血跡分析支持希拉自殺說，將送交CCRC",
+      "detail": "鑑識生物學家分析犯罪現場照片後認為血跡型態顯示希拉槍殺家人後自殺；另一位法醫專家認為希拉的傷勢與裝上滅音器近距離射擊不符。相關結果將提交CCRC，班伯的律師表示歡迎。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Forensic analysis of crime scene photos casts further doubt on Bamber conviction",
+          "publisher": "The Justice Gap",
+          "url": "https://www.thejusticegap.com/forensic-analysis-of-crime-scene-photos-casts-further-doubt-on-bamber-conviction/",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        },
+        {
+          "title": "The White House Farm massacre revisited",
+          "publisher": "The Week",
+          "url": "https://theweek.com/crime/the-white-house-farm-massacre-revisited",
+          "publishedAt": "2026-11-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "CCRC 2025年7月的決定被不同媒體描述為「拒絕轉介」或「暫定決定」；實際上僅針對十項理由中的四項，其餘仍在審查，截至2026年11月未見最終決定。有關999電話與不在場證明的說法主要來自班伯支持者與調查記者，艾塞克斯警方堅持其有罪。ITV 2026年8月報導（Malkinson案律師稱陪審團被誤導）因網站無法開啟未收錄。部分報導發布日期僅能推估至月份。"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "Z0fkRyVTca4",
+  "caseName": "農場女主人失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫亞德里安·普勞特2010年在未尋獲遺體下被判謀殺罪、終身監禁（最低服刑18年），2011年認罪並帶警方找到凱特·普勞特的遺骸；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2007-11-05",
+      "datePrecision": "day",
+      "title": "凱特·普勞特在雷德馬利農場失蹤",
+      "detail": "退休教師凱特·普勞特在與丈夫亞德里安就離婚財產分配爭執後，於2007年11月5日最後一次被目擊，丈夫直到11月10日才報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Kate: husband charged with murder",
+          "publisher": "The Forest Review",
+          "url": "https://www.theforester.co.uk/the-review/news/missing-kate-husband-charged-with-murder-198380",
+          "publishedAt": "2009-03-11",
+          "lang": "en"
+        },
+        {
+          "title": "Man found guilty of murdering estranged wife",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-20111406.html",
+          "publishedAt": "2010-02-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-03",
+      "datePrecision": "month",
+      "title": "丈夫被捕並被控謀殺",
+      "detail": "亞德里安·普勞特在家中被捕，於切爾滕納姆警署被控謀殺妻子，當時遺體仍未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Kate: husband charged with murder",
+          "publisher": "The Forest Review",
+          "url": "https://www.theforester.co.uk/the-review/news/missing-kate-husband-charged-with-murder-198380",
+          "publishedAt": "2009-03-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-02",
+      "datePrecision": "month",
+      "title": "憑日記等間接證據，無屍謀殺罪成立",
+      "detail": "布里斯托刑事法院陪審團以10比1多數裁定普勞特謀殺罪成立；凱特生前在日記中記錄丈夫曾威脅要殺她，成為關鍵證據。法官判處終身監禁、最低服刑18年，並指因其拒絕透露遺體下落而多加三年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man found guilty of murdering estranged wife",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-20111406.html",
+          "publishedAt": "2010-02-06",
+          "lang": "en"
+        },
+        {
+          "title": "Killer Adrian Prout leads police to wife's burial spot",
+          "publisher": "SWNS / National News",
+          "url": "https://nationalnews.co.uk/?p=21441",
+          "publishedAt": "2011-11-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-11",
+      "datePrecision": "month",
+      "title": "獄中測謊失敗後認罪，帶警方指認埋屍處",
+      "detail": "一直否認犯案的普勞特據報在獄中測謊未通過後，向未婚妻坦承殺妻，隨後同意帶警方到雷德馬利紅山農場林地內的雉雞圈指認埋屍地點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wealthy Farmer Adrian Prout Shows Police Where He Buried Wife Kate's Body",
+          "publisher": "HuffPost UK",
+          "url": "https://www.huffingtonpost.co.uk/amp/entry/farmer-adrian-prout-show-police-buried-wife-body-pheasant-pen_n_1101335/",
+          "publishedAt": "2011-11-18",
+          "lang": "en"
+        },
+        {
+          "title": "Farmer Adrian Prout Finally Gives Up the Grave of his Murdered Wife",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/farmer-adrian-prout-finally-gives-grave-murdered-252304",
+          "publishedAt": "2011-11-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-24",
+      "datePrecision": "day",
+      "title": "農場林地尋獲遺骸，確認為凱特",
+      "detail": "警方在普勞特農場的科布希爾林地挖出遺骸，翌日經牙科紀錄確認為凱特·普勞特，家屬表示終於可以讓她入土為安。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Human Remains Found On Farm Confirmed As Those Of Kate Prout",
+          "publisher": "HuffPost UK (PA)",
+          "url": "https://huffingtonpost.co.uk/amp/entry/human-remains-found-on-fa_n_1113228",
+          "publishedAt": "2011-11-25",
+          "lang": "en"
+        },
+        {
+          "title": "Kate Prout Murder: Police Can't Establish How Wife Was Killed",
+          "publisher": "HuffPost UK (PA)",
+          "url": "https://huffingtonpost.co.uk/amp/entry/adrian-prout-police-body-crime-kate-wife-murder_n_1129304",
+          "publishedAt": "2011-12-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-12",
+      "datePrecision": "month",
+      "title": "死因研訊開庭後押後，死因無法確定",
+      "detail": "格洛斯特郡死因裁判法庭開庭後押後研訊；驗屍官員表示死因無法確定，但初步結果與普勞特向警方的供述並無矛盾。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kate Prout Murder: Police Can't Establish How Wife Was Killed",
+          "publisher": "HuffPost UK (PA)",
+          "url": "https://huffingtonpost.co.uk/amp/entry/adrian-prout-police-body-crime-kate-wife-murder_n_1129304",
+          "publishedAt": "2011-12-05",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "分類器標示的案發年份1982有誤：依標題（農場女主人失蹤、關鍵日記）及地點雷德馬利，本案應為2007年凱特·普勞特（Kathleen \"Kate\" Prout）案。影片發布（2021年9月）後至2026年12月，未找到假釋、上訴或其他可靠新報導。各報導對其年齡記載略有差異。"
+}

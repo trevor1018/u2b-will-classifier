@@ -1,0 +1,114 @@
+{
+  "id": "cdQ7o2firdE",
+  "caseName": "法國興業銀行大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1976年尼斯興業銀行「世紀大劫案」的主謀斯帕賈里（Albert Spaggiari）1977年脫逃後至1989年去世都未再落網，大部分贓款從未尋獲；自稱主謀的 Jacques Cassandri 2018年被控洗錢但獲判無罪。影片發布後未見新的司法進展。",
+  "events": [
+    {
+      "date": "1976-07",
+      "datePrecision": "month",
+      "title": "竊賊經下水道挖地道洗劫尼斯興業銀行金庫",
+      "detail": "斯帕賈里率領的集團從尼斯下水道挖掘地道，打穿金庫牆壁進入法國興業銀行（Société Générale）尼斯分行，在國慶日（7月14日）週末期間於金庫內停留逾50小時、撬開數百個保險箱，留下「不恨、不暴力、不用武器」字句後經下水道離去，損失估計約4,000萬至5,000萬法郎。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FRANCE: Bank Heist of the Century",
+          "publisher": "TIME",
+          "url": "https://content.time.com/time/subscriber/article/0,33009,914441-1,00.html",
+          "publishedAt": "1976-08-02",
+          "lang": "en"
+        },
+        {
+          "title": "50 years since Nice's 'heist of the century'",
+          "publisher": "Riviera Radio",
+          "url": "https://www.rivieraradio.mc/article/50-years-since-nices-heist-of-the-century-5HjddjT_2/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1976-10-27",
+      "datePrecision": "day",
+      "title": "斯帕賈里被捕並承認策劃劫案",
+      "detail": "警方逮捕斯帕賈里，他於10月30日承認是尼斯劫案的策劃者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Faits divers (Journal de l'année 1977)",
+          "publisher": "Larousse",
+          "url": "https://www.larousse.fr/archives/journaux_annee/1977/333/faits_divers",
+          "publishedAt": "1977",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1977-03-10",
+      "datePrecision": "day",
+      "title": "從預審法官辦公室跳窗脫逃",
+      "detail": "斯帕賈里在尼斯法院預審法官辦公室接受訊問時，趁未上手銬突然打開窗戶跳下，落在停放的汽車上，再搭共犯的機車逃逸；警方出動上千人搜捕未果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Faits divers (Journal de l'année 1977)",
+          "publisher": "Larousse",
+          "url": "https://www.larousse.fr/archives/journaux_annee/1977/333/faits_divers",
+          "publishedAt": "1977",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1989",
+      "datePrecision": "year",
+      "title": "斯帕賈里逃亡至死未落網",
+      "detail": "斯帕賈里脫逃後流亡義大利及南美，始終未被捕，直到1989年去世；集團中十餘名成員被定罪，但大部分現金與珠寶從未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "50 years since Nice's 'heist of the century'",
+          "publisher": "Riviera Radio",
+          "url": "https://www.rivieraradio.mc/article/50-years-since-nices-heist-of-the-century-5HjddjT_2/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-12",
+      "datePrecision": "day",
+      "title": "自稱主謀的 Cassandri 因洗錢受審",
+      "detail": "馬賽黑幫人物 Jacques Cassandri 被認定是2010年以筆名出版、自述為劫案主謀之書的作者，事隔40多年因涉嫌清洗劫案贓款（在法國洗錢罪無追訴時效）在馬賽受審；他辯稱該書是小說。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspected mastermind on trial over France's 'heist of the century' more than 40 years later",
+          "publisher": "TheJournal.ie (AFP)",
+          "url": "https://www.thejournal.ie/france-heist-of-the-century-3849004-Feb2018/",
+          "publishedAt": "2018-02-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-04",
+      "datePrecision": "day",
+      "title": "Cassandri 洗錢罪獲判無罪，他罪判30個月",
+      "detail": "馬賽輕罪法院判 Cassandri 有組織洗錢罪不成立，但以濫用公司資產、非法僱工及行賄等與科西嘉房地產案相關的罪名判處30個月徒刑；劫案贓款始終未被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Le cerveau du \"casse du siècle\" à Nice condamné à 30 mois de prison",
+          "publisher": "RTBF (Belga)",
+          "url": "https://www.rtbf.be/article/le-cerveau-du-casse-du-siecle-a-nice-condamne-a-30-mois-de-prison-9884065",
+          "publishedAt": "2018-04-04",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2021-02-16）後僅找到2026年7月劫案50週年的回顧報導（Riviera Radio），未包含新的調查或司法資訊，故不列為後續事件。各來源對損失金額說法不一（TIME 當年估計約1,000萬美元；RTBF 稱約4,600萬法郎；Riviera Radio 稱4,000萬至5,000萬法郎），撬開的保險箱數也有317與371兩種說法。斯帕賈里1978年曾被缺席判處10年（持有武器與爆裂物），1989年死亡的確切日期與地點各來源說法不一，均未能以可開啟的可靠來源確認，未另列。"
+}

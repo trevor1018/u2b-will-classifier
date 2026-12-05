@@ -1,0 +1,173 @@
+{
+  "id": "1SyspVaPOsk",
+  "caseName": "蒙娜麗莎失竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1911年失竊的《蒙娜麗莎》於1913年尋回、1914年歸還羅浮宮，至今仍在羅浮宮展出；羅浮宮已於2026年5月選定建築團隊，將為這幅畫打造獨立展廳。",
+  "events": [
+    {
+      "date": "1911-08-21",
+      "datePrecision": "day",
+      "title": "《蒙娜麗莎》自羅浮宮失竊",
+      "detail": "1911年8月21日羅浮宮內一片恐慌，《蒙娜麗莎》不見了；此後兩年多完全沒有畫作下落。竊賊為曾在羅浮宮工作的義大利人文森佐．佩魯賈（Vincenzo Peruggia）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mona Lisa — Portrait of Lisa Gherardini, wife of Francesco del Giocondo",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr/en/oeuvre-notices/mona-lisa-portrait-lisa-gherardini-wife-francesco-del-giocondo",
+          "lang": "en"
+        },
+        {
+          "title": "Stolen \"Mona Lisa\" recovered in Florence",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/December-12/mona-lisa-recovered-in-florence",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1913-12",
+      "datePrecision": "month",
+      "title": "佩魯賈在佛羅倫斯兜售畫作時被捕，畫作尋回",
+      "detail": "佩魯賈試圖將畫作賣給佛羅倫斯畫商，警方隨後在他下榻的旅館房間尋回《蒙娜麗莎》並將他逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Stolen \"Mona Lisa\" recovered in Florence",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/this-day-in-history/December-12/mona-lisa-recovered-in-florence",
+          "lang": "en"
+        },
+        {
+          "title": "The Heist that Made the 'Mona Lisa' Famous",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous",
+          "publishedAt": "2016-08-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1914-01",
+      "datePrecision": "month",
+      "title": "《蒙娜麗莎》歸還羅浮宮，竊賊在義大利受審",
+      "detail": "畫作於1914年1月送回羅浮宮重新展出，失竊事件反而讓它聲名大噪。佩魯賈其後在義大利被判竊盜罪，刑期1年又15天，實際服刑約7個月後上訴獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Heist that Made the 'Mona Lisa' Famous",
+          "publisher": "HISTORY",
+          "url": "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous",
+          "publishedAt": "2016-08-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-07",
+      "datePrecision": "month",
+      "title": "展廳整修，《蒙娜麗莎》暫移梅迪奇畫廊",
+      "detail": "為讓國家廳（Salle des États）整修如期完工，羅浮宮於2019年7月將《蒙娜麗莎》暫時移至梅迪奇畫廊展出。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Reopening of the Newly Renovated Salle des États: The Mona Lisa Back in Its Rightful Place",
+          "publisher": "Musée du Louvre (press)",
+          "url": "https://presse.louvre.fr/reopening-of-the-newly-renovated-salle-des-etatsbr-the-emmona-lisa-em-back-in-its-rightful-place",
+          "publishedAt": "2019-10-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-07",
+      "datePrecision": "day",
+      "title": "國家廳重新開放，換上新防彈玻璃",
+      "detail": "歷時約十個月整修後國家廳重新開放，《蒙娜麗莎》回到原位，改以具抗反光塗層的新型玻璃保護，兼顧觀賞與安全。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Reopening of the Newly Renovated Salle des États: The Mona Lisa Back in Its Rightful Place",
+          "publisher": "Musée du Louvre (press)",
+          "url": "https://presse.louvre.fr/reopening-of-the-newly-renovated-salle-des-etatsbr-the-emmona-lisa-em-back-in-its-rightful-place",
+          "publishedAt": "2019-10-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05",
+      "datePrecision": "month",
+      "title": "遭人丟擲蛋糕，畫作無損",
+      "detail": "有人向《蒙娜麗莎》丟擲奶油蛋糕，因有厚玻璃保護，畫作未受損。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Protesters throw soup on Mona Lisa in Paris",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2024/01/28/protesters-throw-soup-on-mona-lisa-in-paris",
+          "publishedAt": "2024-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-28",
+      "datePrecision": "day",
+      "title": "環保團體向畫作潑湯",
+      "detail": "團體「Riposte Alimentaire」兩名成員向保護《蒙娜麗莎》的玻璃潑湯，訴求健康永續的糧食；國家廳疏散約一小時後重新開放，巴黎警方逮捕兩人，羅浮宮表示將提告。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Protesters throw soup on Mona Lisa in Paris",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2024/01/28/protesters-throw-soup-on-mona-lisa-in-paris",
+          "publishedAt": "2024-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-28",
+      "datePrecision": "day",
+      "title": "馬克宏宣布「羅浮宮新文藝復興」，蒙娜麗莎將有獨立展廳",
+      "detail": "法國總統馬克宏宣布羅浮宮大規模整修計畫，《蒙娜麗莎》將移至可獨立進出、另行售票的專屬空間；新入口預計2031年前啟用。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Louvre will be renovated and the 'Mona Lisa' will have her own room",
+          "publisher": "OPB (NPR)",
+          "url": "https://www.opb.org/article/2025/01/28/louvre-renovation-mona-lisa-room/",
+          "publishedAt": "2025-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "datePrecision": "month",
+      "title": "羅浮宮選定建築團隊，打造蒙娜麗莎專屬空間",
+      "detail": "國際建築競圖由STUDIOS Architecture Paris與Selldorf Architects團隊勝出，方案包含專為《蒙娜麗莎》設計的展示空間及東側新入口；報導指計畫後續仍取決於經費與下屆政府是否延續。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘Grande Colonnade’ International Architecture Competition",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr/en/explore/life-at-the-museum/louvre-nouvelle-renaissance-international-architecture-competition",
+          "publishedAt": "2026-05-26",
+          "lang": "en"
+        },
+        {
+          "title": "Louvre announces architects for expansion that will include new 'Mona Lisa' space",
+          "publisher": "The New York Times (via The Philadelphia Inquirer)",
+          "url": "https://www.inquirer.com/news/nation-world/louvre-expansion-architects-announced-exhibition-space-mona-lisa-second-entrance-20260518.html",
+          "publishedAt": "2026-05-18",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "失竊日期：羅浮宮官方作品頁寫1911年8月21日，部分資料以8月22日（發現失竊日）為準。佩魯賈被捕日期有12月11日與12日兩說，刑期與實際服刑時間各來源亦不一（HISTORY兩篇文章分別稱服刑7個月與14個月），故以月／年精度記錄。2025年10月羅浮宮珠寶竊案與《蒙娜麗莎》無直接關係，未列入。"
+}
