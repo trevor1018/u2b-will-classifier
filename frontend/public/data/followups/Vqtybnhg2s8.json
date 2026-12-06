@@ -1,0 +1,184 @@
+{
+  "id": "Vqtybnhg2s8",
+  "caseName": "靜岡法拍房案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手桑田一也已於2014年經最高法院駁回上訴、死刑定讞，截至查證時尚未見執行報導；2026年9月文春刊出被害人長女證言的新書摘錄。",
+  "events": [
+    {
+      "date": "2005-10-26",
+      "datePrecision": "day",
+      "title": "桑田一也殺害同居的不倫對象",
+      "detail": "有妻小的桑田一也擅自挪用同居不倫對象（當時22歲）帳戶中的990萬日圓，被追討並揚言報警，於2005年10月26日前後在自宅寢室掐死對方，之後約3個月從她的帳戶領出約2,358萬日圓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成24年（あ）第1454号 殺人，死体遺棄，強盗殺人，窃盗，有印私文書偽造，同行使，詐欺被告事件 平成26年12月2日 第三小法廷判決",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84792.pdf",
+          "publishedAt": "2014-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-02-23",
+      "datePrecision": "day",
+      "title": "殺害再婚對象，藏屍於分居妻子住處倉庫",
+      "detail": "桑田未經妻子同意擅自提交離婚申請，再與另一名不倫對象（當時25歲）登記結婚；因分手談判破裂，於2010年2月23日在自宅寢室將她掐死，再把遺體運到分居中的妻子家，藏在倉庫內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成24年（あ）第1454号 殺人，死体遺棄，強盗殺人，窃盗，有印私文書偽造，同行使，詐欺被告事件 平成26年12月2日 第三小法廷判決",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84792.pdf",
+          "publishedAt": "2014-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-05-05",
+      "datePrecision": "day",
+      "title": "作業員清空御殿場空屋倉庫時發現女性遺體",
+      "detail": "2010年5月5日上午，靜岡縣御殿場市萩原一棟空屋的倉庫裡，清運物品的作業員發現一具用塑膠布包裹、死亡已久的女性遺體並報警。該屋約一週前住戶剛搬走，御殿場署以棄屍案展開偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "空き家物置から女性遺体　静岡、死体遺棄容疑で捜査",
+          "publisher": "日本経済新聞（共同）",
+          "url": "https://www.nikkei.com/article/DGXNSSXKD0097_V00C10A5000000/",
+          "publishedAt": "2010-05-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-05-07",
+      "datePrecision": "day",
+      "title": "死者「前夫」供稱「把遺體放在倉庫」",
+      "detail": "遺體確認為伊豆之國市的26歲女性，她自2月下旬起下落不明。曾住在該屋、因另案詐欺被起訴的前夫（43歲）向警方供稱把遺體放進倉庫，警方準備以棄屍罪嫌逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "元夫「物置に置いた」　静岡・御殿場遺体",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNZO06986210Y0A500C1CC1000/",
+          "publishedAt": "2010-05-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-08-12",
+      "datePrecision": "day",
+      "title": "依供述在沼津尋獲另一名失蹤女性遺體",
+      "detail": "已因殺妻被起訴的桑田供稱曾把另一名失蹤的前交往對象遺體裝進汽油桶棄置於沼津市，警方依供述在沼津市內找到遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻殺害の被告「別の女性遺棄」　供述通り遺体発見",
+          "publisher": "日本経済新聞（共同）",
+          "url": "https://www.nikkei.com/article/DGXNASDG1205J_S0A810C1000000/",
+          "publishedAt": "2010-08-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-08-13",
+      "datePrecision": "day",
+      "title": "以殺害2005年失蹤女友罪嫌再逮捕",
+      "detail": "靜岡縣警以殺人罪嫌再逮捕從事裝修業的桑田一也（44歲），並在御殿場署與沼津署成立聯合搜查本部；他承認因金錢糾紛在公寓殺人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "妻殺害の被告を再逮捕　元交際相手も殺害の疑い",
+          "publisher": "日本経済新聞（共同）",
+          "url": "https://www.nikkei.com/article/DGXNASDG13026_T10C10A8CC0000/",
+          "publishedAt": "2010-08-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-21",
+      "datePrecision": "day",
+      "title": "靜岡地院沼津支部國民參審判處死刑",
+      "detail": "靜岡地方法院沼津支部依求刑判處桑田死刑，是日本國民參審（裁判員）審判的第7例死刑判決。被告在庭上承認起訴事實並表示願接受死刑，但辯方當天即提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "交際女性と妻殺害に死刑　裁判員裁判7例目",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG2103C_R20C11A6CC1000/",
+          "publishedAt": "2011-06-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2012-07-10",
+      "datePrecision": "day",
+      "title": "東京高院維持死刑判決",
+      "detail": "東京高等法院認為這是基於強烈殺意的冷酷殘虐犯行，一審判決並無過重，駁回上訴、維持死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "静岡の女性2人殺害、二審も死刑　東京高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNZO43621270R10C12A7CC1000/",
+          "publishedAt": "2012-07-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-02",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "最高法院第三小法庭駁回桑田的上訴，死刑判決確定。截至查證時，NGO「CrimeInfo」的死刑確定者名單仍列有桑田，未標註已執行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成24年（あ）第1454号 殺人，死体遺棄，強盗殺人，窃盗，有印私文書偽造，同行使，詐欺被告事件 平成26年12月2日 第三小法廷判決",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84792.pdf",
+          "publishedAt": "2014-12-02",
+          "lang": "ja"
+        },
+        {
+          "title": "死刑確定者 全リスト（検索）",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/dplist/dplist_all/",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "datePrecision": "day",
+      "title": "文春刊出被害人長女證言的新書摘錄",
+      "detail": "文春線上刊出紀實作家高木瑞穂文庫新書的摘錄：遇害妻子的長女在2024年6月首次受訪，談到桑田曾是她心中的「好爸爸」，以及案發當天母親的異樣言行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「殺しさえしなければいい人」母親を殺した男をなぜ「良きパパ」と呼ぶのか…《静岡2女性殺害事件》被害者長女が語った「犯人男性の“別の顔”」",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91672",
+          "publishedAt": "2026-09-05",
+          "lang": "ja"
+        },
+        {
+          "title": "「もし起きていたらアンタも殺されていたよ」自宅で継父が母の首を絞めて殺害…《静岡2女性殺害事件》被害者の長女が明かした「犯行当日の違和感」（平成17年の事件）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91983",
+          "publishedAt": "2026-09-13",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（裝修工打開儲藏室、社長瞞著兩任妻子）、御殿場市、2010年比對，即日本所稱「静岡2女性殺害事件」（桑田一也）；中文網路也稱它為「靜岡法拍屋奇案」。「法拍房」的說法只見於彙整網站，日經報導僅寫空屋清運作業員發現遺體，無法以可靠來源證實該屋為法拍物件。桑田的職業在報導中是「裝修業（リフォーム業）」，影片稱「社長」。第二名死者的年齡，2010年報導寫26歲，判決寫當時25歲。2026年9月的文春文章是書籍摘錄，受訪時間為2024年6月，類似內容2024年12月也曾刊出；列為影片後事件是因為以新書形式重新出版。未找到死刑執行的報導；CrimeInfo名單未標示執行。另有日刊現代2025年8月一篇死囚會面報導（早於影片），未開啟，故未採用。"
+}

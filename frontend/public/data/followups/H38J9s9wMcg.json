@@ -1,0 +1,137 @@
+{
+  "id": "H38J9s9wMcg",
+  "caseName": "藤田小女姬母子事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被判殺害藤田小女姬母子的福迫雷太已於2024年10月在夏威夷監獄遭同房囚犯殺害；涉嫌殺他的囚犯Daniel Smith於2025年5月被以一級謀殺起訴，2026年5月被認定具受審能力、審判排定7月，但截至查證日未找到判決結果的可靠報導。",
+  "events": [
+    {
+      "date": "1994-02",
+      "datePrecision": "month",
+      "title": "藤田小女姬與兒子在檀香山遭槍殺",
+      "detail": "1994年2月，檀香山阿拉莫阿那大道1350號一間頂樓公寓起火，救難人員在屋內發現日本知名占卜師藤田小女姬遭槍擊身亡；同日警方在檀香山動物園附近的卡帕胡魯大道發現她21歲兒子藤田吾郎被燒毀的車輛，他也遭槍殺陳屍車內。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Convicted killer seeks release 20 years after crimes that shocked Japan, Hawaii",
+          "publisher": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/story/21824436/exclusive-convicted-murder-seeks-release-20-years-after-crimes-that-shocked-japan-hawaii",
+          "publishedAt": "2013-03-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995",
+      "datePrecision": "year",
+      "title": "福迫雷太被判謀殺罪成立",
+      "detail": "吾郎的友人兼室友福迫雷太在日本典當藤田的珠寶後被捕，成為首位因謀殺罪被引渡至美國受審並定罪的日本國民，1995年被判兩項謀殺罪成立。他否認開槍，聲稱是受日本黑道脅迫才協助隱匿證據，最終被判連續執行的兩個刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inmate convicted of Japanese psychic murder was found dead at Halawa prison",
+          "publisher": "Hawaiʻi Public Radio（AP）",
+          "url": "https://www.hawaiipublicradio.org/local-news/2024-10-16/inmate-death-japanese-psychic-murder-halawa-prison",
+          "publishedAt": "2024-10-16",
+          "lang": "en"
+        },
+        {
+          "title": "Inmate Who Murdered Japanese Psychic Is Killed In Attack At Halawa Prison",
+          "publisher": "Honolulu Civil Beat",
+          "url": "https://civilbeat.org/2024/10/inmate-who-murdered-japanese-psychic-is-killed-in-attack-at-halawa-prison/",
+          "publishedAt": "2024-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-03-28",
+      "datePrecision": "day",
+      "title": "律師向假釋委員會爭取提前假釋",
+      "detail": "福迫的律師Myles Breiner向夏威夷假釋委員會爭取讓他在刑期過半時獲得假釋；藤田小女姬的弟弟也致函官方表示不相信福迫是兇手，支持釋放他。報導未提及聽證結果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Convicted killer seeks release 20 years after crimes that shocked Japan, Hawaii",
+          "publisher": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/story/21824436/exclusive-convicted-murder-seeks-release-20-years-after-crimes-that-shocked-japan-hawaii",
+          "publishedAt": "2013-03-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-14",
+      "datePrecision": "day",
+      "title": "福迫雷太在哈拉瓦監獄遭同房囚犯殺害",
+      "detail": "59歲的福迫雷太在歐胡島哈拉瓦懲教所牢房內被發現頭頸部受創倒地，經急救後宣告死亡；警方指他遭38歲同房囚犯毆打並刺傷。他當時已服刑近30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inmate Who Murdered Japanese Psychic Is Killed In Attack At Halawa Prison",
+          "publisher": "Honolulu Civil Beat",
+          "url": "https://civilbeat.org/2024/10/inmate-who-murdered-japanese-psychic-is-killed-in-attack-at-halawa-prison/",
+          "publishedAt": "2024-10-14",
+          "lang": "en"
+        },
+        {
+          "title": "Inmate convicted of Japanese psychic murder was found dead at Halawa prison",
+          "publisher": "Hawaiʻi Public Radio（AP）",
+          "url": "https://www.hawaiipublicradio.org/local-news/2024-10-16/inmate-death-japanese-psychic-murder-halawa-prison",
+          "publishedAt": "2024-10-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-17",
+      "datePrecision": "day",
+      "title": "律師指監獄當局曾獲警告",
+      "detail": "律師Breiner表示，福迫自2019年起多次申訴遭監獄幫派威脅、被逼利用就醫往返夾帶毒品，2023年11月律師也曾致函當局警告他可能遭暗殺，但未獲處理；律師表示正準備追究監獄官員責任。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Prison officials were warned murdered inmate was in danger",
+          "publisher": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/2024/12/18/prison-officials-were-warned-murdered-inmate-was-danger/",
+          "publishedAt": "2024-12-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-13",
+      "datePrecision": "day",
+      "title": "同房囚犯被以一級謀殺起訴",
+      "detail": "39歲囚犯Daniel A.K. Smith被大陪審團以一級謀殺罪起訴，被控殺害福迫雷太。代表福迫遺產與家屬的律師已向州政府提出索賠，指州政府未盡合理照護義務；Smith的律師則表示將以其精神病史聲請精神鑑定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Hawaiʻi Inmate Charged For Killing His Cellmate At Hālawa Prison",
+          "publisher": "Honolulu Civil Beat",
+          "url": "https://www.civilbeat.org/2025/08/hawaii-inmate-charged-killing-cellmate-halawa-prison/",
+          "publishedAt": "2025-08-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "datePrecision": "day",
+      "title": "被告獲認定具受審能力，審判排定7月",
+      "detail": "法官採納精神鑑定結果，認定Daniel Smith具備受審能力，一級謀殺案審判排定於2026年7月。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Halawa inmate found fit to stand trial in alleged murder of cellmate",
+          "publisher": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/2026/05/05/halawa-inmate-found-fit-stand-trial-alleged-murder-cellmate/",
+          "publishedAt": "2026-05-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件資料列crimeYear為1950，但案發為1994年（1950年代應是藤田小女姬成名時期）。死者英文名各報導不一（Kototome、Toako），兇手姓名拼法也有Fukusaku／Fukusako之別。刑期描述有出入：Civil Beat與HPR寫兩個連續執行的無期徒刑（life terms），Hawaii News Now 2013年報導寫連續兩個20年（合計40年），可能是假釋委員會訂定的最低刑期；二審、假釋結果未查到。吾郎陳屍地點，HPR寫威基基飯店停車場，HNN寫卡帕胡魯大道近動物園。Smith案7月審判是否舉行、結果如何，以英文搜尋未找到可靠報導。Star-Advertiser報導無法開啟（403），未採用。"
+}

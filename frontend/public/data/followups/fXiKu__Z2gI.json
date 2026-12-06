@@ -1,0 +1,238 @@
+{
+  "id": "fXiKu__Z2gI",
+  "caseName": "濟州島張美蘭失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "張美蘭遺體於失蹤第104天在住處附近被發現，初步判定為自縊、他殺可能性低；謊報「已確認平安」而結案的濟州西部警察署前警長已遭罷免並被羈押起訴，10月28日首次公判全面認罪，11月3日另有25件謊報結案追加移送、法院表示將合併審理，下次公判排定11月27日，尚未見判決的可靠報導。",
+  "events": [
+    {
+      "date": "2026-05-12",
+      "datePrecision": "day",
+      "title": "張美蘭深夜獨自離開民宿後失聯",
+      "detail": "長住濟州市翰林邑一間民宿的張美蘭（37歲），5月12日晚間約10時15分被監視器拍到穿拖鞋、只帶手機獨自離開，此後失聯。警方後來研判她很可能於5月13日凌晨死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Jeju woman's death exposes police failures as Korea weighs unprecedented investigative power shift",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/hangug-yulyeeobsneun-susagwon-gaepyeon-nonui-sogeseo-jeju-siljong-yeoseong-samang-sageoni-gyeongchalui-busil-daeeung-deuleonaeda/12850697",
+          "publishedAt": "2026-08-31",
+          "lang": "en"
+        },
+        {
+          "title": "숙소 10분 거리를 104일만에…'장미란 실종' 허위 종결에 속수무책",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026082414093387785",
+          "publishedAt": "2026-08-24",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-15",
+      "datePrecision": "day",
+      "title": "報案當天即被警員謊稱「已通話確認平安」結案",
+      "detail": "男友5月15日報案，警方依手機最後位置在約1.5公里外的翰林港一帶搜索約2.5小時便停止。濟州西部警察署失蹤搜查組的夫姓警長在報案約2.5小時後，謊稱已與張美蘭通話確認平安並結案，還以「交通事故死亡」等代碼將紀錄從失蹤者剖繪系統刪除，事後查無任何通話紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Jeju woman's death exposes police failures as Korea weighs unprecedented investigative power shift",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/hangug-yulyeeobsneun-susagwon-gaepyeon-nonui-sogeseo-jeju-siljong-yeoseong-samang-sageoni-gyeongchalui-busil-daeeung-deuleonaeda/12850697",
+          "publishedAt": "2026-08-31",
+          "lang": "en"
+        },
+        {
+          "title": "제주 경장 추가 허위종결 10건 확인…신변 확인했는데 ‘사망’ 입력 15건",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/society/accident/2026/09/01/20260901500120",
+          "publishedAt": "2026-09-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-19",
+      "datePrecision": "day",
+      "title": "家屬在首爾重新報案",
+      "detail": "失聯兩個月後，張美蘭的表親向首爾蘆原警察署重新報案，據報警員一度質疑成年人失聯為何要報案，表親哭求後才受理。案件重啟時，附近多數監視器畫面已因30天保存期限被刪除；8月19日在家屬自行公開案情後才發布失蹤警報。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Jeju woman's death exposes police failures as Korea weighs unprecedented investigative power shift",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/hangug-yulyeeobsneun-susagwon-gaepyeon-nonui-sogeseo-jeju-siljong-yeoseong-samang-sageoni-gyeongchalui-busil-daeeung-deuleonaeda/12850697",
+          "publishedAt": "2026-08-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "datePrecision": "day",
+      "title": "失蹤第104天在民宿附近發現遺體，涉案警員遭緊急逮捕",
+      "detail": "警方在距民宿步行約10分鐘的翰林邑一處無照明、無監視器的棕櫚樹農場發現疑為張美蘭的遺體，身旁有與失蹤時相符的衣物、手機與金手鍊。據Money Today報導，警方同日以瀆職、偽造公務電子紀錄等嫌疑緊急逮捕謊報結案的夫姓警長；他也以相同手法結掉7月一名60多歲男性的失蹤案，該男子已於8月22日被發現死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "숙소 10분 거리를 104일만에…'장미란 실종' 허위 종결에 속수무책",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026082414093387785",
+          "publishedAt": "2026-08-24",
+          "lang": "ko"
+        },
+        {
+          "title": "Missing Jeju woman's death exposes police failures as Korea weighs unprecedented investigative power shift",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/hangug-yulyeeobsneun-susagwon-gaepyeon-nonui-sogeseo-jeju-siljong-yeoseong-samang-sageoni-gyeongchalui-busil-daeeung-deuleonaeda/12850697",
+          "publishedAt": "2026-08-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "datePrecision": "day",
+      "title": "法院核發羈押令",
+      "detail": "濟州地方法院以有逃亡及湮滅證據之虞，對涉嫌謊報結案的警長核發羈押令。解剖後確認遺體為張美蘭，警方同時進行DNA鑑定與手機數位鑑識。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"빚 많은 남편, 잘 지내라며 집 나가\" 신고… 그 경찰이 또 묵살",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/accident/2026/08/26/20260826004003",
+          "publishedAt": "2026-08-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "datePrecision": "day",
+      "title": "初步判定自縊、他殺可能性低",
+      "detail": "警方表示法醫初步判斷死因為自縊，從遺體狀態與位置看他殺可能性低，未發現遺書；家屬考慮對國家提起賠償訴訟。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Jeju woman's death exposes police failures as Korea weighs unprecedented investigative power shift",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/hangug-yulyeeobsneun-susagwon-gaepyeon-nonui-sogeseo-jeju-siljong-yeoseong-samang-sageoni-gyeongchalui-busil-daeeung-deuleonaeda/12850697",
+          "publishedAt": "2026-08-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "datePrecision": "day",
+      "title": "全面清查298件，另揭25件不當結案，警員被移送",
+      "detail": "警方清查該警長自2025年3月起經手的298件失蹤案，初步發現25件可疑：10件未聯絡當事人即謊報尋獲，15件明明已聯絡卻輸入「死亡」代碼後刪除。濟州警察廳將他羈押移送檢方，他供稱認為成年人失蹤風險低、不想承擔後續工作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "제주 경장 추가 허위종결 10건 확인…신변 확인했는데 ‘사망’ 입력 15건",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/society/accident/2026/09/01/20260901500120",
+          "publishedAt": "2026-09-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "datePrecision": "day",
+      "title": "檢方搜索濟州警察廳與西部警察署",
+      "detail": "濟州地檢同步搜索濟州警察廳刑事課，以及濟州西部警察署署長室與刑事課。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘실종 허위종결’ 수사중인 검찰…제주경찰청·서부경찰서 압수수색",
+          "publisher": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=386432",
+          "publishedAt": "2026-09-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "datePrecision": "day",
+      "title": "涉案警員被羈押起訴，揭露督導體系失靈",
+      "detail": "濟州地檢以偽造及行使公務電子紀錄、偽造公文書等罪名羈押起訴34歲的夫姓警長。檢方指出犯行都發生在他單獨值夜班時，部分結案代碼會讓紀錄立即刪除、主管看不到，結案後審查也流於形式；另有8名警員被列入調查。檢方確認上級督導不周，但未將上級另行立案起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'제주 실종 허위종결' 부 경장 구속기소…지휘·감독 부실까지 드러나",
+          "publisher": "뉴스제주",
+          "url": "https://www.newsjeju.net/news/articleView.html?idxno=426062",
+          "publishedAt": "2026-09-18",
+          "lang": "ko"
+        },
+        {
+          "title": "제주 실종 허위종결 경찰관 구속기소…윗선 기소는 없어",
+          "publisher": "노컷뉴스（제주CBS）",
+          "url": "https://www.nocutnews.co.kr/news/6580558",
+          "publishedAt": "2026-09-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "datePrecision": "day",
+      "title": "警方懲戒委員會決議罷免",
+      "detail": "濟州西部警察署懲戒委員會對該警長作出最重的「罷免」處分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "`제주 실종 허위종결` 부경장…최고 징계 `파면` 의결됐다",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026100818341397498",
+          "publishedAt": "2026-10-08",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "datePrecision": "day",
+      "title": "首次公判全面認罪",
+      "detail": "濟州地方法院刑事3單獨庭首次開庭，被告透過律師承認全部罪嫌，稱因業務負擔而草率行事、並無惡意，請求從輕。法院表示將在量刑庭給被害人家屬陳述機會；家屬對國家的賠償訴訟仍在進行。法院表示將與警方仍在偵辦的其他謊報結案案件合併審理，下次公判排定11月27日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "실종 허위 종결 제주 부경장 \"악의는 없었다\" 혐의 인정",
+          "publisher": "제주의소리",
+          "url": "https://www.jejusori.net/news/articleView.html?idxno=507817",
+          "publishedAt": "2026-10-28",
+          "lang": "ko"
+        },
+        {
+          "title": "“악의적 의도는 없었지만”···제주 실종 허위종결 전직 경찰 첫 재판서 혐의 인정",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/202610281613001",
+          "publishedAt": "2026-10-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "datePrecision": "day",
+      "title": "另25件謊報結案追加移送",
+      "detail": "濟州警察廳以偽造及行使公務電子紀錄、偽造公文書等嫌疑，將該前警長另外25件不當處理的失蹤案移送公訴機關：其中10件未聯絡上當事人卻謊稱已通話而結案，15件是登入失蹤剖繪系統刪除報案紀錄。這25名被報失蹤者經確認均平安。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘실종사건 허위 종결’ 제주 전직 경찰관···25건 추가 적발 송치",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611031521001",
+          "publishedAt": "2026-11-03",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片於2026-11-06發布，以上事件均在影片發布前（11月3日追加移送25件亦在影片前）。影片後的查證（第二輪）：以韓文搜尋11月27日公判、上級8人瀆職調查（9月時為立案前調查、全員停職）、量刑等，均只找到10月28日以前的報導；逐一檢視제주의소리2026-11-24至11-30間的文章標題也未見相關報導；家屬國賠訴訟亦無新報導。第二輪搜尋只做了數次便再次遇到網路搜尋額度用盡，Yonhap/News1/제주일보/한라일보未能個別搜尋，搜尋未完成，因此依規約將noFollowupFound設為false（並非已找到影片後事件），建議日後補查11月27日公判及後續判決。來源出入：서울신문9/1報導寫60多歲男性於8月2日報案，其他報導（뉴스제주、매일신문、제주의소리）均為7月2日；서울신문寫張美蘭家屬8月19日在首爾重新報案，JoongAng Daily寫7月19日由表親向蘆原警察署報案、8月19日才發布失蹤警報。張美蘭年齡多數報導為37歲，제주의소리起訴書摘要寫36歲。警長緊急逮捕日期：머니투데이寫8月24日；搜尋摘要中另有報導稱8月22日緊急逮捕、24日經逮捕適否審查獲釋、25日再遭羈押，但該等頁面未開啟查證，故僅於此註記。"
+}

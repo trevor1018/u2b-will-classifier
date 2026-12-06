@@ -1,0 +1,137 @@
+{
+  "id": "1er0MsqC05c",
+  "caseName": "東京江東公寓事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已破案並結案：住在被害人兩戶之隔的星島貴徳於2009年9月25日被判無期徒刑確定；影片發布後未見任何新的可靠報導。",
+  "events": [
+    {
+      "date": "2008-04-18",
+      "datePrecision": "day",
+      "title": "東京江東區公寓23歲女子離奇失蹤",
+      "detail": "2008年4月18日夜，東京都江東區潮見一棟公寓內的23歲上班族東城瑠理香在住處失蹤，其失蹤於當天被發現，媒體以「神隱」大幅報導。後經法院認定，同層相隔兩戶的星島貴徳闖入她家將其擄至自己房間殺害，並肢解遺體後從馬桶沖入下水道或丟棄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【神隠し殺人初公判（１）】動機は「性奴隷にしたかった」 交際経験ない被告（１０：００〜１０：１５）",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090115053528/http://sankei.jp.msn.com/affairs/trial/090113/trl0901131112003-n1.htm",
+          "publishedAt": "2009-01-13",
+          "lang": "ja"
+        },
+        {
+          "title": "〈江東マンション神隠し事件〉「私のセックスで依存していただいて…」“二つ先の部屋”の隣人が23歳の女性をバラバラに“解体”した理由",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/53626",
+          "publishedAt": "2022-05-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2008-05-25",
+      "datePrecision": "day",
+      "title": "鄰居星島貴徳以侵入住宅罪嫌被捕",
+      "detail": "失蹤37天後，星島貴徳以侵入東城家住宅的嫌疑被捕。他在被捕前一直若無其事地接受媒體採訪，此事加上駭人的棄屍手法，在社會上引起極大震撼。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【神隠し殺人初公判（１）】動機は「性奴隷にしたかった」 交際経験ない被告（１０：００〜１０：１５）",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090115053528/http://sankei.jp.msn.com/affairs/trial/090113/trl0901131112003-n1.htm",
+          "publishedAt": "2009-01-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-01-13",
+      "datePrecision": "day",
+      "title": "東京地方法院首次公審",
+      "detail": "星島以殺人、毀損屍體、遺棄屍體、侵入住宅、猥褻擄人等五項罪名受審，初公判於東京地方法院104號法庭開庭；據報他在一審中供稱動機是想讓女性成為「性奴隸」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【神隠し殺人初公判（１）】動機は「性奴隷にしたかった」 交際経験ない被告（１０：００〜１０：１５）",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090115053528/http://sankei.jp.msn.com/affairs/trial/090113/trl0901131112003-n1.htm",
+          "publishedAt": "2009-01-13",
+          "lang": "ja"
+        },
+        {
+          "title": "〈江東マンション神隠し事件〉「私のセックスで依存していただいて…」“二つ先の部屋”の隣人が23歳の女性をバラバラに“解体”した理由",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/53626",
+          "publishedAt": "2022-05-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-01-26",
+      "datePrecision": "day",
+      "title": "檢方求處死刑",
+      "detail": "論告求刑公審中，檢方以「計畫抹消被害人存在的完全犯罪，罪該萬死」求處死刑，辯方則求處無期徒刑；星島本人當庭表示「請儘早判我死刑」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【神隠し公判】星島被告に死刑求刑 判決は２月１８日",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090129070144/http://sankei.jp.msn.com/affairs/trial/090126/trl0901261107001-n1.htm",
+          "publishedAt": "2009-01-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-02-18",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "東京地方法院平出喜一審判長判處星島無期徒刑，理由是犯行雖冷酷，但只刺一刀、並非反覆攻擊，「不能說是極其殘虐」，判處死刑需要相當強的惡質性。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【神隠し公判】「残虐極まりないとまではいえない」無期懲役判決の理由",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090219214058/http://sankei.jp.msn.com/affairs/trial/090218/trl0902181056006-n1.htm",
+          "publishedAt": "2009-02-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-09-10",
+      "datePrecision": "day",
+      "title": "二審駁回檢方上訴，維持無期徒刑",
+      "detail": "東京高等法院山崎學審判長認為殺害並無計畫性，且被告無前科、已認罪悔過、有改過可能，駁回檢方要求改判死刑的上訴；但也指正一審「並非極其殘虐」的判斷不當。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性バラバラ殺害：星島被告に２審も無期判決 東京高裁",
+          "publisher": "毎日新聞（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090911081248/http://mainichi.jp/select/today/news/20090910k0000e040006000c.html",
+          "publishedAt": "2009-09-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-09-25",
+      "datePrecision": "day",
+      "title": "檢方不上訴最高法院，無期徒刑確定",
+      "detail": "東京高檢於上訴期限9月24日宣布「沒有明確的上告理由」不再上訴，被告方也未上訴，無期徒刑於25日零時確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東京・江東区の女性殺害で星島被告の無期懲役が確定",
+          "publisher": "MSN産経ニュース（Internet Archive保存）",
+          "url": "https://web.archive.org/web/20090928234007/http://sankei.jp.msn.com/affairs/trial/090925/trl0909250008000-n1.htm",
+          "publishedAt": "2009-09-25",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（東京江東區、2008年、清單caseType為missing）比對，即為「江東マンション神隠し殺人事件」；清單status標為unknown，實際上早已判決確定。2009年報導原頁已失效，改引Internet Archive保存的產經、每日新聞原文（以curl開啟核對）。以日文搜尋2023年10月影片發布後的新聞，只找到彙整網站與部落格（含「獄中自殺」等未經證實的傳聞），無主流媒體或官方新資訊，故noFollowupFound為true。文春2022年報導亦確認無期徒刑已確定。被害人姓名見於當時主流媒體判決報導。"
+}

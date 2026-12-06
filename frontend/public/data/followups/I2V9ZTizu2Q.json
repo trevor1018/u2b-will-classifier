@@ -1,0 +1,174 @@
+{
+  "id": "I2V9ZTizu2Q",
+  "caseName": "落基山脈尋寶遊戲",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "芬恩寶藏已於2020年6月被傑克・斯圖夫（Jack Stuef）尋獲，寶物2022年轉售並由Heritage拍賣約130萬美元；藏寶確切地點至今未正式公開，法庭文件僅顯示可能位於黃石國家公園一帶的聯邦土地。",
+  "events": [
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "芬恩出版回憶錄並以詩謎藏寶",
+      "detail": "聖塔菲古董商佛瑞斯特・芬恩（Forrest Fenn）在2010年出版的自傳《The Thrill of the Chase》中刊出一首含九條線索的詩，宣稱已將裝滿金幣與珠寶的寶箱藏在落基山脈，引發長達十年的尋寶熱潮。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A million-dollar treasure hunt ends",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/forrest-fenns-million-dollar-treasure-hunt-ends/",
+          "publishedAt": "2020-06-14",
+          "lang": "en"
+        },
+        {
+          "title": "Heritage Auctions Opens Bidding For Fenn's Treasure",
+          "publisher": "CoinNews.net",
+          "url": "https://www.coinnews.net/2022/11/17/heritage-auctions-opens-bidding-for-fenns-treasure/",
+          "publishedAt": "2022-11-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-06",
+      "datePrecision": "month",
+      "title": "芬恩宣布寶藏已被找到",
+      "detail": "芬恩表示一名來自美國東部、要求匿名的男子尋獲寶箱，並以對方寄來的照片確認；尋寶期間據報至少四人、最多五人喪命。芬恩稱心情「一半高興、一半難過，因為追逐結束了」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A million-dollar treasure hunt ends",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/forrest-fenns-million-dollar-treasure-hunt-ends/",
+          "publishedAt": "2020-06-14",
+          "lang": "en"
+        },
+        {
+          "title": "Finder Of Treasure Chest Hidden In Rocky Mountains Reveals His Identity",
+          "publisher": "NPR（WGCU轉載）",
+          "url": "https://www.wgcu.org/2020-12-08/finder-of-treasure-chest-hidden-in-rocky-mountains-reveals-his-identity",
+          "publishedAt": "2020-12-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-07",
+      "datePrecision": "day",
+      "title": "芬恩於聖塔菲家中辭世",
+      "detail": "據警方表示，芬恩於2020年9月7日在新墨西哥州聖塔菲家中自然死亡，享年90歲。此前執法單位曾因危險請他終止尋寶，但遭他拒絕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Forrest Fenn, art dealer whose treasure sent hunters scouring the U.S. West, dies",
+          "publisher": "The Salt Lake Tribune (Associated Press)",
+          "url": "https://www.sltrib.com/news/nation-world/2020/09/09/forrest-fenn-art-dealer/",
+          "publishedAt": "2020-09-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-07",
+      "datePrecision": "day",
+      "title": "尋獲者傑克・斯圖夫公開身分",
+      "detail": "傑克・斯圖夫在Medium發文表明自己是尋獲者，芬恩家屬予以證實；寶藏據稱於懷俄明州找到，但他拒絕透露確切地點，認為該處不適合成為觀光景點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man who found Forrest Fenn's famed treasure reveals identity",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/jack-stuef-forrest-fenn-treasure-identity/",
+          "publishedAt": "2020-12-07",
+          "lang": "en"
+        },
+        {
+          "title": "Finder Of Treasure Chest Hidden In Rocky Mountains Reveals His Identity",
+          "publisher": "NPR（WGCU轉載）",
+          "url": "https://www.wgcu.org/2020-12-08/finder-of-treasure-chest-hidden-in-rocky-mountains-reveals-his-identity",
+          "publishedAt": "2020-12-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05",
+      "datePrecision": "month",
+      "title": "訴訟文件指向黃石國家公園，法官拒絕聯邦政府介入",
+      "detail": "在尋寶者麥克拉肯（Jamie McCracken）控告芬恩遺產的新墨西哥州訴訟中，黃石國家公園首席巡警Sarah Davis的宣誓書稱，2020年8月芬恩與斯圖夫曾透過視訊告訴她藏寶地點（宣誓書僅稱該地為內政部管理的聯邦土地）。法官於5月4日駁回美國政府為保密地點而提出的介入聲請，遺產律師並傳喚斯圖夫作證。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Revealed: Forrest Fenn's Treasure Was Hidden in This National Park",
+          "publisher": "Outside（Yahoo轉載）",
+          "url": "https://www.yahoo.com/lifestyle/revealed-forrest-fenn-treasure-hidden-130917092.html",
+          "publishedAt": "2022-05-05",
+          "lang": "en"
+        },
+        {
+          "title": "Judge Dismisses Feds' Request To Intervene In Forrest Fenn Treasure Suit; Trial Coming Soon",
+          "publisher": "Cowboy State Daily",
+          "url": "https://cowboystatedaily.com/2022/06/02/judge-dismisses-feds-request-to-intervene-in-forrest-fenn-treasure-suit-trial-coming-soon",
+          "publishedAt": "2022-06-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-09-19",
+      "datePrecision": "day",
+      "title": "斯圖夫將寶藏售予私人公司",
+      "detail": "斯圖夫將寶藏賣給Tesouro Sagrado Holdings, LLC，後者將其中476件金幣、珠寶等交由Heritage Auctions拍賣，寶箱本身與龍形手鐲等少數物件則保留未拍。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Heritage Auctions Opens Bidding For Fenn's Treasure",
+          "publisher": "CoinNews.net",
+          "url": "https://www.coinnews.net/2022/11/17/heritage-auctions-opens-bidding-for-fenns-treasure/",
+          "publishedAt": "2022-11-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-12",
+      "datePrecision": "day",
+      "title": "寶藏拍賣結束，總成交約130萬美元",
+      "detail": "為期約一個月的線上拍賣於12月12日結束，476件物品全數售出，總成交額1,307,946美元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Fenn Treasure Fetches $1.3 Million at Auction",
+          "publisher": "iHeart (Coast to Coast AM)",
+          "url": "https://www.iheart.com/content/2022-12-13-fenn-treasure-fetches-13-million-at-auction",
+          "publishedAt": "2022-12-14",
+          "lang": "en"
+        },
+        {
+          "title": "Heritage Auctions Opens Bidding For Fenn's Treasure",
+          "publisher": "CoinNews.net",
+          "url": "https://www.coinnews.net/2022/11/17/heritage-auctions-opens-bidding-for-fenns-treasure/",
+          "publishedAt": "2022-11-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-27",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片上線，尋寶者發起新一輪藏寶遊戲",
+      "detail": "Netflix紀錄片《Gold & Greed: The Hunt for Fenn's Treasure》上線之際，受芬恩啟發的Justin Posey宣布重新發起尋寶活動，並出版附有線索的書《Beyond the Map's Edge》。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Justin Posey Is Re-Starting Forrest Fenn's Treasure Hunt",
+          "publisher": "TODAY",
+          "url": "https://www.today.com/popculture/justin-posey-treasure-hunt-clues-poem-rcna198334",
+          "publishedAt": "2025-03-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片清單將crimeYear列為2010（藏寶／出書年），影片發布（2021-11-16）時寶藏已被找到並公開尋獲者。確切藏寶地點：芬恩生前稱在懷俄明州，Outside依法庭宣誓書推論為黃石國家公園，但宣誓書本身未明說位於公園內，斯圖夫亦從未公開，故並未正式確認。麥克拉肯案據報2022年6月13日進行法官審理，其後上訴至新墨西哥州上訴法院（Justia顯示2023年判決，案號A-1-CA-40610），但判決頁面無法開啟（403），審理結果未能核實故未列入。另有Terry Coombs等其他尋寶者對芬恩遺產、斯圖夫提告（Santa Fe New Mexican 2022-01-20），聯邦法院曾以未陳述可訴請求駁回，後續未追蹤。尋寶死亡人數各報導不一（至少4人至5人）。寶藏發現日一說為2020年6月6日（芬恩部落格），但未能開啟可證實此日期的來源，故以月份記載。拍賣總額來源為iHeart（Coast to Coast AM），Outside與Heritage頁面無法開啟；TODAY 2025年報導亦提及以130萬美元拍出。"
+}

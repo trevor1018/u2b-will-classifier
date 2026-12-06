@@ -1,0 +1,227 @@
+{
+  "id": "xhgM03E-28w",
+  "caseName": "大阪錄像店縱火事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "小川和弘的死刑已於2014年確定；他主張冤罪，第二次再審請求於2026年3月19日遭大阪地方法院駁回，辯護團與大阪律師公會持續要求再審，死刑尚未執行。",
+  "events": [
+    {
+      "date": "2008-10-01",
+      "datePrecision": "day",
+      "title": "難波個室錄像店發生縱火，16人死亡",
+      "detail": "2008年10月1日凌晨約2時55分，大阪市浪速區難波的個室錄像店「キャッツなんば店」18號室起火，店鋪全毀，客人16人死亡、4人受傷。法院認定，無業男子小川和弘為了自殺而在自己使用的18號室包廂內縱火。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "16人死亡放火再審認めず　大阪個室ビデオ店、最高裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXMZO47543650Z10C19A7000000/",
+          "publishedAt": "2019-07-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-12-02",
+      "datePrecision": "day",
+      "title": "大阪地院一審判處死刑",
+      "detail": "大阪地方法院認定火源為小川所在包廂、排除失火可能，並認定其有殺意，依求刑判處死刑；小川在庭上翻供主張「沒有點火」，辯方當日即上訴。檢方指出，死者人數為戰後起訴的縱火案中最多。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "個室ビデオ店放火で死刑判決　大阪地裁「命で償いを」",
+          "publisher": "47NEWS（共同通信）／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20091205203236/http://www.47news.jp/CN/200912/CN2009120201000442.html",
+          "publishedAt": "2009-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-07-26",
+      "datePrecision": "day",
+      "title": "大阪高院二審維持死刑",
+      "detail": "大阪高等法院駁回辯方上訴，維持死刑判決。辯方自一審起主張火源是燒毀最嚴重的另一間包廂，小川並未縱火。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ビデオ店に放火、二審も死刑　戦後最悪の１６人殺害",
+          "publisher": "47NEWS（共同通信）／Internet Archive 存檔",
+          "url": "https://web.archive.org/web/20131216183005/http://www.47news.jp/CN/201107/CN2011072601000523.html",
+          "publishedAt": "2011-07-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-03-06",
+      "datePrecision": "day",
+      "title": "最高法院駁回上告，死刑確定",
+      "detail": "最高法院第一小法庭駁回上告，小川和弘的現住建造物放火及殺人罪死刑判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「難波ビデオ店放火殺人事件」第2次再審請求棄却決定に関する会長声明",
+          "publisher": "大阪弁護士会",
+          "url": "https://www.osakaben.or.jp/speak/view.php?id=392",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        },
+        {
+          "title": "16人死亡放火再審認めず　大阪個室ビデオ店、最高裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXMZO47543650Z10C19A7000000/",
+          "publishedAt": "2019-07-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-05-28",
+      "datePrecision": "day",
+      "title": "提出第一次再審請求",
+      "detail": "辯護團向大阪地方法院聲請再審，主張火源並非小川所在的18號室，而可能是9號室附近，並提出燃燒實驗鑑定等新證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "16人死亡放火再審認めず　大阪個室ビデオ店、最高裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXMZO47543650Z10C19A7000000/",
+          "publishedAt": "2019-07-19",
+          "lang": "ja"
+        },
+        {
+          "title": "「難波ビデオ店放火殺人事件」第2次再審請求棄却決定に関する会長声明",
+          "publisher": "大阪弁護士会",
+          "url": "https://www.osakaben.or.jp/speak/view.php?id=392",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-30",
+      "datePrecision": "day",
+      "title": "大阪地院駁回第一次再審請求",
+      "detail": "大阪地方法院認定新證據不足以動搖確定判決，駁回再審請求；大阪高院於2018年10月9日駁回即時抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "16人死亡放火再審認めず　大阪個室ビデオ店、最高裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXMZO47543650Z10C19A7000000/",
+          "publishedAt": "2019-07-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-17",
+      "datePrecision": "day",
+      "title": "最高法院駁回特別抗告，第一次再審不開始確定",
+      "detail": "最高法院第三小法庭以全體法官一致意見駁回特別抗告，第一次再審請求不開始的判斷確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "16人死亡放火再審認めず　大阪個室ビデオ店、最高裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXMZO47543650Z10C19A7000000/",
+          "publishedAt": "2019-07-19",
+          "lang": "ja"
+        },
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-05",
+      "datePrecision": "day",
+      "title": "提出第二次再審請求",
+      "detail": "辯護團再次向大阪地院聲請再審，以基於現場燒損狀況的燃燒實驗鑑定為核心，主張火源是9號室；並指出現場的尼龍行李箱約三分之一未燒毀，與「行李箱為起火點」的認定不符，也批評檢方初期稱照片資料不存在等證據開示問題。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「難波ビデオ店放火殺人事件」第2次再審請求棄却決定に関する会長声明",
+          "publisher": "大阪弁護士会",
+          "url": "https://www.osakaben.or.jp/speak/view.php?id=392",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        },
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-19",
+      "datePrecision": "day",
+      "title": "大阪地院駁回第二次再審請求",
+      "detail": "大阪地方法院第12刑事部認定辯方新證據多無新規性，具新規性者亦欠缺明白性，駁回第二次再審請求。辯方提出室外火勢流入延燒可能性的燃燒實驗結果及專家意見書，均未獲採納。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "再審請求棄却決定（大阪地方裁判所第12刑事部、令和8年3月19日）",
+          "publisher": "裁判所（courts.go.jp 裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96470.pdf",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "個室ビデオ店放火事件、小川和弘死刑囚の再審認めず　2度目の請求",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF199DJ0Z10C26A3000000/",
+          "publishedAt": "2026-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "datePrecision": "day",
+      "title": "大阪律師公會發表聲明批評駁回決定",
+      "detail": "大阪律師公會會長發表聲明，批評駁回決定違反白鳥・財田川決定，指出小川屬「供述弱者」、自白可信度存疑，表示將持續支援至無罪確定，並呼籲修改再審法、擴大證據開示。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「難波ビデオ店放火殺人事件」第2次再審請求棄却決定に関する会長声明",
+          "publisher": "大阪弁護士会",
+          "url": "https://www.osakaben.or.jp/speak/view.php?id=392",
+          "publishedAt": "2026-03-23",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片未直呼犯人姓名，但依2008年、大阪難波、無業男子深夜在包廂引火等描述，即為大阪個室ビデオ店放火事件（キャッツなんば店）。負傷人數：共同通信報導為4人受傷；裁判所決定書記載7人被消防隊救出、其中4人受傷。2026年3月19日駁回決定後辯方是否向大阪高院提出即時抗告，以日文搜尋未找到可靠報導，無法確認。47NEWS一審、二審報導原網址已失效，引用Internet Archive存檔（已開啟確認內容）。產經新聞2026-03-19報導無法開啟，未引用。"
+}

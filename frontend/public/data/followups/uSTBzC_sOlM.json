@@ -1,0 +1,183 @@
+{
+  "id": "uSTBzC_sOlM",
+  "caseName": "加德納博物館藏品失竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "截至2026年11月底，13件失竊藝術品仍無一尋回、也無人被起訴；博物館1000萬美元懸賞持續有效，前FBI主辦探員於2026年出書說明調查結論。",
+  "events": [
+    {
+      "date": "1990-03-18",
+      "datePrecision": "day",
+      "title": "兩名假警察闖入博物館盜走13件藝術品",
+      "detail": "1990年3月18日凌晨，兩名身穿波士頓警察制服的男子以處理騷擾通報為由進入伊莎貝拉・斯圖爾特・加德納博物館，綁住兩名夜班警衛，在81分鐘內盜走包括維梅爾《音樂會》與林布蘭《加利利海上的風暴》在內的13件作品，是史上最大宗的藝術品竊案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FBI Provides New Information Regarding the 1990 Isabella Stewart Gardner Museum Art Heist",
+          "publisher": "FBI Boston",
+          "url": "https://www.fbi.gov/boston/press-releases/2013/fbi-provides-new-information-regarding-the-1990-isabella-stewart-gardner-museum-art-heist",
+          "publishedAt": "2013-03-18",
+          "lang": "en"
+        },
+        {
+          "title": "The largest art heist in history happened in 81 minutes. The case is still unsolved",
+          "publisher": "CNN（via WMUR）",
+          "url": "https://www.wmur.com/article/isabella-stewart-gardner-museum-heist-unsolved/74547027",
+          "publishedAt": "2026-11-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-03-18",
+      "datePrecision": "day",
+      "title": "FBI宣布已掌握竊賊身分",
+      "detail": "FBI波士頓分局在竊案23週年時首度公開表示，相信已查出竊賊身分，屬於以大西洋中部與新英格蘭為據點的犯罪組織，並研判藝術品曾被運往康乃狄克州與費城地區、在費城被兜售，但目前下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FBI Provides New Information Regarding the 1990 Isabella Stewart Gardner Museum Art Heist",
+          "publisher": "FBI Boston",
+          "url": "https://www.fbi.gov/boston/press-releases/2013/fbi-provides-new-information-regarding-the-1990-isabella-stewart-gardner-museum-art-heist",
+          "publishedAt": "2013-03-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-05-23",
+      "datePrecision": "day",
+      "title": "博物館懸賞金加倍至1000萬美元",
+      "detail": "博物館董事會宣布把尋回13件作品的懸賞從500萬美元提高到1000萬美元（懸賞1997年已從100萬提高到500萬），原定當年12月31日到期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gardner Museum Doubles Reward For Stolen Artwork To $10M",
+          "publisher": "WBUR（Associated Press）",
+          "url": "https://www.wbur.org/news/2017/05/23/gardner-museum-doubles-reward-for-stolen-artwork-to-10m",
+          "publishedAt": "2017-05-23",
+          "lang": "en"
+        },
+        {
+          "title": "Boston's Gardner Museum offers $10M reward for stolen paintings",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/news/us-news/boston-s-gardner-museum-offers-10m-reward-stolen-paintings-n832601",
+          "publishedAt": "2017-12-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-01",
+      "datePrecision": "month",
+      "title": "1000萬美元懸賞延長",
+      "detail": "懸賞到期後無人領取，博物館董事會於2018年1月投票延長1000萬美元懸賞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Isabella Stewart Gardner Museum's Board of Trustees Extends $10 Million Reward for Return of 13 Works of Stolen Art",
+          "publisher": "Isabella Stewart Gardner Museum",
+          "url": "https://www.gardnermuseum.org/node/6301",
+          "publishedAt": "2018-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-07",
+      "datePrecision": "day",
+      "title": "Netflix推出紀錄片《這是搶劫》",
+      "detail": "Netflix上線四集紀錄影集《This Is a Robbery: The World's Biggest Art Heist》，由Colin Barnicle執導，重新檢視竊案與波士頓地區黑幫的關聯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Isabella Stewart Gardner Museum Art Heist Gets Another Retelling In New Netflix Docuseries",
+          "publisher": "WBUR",
+          "url": "https://www.wbur.org/news/2021/04/05/isabella-stewart-gardner-museum-art-heist-netflix-docuseries",
+          "publishedAt": "2021-04-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-17",
+      "datePrecision": "day",
+      "title": "曾被調查人員懷疑持有失竊作品的黑幫分子過世",
+      "detail": "一名被調查人員懷疑曾持有部分失竊作品、但從未因本案被起訴的康乃狄克州黑幫分子因中風去世，享年85歲；他生前始終否認與畫作有關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Robert Gentile, Linked To Gardner Museum Art Theft, Dies",
+          "publisher": "WBUR（Associated Press）",
+          "url": "https://www.wbur.org/news/2021/09/23/robert-gentile-obit",
+          "publishedAt": "2021-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-02",
+      "datePrecision": "month",
+      "title": "當晚開門的夜班警衛過世",
+      "detail": "案發當晚讓假警察進門的夜班警衛於家中過世，享年57歲。他始終否認涉案，也從未被起訴；博物館表示調查仍在進行，1000萬美元懸賞持續有效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Night watchman during notorious 1990 Gardner heist has died",
+          "publisher": "WBUR",
+          "url": "https://www.wbur.org/news/2024/02/27/rick-abath-gardner-night-watchman-dead",
+          "publishedAt": "2024-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-18",
+      "datePrecision": "day",
+      "title": "竊案35週年，荷蘭廳整修迎接畫作歸來",
+      "detail": "竊案35週年之際，博物館正對失竊作品最多的荷蘭廳進行全面整修，連同空畫框一併修復，為畫作日後歸還做準備；安全主管Anthony Amore表示相信畫作仍存在。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "35 years later, the Isabella Stewart Gardner Museum heist remains a mystery",
+          "publisher": "GBH",
+          "url": "https://www.wgbh.org/culture/visual-arts/2025-03-18/35-years-later-the-isabella-stewart-gardner-museum-heist-remains-a-mystery",
+          "publishedAt": "2025-03-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "前FBI主辦探員出書《Thirteen Perfect Fugitives》",
+      "detail": "主導調查22年的退休FBI探員Geoffrey Kelly出版回憶錄，認為竊案出自多切斯特區一個已故黑幫頭目的集團，畫作可能被當作日後司法交易的籌碼，主要涉案者已死亡。他也指出，已故當晚值班警衛的證據原本足以起訴，但追訴期已過。截至2026年11月，作品仍未尋回、無人被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Isabella Stewart Gardner Museum in Boston marks 36 years since historic unsolved heist. Here's what happened, according to a retired investigator.",
+          "publisher": "CBS News Boston",
+          "url": "https://www.cbsnews.com/boston/news/isabella-stewart-gardner-museum-art-heist-fbi-book",
+          "publishedAt": "2026-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Retired FBI agent shares new insight into Isabella Stewart Gardner Museum heist",
+          "publisher": "NBC 10 WJAR（Associated Press）",
+          "url": "https://turnto10.com/news/local/inside-the-worlds-largest-art-heist-when-over-500m-of-paintings-were-stolen-from-boston-april-27-2026",
+          "publishedAt": "2026-04-27",
+          "lang": "en"
+        },
+        {
+          "title": "The largest art heist in history happened in 81 minutes. The case is still unsolved",
+          "publisher": "CNN（via WMUR）",
+          "url": "https://www.wmur.com/article/isabella-stewart-gardner-museum-heist-unsolved/74547027",
+          "publishedAt": "2026-11-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "失竊作品價值說法不一：多數報導沿用5億美元，CNN 2026年報導引Kelly稱近10億美元；The Art Newspaper指5億美元估值源自2000年。2018年懸賞延長是否無期限，各報導說法不同（AFP稱無限期，Patch稱至2018年底），博物館公告未寫明；其後2024、2025年報導均稱1000萬美元懸賞仍有效。CNN原站無法開啟（HTTP 451），改引WMUR轉載版；FBI 2013新聞稿以curl開啟閱讀。 依隱私規則，從未被起訴的私人（當晚值班警衛、書中指認的黑幫頭目、被懷疑持有失竊作品的康州黑幫分子）以角色描述，不寫姓名。"
+}

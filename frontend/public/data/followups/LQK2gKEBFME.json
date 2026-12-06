@@ -1,0 +1,156 @@
+{
+  "id": "LQK2gKEBFME",
+  "caseName": "美國Xbox謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "丈夫道格・史都華（Doug Stewart）2011年被判一級預謀謀殺罪、終身監禁不得假釋，2018年帶警方找到維納斯・史都華遺體；聯邦上訴法院2020年駁回其人身保護令上訴，影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2010-04-26",
+      "datePrecision": "day",
+      "title": "維納斯・史都華在密西根州娘家外失蹤",
+      "detail": "2010年4月26日清晨，32歲的維納斯・史都華（Venus Stewart）在密西根州科隆鎮（Colon Township）父母家外失蹤，手機、鑰匙與錢包都留在家中。她當時與分居的丈夫道格・史都華正有激烈的監護權爭議，道格則住在維吉尼亞州。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Venus Stewart (PICTURES): Husband Charged with Missing Mother's Murder",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/venus-stewart-pictures-husband-charged-with-missing-mothers-murder",
+          "publishedAt": "2010-06-24",
+          "lang": "en"
+        },
+        {
+          "title": "Autopsy confirms body found was Venus Stewart",
+          "publisher": "WKZO",
+          "url": "https://wkzo.com/?p=19378",
+          "publishedAt": "2018-10-24",
+          "lang": "en"
+        },
+        {
+          "title": "STEWART v. WINN (2020)",
+          "publisher": "U.S. Court of Appeals for the Sixth Circuit（FindLaw）",
+          "url": "https://caselaw.findlaw.com/court/us-6th-circuit/2078566.html",
+          "publishedAt": "2020-07-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-06-23",
+      "datePrecision": "day",
+      "title": "在未尋獲遺體下起訴丈夫謀殺",
+      "detail": "檢方在尚未找到遺體的情況下，以謀殺與共謀謀殺罪起訴道格・史都華。調查人員指出，透過電玩網路結識的友人理查（瑞奇）・史賓瑟承認曾在維吉尼亞州假扮道格，替他製造不在場證明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Venus Stewart (PICTURES): Husband Charged with Missing Mother's Murder",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/venus-stewart-pictures-husband-charged-with-missing-mothers-murder",
+          "publishedAt": "2010-06-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "陪審團判道格・史都華一級預謀謀殺罪成立",
+      "detail": "經約三週審理，聖約瑟夫郡陪審團僅討論不到三小時，即判道格・史都華一級預謀謀殺及共謀謀殺罪成立。定罪主要依據史賓瑟的證詞：兩人2008年在Xbox Live上認識，史賓瑟穿道格的衣服、用他的信用卡與車留在維吉尼亞，讓道格看似從未離開，而道格則開車前往密西根行兇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of murdered Bronson grad Stewart finally found",
+          "publisher": "WTVB",
+          "url": "https://wtvbam.com/?p=8640",
+          "publishedAt": "2018-10-23",
+          "lang": "en"
+        },
+        {
+          "title": "STEWART v. WINN (2020)",
+          "publisher": "U.S. Court of Appeals for the Sixth Circuit（FindLaw）",
+          "url": "https://caselaw.findlaw.com/court/us-6th-circuit/2078566.html",
+          "publishedAt": "2020-07-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-04",
+      "datePrecision": "month",
+      "title": "判處終身監禁不得假釋",
+      "detail": "道格・史都華於2011年4月被判處終身監禁，依法不得假釋。協助製造不在場證明的史賓瑟則因出庭作證，獲判一年郡監獄與三年緩刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Estranged husband gets life in prison for Mich. murder of Venus Stewart",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/estranged-husband-gets-life-in-prison-for-mich-murder-of-venus-stewart",
+          "publishedAt": "2011-04-19",
+          "lang": "en"
+        },
+        {
+          "title": "Body of Venus Stewart found more than 8 years after disappearance",
+          "publisher": "FOX 17 West Michigan",
+          "url": "https://fox17online.com/2018/10/22/body-of-venus-stewart-found-more-than-8-years-after-disappearance/",
+          "publishedAt": "2018-10-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-10-22",
+      "datePrecision": "day",
+      "title": "兇手帶警方找到遺體，引發「以Xbox交換」爭議",
+      "detail": "服刑中的道格・史都華帶密西根州警到卡拉馬祖郡韋克什馬鎮（Wakeshma Township）林地，尋獲維納斯的遺體，檢方隔日證實身分。報導稱他以此換取Xbox等待遇，但州矯正署表示該監區本就計畫提供無網路的遊戲機，並否認給予獎勵，他申請出席父母喪禮的要求也遭拒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Venus Stewart found more than 8 years after disappearance",
+          "publisher": "FOX 17 West Michigan",
+          "url": "https://fox17online.com/2018/10/22/body-of-venus-stewart-found-more-than-8-years-after-disappearance/",
+          "publishedAt": "2018-10-22",
+          "lang": "en"
+        },
+        {
+          "title": "Remains identified as those of Venus Stewart",
+          "publisher": "WLKM",
+          "url": "https://wlkm.com/?p=62130",
+          "publishedAt": "2018-10-24",
+          "lang": "en"
+        },
+        {
+          "title": "Michigan man leads police to wife's body; officials deny rewarding him with Xbox",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/michigan-disputes-prisoner-doug-stewart-got-xbox-for-leading-officials-to-wifes-remains/",
+          "publishedAt": "2018-10-24",
+          "lang": "en"
+        },
+        {
+          "title": "Michigan prisoner gets Xbox for revealing location of estranged wife's remains",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/michigan-inmates-deal-to-reveal-remains-included-xbox",
+          "publishedAt": "2018-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-27",
+      "datePrecision": "day",
+      "title": "聯邦第六巡迴上訴法院駁回人身保護令上訴",
+      "detail": "美國聯邦第六巡迴上訴法院以二比一維持駁回道格・史都華的人身保護令請求，認定州法院判決並未違反聯邦最高法院確立的先例；持不同意見的法官認為應重新審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "STEWART v. WINN (2020)",
+          "publisher": "U.S. Court of Appeals for the Sixth Circuit（FindLaw）",
+          "url": "https://caselaw.findlaw.com/court/us-6th-circuit/2078566.html",
+          "publishedAt": "2020-07-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片地點「科隆鎮」對應密西根州聖約瑟夫郡Colon Township；比對「妻子遇害、丈夫遠在外州、Xbox網友」等描述，確認為Venus Stewart案。來源差異：CBS 2010年報導稱史賓瑟為Richard Spencer，其他報導作Ricky Spencer；部分報導說史賓瑟來自德拉瓦州，而假扮地點在維吉尼亞州（道格住所），兩者並不衝突。WLKM報導寫「2010年」被陪審團定罪，應為誤植，其他來源與上訴判決一致指2011年。確切判決日期未在已開啟來源中確認（WTVB連結URL顯示為2011年3月），故以年份標示；量刑日期依CBS 2011-04-19報導「週一」推得約為2011-04-18，以月份標示。以英文搜尋2026年10月23日影片發布後的新聞，未找到任何新進展。"
+}

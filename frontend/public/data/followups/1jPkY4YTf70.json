@@ -1,0 +1,153 @@
+{
+  "id": "1jPkY4YTf70",
+  "caseName": "海倫·貝利失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "英國童書作家海倫·貝利（Helen Bailey）遭未婚夫伊恩·史都華（Ian Stewart）殺害。史都華2017年被判終身監禁、最低刑期34年；2022年又被判謀殺前妻黛安（Diane Stewart）罪成立，上訴後改為終身監禁、最低刑期35年。影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2016-04-11",
+      "datePrecision": "day",
+      "title": "海倫·貝利在家中遇害",
+      "detail": "51歲的童書作家海倫·貝利於2016年4月11日在赫特福德郡羅伊斯頓（Royston）的住處，遭未婚夫伊恩·史都華用他的安眠藥迷昏後，以枕頭悶死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Regina v Ian Stewart & Ors [2022] EWCA Crim 1063",
+          "publisher": "Court of Appeal (Criminal Division), The National Archives",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/1063",
+          "publishedAt": "2022-07-29",
+          "lang": "en"
+        },
+        {
+          "title": "Ian Stewart jailed for murdering fiancée, children's author Helen Bailey",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/kent/news/fiance-jailed-for-murdering-childrens-121053/",
+          "publishedAt": "2017-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-04-15",
+      "datePrecision": "day",
+      "title": "史都華報案稱海倫失蹤",
+      "detail": "2016年4月15日下午3時37分，史都華向警方報案，聲稱海倫失蹤了。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ian Stewart jailed for murdering fiancée, children's author Helen Bailey",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/kent/news/fiance-jailed-for-murdering-childrens-121053/",
+          "publishedAt": "2017-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-07",
+      "datePrecision": "month",
+      "title": "遺體在自家化糞池被發現，史都華被控謀殺",
+      "detail": "失蹤約三個月後，警方在羅伊斯頓住處車庫下方一個百年歷史的化糞池中找到海倫和她愛犬的遺體。史都華先被捕，後以涉嫌謀殺再次被捕，並被控謀殺、妨礙司法公正（謊報失蹤、藏匿遺體）及妨礙合法埋葬等罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Partner charged with murder of British author Helen Bailey",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/partner-charged-with-murder-of-british-author-helen-bailey-1.2724935",
+          "publishedAt": "2016-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "Man who killed author is found guilty of wife's murder six years earlier",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/man-who-killed-author-is-found-guilty-of-wife-s-murder-six-years-earlier-1.4798121",
+          "publishedAt": "2022-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-22",
+      "datePrecision": "day",
+      "title": "史都華謀殺罪成立",
+      "detail": "聖奧爾本斯刑事法院陪審團審議約5個半小時後，裁定史都華謀殺、詐欺、妨礙合法埋葬及三項妨礙司法公正罪成立。檢方指出這是以金錢為動機、手段冷血的謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ian Stewart jailed for murdering fiancée, children's author Helen Bailey",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/kent/news/fiance-jailed-for-murdering-childrens-121053/",
+          "publishedAt": "2017-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-23",
+      "datePrecision": "day",
+      "title": "判處終身監禁，最低刑期34年",
+      "detail": "法官Andrew Bright判處史都華終身監禁、最低服刑34年；史都華拒絕出庭聽判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ian Stewart jailed for murdering fiancée, children's author Helen Bailey",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/kent/news/fiance-jailed-for-murdering-childrens-121053/",
+          "publishedAt": "2017-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-06",
+      "datePrecision": "day",
+      "title": "史都華被控謀殺前妻黛安",
+      "detail": "海倫案定罪後，前妻黛安的家屬對她2010年6月25日的死亡提出疑慮，警方因此重啟調查。黛安當年死因被認定為癲癇猝死，遺體已火化。史都華出庭時被正式控以謀殺黛安。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man who murdered children's author, Helen Bailey, is charged with killing his wife six years earlier",
+          "publisher": "Yahoo News UK (The Telegraph)",
+          "url": "https://uk.news.yahoo.com/man-murdered-childrens-author-helen-123255817.html",
+          "publishedAt": "2020-07-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-09",
+      "datePrecision": "day",
+      "title": "謀殺前妻罪成立，判處終身不得假釋",
+      "detail": "亨廷頓刑事法院裁定史都華謀殺前妻黛安罪成立。黛安生前捐給醫學研究的腦組織顯示，她死前有35分鐘到1小時呼吸受阻。法院判處終身監禁不得假釋（whole life order）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man who killed author is found guilty of wife's murder six years earlier",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/world/uk/man-who-killed-author-is-found-guilty-of-wife-s-murder-six-years-earlier-1.4798121",
+          "publishedAt": "2022-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-29",
+      "datePrecision": "day",
+      "title": "上訴法院撤銷終身不得假釋，改為最低刑期35年",
+      "detail": "英格蘭及威爾斯上訴法院（首席大法官Burnett勳爵）認為原審錯誤適用量刑規定，撤銷終身不得假釋的判決，改判終身監禁、最低刑期35年，自2022年2月9日起算。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Regina v Ian Stewart & Ors [2022] EWCA Crim 1063",
+          "publisher": "Court of Appeal (Criminal Division), The National Archives",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/1063",
+          "publishedAt": "2022-07-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片資料的地點寫蘇塞克斯郡，但所有可靠來源都記載案發地是赫特福德郡羅伊斯頓（前妻黛安案則在劍橋郡巴辛伯恩）；依影片描述（英國知名青少年小說作家、2016年獨自外出後失蹤、最終在莊園中被發現）可確認是Helen Bailey案。遺體發現的確切日期：搜尋摘要與Wikipedia寫2016年7月15日，但我開啟的Irish Times報導只寫失蹤約三個月後、嫌犯週五（即7/15）再次被捕，因此日期精度只標到月份。影片於2025-02-11發布，以英文搜尋（Ian Stewart Helen Bailey 2025/2026、latest等）後，只找到舊報導、播客和部落格，沒有影片發布後的新司法或官方發展。ITV 2022年兩篇報導開啟時逾時，未引用。"
+}

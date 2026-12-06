@@ -1,0 +1,144 @@
+{
+  "id": "xqZOiih_8Do",
+  "caseName": "光明市母子三人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手是報案的丈夫高某，所謂不在場證明是他刻意製造的。他在一審、二審都被判無期徒刑並須佩戴電子腳鐐30年；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2022-10-25",
+      "datePrecision": "day",
+      "title": "光明市公寓內妻子與兩個兒子遇害",
+      "detail": "2022年10月25日晚間8時10分至8時30分左右，京畿道光明市所下洞一處公寓內，40多歲的妻子與就讀國中、國小的兩個兒子遭鈍器與刀具殺害。丈夫高某當晚11時30分左右自行報警，聲稱外出回家後發現家人死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'광명 세 모자 살인 사건' 피고인에 사형 구형 \"영원히 격리\"",
+          "publisher": "뉴시스",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20230331_0002249663",
+          "publishedAt": "2023-03-31",
+          "lang": "ko"
+        },
+        {
+          "title": "\"아내와 두 아들 숨졌다\"...최초 신고자 남편 '살인 혐의' 체포",
+          "publisher": "YTN",
+          "url": "https://ytn.co.kr/_ln/0103_202210261827076749",
+          "publishedAt": "2022-10-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-26",
+      "datePrecision": "day",
+      "title": "報案的丈夫被緊急逮捕並認罪",
+      "detail": "警方發現監視器中沒有外人闖入的痕跡，而丈夫進出時的衣著不同，又在社區樹叢中找到丟棄的刀具與衣物。警方據此緊急逮捕最初報案的丈夫，他隨即認罪。警方調查認為，他作案後在網咖待了約兩小時製造不在場證明，再回家報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"아내와 두 아들 숨졌다\"...최초 신고자 남편 '살인 혐의' 체포",
+          "publisher": "YTN",
+          "url": "https://ytn.co.kr/_ln/0103_202210261827076749",
+          "publishedAt": "2022-10-26",
+          "lang": "ko"
+        },
+        {
+          "title": "\"아디오스, 잘 가\" 두 아들과 아내 살해범, 그의 목소리는 녹음됐다 [사건 플러스]",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/News/Read/A2023021919440001254",
+          "publishedAt": "2023-02-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-17",
+      "datePrecision": "day",
+      "title": "檢方以殺人罪起訴，長子手機錄音成關鍵證據",
+      "detail": "檢方認定家庭經濟衝突與憤怒是犯案動機，以殺人罪起訴高某。調查人員在長子手機中找到30多個錄音檔，記錄了父親平日的辱罵；案發當天的錄音從案發前約3小時開始，持續約15小時。高某聲稱失憶、有多重人格，但檢方的綜合心理分析未發現異常。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"아디오스, 잘 가\" 두 아들과 아내 살해범, 그의 목소리는 녹음됐다 [사건 플러스]",
+          "publisher": "한국일보",
+          "url": "https://www.hankookilbo.com/News/Read/A2023021919440001254",
+          "publishedAt": "2023-02-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-31",
+      "datePrecision": "day",
+      "title": "檢方求處死刑",
+      "detail": "在水原地方法院安山支院的結審公判中，檢方求處死刑，理由包括事先購買鈍器、支開妻子、利用沒有監視器的樓梯製造不在場假象。高某在最後陳述中表示，無論判決結果如何他都會接受。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'광명 세 모자 살인 사건' 피고인에 사형 구형 \"영원히 격리\"",
+          "publisher": "뉴시스",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20230331_0002249663",
+          "publishedAt": "2023-03-31",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-12",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "水原地方法院安山支院刑事第2部判處高某無期徒刑，並命令佩戴電子位置追蹤裝置30年。法院認定這是有計畫的殘忍犯行，但因他有就醫紀錄，無法完全排除精神問題影響犯案的可能，因此沒有判處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘광명 세모자 살해’ 40대 남편, “다른 인격 있다 주장”…무기징역 선고",
+          "publisher": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2248749",
+          "publishedAt": "2023-05-12",
+          "lang": "ko"
+        },
+        {
+          "title": "'광명 세 모자 살인'‥사형 아닌 '무기징역' 선고",
+          "publisher": "MBC",
+          "url": "https://imnews.imbc.com/replay/2023/nwtoday/article/6483185_36207.html",
+          "publishedAt": "2023-05-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-29",
+      "datePrecision": "day",
+      "title": "二審駁回檢方上訴，維持無期徒刑",
+      "detail": "高某本人沒有上訴，檢方則以量刑過輕為由提起上訴。水原高等法院刑事第2-1部認為量刑條件與一審相比沒有變化，原審判決未超出合理裁量範圍，維持無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "아내와 두 아들 잔혹하게 살해한 40대, 항소심도 ‘무기징역’",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2023/08/29/20230829500173",
+          "publishedAt": "2023-08-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-19",
+      "datePrecision": "day",
+      "title": "KBS《Smoking Gun》節目回顧本案",
+      "detail": "KBS2犯罪節目《Smoking Gun》第71集回顧本案，請檢察廳心理分析組長與精神科醫師檢視兇手自稱的解離性身分障礙，並整理網咖出入紀錄有1小時空檔、監視器中衣著改變等破綻。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "스모킹건, 광명 세 모자 살인사건… 해리성 정체감 장애 가능성과 그 속에 감춰진 범죄 심리",
+          "publisher": "한국강사신문",
+          "url": "https://www.lecturernews.com/news/articleView.html?idxno=166472",
+          "publishedAt": "2024-11-19",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片於2026-04-17發布。以韓文（광명 세 모자 살인 2026、방송 等）及英文搜尋影片發布後的發展，沒有找到可靠的新報導，因此noFollowupFound為true。是否上訴大法院：首爾新聞2024-05-18回顧報導（전국부 사건창고）只寫二審維持無期徒刑，沒有提到上訴大法院；namu.wiki稱雙方都未上訴、判決已確定，但那不是可靠來源，所以此處不寫「確定」。兩個兒子的年齡：首爾新聞與亞洲經濟寫15歲與10歲，Etoday寫11歲與9歲，兩者不一致。兇手姓名「高光進」只見於namu.wiki，因此只稱高某。mhnse的報導開啟時回傳403，未引用。"
+}
