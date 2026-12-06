@@ -36,7 +36,7 @@ function expandPoints(c: CaseRecord): RenderablePoint[] {
       key: `${c.id}#${i}`,
       lat: p.lat,
       lon: p.lon,
-      city: p.label || p.city || c.city,
+      city: p.label || p.city || c.city || p.country || c.country,
     }));
   }
   if (c.lat != null && c.lon != null) {
@@ -46,7 +46,7 @@ function expandPoints(c: CaseRecord): RenderablePoint[] {
         key: c.id,
         lat: c.lat,
         lon: c.lon,
-        city: c.city,
+        city: c.city || c.country,
       },
     ];
   }
@@ -343,7 +343,7 @@ export function MapView() {
             weight: hasFollowup ? 2 : c.memberOnly ? 1.5 : 1,
             dashArray: c.memberOnly ? "2,2" : undefined,
           });
-          const tooltipCity = p.city ?? c.city ?? "?";
+          const tooltipCity = p.city ?? "?";
           const memberBadge = c.memberOnly
             ? `<span style="margin-left:6px;padding:1px 5px;border-radius:3px;background:rgba(251,191,36,0.18);color:#fbbf24;font-size:10px;">🔒 會員</span>`
             : "";
