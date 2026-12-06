@@ -1,0 +1,105 @@
+{
+  "id": "6O5dsgeTj_w",
+  "caseName": "3歲男童墜井救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已圓滿結束：2019年11月30日河南鶴壁一名3歲女童墜入廢棄機井，14歲少年王泯燃多次倒掛下井將她救出，女童無生命危險；王泯燃之後獲多項表彰。影片發布後未找到新的可靠報導。",
+  "events": [
+    {
+      "date": "2019-11-30",
+      "datePrecision": "day",
+      "title": "3歲女童墜入鶴壁廢棄機井",
+      "detail": "河南鶴壁市鶴山區一名3歲女童當晚墜入井口僅約30公分寬的深井，成人無法下井；現場動用7台挖土機作業，但怕傷及孩子進展緩慢。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鹤壁14岁男孩感动全国，新华社、人民日报、央视等媒体为他点赞！",
+          "publisher": "鶴壁日報社（澎湃號）",
+          "url": "https://m.thepaper.cn/newsDetail_forward_5139675",
+          "publishedAt": "2019-12-04",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-30",
+      "datePrecision": "day",
+      "title": "14歲少年王泯燃倒掛下井救出女童",
+      "detail": "身為救援隊員的父親找來身形瘦小的14歲兒子王泯燃，經消防員指導後，他雙腳綁繩、頭朝下多次下井，約30分鐘後成功抓住女童一起被拉上地面；女童受困逾4小時，醫院表示情況良好、無生命危險。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thin teen hero rescues toddler trapped in pipe too narrow for firefighters",
+          "publisher": "Global Times",
+          "url": "https://globaltimes.cn/content/1172245.shtml",
+          "publishedAt": "2019-12-04",
+          "lang": "en"
+        },
+        {
+          "title": "14岁英雄少年救人事迹获全国媒体点赞 两笔奖金同时发放",
+          "publisher": "大河網（大河報）",
+          "url": "https://news.dahe.cn/2019/12-06/565071.html",
+          "publishedAt": "2019-12-06",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-04",
+      "datePrecision": "day",
+      "title": "鶴山區表彰王泯燃，獲獎金與獎學金",
+      "detail": "新華社、人民日報、央視等媒體相繼報導；鶴山區委召開表彰座談會，王泯燃獲阿里巴巴「天天正能量」特別獎5,000元及當地教育機構2,000元見義勇為獎學金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "14岁英雄少年救人事迹获全国媒体点赞 两笔奖金同时发放",
+          "publisher": "大河網（大河報）",
+          "url": "https://news.dahe.cn/2019/12-06/565071.html",
+          "publishedAt": "2019-12-06",
+          "lang": "zh"
+        },
+        {
+          "title": "鹤壁14岁男孩感动全国，新华社、人民日报、央视等媒体为他点赞！",
+          "publisher": "鶴壁日報社（澎湃號）",
+          "url": "https://m.thepaper.cn/newsDetail_forward_5139675",
+          "publishedAt": "2019-12-04",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2020-05-31",
+      "datePrecision": "day",
+      "title": "入選2020年河南省「新時代好少年」",
+      "detail": "經河南省文明辦等五部門審核，王泯燃獲選為2020年河南省10名「新時代好少年」之一，並出席鄭州發布活動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "榜样！王泯燃入选2020年河南省“新时代好少年”",
+          "publisher": "澎湃新聞（澎湃號·政務）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_7662144",
+          "publishedAt": "2020-06-02",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2020-09",
+      "datePrecision": "month",
+      "title": "受邀錄製央視《中國少年說》",
+      "detail": "王泯燃受邀參加央視少兒頻道特別節目《中國少年說》錄製，講述下井救人經歷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "少年说！鹤壁英雄少年登上央视",
+          "publisher": "澎湃新聞（澎湃號·媒體）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_9683418",
+          "publishedAt": "2020-10-23",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題稱「3歲男童」「15米深井」，案件資料年份為2022，但所有可靠報導均指2019年11月30日鶴壁鶴山區的3歲女童墜井事件（影片標題與 bilibili 同名影片一致，可確認是同一事件）；井深多數報導為約20米，下井次數有4次與6次兩說。女童僅以小名見報，未寫入。救人少年名字在報導中有「王泯燃」「王泯然」兩種寫法，採前者。影片發布（2025-07-11）後未找到任何新的可靠報導。"
+}

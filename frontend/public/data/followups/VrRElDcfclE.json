@@ -1,0 +1,105 @@
+{
+  "id": "VrRElDcfclE",
+  "caseName": "千禧穹頂大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：2000年11月7日倫敦千禧穹頂戴比爾斯鑽石劫案在警方埋伏下當場失敗，主謀等人2002年分別被判5至18年；2025年4月Netflix推出紀錄劇集《The Diamond Heist》重述此案。",
+  "events": [
+    {
+      "date": "2000-11-07",
+      "datePrecision": "day",
+      "title": "劫匪駕挖土機衝入千禧穹頂，遭埋伏警力當場逮捕",
+      "detail": "一夥劫匪企圖搶奪千禧穹頂展出的戴比爾斯千禧系列鑽石（包括203克拉的「千禧之星」），但蘇格蘭場飛虎隊（Flying Squad）早已掌握情報、預先換上仿製品並部署逾百名警力，當天在穹頂、泰晤士河畔與肯特郡共逮捕11人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police foil Millennium Dome diamond heist worthy of James Bond",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/police-foil-millennium-dome-diamond-heist-worthy-of-james-bond-1.1114449",
+          "publishedAt": "2000-11-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-02",
+      "datePrecision": "month",
+      "title": "老貝利法院判刑：兩名主謀各判18年",
+      "detail": "Raymond Betson與William Cockram各被判18年，Robert Adams與Aldo Ciarrocchi各判15年；負責駕船接應的Kevin Meredith被判搶劫共謀不成立，但以竊盜共謀罪判5年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Four jailed for daring diamond raid on Dome",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/four-jailed-for-daring-diamond-raid-on-dome-1.1050924",
+          "publishedAt": "2002-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-01",
+      "datePrecision": "month",
+      "title": "上訴法院駁回「法官打瞌睡」上訴理由",
+      "detail": "兩名主謀以審判法官在總結辯護時打瞌睡為由上訴，上訴法院認為不足以推翻定罪。Betson的刑期後來在上訴後由18年減為15年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Appeal judges decide to let sleeping dogs lie",
+          "publisher": "The New Zealand Herald",
+          "url": "https://nzherald.co.nz/world/appeal-judges-decide-to-let-sleeping-dogs-lie/MKVDFR2ICFBHJANK6HXF5VJLTA",
+          "publishedAt": "2004-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted robber Raymond Betson jailed for Millennium Dome diamond heist now jailed for his part in ram raid at Loomis depot in Swanley",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/dartford/news/millennium-dome-diamond-heist-raider-20222/",
+          "publishedAt": "2014-08-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-08-08",
+      "datePrecision": "day",
+      "title": "主謀Betson因另一起挖土機搶案再被判13年",
+      "detail": "Betson因參與2012年3月23日以挖土機撞擊肯特郡斯旺利一處運鈔公司倉庫的未遂搶案（DNA比對定罪），在梅德斯通刑事法院再被判13年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted robber Raymond Betson jailed for Millennium Dome diamond heist now jailed for his part in ram raid at Loomis depot in Swanley",
+          "publisher": "KentOnline",
+          "url": "https://www.kentonline.co.uk/dartford/news/millennium-dome-diamond-heist-raider-20222/",
+          "publishedAt": "2014-08-08",
+          "lang": "en"
+        },
+        {
+          "title": "Chris May prosecutes 'Millenium Dome' robber",
+          "publisher": "5 St Andrew's Hill (barristers' chambers)",
+          "url": "https://www.5sah.co.uk/knowledge-hub/news/2014-07-28/chris-may-prosecutes-millenium-dome-robber",
+          "publishedAt": "2014-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "datePrecision": "day",
+      "title": "Netflix推出三集紀錄劇集《The Diamond Heist》",
+      "detail": "由蓋·瑞奇擔任監製的Netflix三集紀錄劇集上線，由參與策劃的前劫匪Lee Wenham與當年追查的警方人員現身重述劫案始末。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The Diamond Heist: true crime gets the Guy Ritchie treatment",
+          "publisher": "Saga Magazine",
+          "url": "https://www.saga.co.uk/magazine/entertainment/the-diamond-heist-netflix-review",
+          "publishedAt": "2025-04-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Betson與Cockram的刑期在上訴後減為15年、另一人由15年減為12年的說法見於搜尋摘要（NZ Herald 2004年報導），但開啟的NZ Herald頁面只談「法官打瞌睡」上訴理由；Betson減刑由KentOnline佐證，其他人減刑未能確認，故不寫。估值各報導不一（2億至3.5億英鎊）。Lee Wenham另有回憶錄《Diamond Gangster》（2025年出版，各書店標示日期不一），未找到可靠新聞來源，未收錄。2026年2月Mirror似有一篇劫匪受訪報導（Magzter頁面403），無法開啟，未收錄。Saga書評中警方人員姓名經摘要可能有誤，故不列名。WebSearch額度在後期研究中用盡，但本案的影片後搜尋已在額度用盡前完成。"
+}

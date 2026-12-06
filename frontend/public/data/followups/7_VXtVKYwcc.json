@@ -1,0 +1,75 @@
+{
+  "id": "7_VXtVKYwcc",
+  "caseName": "西貢徒步者失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "影片所述2016年案件的當事人（45歲張姓男子）失蹤三日後於西貢鹹田灣附近尋回，警方指無可疑；「西貢結界」說法源頭的2005年休班警員丁利華失蹤案則至今未尋獲。",
+  "events": [
+    {
+      "date": "2005-09-11",
+      "datePrecision": "day",
+      "title": "【結界傳說源頭】休班探員丁利華在西貢行山失蹤",
+      "detail": "反黑組休班探員丁利華從北潭涌出發行山，兩個多小時後致電報警稱迷路。警方、消防、民安隊及民間團體大規模搜索，至今仍未尋獲，此後坊間出現誤入「結界」的說法。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "丁利華行西貢人間蒸發 KK山嶺搜索生涯唯一懸案｜毅行者先生專訪",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/article/593363",
+          "publishedAt": "2021-03-28",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2007-05-02",
+      "datePrecision": "day",
+      "title": "郊野義務搜索隊正式成立",
+      "detail": "丁利華案後自發組隊上山尋人的熱心人士，於2007年5月2日正式成立郊野義務搜索隊（CVST）；據2023年報道，隊員仍不時搜尋丁利華。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "郊野搜索隊盼了家屬心願　尋人不計生死　曾罹癌成員願生命換生命",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/article/938798",
+          "publishedAt": "2023-09-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2016-06-18",
+      "datePrecision": "day",
+      "title": "45歲男子離開北角住所後失蹤",
+      "detail": "一名45歲張姓男子於6月18日早上離開北角住所後失去聯絡，家人翌日報警；警方於6月20日發出呼籲，指他失蹤時背淺藍色背囊、穿運動鞋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Appeal for information on missing man in North Point (with photo)",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/201606/20/P201606200535.htm",
+          "publishedAt": "2016-06-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-06-21",
+      "datePrecision": "day",
+      "title": "失蹤三日後在西貢鹹田灣附近尋回",
+      "detail": "警方於6月21日晚在西貢鹹田灣附近找到該男子，他四肢擦傷、神志清醒，送東區醫院治理，警方指事件無可疑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing man in North Point located",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/201606/21/P201606210908.htm",
+          "publishedAt": "2016-06-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介只寫「2016年，西貢郊野公園發生了一起離奇的失蹤案」，未具名。山野資訊網站Fitz（2020）及網上「西貢結界」相關文章都把2016年案指為「張善鵬事件」（失蹤約83小時後尋回、事後曾撰文描述經歷又刪除），與警方新聞公報中2016年6月18日失蹤、21日在鹹田灣附近尋回的Cheung Sin-pang吻合，故判定為同一案，但沒有主流媒體報道直接把影片與此人連結，屬推論。公報未提及他是去行山。案件資料status為cold，與當事人已尋回不符；可能是影片同時講述丁利華懸案。丁利華失蹤年份：香港01兩篇報道作2005年，Fitz作2006年，以香港01為準。SCMP 2005年報道（Fears grow for police officer after call for help）回應403，無法開啟。依隱私考量，正文只寫「張姓男子」。影片發布（2025-06-13）後搜尋至2026-12-06，兩案都未找到新的可靠報道。"
+}

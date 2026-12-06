@@ -1,0 +1,233 @@
+{
+  "id": "C6J6Z73gqWE",
+  "caseName": "愛達荷大學謀殺案&阿魯巴島失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "愛達荷案：科伯格2025年認罪並被判四個連續終身監禁，2026年起尋求撤回認罪並聲請法官迴避，修正聲請期限延至2027年1月，尚無裁決。阿魯巴案：范德斯洛特2023年已在美國法院供認殺害娜塔莉，2026年母親在荷蘭提告、卷宗已移交阿姆斯特丹檢方評估，遺體至今未尋獲。",
+  "events": [
+    {
+      "date": "2005-05-30",
+      "datePrecision": "day",
+      "title": "【阿魯巴案】娜塔莉·霍洛威在阿魯巴失蹤",
+      "detail": "阿拉巴馬州高中畢業生娜塔莉參加畢業旅行，與荷蘭青年喬蘭·范德斯洛特離開酒吧後失蹤；遺體始終未尋獲，後經法官宣告死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News (Associated Press)",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-13",
+      "datePrecision": "day",
+      "title": "【愛達荷案】四名愛達荷大學學生在租屋處遇害",
+      "detail": "Kaylee Goncalves、Madison Mogen、Xana Kernodle 與 Ethan Chapin 四名學生凌晨在愛達荷州莫斯科市校園附近的租屋處遭刺殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in University of Idaho quadruple homicide",
+          "publisher": "Boston.com (Associated Press)",
+          "url": "https://www.boston.com/news/national-news/2022/12/30/university-of-idaho-quadruple-homicide-suspect-bryan-kohberger-arrested/",
+          "publishedAt": "2022-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "datePrecision": "day",
+      "title": "【愛達荷案】嫌犯科伯格在賓州被捕",
+      "detail": "布萊恩·科伯格（Bryan Kohberger）在賓州 Chestnuthill 鎮被捕，被控四項一級謀殺及一項入室竊盜罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in University of Idaho quadruple homicide",
+          "publisher": "Boston.com (Associated Press)",
+          "url": "https://www.boston.com/news/national-news/2022/12/30/university-of-idaho-quadruple-homicide-suspect-bryan-kohberger-arrested/",
+          "publishedAt": "2022-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-18",
+      "datePrecision": "day",
+      "title": "【阿魯巴案】范德斯洛特在美國法院供認殺害娜塔莉",
+      "detail": "范德斯洛特在阿拉巴馬州聯邦法院承認勒索娜塔莉母親等罪名，並在供述中承認將娜塔莉毆打致死後推入海中；他被判20年，與秘魯殺人案的28年刑期同時執行，但未被以謀殺罪起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect admits he murdered Natalee Holloway in 2005, pleads guilty to extorting her mom",
+          "publisher": "PBS News (Associated Press)",
+          "url": "https://www.pbs.org/newshour/amp/nation/suspect-admits-he-murdered-natalee-holloway-in-2005-pleads-guilty-to-extorting-her-mom",
+          "publishedAt": "2023-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-02",
+      "datePrecision": "day",
+      "title": "【愛達荷案】科伯格認罪以避免死刑",
+      "detail": "科伯格在博伊西法庭承認四項謀殺罪，協議內容為四個終身監禁並放棄上訴，檢方不再求處死刑。Goncalves 家反對協議，Chapin 家表示支持。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bryan Kohberger pleads guilty to murder after admitting to brutal stabbing deaths of 4 Idaho students",
+          "publisher": "PBS News (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/bryan-kohberger-pleads-guilty-to-murder-after-admitting-to-brutal-stabbing-deaths-of-4-idaho-students",
+          "publishedAt": "2025-07-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "datePrecision": "day",
+      "title": "【愛達荷案】判處四個連續終身監禁不得假釋",
+      "detail": "法官 Steven Hippler 判處科伯格四個連續終身監禁不得假釋，入室竊盜罪另判10年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bryan Kohberger sentenced to 4 life terms in prison without parole for Idaho murders",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/bryan-kohberger-sentence-idaho-murders",
+          "publishedAt": "2025-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "【阿魯巴案】娜塔莉母親在荷蘭對范德斯洛特提告",
+      "detail": "2026年3月中旬，娜塔莉的母親向阿姆斯特丹檢察署提出謀殺及（或）故意殺人告訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OM Aruba draagt dossier verdwijningszaak Natalee Holloway over aan OM Amsterdam",
+          "publisher": "Openbaar Ministerie",
+          "url": "https://www.om.nl/actueel/nieuws/2026/04/02/om-aruba-draagt-dossier-verdwijningszaak-natalee-holloway-over-aan-om-amsterdam",
+          "publishedAt": "2026-04-02",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-02",
+      "datePrecision": "day",
+      "title": "【阿魯巴案】阿魯巴檢方將卷宗移交阿姆斯特丹",
+      "detail": "阿魯巴檢方審閱2026年1月取得的美國司法部文件後，認為證據不足以認定謀殺，且故意殺人罪在阿魯巴已過追訴時效；因荷蘭時效未屆滿，將完整卷宗交給阿姆斯特丹檢方評估。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "OM Aruba draagt dossier verdwijningszaak Natalee Holloway over aan OM Amsterdam",
+          "publisher": "Openbaar Ministerie",
+          "url": "https://www.om.nl/actueel/nieuws/2026/04/02/om-aruba-draagt-dossier-verdwijningszaak-natalee-holloway-over-aan-om-amsterdam",
+          "publishedAt": "2026-04-02",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "datePrecision": "day",
+      "title": "【愛達荷案】科伯格聲請撤回認罪",
+      "detail": "科伯格自行向 Ada 郡地方法院提出定罪後救濟聲請，主張律師失職、認罪並非出於知情自願，要求推翻定罪；愛達荷州檢察長表示將全力應對。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger trying to challenge conviction in University of Idaho murders: Court documents",
+          "publisher": "ABC7 News (ABC News)",
+          "url": "https://abc7news.com/story/bryan-kohberger-trying-challenge-conviction-university-idaho-murders-court-documents/19586067/",
+          "publishedAt": "2026-07-27",
+          "lang": "en"
+        },
+        {
+          "title": "Bryan Kohberger's bid to oust judge and undo guilty plea moves forward with new court date set",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/bryan-kohberger-bid-oust-judge-undo-guilty-plea-moves-forward-new-court-date-set.print",
+          "publishedAt": "2026-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "datePrecision": "day",
+      "title": "【愛達荷案】法官訂出撤回認罪聲請的審理時程",
+      "detail": "法官 Hippler 發出書面命令，要求雙方於2027年2月初前揭露證人與專家，並訂於2027年6月召開狀況會議；科伯格獲指派新律師 Greg Rauch。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "A June date on the calendar, but no hearing yet for Bryan Kohberger's plea challenge",
+          "publisher": "MyNorthwest (Associated Press)",
+          "url": "https://mynorthwest.com/national/a-june-date-on-the-calendar-but-no-hearing-yet-for-bryan-kohbergers-plea-challenge/4269716",
+          "publishedAt": "2026-08-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "datePrecision": "day",
+      "title": "【愛達荷案】新律師聲請法官 Hippler 迴避",
+      "detail": "律師 Rauch 提出22頁聲請，以法官拒絕給前辯護團隊更多準備時間及量刑時的措辭為由，質疑其公正性，要求法官迴避。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger's bid to oust judge and undo guilty plea moves forward with new court date set",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/bryan-kohberger-bid-oust-judge-undo-guilty-plea-moves-forward-new-court-date-set.print",
+          "publishedAt": "2026-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "datePrecision": "day",
+      "title": "【愛達荷案】迴避聽證取消，程序延至2027年",
+      "detail": "Hippler 取消原定的迴避聲請聽證並稱將另訂日期，同時撤銷2027年6月的兩場庭期；新的修正聲請期限為2027年1月13日，程序最遲於2027年8月2日完成。迴避聲請至今尚無裁決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Bryan Kohberger's attempt to take back guilty plea in Moscow murders gets new timeline",
+          "publisher": "WCHS (Sinclair)",
+          "url": "https://wchstv.com/news/nation-world/moscow-murderer-attempt-to-withdraw-guilty-plea-pushed-to-2027",
+          "publishedAt": "2026-10-15",
+          "lang": "en"
+        },
+        {
+          "title": "Bryan Kohberger fights to remove judge who called him 'worst of the worst,' questioned his honesty",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/bryan-kohberger-fights-remove-judge-called-worst-worst-questioned-honesty",
+          "publishedAt": "2026-10-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "datePrecision": "day",
+      "title": "【阿魯巴案】Netflix 紀錄片上線，范德斯洛特仍在秘魯服刑",
+      "detail": "三集 Netflix 紀錄片《Taken: Natalee Holloway》上線。報導指出范德斯洛特仍在秘魯服刑，2026年8月曾因遭其他受刑人死亡威脅而要求轉監。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Netflix reopens the Natalee Holloway murder case: a crime with a confession - but no conviction",
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/06/taken-natalee-holloway-netflix-true-crime-review-joran/",
+          "publishedAt": "2026-11-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "合輯影片，涵蓋愛達荷大學四屍命案（科伯格）與阿魯巴娜塔莉·霍洛威失蹤案；影片於2025-08-29發布（科伯格判刑之後）。來源與同案既有檔案 hzR6ZXWstiM、mBmDLXgUyDc 交叉核對並重新開啟。科伯格修正聲請期限：早期報導為2026-11-13，WCHS 10月報導改為2027-01-13，採後者；6月庭期年份 WCHS 未寫明，依 AP 報導為2027年。截至研究日未見阿姆斯特丹檢方對霍洛威案的決定，也未見迴避聲請的裁決。"
+}

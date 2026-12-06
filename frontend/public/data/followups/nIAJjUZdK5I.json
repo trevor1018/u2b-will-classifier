@@ -1,0 +1,168 @@
+{
+  "id": "nIAJjUZdK5I",
+  "caseName": "三浦和義事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已終結：三浦和義在日本殺妻罪獲判無罪定讞，2008年在美國被捕並以共謀殺人罪移送洛杉磯，抵達當晚死於拘留所，法醫判定自殺（律師方有異議）；2026年2月其前辯護律師出版新書主張他清白。",
+  "events": [
+    {
+      "date": "1981-11",
+      "datePrecision": "month",
+      "title": "三浦夫婦在洛杉磯市中心停車場遭槍擊",
+      "detail": "1981年11月，三浦和義與28歲妻子一美在洛杉磯市中心停車場遭槍擊，三浦右腿中彈，妻子頭部中彈，陷入昏迷約一年後在日本醫院死亡。三浦聲稱是遭街頭搶匪襲擊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man arrested in wife's '81 L.A. death",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/id/wbna23308906",
+          "publishedAt": "2008-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "三浦因涉嫌為保險金謀殺妻子未遂被捕",
+      "detail": "1985年三浦以涉嫌為詐領保險金企圖殺害妻子被捕，1988年再以涉嫌策劃殺害妻子（槍擊案）被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man arrested in wife's '81 L.A. death",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/id/wbna23308906",
+          "publishedAt": "2008-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1994",
+      "datePrecision": "year",
+      "title": "東京地院一審判處無期徒刑",
+      "detail": "三浦在日本被判殺妻罪成立，處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man arrested in wife's '81 L.A. death",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/id/wbna23308906",
+          "publishedAt": "2008-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998",
+      "datePrecision": "year",
+      "title": "東京高院二審改判無罪",
+      "detail": "日本高等法院推翻「三浦與友人在洛杉磯共謀殺妻」的認定，改判無罪，此後他在日本獲判無罪定讞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man arrested in wife's '81 L.A. death",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/id/wbna23308906",
+          "publishedAt": "2008-02-23",
+          "lang": "en"
+        },
+        {
+          "title": "Japanese Businessman Faces US Trial in Alleged Conspiracy to Murder Wife",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/japanese_businessman_faces_us_trial_in_alleged_conspiracy_to_murder_wife",
+          "publishedAt": "2008-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-02-22",
+      "datePrecision": "day",
+      "title": "三浦在塞班島依洛杉磯通緝令被捕",
+      "detail": "60歲的三浦在美屬北馬里亞納群島塞班島，依加州1988年的通緝令以涉嫌謀殺及共謀罪被捕，洛杉磯警局懸案組與當地當局合作執行，面臨引渡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man arrested in wife's '81 L.A. death",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/id/wbna23308906",
+          "publishedAt": "2008-02-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-09-26",
+      "datePrecision": "day",
+      "title": "洛杉磯法官撤銷謀殺罪，保留共謀殺人罪",
+      "detail": "洛杉磯郡高等法院法官裁定，因三浦已在日本受審，依一事不再理原則不得再以謀殺罪起訴；但共謀殺人罪在日本未曾審理，檢方可續行，最高可判25年至終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese man can't be tried in L.A. for murder",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/news/amp/wbna26907038",
+          "publishedAt": "2008-09-26",
+          "lang": "en"
+        },
+        {
+          "title": "Japanese Businessman Faces US Trial in Alleged Conspiracy to Murder Wife",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/japanese_businessman_faces_us_trial_in_alleged_conspiracy_to_murder_wife",
+          "publishedAt": "2008-09-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-10-10",
+      "datePrecision": "day",
+      "title": "移送洛杉磯當晚死於拘留所",
+      "detail": "三浦從塞班島被移送至洛杉磯，抵達不到24小時，當晚9時45分被發現以襯衫布條在洛杉磯市中心拘留所牢房內上吊，送醫後宣告死亡，享年61歲；原定數日後就共謀殺人罪提訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Businessman in wife's death plot hangs himself",
+          "publisher": "NBC News（Associated Press）",
+          "url": "https://www.nbcnews.com/news/amp/wbna27132411",
+          "publishedAt": "2008-10-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-12-03",
+      "datePrecision": "day",
+      "title": "洛杉磯郡法醫判定死因為自殺，律師方有異議",
+      "detail": "洛杉磯郡法醫裁定三浦為上吊自殺，未見其他致命外傷；三浦的律師聘請的獨立病理學家則稱有勒頸及毆打痕跡，警方表示無他殺跡象。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Coroner: Prison Death of Japanese Businessman Was Suicide",
+          "publisher": "NBC Los Angeles",
+          "url": "https://nbclosangeles.com/local/coroner-prison-death-of-japanese-businessman-was-suicide/1848347",
+          "publishedAt": "2008-12-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02",
+      "datePrecision": "month",
+      "title": "前辯護律師弘中惇一郎出版《三浦和義は真っ白だった！》",
+      "detail": "曾任三浦辯護人的律師弘中惇一郎由寶島社出版新書，回顧「洛杉磯疑惑」及媒體追逐，探討三浦在日本無罪定讞後為何仍遭美國警方逮捕；書名主張其清白，屬作者立場。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "三浦和義は真っ白だった!",
+          "publisher": "国立国会図書館サーチ（NDL Search）",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034541470",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（27年調查、三度審判、日版辛普森案）比對，即「ロス疑惑」三浦和義事件。tsv 城市為洛杉磯市中心，與槍擊地點相符。1981年8月洛杉磯飯店毆打事件（另判6年確定）及2003年最高法院維持無罪的日期，只在 Japan Times 搜尋摘要看到，Japan Times 頁面回應403/Cloudflare 無法開啟，故未列為獨立事件；1998年事件只寫『此後無罪定讞』。NBC 2008年2月報導寫1985年被捕是涉嫌為保險金企圖殺妻（即飯店毆打案）。LAPD 新聞稿頁面403無法開啟。2026年2月新書僅以國會圖書館書目佐證；搜尋結果另見 Yahoo/スポニチ 2026年4月弘中受訪報導，但頁面無法開啟，未引用。"
+}

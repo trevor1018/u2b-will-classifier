@@ -1,0 +1,80 @@
+{
+  "id": "Z-v4_q3eZDg",
+  "caseName": "冰島漁民海水生存事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結束的歷史事件：1984年西人群島漁船翻覆，Guðlaugur Friðþórsson是唯一生還者，在冰冷海水中游了約6小時上岸；其經歷曾被英國學者研究，並於2012年改編成電影《Djúpið》（The Deep）。影片發布後未見新報導。",
+  "events": [
+    {
+      "date": "1984",
+      "datePrecision": "year",
+      "title": "漁船在西人群島外海翻覆，唯一生還者泅水約6小時上岸",
+      "detail": "1984年，一艘冰島漁船在西人群島（Vestmannaeyjar）外數英里處翻覆，船上只有年輕漁民Guðlaugur（Gulli）Friðþórsson生還；他在冰冷的北大西洋中游了約6小時抵達岸邊，再走一段長路到農家求救。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Deep: The anti-heroic tale of a young fisherman",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/amp/arts/film/film-reviews/the-deep-no-man-is-an-island/article13667795/",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        },
+        {
+          "title": "The Deep – Based on a True Story of One Man's Survival",
+          "publisher": "gCaptain",
+          "url": "https://gcaptain.com/deep-based-true-story-mans-survival",
+          "publishedAt": "2012-10-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1986-01-18",
+      "datePrecision": "day",
+      "title": "英國學者在《英國醫學期刊》發表冷水生存個案研究",
+      "detail": "他被帶到英國接受研究，學者讓自願運動員在冰水槽中做對照實驗，結論是他特殊的脂肪層發揮了類似「海豹脂肪」的保溫作用；倫敦醫院醫學院的Keatinge等人於1986年1月18日在《英國醫學期刊》發表〈Exceptional case of survival in cold water〉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Exceptional case of survival in cold water",
+          "publisher": "British Medical Journal（PubMed Central）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1339041",
+          "publishedAt": "1986-01-18",
+          "lang": "en"
+        },
+        {
+          "title": "The Deep: The anti-heroic tale of a young fisherman",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/amp/arts/film/film-reviews/the-deep-no-man-is-an-island/article13667795/",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "改編電影《Djúpið》（The Deep）上映",
+      "detail": "冰島導演巴塔薩・寇馬庫（Baltasar Kormákur）以此事件為本拍攝電影《Djúpið》，由Ólafur Darri Ólafsson飾演生還漁民Gulli，2012年起在影展與各地上映。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Deep – Based on a True Story of One Man's Survival",
+          "publisher": "gCaptain",
+          "url": "https://gcaptain.com/deep-based-true-story-mans-survival",
+          "publishedAt": "2012-10-01",
+          "lang": "en"
+        },
+        {
+          "title": "The Deep: The anti-heroic tale of a young fisherman",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/amp/arts/film/film-reviews/the-deep-no-man-is-an-island/article13667795/",
+          "publishedAt": "2013-08-09",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "漁船名為Hellisey VE-503，英文維基記載1984年3月11日晚間約10時於Heimaey島Stórhöfði以東約3海里翻覆、5名船員4人罹難、水溫約5–6°C、游約6公里，但可開啟的可靠來源只寫到1984年，故以年份記錄；部分電影評論誤把船名寫成Breki。PubMed Central頁面只有論文書目資料（作者W R Keatinge, S R Coleshaw, C E Millard, J Axelsson），未載內文，論文與本案的對應依維基百科及《環球郵報》「被帶到英國研究」的描述。西人群島自1985年起每年舉辦紀念泳「Guðlaugssund」，2024年3月40週年時冰島總統曾參與，但mbl.is（Iceland Monitor）對抓取回應403，其餘只有旅遊網站資料，故未列入。影片2025-07-18發布後，以冰島文與英文搜尋均未找到新報導。"
+}

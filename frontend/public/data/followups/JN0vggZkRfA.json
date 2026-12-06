@@ -1,0 +1,112 @@
+{
+  "id": "JN0vggZkRfA",
+  "caseName": "金·卡戴珊巴黎珠寶劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已判決定讞：2025年5月巴黎重罪法院判8人有罪（主謀阿伊特·赫達什判8年、其中5年緩刑），2人無罪，無人上訴；2026年9月法院判卡戴珊獲象徵性賠償1歐元。",
+  "events": [
+    {
+      "date": "2016-10-03",
+      "datePrecision": "day",
+      "title": "巴黎時裝週期間，卡戴珊在下榻處遭持槍搶劫",
+      "detail": "10月2日深夜至3日凌晨，兩名假扮警察的劫匪闖入卡戴珊在巴黎第八區Hôtel de Pourtalès的住處，將她綑綁後搶走大批珠寶，包括一枚鑽戒；只有逃跑時掉落的一個鑽石十字架被尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kim Kardashian's robbers found guilty in Paris court but won't face prison time",
+          "publisher": "PBS NewsHour（AP）",
+          "url": "https://www.pbs.org/newshour/world/kim-kardashians-robbers-found-guilty-in-paris-court-but-wont-face-prison-time",
+          "publishedAt": "2025-05-23",
+          "lang": "en"
+        },
+        {
+          "title": "Arrests linked to robbery of Kim Kardashian in Paris",
+          "publisher": "CBS News（AP）",
+          "url": "https://www.cbsnews.com/news/kim-kardashian-robbery-paris-leads-to-16-arrests-french-police",
+          "publishedAt": "2017-01-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-09",
+      "datePrecision": "day",
+      "title": "法國警方大規模搜捕，17人被捕",
+      "detail": "警方在巴黎地區及法國南部多處突襲，逮捕17名年齡介於23至72歲的人，多人有搶劫前科，並查獲手槍等武器及14萬歐元現金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrests linked to robbery of Kim Kardashian in Paris",
+          "publisher": "CBS News（AP）",
+          "url": "https://www.cbsnews.com/news/kim-kardashian-robbery-paris-leads-to-16-arrests-french-police",
+          "publishedAt": "2017-01-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-28",
+      "datePrecision": "day",
+      "title": "「爺爺劫匪」案在巴黎重罪法院開審",
+      "detail": "10名被告在巴黎受審，由3名法官與6名陪審員審理；卡戴珊於5月親自出庭作證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kim Kardashian's robbers found guilty in Paris court but won't face prison time",
+          "publisher": "PBS NewsHour（AP）",
+          "url": "https://www.pbs.org/newshour/world/kim-kardashians-robbers-found-guilty-in-paris-court-but-wont-face-prison-time",
+          "publishedAt": "2025-05-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-23",
+      "datePrecision": "day",
+      "title": "8人有罪、2人無罪，被告均免再入獄",
+      "detail": "法院判主謀阿伊特·赫達什（Aomar Aït Khedache，69歲）8年徒刑、其中5年緩刑，另3人各判7年、其中5年緩刑，其餘被判較輕刑罰或罰款，2人無罪。法官考量被告年邁及案發已近9年，加上已羈押時間，被告均無須再入獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kim Kardashian's robbers found guilty in Paris court but won't face prison time",
+          "publisher": "PBS NewsHour（AP）",
+          "url": "https://www.pbs.org/newshour/world/kim-kardashians-robbers-found-guilty-in-paris-court-but-wont-face-prison-time",
+          "publishedAt": "2025-05-23",
+          "lang": "en"
+        },
+        {
+          "title": "Paris court finds ringleader and 7 others guilty in 2016 robbery of Kim Kardashian",
+          "publisher": "ABC7（AP）",
+          "url": "https://abc7.com/post/kim-kardashian-trial-aomar-ait-kedach-ringleader-robbery-7-others-found-guilty-paris-court/16521202/",
+          "publishedAt": "2025-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "datePrecision": "day",
+      "title": "民事賠償判決：卡戴珊獲象徵性1歐元",
+      "detail": "巴黎法院依卡戴珊本人請求判她獲賠1歐元，她的造型師同樣獲賠1歐元；酒店獲賠5萬歐元，一名前酒店接待員獲賠109,516歐元。報導指8名被定罪者均未對刑事判決上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Paris court awards Kim Kardashian 1 euro after her 2016 robbery",
+          "publisher": "ABC7（AP）",
+          "url": "https://abc7.com/story/paris-court-awards-kim-kardashian-1-euro-2016-robbery/19838889/",
+          "publishedAt": "2026-09-16",
+          "lang": "en"
+        },
+        {
+          "title": "Kim Kardashian awarded symbolic €1 damages over Paris jewel heist",
+          "publisher": "bdnews24.com（Reuters）",
+          "url": "https://bdnews24.com/entertainment/17bdcdd85a47",
+          "publishedAt": "2026-09-16",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件資料crimeYear為2013，實為2016年（影片簡介也說「九年前」）。案發時間：AP稱「10月2日夜間」，CBS（2017）稱10月3日；實際為2日深夜至3日凌晨，取3日。失竊珠寶價值說法不一：CBS 2017稱逾1000萬美元，AP 2026稱逾600萬美元，Reuters稱單一訂婚戒價值400萬美元。主謀刑期：AP稱8年（5年緩刑），Reuters稱「判3年」，應即實際須服的3年部分，兩者不矛盾。2017年被捕者包括卡戴珊的前司機，依隱私規則不具名；兩名無罪被告亦不具名。法國媒體稱上訴期於2025年6月2日屆滿且無人上訴（Europe 1，網站回應403無法開啟），只以AP 2026報導「無人上訴」為據。民事判決日依AP文中「週二」推算為2026-09-15。"
+}

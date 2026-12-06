@@ -1,0 +1,105 @@
+{
+  "id": "WES1up6C68s",
+  "caseName": "香港私影少女謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已判決定讞：兇手劉璋輝2018年3月被高等法院陪審團一致裁定謀殺15歲少女郭惠明罪成，依例判處終身監禁，沒有提出上訴。",
+  "events": [
+    {
+      "date": "2014-12-08",
+      "datePrecision": "day",
+      "title": "15歲少女赴私影拍攝後在旺角單位遇害",
+      "detail": "15歲的郭惠明以500元兩小時的酬勞接下私影拍攝，被兇手哄騙到其旺角住所，其後遭綑綁、毆打及性侵致死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "私影少女姦殺案│自卑男住所私影被觸怒下毒手  酒店姦屍後丟垃圾站",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567643/",
+          "publishedAt": "2026-05-14",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "Murder in Mong Kok",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/201412/09/P201412090936_print.htm",
+          "publishedAt": "2014-12-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-09",
+      "datePrecision": "day",
+      "title": "砵蘭街垃圾站發現女屍，34歲男子被捕",
+      "detail": "早上約8時38分，警方接報在旺角砵蘭街垃圾收集站一個尼龍袋內發現一具頸部有傷的少女屍體，同日在旺角一個單位拘捕一名34歲男子；初步相信少女於前一日在該單位遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder in Mong Kok",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/201412/09/P201412090936_print.htm",
+          "publishedAt": "2014-12-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-11",
+      "datePrecision": "day",
+      "title": "疑犯被暫控謀殺罪",
+      "detail": "警方落案暫控該名34歲男子一項謀殺罪，案件於同日下午在九龍城裁判法院提堂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man holding charged with murder",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/201412/11/P201412110537.htm",
+          "publishedAt": "2014-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-13",
+      "datePrecision": "day",
+      "title": "陪審團一致裁定謀殺罪成，判終身監禁",
+      "detail": "高等法院陪審團商議三小時後，一致裁定37歲的劉璋輝謀殺郭惠明罪成，法官依例判處終身監禁。辯方以其精神狀況抗辯但不獲接納，兇手其後沒有上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hong Kong man guilty of murdering girl, 15, in frenzied photo shoot sex attack",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-crime/article/2137037/hong-kong-man-guilty-murdering-girl-15-frenzied-photo-shoot",
+          "publishedAt": "2018-03-13",
+          "lang": "en"
+        },
+        {
+          "title": "私影少女姦殺案│自卑男住所私影被觸怒下毒手  酒店姦屍後丟垃圾站",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567643/",
+          "publishedAt": "2026-05-14",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-14",
+      "datePrecision": "day",
+      "title": "警方出版《香港重案解密》公開偵查內情",
+      "detail": "香港警務處出版的《香港重案解密》收錄本案，由當年西九龍重案組探員講述偵查過程，星島頭條同日刊出專題報道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "私影少女姦殺案│自卑男住所私影被觸怒下毒手  酒店姦屍後丟垃圾站",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567643/",
+          "publishedAt": "2026-05-14",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "判刑日期：The Star（轉載SCMP）網址日期為2018-03-16，標題稱判終身監禁，但網站DNS失敗無法開啟；正文把定罪與判刑併為2018-03-13事件，終身監禁以星島頭條為據（謀殺罪在香港屬強制終身監禁）。「沒有上訴」只見於星島頭條引述的警方刊物內容。被告年齡：案發時34歲（警方），定罪時37歲（SCMP）。星島專題（2026-05-14）早於影片（2026-11-13），故afterVideo為false。影片發布後搜尋至2026-12-06，未找到新的可靠報道。"
+}

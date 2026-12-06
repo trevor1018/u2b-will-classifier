@@ -1,0 +1,176 @@
+{
+  "id": "cIGUhknok08",
+  "caseName": "久留米護士事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：主謀吉田純子於2010年經最高法院判處死刑定讞，2016年3月25日在福岡拘置所執行；其餘共犯分別判處無期徒刑、有期徒刑17年，另一人於一審期間病逝。",
+  "events": [
+    {
+      "date": "1997",
+      "datePrecision": "year",
+      "title": "主謀等人向同事護士詐取500萬日圓",
+      "detail": "據起訴事實，吉田純子與一名共犯於1997年向同事護士詐取500萬日圓，為一連串犯行之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "久留米看護師連続保険金殺人事件の起訴事実",
+          "publisher": "西日本新聞",
+          "url": "https://web.archive.org/web/20110910112906/http://www.nishinippon.co.jp/wordbox/word/3514",
+          "publishedAt": "2004-01-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1998-01",
+      "datePrecision": "month",
+      "title": "第一宗殺人：以空氣注射殺害共犯之夫",
+      "detail": "吉田純子與兩名共犯讓其中一名共犯的丈夫（39歲）服下安眠藥昏睡後，向其靜脈注射空氣致死，並以病死名義詐領約3500萬日圓保險金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉田被告、死刑確定へ　福岡・久留米保険金殺人事件",
+          "publisher": "朝日新聞",
+          "url": "https://web.archive.org/web/20100322194112/http://www.asahi.com/national/update/0318/TKY201003180351.html",
+          "publishedAt": "2010-03-18",
+          "lang": "ja"
+        },
+        {
+          "title": "久留米看護師連続保険金殺人事件の起訴事実",
+          "publisher": "西日本新聞",
+          "url": "https://web.archive.org/web/20110910112906/http://www.nishinippon.co.jp/wordbox/word/3514",
+          "publishedAt": "2004-01-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999-03",
+      "datePrecision": "month",
+      "title": "第二宗殺人：以醫療導管灌酒殺害另一共犯之夫",
+      "detail": "四人共謀讓另一名共犯的丈夫（44歲）服藥昏睡後，以醫療用導管將大量洋酒灌入胃中致死，詐領約3300萬日圓保險金；兩案合計詐得約6700萬日圓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉田被告、死刑確定へ　福岡・久留米保険金殺人事件",
+          "publisher": "朝日新聞",
+          "url": "https://web.archive.org/web/20100322194112/http://www.asahi.com/national/update/0318/TKY201003180351.html",
+          "publishedAt": "2010-03-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2000-05",
+      "datePrecision": "month",
+      "title": "企圖殺害共犯之母奪取存摺未遂",
+      "detail": "吉田等人為奪取存摺，向一名共犯的母親注射胰島素企圖殺害，但未得逞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉田被告に死刑判決　久留米・看護師保険金殺人",
+          "publisher": "朝日新聞",
+          "url": "https://web.archive.org/web/20040926012059/http://www.asahi.com/national/update/0924/013.html",
+          "publishedAt": "2004-09-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-08-02",
+      "datePrecision": "day",
+      "title": "福岡地院首宗判決：一名共犯判無期徒刑",
+      "detail": "福岡地方法院對被求處死刑的一名共犯判處無期徒刑，認為其犯行有受吉田牽引的從屬性；這是四名被告中首個判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福岡の連続保険金殺人 看護師仲間に無期判決 福岡地裁",
+          "publisher": "東京新聞",
+          "url": "https://web.archive.org/web/20040805091208/http://www.tokyo-np.co.jp/00/sya/20040802/eve_____sya_____002.shtml",
+          "publishedAt": "2004-08-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-09-24",
+      "datePrecision": "day",
+      "title": "主謀吉田純子一審被判死刑",
+      "detail": "福岡地院認定吉田純子為一連串犯行的首謀，「濫用醫療知識、企圖完美犯罪」，依求刑判處死刑。同案另一名被求處死刑的被告當月在審理中病逝、公訴不受理，被求處無期徒刑者則被判有期徒刑17年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉田被告に死刑判決　久留米・看護師保険金殺人",
+          "publisher": "朝日新聞",
+          "url": "https://web.archive.org/web/20040926012059/http://www.asahi.com/national/update/0924/013.html",
+          "publishedAt": "2004-09-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2006-05-16",
+      "datePrecision": "day",
+      "title": "福岡高院二審維持死刑",
+      "detail": "福岡高等法院駁回吉田上訴，維持死刑，指其「以巧妙謊言操縱共犯」，否定被告所稱與共犯間不存在絕對支配關係的主張。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鬼畜の元看護師の女、二審も死刑「人間性まひ著しい」",
+          "publisher": "ZAKZAK（産経デジタル）",
+          "url": "https://web.archive.org/web/20060614220709/http://www.zakzak.co.jp/top/2006_05/t2006051634.html",
+          "publishedAt": "2006-05-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-18",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "最高法院第一小法庭認定吉田「策劃並主導各犯行、取得幾乎全部利益」，駁回上訴，死刑確定；共犯中一人無期徒刑、一人有期徒刑17年均已確定，全案審理終結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉田被告、死刑確定へ　福岡・久留米保険金殺人事件",
+          "publisher": "朝日新聞",
+          "url": "https://web.archive.org/web/20100322194112/http://www.asahi.com/national/update/0318/TKY201003180351.html",
+          "publishedAt": "2010-03-18",
+          "lang": "ja"
+        },
+        {
+          "title": "福岡・久留米の連続保険金殺人　元看護師の死刑確定へ　最高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1804L_Y0A310C1CC1000/",
+          "publishedAt": "2010-03-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-25",
+      "datePrecision": "day",
+      "title": "吉田純子在福岡拘置所被執行死刑",
+      "detail": "法務省宣布對兩名死刑犯執行死刑，其中包括本案的吉田純子（56歲），執行地點為福岡拘置所；她是2012年以來日本首名被處決的女性死刑犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2人の死刑執行　女性5人殺害の鎌田死刑囚ら、15年12月以来",
+          "publisher": "日本経済新聞",
+          "url": "https://web.archive.org/web/20250716212808/https://www.nikkei.com/news/print-article/?R_FLG=0&bf=0&ng=DGXLASDG25H3L_V20C16A3CC0000",
+          "publishedAt": "2016-03-25",
+          "lang": "ja"
+        },
+        {
+          "title": "JAPAN: Two hanged as chilling executions continue",
+          "publisher": "Amnesty International Japan",
+          "url": "https://www.amnesty.or.jp/en/news/2016/0325_5934.html",
+          "publishedAt": "2016-03-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（久留米、護士、4人連續作案、騙取保險金）比對，即「久留米看護師連続保険金殺人事件」。tsv 的 crimeYear 1990 與實際（1997-2000年犯行）不符。日文維基稱2002年4月17日吉田等人以詐欺嫌疑被捕、4月21日另一人以殺人嫌疑被捕，但未能開啟可佐證的新聞原文，故未列入。日文維基一處寫最高法院駁回日期為2010-01-29，與朝日、日經報導的2010-03-18不符，採用新聞報導日期。保險金總額：朝日2004年報導寫約6760萬日圓，日經/ZAKZAK寫約6700萬日圓。存活共犯雖經判決確定，仍未在 prose 中寫出其姓名。archive.org 頁面以 curl 開啟（WebFetch 無法存取該網域）。2026-01-16 影片發布後以日文、英文搜尋，未找到任何新的可靠報導。"
+}

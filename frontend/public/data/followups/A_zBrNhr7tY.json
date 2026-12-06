@@ -1,0 +1,169 @@
+{
+  "id": "A_zBrNhr7tY",
+  "caseName": "日本堺市父弟事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已定讞：姊姊足立朱美被認定以胰島素殺害父親、偽裝燒炭自殺殺害弟弟，一、二審均判無期徒刑，2024年12月最高法院駁回上訴，無期徒刑定讞。",
+  "events": [
+    {
+      "date": "2018-01",
+      "datePrecision": "month",
+      "title": "父親在堺市中區老家被注射過量胰島素陷入昏迷",
+      "detail": "2018年1月，患有癌症與糖尿病的父親（67歲）在堺市中區老家被注射大量胰島素，出現低血糖腦病變而住院，約五個月後死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "堺の父・弟殺害、被告側が上告　二審で無期懲役判決",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF10AD30Q4A510C2000000/",
+          "publishedAt": "2024-05-10",
+          "lang": "ja"
+        },
+        {
+          "title": "堺・父弟殺人で48歳女に無期懲役判決　母親が語った娘への疑念、検察が裁判員に聞かせた119番通報の効果（全文）",
+          "publisher": "デイリー新潮",
+          "url": "https://www.dailyshincho.jp/article/2022/12011103/?all=1",
+          "publishedAt": "2022-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-03",
+      "datePrecision": "month",
+      "title": "弟在老家廁所燒炭身亡，現場偽裝成自殺",
+      "detail": "2018年3月，弟弟（40歲）被餵下安眠藥後，在老家廁所內燒炭導致一氧化碳中毒死亡，現場留有以他名義寫成的遺書，起初被當成自殺處理。生前他曾提醒妻子要小心姊姊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Yahoo!知恵袋では“父親の余命”を質問…弟を実家で殺害した姉48歳の“ケータイ検索履歴”〈大阪・堺市練炭偽装殺人〉",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/57021?page=3",
+          "publishedAt": "2022-08-31",
+          "lang": "ja"
+        },
+        {
+          "title": "堺の父・弟殺害、二審も無期懲役　大阪高裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF25DAA0V20C24A4000000/",
+          "publishedAt": "2024-04-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-06-20",
+      "datePrecision": "day",
+      "title": "弟妻多次陳情後警方重查，姊姊以殺弟嫌疑被捕",
+      "detail": "弟弟的妻子指出丈夫不會用電腦寫信、遺書措辭也不像本人，多次要求警方調查；大阪府警搜查一課介入後在遺體中驗出安眠藥成分，2018年6月20日以殺害弟弟的嫌疑逮捕姊姊足立朱美。八天後，父親在昏迷中死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Yahoo!知恵袋では“父親の余命”を質問…弟を実家で殺害した姉48歳の“ケータイ検索履歴”〈大阪・堺市練炭偽装殺人〉",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/57021?page=3",
+          "publishedAt": "2022-08-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-22",
+      "datePrecision": "day",
+      "title": "大阪地方法院裁判員審判首次開庭，被告全面否認",
+      "detail": "足立朱美被控兩項殺人罪及毀損名譽、毀損器物等罪。首次開庭時她只說「沒有特別要說的」，辯方表示「全部都要爭」並主張無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Yahoo!知恵袋では“父親の余命”を質問…弟を実家で殺害した姉48歳の“ケータイ検索履歴”〈大阪・堺市練炭偽装殺人〉",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/57021",
+          "publishedAt": "2022-08-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-29",
+      "datePrecision": "day",
+      "title": "一審判無期徒刑（檢方求處死刑）",
+      "detail": "大阪地方法院（坂口裕俊審判長）認定父親與弟弟兩人均遭被告殺害，判處無期徒刑；檢方原本求處死刑。判決未能釐清殺害父親的動機。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "堺・父弟殺人で48歳女に無期懲役判決　母親が語った娘への疑念、検察が裁判員に聞かせた119番通報の効果（全文）",
+          "publisher": "デイリー新潮",
+          "url": "https://www.dailyshincho.jp/article/2022/12011103/?all=1",
+          "publishedAt": "2022-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-12",
+      "datePrecision": "month",
+      "title": "檢辯雙方都提起上訴",
+      "detail": "主張死刑的檢方與主張無罪的辯方，都對一審判決不服而提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "堺の父・弟殺害　弁護側も控訴",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO66817610U2A211C2CE0000/",
+          "publishedAt": "2022-12-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-26",
+      "datePrecision": "day",
+      "title": "大阪高等法院維持無期徒刑，駁回雙方上訴",
+      "detail": "大阪高等法院（長井秀典審判長）認定注射胰島素與父親死亡之間有因果關係，但認為「不能說非選擇死刑不可」，維持一審無期徒刑，駁回檢辯雙方的上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "堺の父・弟殺害、二審も無期懲役　大阪高裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF25DAA0V20C24A4000000/",
+          "publishedAt": "2024-04-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-10",
+      "datePrecision": "day",
+      "title": "辯方向最高法院提起上告",
+      "detail": "辯方不服二審判決，於2024年5月10日向最高法院提起上告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "堺の父・弟殺害、被告側が上告　二審で無期懲役判決",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF10AD30Q4A510C2000000/",
+          "publishedAt": "2024-05-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-09",
+      "datePrecision": "day",
+      "title": "最高法院駁回上告，無期徒刑定讞",
+      "detail": "最高法院第三小法庭（石兼公博審判長）以2024年12月9日的裁定駁回足立朱美的上告，一、二審的無期徒刑判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【堺市】父弟殺害の50歳女被告、無期懲役確定へ　最高裁が上告棄却（産経新聞）",
+          "publisher": "おもしゃいな泉州（轉載產經新聞）",
+          "url": "https://waryaji.com/9493-2/",
+          "publishedAt": "2024-12-12",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（堺市、父親與弟弟、「如果我出事，提防那個人」）比對，即2018年「堺・父弟殺害事件」；文春報導弟弟生前曾對妻子說「要小心朱美」。最高法院駁回上告的報導原出自產經新聞與時事通信（時事標題「５０歳女の無期懲役確定へ＝堺の父弟殺害、上告棄却―最高裁」），但 sankei.com 與 jiji.com 均無法開啟（被擋或 404），因此只能引用地方新聞網站全文轉載的產經報導；轉載頁內文寫「9日付」且「今年4月二審」，配合轉載日2024-12-12判定為2024年12月9日。一個個人部落格寫成2025年9月棄卻，與新聞不符，不採用。部分整理網站稱2018年10月17日以殺父嫌疑再逮捕，但未找到可開啟的新聞原文，故未列入。父親死亡日僅知為逮捕後八天（約2018年6月28日）。影片發布（2026-07-21）後搜尋至2026-12-06未見新的可靠報導。"
+}

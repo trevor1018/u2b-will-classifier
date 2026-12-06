@@ -1,0 +1,89 @@
+{
+  "id": "-dgtQMDqGBw",
+  "caseName": "香港灣仔公寓雙屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已定罪：英籍前銀行家祖亭（Rurik Jutting）2016年被裁定兩項謀殺罪成、判終身監禁，2018年上訴庭及終審法院先後駁回上訴，在赤柱監獄服刑；未見其移交英國服刑的確認報導。",
+  "events": [
+    {
+      "date": "2014-11-01",
+      "datePrecision": "day",
+      "title": "灣仔公寓發現兩名印尼女子遺體，英籍銀行家被捕",
+      "detail": "曾任職美銀美林的英籍銀行家祖亭自行報警，警方在其灣仔住所發現兩名印尼女子遺體，其中一人遭虐待三天後被殺，另一人數日後遇害。祖亭當場被捕，大量證據來自他自己用 iPhone 拍下的影片。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK banker jailed for life for horrific HK murders",
+          "publisher": "Taipei Times（AFP）",
+          "url": "https://www.taipeitimes.com/News/world/archives/2016/11/09/2003658902",
+          "publishedAt": "2016-11-09",
+          "lang": "en"
+        },
+        {
+          "title": "Hong Kong Court Denies British Banker Rurik Jutting's Double Murder Appeal",
+          "publisher": "TIME",
+          "url": "https://time.com/5140863/rurik-jutting-hong-kong-appeal-denied",
+          "publishedAt": "2018-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-08",
+      "datePrecision": "day",
+      "title": "陪審團一致裁定兩項謀殺罪成，判終身監禁",
+      "detail": "祖亭以吸毒、酗酒及自戀型與性施虐人格障礙導致「減責神志失常」為由，只認誤殺、不認謀殺，但高等法院陪審團一致裁定兩項謀殺罪成，依法判處終身監禁；法官指他「毫無悔意」。判決後他宣布將依港英《移交被判刑人士協定》申請回英格蘭服刑，報導指能否獲批未定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK banker jailed for life for horrific HK murders",
+          "publisher": "Taipei Times（AFP）",
+          "url": "https://www.taipeitimes.com/News/world/archives/2016/11/09/2003658902",
+          "publishedAt": "2016-11-09",
+          "lang": "en"
+        },
+        {
+          "title": "Rurik Jutting, the Hong Kong banker turned sex-murderer, could go back to UK under handover deal",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2016/11/20/rurik-jutting-the-hong-kong-banker-turned-sex-murderer-could-go-back-to-uk-under-handover-deal.html",
+          "publishedAt": "2016-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-09",
+      "datePrecision": "day",
+      "title": "上訴庭駁回定罪上訴",
+      "detail": "上訴庭三名法官認為辯方指原審法官就「心智不正常」誤導陪審團的上訴理由「毫無理據」，駁回上訴，不設重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hong Kong Court Denies British Banker Rurik Jutting's Double Murder Appeal",
+          "publisher": "TIME",
+          "url": "https://time.com/5140863/rurik-jutting-hong-kong-appeal-denied",
+          "publishedAt": "2018-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-08-09",
+      "datePrecision": "day",
+      "title": "終審法院駁回上訴，定罪確定",
+      "detail": "上訴庭於同年4月拒絕批出上訴許可後，終審法院三名法官經約8分鐘商議，認為上訴無合理爭辯理據，駁回申請；祖亭被押返赤柱監獄繼續服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "British double murderer denied appeal by the top court",
+          "publisher": "Asia Times",
+          "url": "https://asiatimes.com/2018/08/british-double-murderer-denied-appeal-by-the-top-court/",
+          "publishedAt": "2018-08-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（英籍男子凌晨報警、公寓兩具遺體、手機留有自白、灣仔）比對，即2014年祖亭（Rurik Jutting）灣仔嘉薈軒雙屍案。影片發布日2026-11-25距今僅11天，以中英文搜尋未找到發布後的新報導（星島2026年5月有回顧文章，屬舊案重述，且在影片之前）。移交英國服刑一事：2020年 HNGN（非主流來源）稱他仍在爭取，未找到獲批或被拒的可靠報導，故 currentStatus 寫『未見確認報導』。終審法院日期：Asia Times 2018-08-10 刊出稱『週四』，推算為2018-08-09。上訴庭 Time 寫為 High Court（上訴庭屬高等法院），一致。"
+}

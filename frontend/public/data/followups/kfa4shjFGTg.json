@@ -1,0 +1,80 @@
+{
+  "id": "kfa4shjFGTg",
+  "caseName": "南極冰山洞潛事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已落幕：2001年加拿大洞穴潛水員吉兒·海納斯（Jill Heinerth）等人在南極B-15冰山的洞穴潛水中遭強流與出口消失受困，最終全員脫險；此事件無後續調查或司法程序，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2000-03",
+      "datePrecision": "month",
+      "title": "史上最大冰山之一B-15自羅斯冰棚斷裂",
+      "detail": "冰山B-15於2000年3月下旬從南極羅斯冰棚斷裂，長約170英里、寬約25英里，面積約4,250平方英里，是有紀錄以來最大的冰山之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Iceberg B-15, Ross Ice Shelf, Antarctica",
+          "publisher": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/iceberg-b-15-ross-ice-shelf-antarctica-552/",
+          "publishedAt": "2000-04-14",
+          "lang": "en"
+        },
+        {
+          "title": "Down to Earth With: Underwater cave explorer Jill Heinerth",
+          "publisher": "EARTH Magazine (American Geosciences Institute)",
+          "url": "https://www.earthmagazine.org/article/down-earth-underwater-cave-explorer-jill-heinerth",
+          "publishedAt": "2016-11-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001",
+      "datePrecision": "year",
+      "title": "國家地理贊助的首次冰山內部洞穴潛水",
+      "detail": "海納斯與攝影師韋斯·史凱爾斯（Wes Skiles）等人在國家地理贊助下，前往B-15冰山進行首次冰山內部洞穴潛水，原計畫拍攝影片《Ice Island》；她曾沿裂隙下潛至約39公尺，發現通往冰山內部的洞口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Shooter: Jill Heinerth",
+          "publisher": "Divers Alert Network (Alert Diver)",
+          "url": "https://dan.org/?p=11675",
+          "publishedAt": "2020-02-01",
+          "lang": "en"
+        },
+        {
+          "title": "Down to Earth With: Underwater cave explorer Jill Heinerth",
+          "publisher": "EARTH Magazine (American Geosciences Institute)",
+          "url": "https://www.earthmagazine.org/article/down-earth-underwater-cave-explorer-jill-heinerth",
+          "publishedAt": "2016-11-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001",
+      "datePrecision": "year",
+      "title": "最後一次下潛遭強流困住、入口消失，苦戰三小時脫險",
+      "detail": "最後一次下潛時，冰山洞內強烈水流迫使潛水員以手攀爬前進，原本一小時的潛水拖到三小時；原先進入的洞口已因冰塊崩落或被沖入而消失，他們在冰塊間另尋出路，並借冰魚洞穴當手點攀上冰壁才脫困。數小時後冰山崩解並引發大浪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Shooter: Jill Heinerth",
+          "publisher": "Divers Alert Network (Alert Diver)",
+          "url": "https://dan.org/?p=11675",
+          "publishedAt": "2020-02-01",
+          "lang": "en"
+        },
+        {
+          "title": "Diver recounts horror moment she was sucked through Antarctic iceberg and trapped underwater",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/article/diver-recounts-horror-moment-she-was-sucked-through-antarctic-iceberg-trapped-5Hjct76_2/",
+          "publishedAt": "2024-10-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（潛入人類最大冰山、水下40米入口崩塌、傳奇女潛水員）比對，即Jill Heinerth 2001年B-15冰山洞潛事件。潛水年份：DAN寫2001年，有其他資料寫2002年，以2001年為準。各來源對險情描述略有不同（DAN強調強流與攀爬冰壁、LBC專訪稱入口因冰塊沖入或崩落而消失），本檔兩者並陳。「數小時後整座冰山爆裂成碎冰」為海納斯本人口述（DAN），未有獨立佐證。同行者還有她當時的丈夫，報導中具名，本檔以身分描述。NPR 2019年專訪無法連線，未引用。TSV將狀態列為unknown，實為潛水險情而非刑案，無待解之謎。影片發布（2026-08-07）後搜尋未見新報導。"
+}

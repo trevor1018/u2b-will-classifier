@@ -1,0 +1,105 @@
+{
+  "id": "iQJAqKMrWL0",
+  "caseName": "法國漁港火車謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "懸案未破：此即1994年布列塔尼勒吉爾維內克（Le Guilvinec）瑪麗－米歇爾·卡爾韋（Marie-Michèle Calvez）命案，2022年12月起由南泰爾「懸案中心」接手偵辦，至今無人被定罪。",
+  "events": [
+    {
+      "date": "1994-09-22",
+      "datePrecision": "day",
+      "title": "漁港旁燃燒的汽車後車廂內發現焦屍",
+      "detail": "1994年9月21日至22日深夜約凌晨3時，返家的漁民在勒吉爾維內克與龐馬克之間一間舊魚罐頭廠附近發現汽車起火，消防員與憲兵在後車廂內發現焦屍，經車牌確認死者為40歲、向漁民推銷保險的瑪麗－米歇爾·卡爾韋。火是人為縱火，死者在起火前已死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"30 ans après, on garde l'espoir de connaître un jour la vérité\", le mystère de la mort de Marie-Michèle Calvez",
+          "publisher": "France 3 Bretagne",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/30-ans-apres-on-garde-l-espoir-de-connaitre-un-jour-la-verite-le-mystere-de-la-mort-de-marie-michele-calvez-3034091.html",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        },
+        {
+          "title": "Trente ans après le meurtre de Marie-Michèle Calvez au Guilvinec, l'avocat de la famille a encore espoir",
+          "publisher": "ICI Breizh Izel",
+          "url": "https://www.ici.fr/infos/faits-divers-justice/trente-ans-apres-le-meurtre-de-marie-michele-calvez-au-guilvinec-l-avocat-de-la-famille-a-encore-espoir-7898506",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1996",
+      "datePrecision": "year",
+      "title": "新任預審法官搜索住宅，發現血跡",
+      "detail": "早期調查先後鎖定其伴侶及一名鄰居兼兒時友人，但都未能定案。1996年新任預審法官下令搜索住宅，在入口處發現血跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"30 ans après, on garde l'espoir de connaître un jour la vérité\", le mystère de la mort de Marie-Michèle Calvez",
+          "publisher": "France 3 Bretagne",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/30-ans-apres-on-garde-l-espoir-de-connaitre-un-jour-la-verite-le-mystere-de-la-mort-de-marie-michele-calvez-3034091.html",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1998",
+      "datePrecision": "year",
+      "title": "地窖搜出可疑物證，家屬懸賞30萬法郎",
+      "detail": "1998年搜索地窖，找到與車內引火物相似的木楔、汽油桶及一塊帶有男性DNA的染血布；家屬同年懸賞30萬法郎（約5萬歐元）徵求線索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"30 ans après, on garde l'espoir de connaître un jour la vérité\", le mystère de la mort de Marie-Michèle Calvez",
+          "publisher": "France 3 Bretagne",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/30-ans-apres-on-garde-l-espoir-de-connaitre-un-jour-la-verite-le-mystere-de-la-mort-de-marie-michele-calvez-3034091.html",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2022-12",
+      "datePrecision": "month",
+      "title": "南泰爾懸案中心接手偵辦",
+      "detail": "專責連續及未破命案的南泰爾司法中心（Pôle Cold Case）於2022年12月接手本案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"30 ans après, on garde l'espoir de connaître un jour la vérité\", le mystère de la mort de Marie-Michèle Calvez",
+          "publisher": "France 3 Bretagne",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/30-ans-apres-on-garde-l-espoir-de-connaitre-un-jour-la-verite-le-mystere-de-la-mort-de-marie-michele-calvez-3034091.html",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-21",
+      "datePrecision": "day",
+      "title": "案發30週年：家屬律師寄望DNA鑑定",
+      "detail": "長年追查真相的妹妹於2024年8月在布雷斯特過世，未能等到答案。家屬律師迪迪耶·塞邦表示，寄望懸案中心預審法官下令的DNA檢驗能帶來突破，連續殺人犯富尼雷（Michel Fourniret）涉案的可能性也未被排除。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Trente ans après le meurtre de Marie-Michèle Calvez au Guilvinec, l'avocat de la famille a encore espoir",
+          "publisher": "ICI Breizh Izel",
+          "url": "https://www.ici.fr/infos/faits-divers-justice/trente-ans-apres-le-meurtre-de-marie-michele-calvez-au-guilvinec-l-avocat-de-la-famille-a-encore-espoir-7898506",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        },
+        {
+          "title": "\"30 ans après, on garde l'espoir de connaître un jour la vérité\", le mystère de la mort de Marie-Michèle Calvez",
+          "publisher": "France 3 Bretagne",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/30-ans-apres-on-garde-l-espoir-de-connaitre-un-jour-la-verite-le-mystere-de-la-mort-de-marie-michele-calvez-3034091.html",
+          "publishedAt": "2024-09-21",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介：法國寧靜漁鎮深夜起火，現場只剩一輛燒毀的汽車，30年仍未破案。與勒吉爾維內克卡爾韋命案吻合（漁港、深夜汽車火燒、2024年為30週年），但案件資料的crimeYear 1995與實際1994年不符，地點「布列塔尼地區」相符。依隱私規則，曾被調查但未被起訴的伴侶與鄰居只以身分描述，不具名。Ouest-France有2023年報導（標題稱30年後重啟調查）及播客，但網站回應403，無法開啟，未引用。Grands-Avocats網站提到2014年的財產侵占線索，因屬律師事務所內容農場性質未引用。曾有搜尋結果顯示ICI文章日期為2026年4月，但開啟後實際發布日為2024-09-21，故不視為影片後進展。影片發布（2025-08-19）後搜尋至2026-12-06，未找到新的可靠進展。"
+}

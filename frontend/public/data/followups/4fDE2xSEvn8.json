@@ -1,0 +1,144 @@
+{
+  "id": "4fDE2xSEvn8",
+  "caseName": "獄警協助重犯越獄案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：協助越獄的獄政主管薇琪．懷特在被捕時開槍自盡；凱西．懷特2023年認罪越獄、被判無期徒刑，在阿拉巴馬州監獄服刑。他原被控的2015年康妮．里奇威命案已暫停起訴，州調查局2026年3月重新徵求線索，命案仍未破。",
+  "events": [
+    {
+      "date": "2022-04-29",
+      "datePrecision": "day",
+      "title": "獄政副主管薇琪．懷特帶重犯凱西．懷特離開看守所",
+      "detail": "2022年4月29日，阿拉巴馬州勞德代爾郡看守所的獄政副主管薇琪．懷特（Vicky White）協助在押重犯凱西．懷特（Casey White）逃出佛羅倫斯市的看守所，兩人隨即一起逃亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alabama inmate Casey White charged in death of jail official who helped him escape",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/alabama-inmate-casey-white-charged-death-jail-official-helped-escape-rcna37967",
+          "publishedAt": "2022-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-09",
+      "datePrecision": "day",
+      "title": "印第安納州追緝落網，薇琪中槍身亡",
+      "detail": "逃亡約11天後，兩人在印第安納州埃文斯維爾遭警方追緝，座車撞入路邊溝渠後凱西投降；當局認為薇琪在車禍後舉槍自盡，送醫後不治。車內查獲四把手槍、一把 AR-15 步槍、2萬9千美元現金與多頂假髮。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheriff: Casey White and Vicky White captured with firearms, cash and wigs",
+          "publisher": "WVTM 13",
+          "url": "https://www.wvtm13.com/article/casey-white-vicky-white-captured-extradition-indiana-alabama/39956367",
+          "publishedAt": "2022-05-10",
+          "lang": "en"
+        },
+        {
+          "title": "Alabama inmate Casey White charged in death of jail official who helped him escape",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/alabama-inmate-casey-white-charged-death-jail-official-helped-escape-rcna37967",
+          "publishedAt": "2022-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-12",
+      "datePrecision": "day",
+      "title": "凱西被以重罪謀殺罪起訴",
+      "detail": "勞德代爾郡檢察官宣布，大陪審團以重罪謀殺（felony murder）罪名起訴凱西，指他在越獄過程中造成薇琪死亡；起訴書並未指稱是凱西開的槍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alabama inmate Casey White charged in death of jail official who helped him escape",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/alabama-inmate-casey-white-charged-death-jail-official-helped-escape-rcna37967",
+          "publishedAt": "2022-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06",
+      "datePrecision": "month",
+      "title": "凱西認罪越獄，被判無期徒刑",
+      "detail": "凱西在2023年5月依認罪協商承認較輕的越獄罪，6月被判無期徒刑；他原本就因在 Limestone 郡的犯罪被判75年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Casey White sentenced to life for 2022 escape from Alabama jail with female corrections officer",
+          "publisher": "CNN（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/casey-white-sentenced-life-2022-001654057.html",
+          "publishedAt": "2023-06-09",
+          "lang": "en"
+        },
+        {
+          "title": "Lauderdale Co. District Attorney suspends prosecution of Casey White for 2015 murder charge",
+          "publisher": "WAFF 48",
+          "url": "https://www.waff.com/2023/07/28/lauderdale-co-district-attorney-suspends-prosecution-casey-white-2015-murder-charge/",
+          "publishedAt": "2023-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-28",
+      "datePrecision": "day",
+      "title": "檢方暫停起訴凱西涉及的2015年里奇威命案",
+      "detail": "凱西先前曾自白殺害59歲的康妮．里奇威（Connie Ridgeway），後又翻供。勞德代爾郡檢方以他已在服無期徒刑、審判耗費資源為由，聲請暫停起訴（保留重啟權利），並表示會繼續調查是否另有涉案者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lauderdale Co. District Attorney suspends prosecution of Casey White for 2015 murder charge",
+          "publisher": "WAFF 48",
+          "url": "https://www.waff.com/2023/07/28/lauderdale-co-district-attorney-suspends-prosecution-casey-white-2015-murder-charge/",
+          "publishedAt": "2023-07-28",
+          "lang": "en"
+        },
+        {
+          "title": "Original murder case dropped against inmate whose escape left jail guard accomplice dead",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/original-murder-case-dropped-against-inmate-whose-escape-left-jail-guard-accomplice-dead",
+          "publishedAt": "2024-02-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-25",
+      "datePrecision": "day",
+      "title": "Netflix 紀錄片《Jailbreak: Love on the Run》上線",
+      "detail": "Netflix 推出紀錄片《Jailbreak: Love on the Run》，透過通話錄音與訪談重建兩人的關係與越獄經過。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Vicky and Casey White escape: Latest developments and ongoing impact",
+          "publisher": "Corrections1",
+          "url": "https://www.corrections1.com/escapes/the-vicky-and-casey-white-escape-latest-developments-and-ongoing-impact",
+          "publishedAt": "2025-04-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-08",
+      "datePrecision": "day",
+      "title": "州調查局就里奇威命案重新懸賞徵求線索",
+      "detail": "阿拉巴馬州執法局（ALEA）在社群媒體重新呼籲民眾提供2015年康妮．里奇威命案的線索，懸賞5000美元，表示調查仍在進行；報導指凱西已不再被視為該案嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Investigators renew call for tips in 2015 murder of Connie Ridgeway",
+          "publisher": "WZDX Rocket City Now",
+          "url": "https://www.rocketcitynow.com/article/news/local/investigators-renew-call-for-tips-in-2015-murder-of-connie-ridgeway/525-482fd22d-4389-4454-88b6-d4cfe35ee2eb",
+          "publishedAt": "2026-03-08",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "里奇威命案起訴的處理方式各來源說法不同：Rocket City Now（2026）說謀殺罪名是在2023年5月認罪協商時撤銷；WAFF（2023-07-28）報導檢方當時才聲請 nolle pross 並保留重啟權利；Fox News（2024）說是暫停起訴、調查持續。這裡以 WAFF 的法院文件報導為準。Rocket City Now 稱凱西「已不再被視為嫌犯」，但未說明官方依據。無期徒刑是否不得假釋：Corrections1 寫不得假釋，WAFF 寫2081年前不會考慮假釋，CNN 只寫無期徒刑。Netflix 官方 Tudum 頁面無法開啟，上線日期取自 Corrections1；有搜尋摘要誤稱紀錄片2025年7月上線，與此不符。影片發布（2025-06-20）後唯一找到的進展是2026年3月的重新懸賞徵求線索。"
+}

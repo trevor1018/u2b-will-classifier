@@ -1,0 +1,64 @@
+{
+  "id": "7aXyNnRjBVw",
+  "caseName": "阿什蘭農場謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：軍火商之女蘇珊·康明斯（Susan Cummings）1997年在維吉尼亞州阿什蘭農場槍殺阿根廷馬球選手羅伯托·維耶加斯，1998年陪審團未以一級謀殺定罪，改以非預謀故意殺人（voluntary manslaughter）定罪，僅判60天監禁與2,500美元罰款；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1997-09-07",
+      "datePrecision": "day",
+      "title": "阿根廷馬球明星在阿什蘭農場遭槍殺，康明斯被控一級謀殺",
+      "detail": "38歲的國際排名阿根廷馬球選手羅伯托·維耶加斯（Roberto Villegas），在維吉尼亞州福基爾郡沃倫頓附近的阿什蘭農場主宅廚房中身中數槍死亡。開槍者是農場主人、軍火商山姆·康明斯之女蘇珊·康明斯，兩人曾交往約一年半，她也是他的馬球贊助人。隨後康明斯被以一級謀殺罪起訴，並以7.5萬美元交保獲釋；辯護律師主張她兩週前曾向警方求助，案發時臉與手臂有抓傷，屬正當防衛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Crime History: Shooting shocks Virginia horse set",
+          "publisher": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/?p=398880",
+          "publishedAt": "2010-09-03",
+          "lang": "en"
+        },
+        {
+          "title": "Murder in Polo Land",
+          "publisher": "TIME",
+          "url": "https://time.com/archive/6731469/murder-in-polo-land/",
+          "publishedAt": "1997-09-22",
+          "lang": "en"
+        },
+        {
+          "title": "Polo-Player Patron Charged In Boyfriend's Death -- Suspect Tells Police She Had Asked For Protection, Saying Relationship Had Ended",
+          "publisher": "The Seattle Times (The Washington Post)",
+          "url": "https://archive.seattletimes.com/archive/19970909/2559382/polo-player-patron-charged-in-boyfriends-death----suspect-tells-police-she-had-asked-for-protection-saying-relationship-had-ended",
+          "publishedAt": "1997-09-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-05",
+      "datePrecision": "month",
+      "title": "陪審團改判非預謀殺人，僅判監禁60天",
+      "detail": "康明斯主張正當防衛，陪審團最終未採納一級謀殺，而以非預謀故意殺人（voluntary manslaughter）定罪，判處監禁60天並科罰金2,500美元，量刑之輕引發輿論批評。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arms Heiress Claims Self-Defense In Shooting Death of Her Star Polo Player Boyfriend",
+          "publisher": "Oxygen (NBCUniversal)",
+          "url": "https://www.oxygen.com/sins-of-the-south/crime-news/arms-heiress-susan-cummings-murder-polo-player-roberto-villegas",
+          "publishedAt": "2024-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Crime and punishment in conflict",
+          "publisher": "Orlando Weekly",
+          "url": "https://www.orlandoweekly.com/news/crime-and-punishment-in-conflict-2258301/",
+          "publishedAt": "1998-07-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（豪門千金、馬球明星命案、判決出乎意料、阿什蘭農場、維吉尼亞州）比對，即Susan Cummings槍殺Roberto Villegas案；TSV的crimeYear為1990，但實際案發為1997年9月7日。維基百科記載定罪日為1998年5月13日、服刑約57天後獲釋，華盛頓郵報1998年7月報導則稱她服刑51天後提前釋放；華郵、洛杉磯時報原文均無法開啟（403/封鎖），故判決只寫到月份、未寫釋放日期。Oxygen引華郵稱約五年後她以未公開金額和解一宗1,535萬美元的民事過失致死訴訟，日期不明確，未收錄。維基稱阿什蘭農場於2003-2004年出售，引用的華郵頁面無法開啟，未收錄。其孿生姊妹在報導中具名，但非涉案人，本檔不列姓名。影片發布（2025-10-21）後搜尋未見任何新報導。 起訴事件原為月份精度，因無法確認確切起訴日，已併入9月7日案發事件。"
+}
