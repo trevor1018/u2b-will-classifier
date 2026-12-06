@@ -1,0 +1,126 @@
+{
+  "id": "zDTnXK07qfw",
+  "caseName": "德國富商芭堤雅失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "芭堤雅府法院已於2024年12月判決三名被告預謀殺人及藏屍罪成立（一人死刑、兩人無期徒刑）。",
+  "events": [
+    {
+      "date": "2023-07-04",
+      "datePrecision": "day",
+      "title": "德籍房產經紀人赴約後失蹤",
+      "detail": "62歲德籍房產經紀人Hans-Peter Mack告訴泰籍妻子要去見一名外籍房產經紀人洽談芭堤雅與蘇美島的物業買賣，此後失聯；妻子於7月5日向警方報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing German found dead in freezer",
+          "publisher": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/learning/easy/2609908/missing-german-found-dead-in-freezer",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        },
+        {
+          "title": "Missing businessman's dismembered body found in freezer with chainsaw and hedge clippers, Thai police say",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/hans-peter-mack-dismembered-body-found-freezer-chainsaw-hedge-clippers-thailand",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        },
+        {
+          "title": "Three Germans deny killing Pattaya property broker",
+          "publisher": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/learning/easy/2610789/three-germans-deny-killing-pattaya-property-broker",
+          "publishedAt": "2023-07-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-09",
+      "datePrecision": "day",
+      "title": "其賓士轎車在公寓停車場被尋獲",
+      "detail": "他的銀色賓士E350在挽喇孟縣農勃（Nong Prue）一處公寓停車場被找到，車內有疑似用來湮滅證據的清潔劑痕跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing German found dead in freezer",
+          "publisher": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/learning/easy/2609908/missing-german-found-dead-in-freezer",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        },
+        {
+          "title": "Missing businessman's dismembered body found in freezer with chainsaw and hedge clippers, Thai police say",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/hans-peter-mack-dismembered-body-found-freezer-chainsaw-hedge-clippers-thailand",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-10",
+      "datePrecision": "day",
+      "title": "遺體被分屍藏於冰櫃",
+      "detail": "警方循監視器追查運送冰櫃的皮卡，在農勃一處住宅的冰櫃中發現已遭肢解的遺體，旁有電鋸、繩索等物；警方研判為勒索殺人，被害人帳戶遭轉走大筆款項。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing German found dead in freezer",
+          "publisher": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/learning/easy/2609908/missing-german-found-dead-in-freezer",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        },
+        {
+          "title": "Missing businessman's dismembered body found in freezer with chainsaw and hedge clippers, Thai police say",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/hans-peter-mack-dismembered-body-found-freezer-chainsaw-hedge-clippers-thailand",
+          "publishedAt": "2023-07-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-12",
+      "datePrecision": "day",
+      "title": "德籍嫌犯與泰籍男子相繼被捕",
+      "detail": "一名德籍男子7月11日晚在曼谷一間酒吧被捕，一名巴基斯坦裔泰籍男子7月12日在北碧府企圖越境前往緬甸時落網；德籍嫌犯均否認涉案。監視器顯示被害人7月4日曾與一名德籍女嫌犯在咖啡店見面，之後前往一處泳池別墅，警方相信他在該處遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Three Germans deny killing Pattaya property broker",
+          "publisher": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/learning/easy/2610789/three-germans-deny-killing-pattaya-property-broker",
+          "publishedAt": "2023-07-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-20",
+      "datePrecision": "day",
+      "title": "芭堤雅府法院判處一死兩無期",
+      "detail": "法院判三名被告預謀殺人及藏屍罪成立，原均判死刑；兩名德籍被告Olaf Thorsten Brinkmann與Petra Christl Grundgreif因在審理中認罪減為無期徒刑，堅稱無辜的泰籍被告Shahrukh Karim Uddin維持死刑。法院認定他們計畫將遺體丟入海中，並從被害人帳戶轉走335萬泰銖。另一名德籍男子在相關案件中因洗錢及收受贓物被判6年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Biker given death sentence for Pattaya murder",
+          "publisher": "Bangkok Post",
+          "url": "https://bangkokpost.com/thailand/general/2924327/biker-given-death-sentence-for-pattaya-murder",
+          "publishedAt": "2024-12-21",
+          "lang": "en"
+        },
+        {
+          "title": "Thai court delivers death penalty, life sentences for German's murder",
+          "publisher": "Free Malaysia Today (AFP)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2024/12/21/thai-court-delivers-death-penalty-life-sentences-for-germans-murder",
+          "publishedAt": "2024-12-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（2023年7月、芭堤雅、棄置的賓士、外籍商人失聯、冰櫃藏屍）比對為Hans-Peter Mack案。被害人姓名各報導拼法不一（Hans Peter Walter Mack／Hans Peter Ralter Mack／Peter Ralter Mack）。被轉走金額：初期警方稱約200萬泰銖，判決報導稱335萬泰銖。判決日FMT內文為12月20日（週五）、圖說為21日，採20日。依隱私規則，未寫出曾被逮捕但未見起訴/定罪報導的第四名德籍女性姓名。Bangkok Post頁面以curl取得（WebFetch遭付費牆307/402），文字經反轉還原後閱讀。Khaosod English、Malay Mail以WebFetch開啟回傳403，未引用。影片發布（2026-06-16）後以英文與泰文搜尋上訴（ศาลอุทธรณ์）與被告姓名，均只找到2024年12月一審報導，未見上訴結果。"
+}

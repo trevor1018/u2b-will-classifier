@@ -1,0 +1,144 @@
+{
+  "id": "JweVa9pQPYE",
+  "caseName": "1998年男子冤獄案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Clarence Elkins已於2005年經DNA證據平反獲釋，真兇Earl Mann於2008年認罪服刑，Elkins其後獲得巴柏頓市和解金與州政府賠償。",
+  "events": [
+    {
+      "date": "1998-06-07",
+      "datePrecision": "day",
+      "title": "巴柏頓市婦人遇害、外孫女遭性侵重傷",
+      "detail": "俄亥俄州巴柏頓市（Barberton）婦人Judith Johnson在家中遇害，當時6歲的外孫女遭性侵並被打至重傷、被棄置等死。外孫女事後指認攻擊者像姨丈Clarence Elkins，使他成為主要嫌犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-06-04",
+      "datePrecision": "day",
+      "title": "Elkins被判謀殺罪，處無期徒刑",
+      "detail": "陪審團判Elkins加重謀殺罪不成立，但成立較輕的謀殺罪及其他罪名，法院判處無期徒刑。其妻Melinda（死者之女）在審判中作證稱案發時他在家中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "DNA檢測排除Elkins",
+      "detail": "2004年同意進行DNA檢測，從死者身體、指甲及外孫女衣物採得的男性DNA三者一致，且均排除Elkins；但法院仍於2005年7月第二度駁回重審聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "菸蒂DNA鎖定獄友Earl Mann",
+      "detail": "Elkins在獄中取得與他同區服刑的Earl Mann丟棄的菸蒂，其DNA與犯罪現場的DNA相符。Mann當時與送外孫女回家的鄰居同居，案發前不久剛出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        },
+        {
+          "title": "Prisoner cleared, released after 7 years",
+          "publisher": "The Vindicator",
+          "url": "https://vindyarchives.com/news/2005/dec/16/prisoner-cleared-released-after-7-years",
+          "publishedAt": "2005-12-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-12-15",
+      "datePrecision": "day",
+      "title": "撤銷定罪，Elkins獲釋",
+      "detail": "薩米特郡檢察官在自行調查後撤回所有指控，法院撤銷定罪，Elkins服刑約6年半後當日獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        },
+        {
+          "title": "Prisoner cleared, released after 7 years",
+          "publisher": "The Vindicator",
+          "url": "https://vindyarchives.com/news/2005/dec/16/prisoner-cleared-released-after-7-years",
+          "publishedAt": "2005-12-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-08",
+      "datePrecision": "month",
+      "title": "Earl Mann認罪",
+      "detail": "Earl Mann對加重謀殺、謀殺未遂、加重入室竊盜及強姦等罪認罪。刑期說法不一：Innocence Project案件頁稱終身監禁不得假釋，同機構2008年報導則稱判處55年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        },
+        {
+          "title": "Guilty plea ends decade-long saga for Ohio family",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/guilty-plea-ends-decade-long-saga-for-ohio-family",
+          "publishedAt": "2008-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-11-15",
+      "datePrecision": "day",
+      "title": "巴柏頓市以525萬美元和解",
+      "detail": "Elkins控告巴柏頓市警隱匿指向Mann涉案的資料，市府在克里夫蘭聯邦地院同意支付525萬美元和解。俄亥俄州另支付他107.5萬美元冤獄賠償。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ohio City to Pay $5.25M to Settle Wrongly Convicted Man's Lawsuit",
+          "publisher": "Claims Journal",
+          "url": "https://www.claimsjournal.com/news/midwest/2010/11/19/115034.htm?print",
+          "publishedAt": "2010-11-19",
+          "lang": "en"
+        },
+        {
+          "title": "Clarence Elkins",
+          "publisher": "Innocence Project",
+          "url": "https://innocenceproject.org/cases/clarence-elkins",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（1998年、巴柏頓市、因一句話入獄、妻子追兇）比對為Clarence Elkins冤案。Earl Mann刑期資料衝突（終身不得假釋 vs 55年），已於事件中註明。依隱私規則，未寫出受害外孫女姓名。和解日期有11月15日與16日兩說，採Claims Journal的15日。影片發布（2025-05-06）後以英文搜尋Clarence Elkins 2025/2026、Ohio Innocence Project、Earl Mann近況等，未找到任何新報導（UC 2025年11月一篇關於『妻子始終相信丈夫』的文章經開啟確認是另一位OIP當事人Karl Willis，與本案無關）。WKYC『Elkins free 10 years later』報導開啟逾時，未引用。"
+}

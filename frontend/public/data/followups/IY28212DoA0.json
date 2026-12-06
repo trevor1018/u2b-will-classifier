@@ -1,0 +1,137 @@
+{
+  "id": "IY28212DoA0",
+  "caseName": "里約馬查多案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "共犯 Jeander Vinícius da Silva Braga 已於2026年7月被陪審團判處22年9個月徒刑；被控主謀的 Bruno de Souza Rodrigues 分案審理，排定2026年12月10日受審。",
+  "events": [
+    {
+      "date": "2023-01-23",
+      "datePrecision": "day",
+      "title": "演員 Jeff Machado 在里約遇害",
+      "detail": "Record 電視台演員 Jeff Machado（44歲）於2023年1月23日遇害。共犯 Jeander 事後供稱當天與另一人前往 Jeff 家，從浴室出來時發現 Jeff 已死在床上、頸部纏著鐵絲；Jeff 的信用卡在其後數日仍有消費紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Justiça do Rio condena acusado de matar ator Jeff Machado",
+          "publisher": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/justica-do-rio-condena-acusado-de-matar-ator-jeff-machado",
+          "publishedAt": "2026-07-09",
+          "lang": "pt"
+        },
+        {
+          "title": "Jeff Machado: Polícia indicia dois suspeitos e dá detalhes do assassinato",
+          "publisher": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2023/05/5098625-jeff-machado-policia-indicia-dois-suspeitos-e-da-detalhes-do-assassinato.html",
+          "publishedAt": "2023-05-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-27",
+      "datePrecision": "day",
+      "title": "家屬報案失蹤",
+      "detail": "1月27日 Jeff 的兄弟前往其住處，由 Bruno 應門；家屬隨後向警局報案失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jeff Machado: Polícia indicia dois suspeitos e dá detalhes do assassinato",
+          "publisher": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2023/05/5098625-jeff-machado-policia-indicia-dois-suspeitos-e-da-detalhes-do-assassinato.html",
+          "publishedAt": "2023-05-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-30",
+      "datePrecision": "day",
+      "title": "八隻狗陸續在街頭被尋獲",
+      "detail": "Jeff 以巴西歌手命名的8隻狗自1月30日起至2月4日陸續在里約西區 Santa Cruz、Paciência、Campo Grande 等地被發現，其中 Rita Lee 遭車撞死，Gilberto Gil 始終未尋獲；狗被棄置成為察覺他失蹤的警訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Saiba como cães de Jeff Machado fizeram a polícia achar corpo do ator",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/celebridades/saiba-como-caes-de-jeff-machado-fizeram-a-policia-achar-corpo-do-ator",
+          "publishedAt": "2023-05-25",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-22",
+      "datePrecision": "day",
+      "title": "遺體在 Campo Grande 被發現",
+      "detail": "5月22日，警方在里約西區 Campo Grande 一處房屋發現 Jeff 的遺體，裝在箱子裡埋於約2公尺深處並灌上混凝土。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Saiba como cães de Jeff Machado fizeram a polícia achar corpo do ator",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/celebridades/saiba-como-caes-de-jeff-machado-fizeram-a-policia-achar-corpo-do-ator",
+          "publishedAt": "2023-05-25",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-31",
+      "datePrecision": "day",
+      "title": "警方以加重殺人罪將兩名嫌犯移送",
+      "detail": "民警以三重加重殺人罪將 Jeander 與 Bruno 移送；報導指 Bruno 曾自稱 Globo 電視台製作助理，承諾為 Jeff 爭取連續劇角色並向他索取金錢。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jeff Machado: Polícia indicia dois suspeitos e dá detalhes do assassinato",
+          "publisher": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2023/05/5098625-jeff-machado-policia-indicia-dois-suspeitos-e-da-detalhes-do-assassinato.html",
+          "publishedAt": "2023-05-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-15",
+      "datePrecision": "day",
+      "title": "被控主謀 Bruno 在 Vidigal 落網",
+      "detail": "6月15日上午，Bruno de Souza Rodrigues 在里約南區 Vidigal 貧民窟一家旅舍被捕，當時 Jeander 已在押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Jeff Machado: suspeito foi encontrado em hostel após denúncia anônima",
+          "publisher": "Correio Braziliense (Agência Estado)",
+          "url": "https://www.correiobraziliense.com.br/brasil/2023/06/5102074-caso-jeff-machado-suspeito-foi-encontrado-em-hostel-apos-denuncia-anonima.html",
+          "publishedAt": "2023-06-15",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "共犯 Jeander 被判22年9個月",
+      "detail": "里約第一陪審法庭判決 Jeander Vinícius da Silva Braga 三重加重殺人、隱匿屍體及虐待動物罪成立（棄置8隻狗致2隻死亡），處22年9個月封閉式徒刑，不得在外上訴。Jeander 否認參與殺人，稱只是受僱挖蓄水池坑洞。Bruno 案已分開，面臨8項罪名，排定2026年12月10日受審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Justiça do Rio condena acusado de matar ator Jeff Machado",
+          "publisher": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/justica-do-rio-condena-acusado-de-matar-ator-jeff-machado",
+          "publishedAt": "2026-07-09",
+          "lang": "pt"
+        },
+        {
+          "title": "Acusado pela morte de Jeff Machado é condenado",
+          "publisher": "Brasil 247",
+          "url": "https://www.brasil247.com/geral/acusado-pela-morte-de-jeff-machado-e-condenado/",
+          "publishedAt": "2026-07-09",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "判決日期來源不一：Agência Brasil 寫週四（9日），Brasil 247 寫週三（8日），審理可能跨夜，故以月份精度記載。Bruno 的陪審審判排定於2026-12-10，晚於本次查核日（2026-12-06），尚無結果，只寫入 currentStatus。失蹤日期有些報導寫1月17、24或27日，此處採用 Agência Brasil 的遇害日（1月23日）與 Correio Braziliense 的報案日（1月27日）。G1（Globo）頁面無法開啟。"
+}

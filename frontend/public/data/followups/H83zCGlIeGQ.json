@@ -1,0 +1,151 @@
+{
+  "id": "H83zCGlIeGQ",
+  "caseName": "月光先生鮑比·瑞恩失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "農場主派崔克·奎克（Patrick Quirke）2019年被判謀殺鮑比·瑞恩、處終身監禁，2023年最高法院駁回其上訴，定罪確定；2026年9月RTÉ宣布以本案為題材的五集劇集，預計2027年播出。",
+  "events": [
+    {
+      "date": "2011-06-03",
+      "datePrecision": "day",
+      "title": "「月光先生」鮑比·瑞恩失蹤",
+      "detail": "兼職DJ、人稱「Mr Moonlight」的52歲鮑比·瑞恩於2011年6月3日清晨離開女友瑪麗·勞瑞（Mary Lowry）位於蒂珀雷里郡的住處後失蹤，手機最後訊號出現在當天上午10時19分的Fawnagowan附近基地台。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bobby Ryan timeline",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/2019/0501/1046900-bobby-ryan-timeline",
+          "publishedAt": "2019-05-01",
+          "lang": "en"
+        },
+        {
+          "title": "Supreme Court rules seizure of computer from Quirke's home unlawful",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/courts/2023/0320/1364143-quirke-appeal",
+          "publishedAt": "2023-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-04-30",
+      "datePrecision": "day",
+      "title": "租用農場的奎克「發現」遺體",
+      "detail": "租用勞瑞位於Fawnagowan農場的奎克報稱在廢棄的污水槽中發現遺體，確認為瑞恩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bobby Ryan timeline",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/2019/0501/1046900-bobby-ryan-timeline",
+          "publishedAt": "2019-05-01",
+          "lang": "en"
+        },
+        {
+          "title": "‘Mr Moonlight’ case: Supreme Court dismisses Patrick Quirke’s appeal over murder conviction",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/courts/2023/07/28/mr-moonlight-case-patrick-quirkes-conviction-for-murder-of-bobby-ryan-affirmed-by-the-supreme-court",
+          "publishedAt": "2023-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-06-19",
+      "datePrecision": "day",
+      "title": "奎克涉嫌謀殺被捕",
+      "detail": "警方以涉嫌謀殺瑞恩逮捕奎克。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bobby Ryan timeline",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/2019/0501/1046900-bobby-ryan-timeline",
+          "publishedAt": "2019-05-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-05-01",
+      "datePrecision": "day",
+      "title": "陪審團以10比2裁定奎克謀殺罪成立",
+      "detail": "中央刑事法院歷時約15週審理後，陪審團以10比2多數裁定奎克謀殺罪成立，奎克被判終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bobby Ryan timeline",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/2019/0501/1046900-bobby-ryan-timeline",
+          "publishedAt": "2019-05-01",
+          "lang": "en"
+        },
+        {
+          "title": "Supreme Court rules seizure of computer from Quirke's home unlawful",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/courts/2023/0320/1364143-quirke-appeal",
+          "publishedAt": "2023-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-20",
+      "datePrecision": "day",
+      "title": "最高法院認定扣押電腦違法",
+      "detail": "奎克在上訴法院敗訴後上訴至最高法院。最高法院裁定警方扣押並分析奎克家中電腦違法，因搜索令未列明電腦或數位裝置，但尚未決定是否撤銷定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Supreme Court rules seizure of computer from Quirke's home unlawful",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/courts/2023/0320/1364143-quirke-appeal",
+          "publishedAt": "2023-03-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-28",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，維持謀殺定罪",
+      "detail": "七名法官一致駁回奎克的上訴與重審聲請，認定搜索令遺漏屬「誠實的疏忽」，維持2019年的謀殺定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘Mr Moonlight’ case: Supreme Court dismisses Patrick Quirke’s appeal over murder conviction",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/crime-law/courts/2023/07/28/mr-moonlight-case-patrick-quirkes-conviction-for-murder-of-bobby-ryan-affirmed-by-the-supreme-court",
+          "publishedAt": "2023-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "datePrecision": "day",
+      "title": "RTÉ宣布改編劇集《The Murder of Mr Moonlight》",
+      "detail": "RTÉ宣布委製五集劇集《The Murder of Mr Moonlight》，改編自記者凱瑟琳·費根（Catherine Fegan）的同名書籍，由布倫丹·科伊爾飾演瑞恩、歐文·麥克唐奈飾演奎克，BBC亦已購入，預計2027年在RTÉ One播出。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mr Moonlight: RTÉ announces new drama based on Patrick Quirke murder trial",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/culture/tv-radio/2026/09/04/mr-moonlight-rte-announces-new-drama-based-on-patrick-quirke-murder-trial/",
+          "publishedAt": "2026-09-04",
+          "lang": "en"
+        },
+        {
+          "title": "Mr Moonlight: RTÉ commissions drama based on one of Ireland’s longest-running murder trials",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41906599.html",
+          "publishedAt": "2026-09-04",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2025-07-15。案發地在蒂珀雷里郡（Tipperary），資料表寫利默里克郡不精確（瑞恩為利默里克人，但失蹤與發現遺體地點在蒂珀雷里郡）。審判長度來源不一（13週或15週）。上訴法院駁回上訴的確切日期未找到可開啟的來源（Leinster Express 403），故未單列。除RTÉ劇集外，以英文搜尋2025–2026年奎克的新法律行動或其他進展，未找到可靠報導；劇集確切播出日期尚未公布。"
+}

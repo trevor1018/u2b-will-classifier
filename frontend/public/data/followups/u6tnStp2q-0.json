@@ -1,0 +1,185 @@
+{
+  "id": "u6tnStp2q-0",
+  "caseName": "泰國毒婦投毒案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「Am Cyanide」莎拉拉（Sararat Rangsiwuthaporn）被控的15宗刑案已陸續宣判，至2026年11月已獲至少4次死刑、3次無期徒刑及3宗無罪；她堅稱無辜，律師表示將上訴。",
+  "events": [
+    {
+      "date": "2023-04",
+      "datePrecision": "month",
+      "title": "友人在叻丕府河邊放生後倒地身亡",
+      "detail": "被害人席莉蓬（Siriporn Khanwong，暱稱Koy）與莎拉拉前往叻丕府班蓬縣碼頭放生做功德時倒地，莎拉拉隨即離開現場；席莉蓬事後死亡，體內驗出氰化物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thai Court Denies Bail to Alleged Serial Killer Who Poisoned 13 People with Cyanide",
+          "publisher": "The Laotian Times",
+          "url": "https://laotiantimes.com/2023/04/27/thai-court-denies-bail-to-alleged-serial-killer-who-poisoned-13-people-with-cyanide/",
+          "publishedAt": "2023-04-27",
+          "lang": "en"
+        },
+        {
+          "title": "Court sentences ‘Am Cyanide’ to death for premeditated murder",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40043449",
+          "publishedAt": "2024-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-20",
+      "datePrecision": "day",
+      "title": "莎拉拉在曼谷被捕，法院拒絕交保",
+      "detail": "莎拉拉在曼谷被捕，警方懷疑她以氰化物毒害十多人，其中多人死亡；刑事法院拒絕她的交保聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thai Court Denies Bail to Alleged Serial Killer Who Poisoned 13 People with Cyanide",
+          "publisher": "The Laotian Times",
+          "url": "https://laotiantimes.com/2023/04/27/thai-court-denies-bail-to-alleged-serial-killer-who-poisoned-13-people-with-cyanide/",
+          "publishedAt": "2023-04-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "datePrecision": "day",
+      "title": "檢方正式起訴",
+      "detail": "莎拉拉在席莉蓬案中被正式起訴；其警官前夫與律師也被控協助湮滅證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court sentences ‘Am Cyanide’ to death for premeditated murder",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40043449",
+          "publishedAt": "2024-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-20",
+      "datePrecision": "day",
+      "title": "首宗審判：席莉蓬案判處死刑",
+      "detail": "曼谷刑事法院認定莎拉拉預謀殺害席莉蓬，判處死刑，這是她約14宗謀殺審判中的第一宗。其警官前夫被判2年、因供述有益減為1年4個月，前律師被判2年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court sentences ‘Am Cyanide’ to death for premeditated murder",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40043449",
+          "publishedAt": "2024-11-20",
+          "lang": "en"
+        },
+        {
+          "title": "Thailand's worst suspected serial killer 'Am Cyanide' given death penalty over cyanide killing",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2024-11-21/thailand-cyanide-serial-killer-sentenced-to-death/104627508",
+          "publishedAt": "2024-11-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-20",
+      "datePrecision": "day",
+      "title": "女警尼帕案判無期徒刑",
+      "detail": "法院就2023年警察少校尼帕（Nipa Saengchan）遭毒殺一案判莎拉拉罪成，因其證詞有助釐清案情，由死刑減為無期徒刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘Am Cyanide’ sentenced to life in second murder conviction",
+          "publisher": "Thai PBS World",
+          "url": "https://www.thaipbsworld.com/crime/‘am-cyanide’-sentenced-to-life-in-second-murder-conviction",
+          "publishedAt": "2026-02-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-11",
+      "datePrecision": "day",
+      "title": "2020年女工程師死亡案獲判無罪",
+      "detail": "刑事法院以檢方無法證明莎拉拉在2020年持有氰化物為由，就女工程師妮達雅之死一案判她無罪；她仍因其他案件羈押，檢方可上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court acquits ‘Am Cyanide’ in third murder case over 2020 poisoning allegation",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40063615",
+          "publishedAt": "2026-03-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-30",
+      "datePrecision": "day",
+      "title": "「Nui上尉」毒殺案判無期徒刑",
+      "detail": "刑事法院就一名暱稱「Nui上尉」的女警官遭毒殺案判莎拉拉預謀殺人，先判死刑，因證詞有用減刑三分之一改為無期徒刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Am Cyanide gets life sentence in Captain Nui poisoning case",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40065672",
+          "publishedAt": "2026-04-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "datePrecision": "day",
+      "title": "第七宗判決：達莉妮案判處死刑",
+      "detail": "刑事法院就2020年12月在佛統府死亡的達莉妮（Darinee Thepwi）一案，判莎拉拉預謀殺人罪成，處以死刑；這是15宗案件中的第7宗判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Court sentences ‘Am Cyanide’ to death in seventh poisoning case",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40070234",
+          "publishedAt": "2026-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "datePrecision": "day",
+      "title": "碧武里府毒殺案判第三個死刑，辯方將上訴",
+      "detail": "法院就2022年8月在碧武里府遭毒殺的Chantharat Wongkraisin一案判莎拉拉死刑，認定動機為逃避還債。至此15宗中已判8宗：3死刑、2無期、3無罪；辯護律師表示將上訴，質疑證據。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Thai court hands ‘Am Cyanide’ third death sentence on September 22",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40071327",
+          "publishedAt": "2026-09-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "datePrecision": "day",
+      "title": "教師毒殺案判死刑、殺人未遂案判無期",
+      "detail": "曼谷刑事法院就2022年9月在佛統府遭毒殺的52歲教師一案判莎拉拉死刑，並就同年在北碧府的殺人未遂案（被害人倖存）判無期徒刑，須與其他案件刑期接續執行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘Am Cyanide’ handed death sentence and life term in two poisoning cases",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40073903",
+          "publishedAt": "2026-11-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2023-10-10。席莉蓬死亡日期維基百科等寫2023-04-14，但能開啟的來源未載明日，故以月份標示。逮捕日由寮國時報2023-04-27「上週四」推算為2023-04-20。前夫刑期來源不一：ABC寫16個月，Nation寫2年減為1年4個月（一致）；Khaosod泰文版稱前夫與律師各2年。2026年2月20日尼帕案（Thai PBS World）與4月30日「Nui上尉」案（Nation）是否為同一被害人無法確認；Nation 9月報導稱已判8宗中有2宗無期，推定為不同案件。以泰文搜尋上訴法院（ศาลอุทธรณ์）維持死刑的報導，未找到可開啟的可靠來源；泰文媒體（Amarin、Daily News）回傳403。Guardian、BBC、DW無法開啟，故未引用。11月宣判後的累計數字（至少4死刑、3無期、3無罪）是由9月統計加上11月兩宗推算。"
+}

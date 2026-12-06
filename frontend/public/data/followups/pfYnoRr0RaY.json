@@ -1,0 +1,121 @@
+{
+  "id": "pfYnoRr0RaY",
+  "caseName": "德賴薩姆河畔凶殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告Hussein K.已於2018年3月被弗賴堡地方法院判處無期徒刑，並認定罪責特別重大、保留保安監禁。",
+  "events": [
+    {
+      "date": "2016-10-16",
+      "datePrecision": "day",
+      "title": "19歲醫學生瑪麗亞・L.在德賴薩姆河畔遇害",
+      "detail": "19歲醫學系女學生瑪麗亞・L.參加派對後騎自行車返家途中，在弗賴堡足球場附近的德賴薩姆河畔遭攻擊，被勒至昏迷並遭性侵，之後被臉朝下置於淺水中溺斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "So begründet das Gericht das Mordurteil gegen Hussein K.",
+          "publisher": "Schwäbische Zeitung",
+          "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/mensch-ohne-mitgefuehl-390125",
+          "publishedAt": "2018-03-22",
+          "lang": "de"
+        },
+        {
+          "title": "LG Freiburg verurteilt Hussein K. wegen Mordes an Studentin zu Höchststrafe",
+          "publisher": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/lg-freiburg-verurteilt-hussein-k-wegen-mordes-an-studentin-zu-hoechststrafe-2018-03-22",
+          "publishedAt": "2018-03-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2016-12",
+      "datePrecision": "month",
+      "title": "憑漂白頭髮與監視器畫面逮捕嫌犯",
+      "detail": "警方在被害人身上找到一根18.5公分、部分漂白的黑髮，並在河床尋獲凶手的圍巾，再從監視器畫面中找出髮型與圍巾相符的年輕男子。12月初巡邏警員偶然發現並逮捕這名當時自稱17歲的阿富汗籍難民。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Geblondeerde haar leidt politie Freiburg naar moordverdachte",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2146480-geblondeerde-haar-leidt-politie-freiburg-naar-moordverdachte",
+          "publishedAt": "2016-12-04",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2016-12-15",
+      "datePrecision": "day",
+      "title": "指紋比對證實嫌犯曾在希臘科孚島犯案",
+      "detail": "德國警方確認，嫌犯指紋與2013年5月在希臘科孚島將一名20歲女學生推下海崖的犯人相符。他在希臘因殺人未遂被判10年，2015年10月底獲假釋後離境；由於希臘未發布國際通緝，他在德國申請庇護時未被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mord in Freiburg: Verdächtiger warf Frau bereits auf Korfu über Steilküste",
+          "publisher": "inFranken.de",
+          "url": "https://www.infranken.de/ueberregional/mord-in-freiburg-verdaechtiger-sass-bereits-in-griechenland-im-gefaengnis-art-2411780,PRINT",
+          "publishedAt": "2016-12-15",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-11",
+      "datePrecision": "day",
+      "title": "審判開始，被告當庭認罪",
+      "detail": "Hussein K.在弗賴堡地方法院審判中承認性侵並殺害瑪麗亞。他入境德國時登記為16歲的無人陪伴未成年人，但檢方懷疑他實際年齡更大，醫學鑑定顯示至少19歲、甚至可能22歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Asielzoeker bekent verkrachting en moord studente Freiburg",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2192438-asielzoeker-bekent-verkrachting-en-moord-studente-freiburg",
+          "publishedAt": "2017-09-11",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-11",
+      "datePrecision": "day",
+      "title": "iPhone「健康」App的爬樓資料成為關鍵證據",
+      "detail": "警方委託慕尼黑一家公司破解被告的iPhone。「健康」App在案發時段記錄到兩段「爬樓梯」活動，調查人員認為這與他把被害人拖下河堤再爬回來的動作吻合；一名體型相近的調查員實地重演，手機也記錄到類似數據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Apple Health Data Is Being Used as Evidence in a Rape and Murder Investigation",
+          "publisher": "VICE",
+          "url": "https://www.vice.com/en/article/apple-health-data-is-being-used-as-evidence-in-a-rape-and-murder-investigation-germany/",
+          "publishedAt": "2018-01-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-22",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑，認定罪責特別重大",
+      "detail": "弗賴堡地方法院以謀殺及特別嚴重性侵罪判處Hussein K.無期徒刑，認定罪責特別重大並保留保安監禁；法院依多份鑑定認定他犯案時已成年，因此適用成人刑法。辯護律師隨後表示將提起上訴（Revision）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "LG Freiburg verurteilt Hussein K. wegen Mordes an Studentin zu Höchststrafe",
+          "publisher": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/lg-freiburg-verurteilt-hussein-k-wegen-mordes-an-studentin-zu-hoechststrafe-2018-03-22",
+          "publishedAt": "2018-03-22",
+          "lang": "de"
+        },
+        {
+          "title": "So begründet das Gericht das Mordurteil gegen Hussein K.",
+          "publisher": "Schwäbische Zeitung",
+          "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/mensch-ohne-mitgefuehl-390125",
+          "publishedAt": "2018-03-22",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片於2026-10-16發布。以德文與英文搜尋判決後的進展（BGH上訴結果、判決確定、驅逐出境、2026年10月十週年報導），都沒有找到可靠來源；辯護方提起Revision後的結果（駁回或撤回）無法查證，所以currentStatus只寫到一審判決。Spiegel與DW頁面無法抓取，未採用。各來源對逮捕方式的描述略有出入：NOS寫漂白頭髮、圍巾加監視器，AFP系報導寫DNA加監視器。逮捕日期約為2016年12月2日至3日（12月3日公布），這裡以月份精度記錄。被害人身分只寫媒體已公開的資訊。"
+}

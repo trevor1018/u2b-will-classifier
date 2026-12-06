@@ -1,0 +1,104 @@
+{
+  "id": "DR7cFW46Gpc",
+  "caseName": "米歇爾·黎謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手Giselle Esteban已於2012年被判一級謀殺罪、25年至無期徒刑，目前在監服刑。",
+  "events": [
+    {
+      "date": "2011-05-27",
+      "datePrecision": "day",
+      "title": "護理系學生在醫院實習時失蹤",
+      "detail": "26歲護理系學生米歇爾·黎（Michelle Le）在加州海沃德（Hayward）一家醫院實習期間休息時說要去車上，之後再也沒有回來；她上鎖的Honda休旅車後來在約半英里外被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Michelle Le Case: Missing Nursing Student's Body Identified",
+          "publisher": "ABC News",
+          "url": "https://abcnews.go.com/US/michelle-le-case-missing-nursing-students-body-identified/story?id=14561246",
+          "publishedAt": "2011-09-20",
+          "lang": "en"
+        },
+        {
+          "title": "Michelle Le murder trial: Giselle Esteban found guilty in nursing student's 2011 death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/michelle-le-murder-trial-giselle-esteban-found-guilty-in-nursing-students-2011-death",
+          "publishedAt": "2012-10-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-09-07",
+      "datePrecision": "day",
+      "title": "高中舊友Giselle Esteban被捕",
+      "detail": "警方以監視器影像、手機紀錄與DNA證據逮捕死者高中時期的朋友Giselle Esteban：監視器拍到她在案發前後出現在現場，她車內驗出死者血跡，鞋上也有死者DNA。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Michelle Le Case: Missing Nursing Student's Body Identified",
+          "publisher": "ABC News",
+          "url": "https://abcnews.go.com/US/michelle-le-case-missing-nursing-students-body-identified/story?id=14561246",
+          "publishedAt": "2011-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-09-18",
+      "datePrecision": "day",
+      "title": "志工在山谷中尋獲遺體",
+      "detail": "一名參與搜索的志工在阿拉米達郡尼爾斯峽谷（Niles Canyon）偏僻樹叢中發現遺骸，地點與警方認為嫌犯棄屍的區域相同；海沃德警方其後確認為米歇爾·黎。Esteban於9月19日第二次出庭並被正式控以謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Michelle Le Case: Missing Nursing Student's Body Identified",
+          "publisher": "ABC News",
+          "url": "https://abcnews.go.com/US/michelle-le-case-missing-nursing-students-body-identified/story?id=14561246",
+          "publishedAt": "2011-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-10-29",
+      "datePrecision": "day",
+      "title": "陪審團判一級謀殺罪成立",
+      "detail": "阿拉米達郡陪審團裁定Esteban一級謀殺罪成立。檢方指她長期跟蹤死者，在醫院停車場埋伏襲擊；據大陪審團證詞，她因死者與自己女兒的父親交好而心生憤恨。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Michelle Le murder trial: Giselle Esteban found guilty in nursing student's 2011 death",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/michelle-le-murder-trial-giselle-esteban-found-guilty-in-nursing-students-2011-death",
+          "publishedAt": "2012-10-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-12-10",
+      "datePrecision": "day",
+      "title": "判處25年至無期徒刑",
+      "detail": "阿拉米達郡高等法院法官Jon Rolefson以一級謀殺罪判處Esteban 25年至無期徒刑，並指她冷血預謀且毫無悔意。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Giselle Esteban Sentenced to 25 Years",
+          "publisher": "NBC Bay Area",
+          "url": "https://www.nbcbayarea.com/news/local/giselle-esteban-sentenced-to-25-years/1937374/?amp=1",
+          "publishedAt": "2012-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "Esteban given 25 years to life for Le's murder",
+          "publisher": "ABC7 News",
+          "url": "https://abc7news.com/archive/8914152/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（2011年、加州、女子在醫院工作時失蹤、閨蜜感情糾葛）比對為Michelle Le案。遺體發現日期：ABC News（2011-09-20刊出）稱志工於『週日』發現，對應2011-09-18；Wikipedia寫9月17日，此處採ABC News推算。假釋資格說法不一：ABC7報導家屬稱2029年可能假釋，Wikipedia資訊框寫2037年，均未找到官方資料確認，故未列入事件。依隱私規則，未寫出被告女兒父親的姓名。SFGate報導以WebFetch與curl均無法讀取，未引用。影片發布（2026-03-27）後以英文搜尋Giselle Esteban parole/appeal 2026、Michelle Le anniversary等，CDCR假釋聽證週報搜尋結果中未見其名，也未找到任何新聞報導。"
+}

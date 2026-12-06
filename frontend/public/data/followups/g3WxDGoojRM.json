@@ -1,0 +1,126 @@
+{
+  "id": "g3WxDGoojRM",
+  "caseName": "三起日本冰櫃案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "神戶案：前妻已於2026年8月以殺人罪追加起訴，等待審判。",
+  "events": [
+    {
+      "date": "2011-12",
+      "datePrecision": "month",
+      "title": "【神戶】西口豐在中央區公寓遇害",
+      "detail": "起訴書指，2011年12月8日前後，在神戶市中央區公寓內，前妻勒住當時42歲的丈夫西口豐的脖子並以毛巾塞口，致其窒息死亡；司法解剖推定死亡時間約為2011年12月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "殺人罪で元妻を起訴　冷凍庫切断遺体―神戸地検",
+          "publisher": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026083100785&g=soc",
+          "publishedAt": "2026-08-31",
+          "lang": "ja"
+        },
+        {
+          "title": "元妻を殺人容疑で再逮捕　神戸冷凍庫遺体遺棄事件　元妻は黙秘",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/08/10/96149/",
+          "publishedAt": "2026-08-10",
+          "lang": "ja"
+        },
+        {
+          "title": "日本神戶駭人命案…公寓冷凍櫃藏屍15年 斷電飄惡臭揭肢解命案",
+          "publisher": "聯合新聞網（中央社）",
+          "url": "https://udn.com/news/story/6812/9583870",
+          "publishedAt": "2026-06-23",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-20",
+      "datePrecision": "day",
+      "title": "【神戶】斷電冰櫃傳出異味，發現遭分屍遺體；前妻被捕",
+      "detail": "住戶反映異味後，警方於6月20日在神戶市中央區一間公寓廚房的大型冰櫃中發現遭肢解的男性遺體，冰櫃因停電停止運作，遺體解凍腐敗；遺體確認為原住戶西口豐。發現遺體3天後，警方以遺棄、損壞屍體嫌疑逮捕其前妻。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日本神戶駭人命案…公寓冷凍櫃藏屍15年 斷電飄惡臭揭肢解命案",
+          "publisher": "聯合新聞網（中央社）",
+          "url": "https://udn.com/news/story/6812/9583870",
+          "publishedAt": "2026-06-23",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "元妻を殺人容疑で再逮捕　神戸冷凍庫遺体遺棄事件　元妻は黙秘",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/08/10/96149/",
+          "publishedAt": "2026-08-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "【神戶】前妻以損壞、遺棄屍體罪被起訴",
+      "detail": "神戶地檢以損壞、遺棄屍體罪起訴前妻，指她將遺體自腹部切斷裝入土囊袋後藏在冰櫃。前妻搬離後仍持續支付該房租金，警方認為是為了避免犯行曝光。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "元妻を殺人容疑で再逮捕　神戸冷凍庫遺体遺棄事件　元妻は黙秘",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/08/10/96149/",
+          "publishedAt": "2026-08-10",
+          "lang": "ja"
+        },
+        {
+          "title": "神戸・マンション冷凍庫遺体　神戸地検が元妻を殺人の罪で追起訴",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/09/01/96521/",
+          "publishedAt": "2026-09-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-10",
+      "datePrecision": "day",
+      "title": "【神戶】前妻以殺人嫌疑再遭逮捕",
+      "detail": "兵庫縣警以殺人嫌疑再度逮捕前妻；她在逮捕前曾供稱「趁他睡覺時用繩子勒住脖子」，再逮捕後則表示行使緘默權。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "元妻を殺人容疑で再逮捕　神戸冷凍庫遺体遺棄事件　元妻は黙秘",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/08/10/96149/",
+          "publishedAt": "2026-08-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "datePrecision": "day",
+      "title": "【神戶】神戶地檢以殺人罪追加起訴",
+      "detail": "神戶地檢以殺人罪追加起訴前妻，未公開其認罪與否。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "殺人罪で元妻を起訴　冷凍庫切断遺体―神戸地検",
+          "publisher": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026083100785&g=soc",
+          "publishedAt": "2026-08-31",
+          "lang": "ja"
+        },
+        {
+          "title": "神戸・マンション冷凍庫遺体　神戸地検が元妻を殺人の罪で追起訴",
+          "publisher": "サンテレビニュース",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/09/01/96521/",
+          "publishedAt": "2026-09-01",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "合集影片（標題「短則數天，多則20年」）。神戶中央區案（2011年遇害、2026年6月發現）與資料欄位 city/crimeYear 吻合，確定為其中一案。茨城縣阿見町案（遺體冰存約20年、2025年發覺，2025-12-18水戶地裁土浦支部判緩刑）雖與標題「多則20年」相符，但沒有可靠來源能確認它是影片收錄的案件，依「無法確認的案件不收錄」規則已移除；「短則數天」對應的第三案亦無法確認。隱私：神戶案前妻（已起訴、未判決）正文不寫姓名。神戶案首次起訴日據搜尋摘要為7月14日，但所開啟來源只寫7月，故以月份記載；此日期早於影片發布日（2026-07-31）。神戶新聞、熊本日日、Yahoo等多篇報導無法開啟（403/404）。"
+}

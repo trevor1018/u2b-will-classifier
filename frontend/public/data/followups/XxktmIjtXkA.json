@@ -1,0 +1,139 @@
+{
+  "id": "XxktmIjtXkA",
+  "caseName": "丹麥潛艇謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "彼得・麥德森（Peter Madsen）因謀殺瑞典記者金・沃爾（Kim Wall）被判無期徒刑定讞，仍在服刑；影片發布後，他又因違規與女性通信被判罰金，挑戰無期徒刑犯聯絡限制的訴訟也已敗訴。",
+  "events": [
+    {
+      "date": "2017-08-10",
+      "datePrecision": "day",
+      "title": "記者金・沃爾登上麥德森的自製潛艇後遇害",
+      "detail": "瑞典自由記者金・沃爾於2017年8月10日登上丹麥發明家彼得・麥德森的自製潛艇UC3 Nautilus進行採訪，之後遇害，遭肢解的遺體在丹麥外海被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Peter Madsen gets life sentence in Kim Wall murder case",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2018/4/25/peter-madsen-gets-life-sentence-in-kim-wall-murder-case",
+          "publishedAt": "2018-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-25",
+      "datePrecision": "day",
+      "title": "哥本哈根地方法院判處無期徒刑",
+      "detail": "哥本哈根市法院認定麥德森預謀殺人、加重性侵與侮辱屍體三項罪名全部成立，判處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Peter Madsen gets life sentence in Kim Wall murder case",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2018/4/25/peter-madsen-gets-life-sentence-in-kim-wall-murder-case",
+          "publishedAt": "2018-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-09-26",
+      "datePrecision": "day",
+      "title": "東部高等法院維持無期徒刑",
+      "detail": "麥德森只就刑期上訴，要求改判14至16年。丹麥東部高等法院（Østre Landsret）認為犯行與處理遺體的情節足以支持無期徒刑，駁回上訴，並判他賠償沃爾的父母與男友。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Madsen’s life sentence to stand, rules high court",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/?p=104329",
+          "publishedAt": "2018-09-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-20",
+      "datePrecision": "day",
+      "title": "麥德森越獄未遂，在監獄附近被捕",
+      "detail": "麥德森試圖逃出哥本哈根近郊的Herstedvester監獄，腰間綁著疑似腰帶狀物品，不久即在監獄附近被警方包圍逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Danish submarine killer caught after prison escape",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2020/10/20/danish-submarine-killer-caught-after-prison-escape",
+          "publishedAt": "2020-10-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-09",
+      "datePrecision": "day",
+      "title": "因越獄再判21個月",
+      "detail": "格洛斯楚普市法院因越獄（期間以假槍與假炸藥威脅獄方人員與警察）加判麥德森21個月徒刑，他接受判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Peter Madsen: Danish submarine killer sentenced to 21 months for prison escape",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2021/02/09/peter-madsen-danish-submarine-killer-sentenced-to-21-months-for-prison-escape",
+          "publishedAt": "2021-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06",
+      "datePrecision": "month",
+      "title": "被判違規夾帶信件給女性",
+      "detail": "麥德森被判定從監獄夾帶書信給兩名女性，罪名成立。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Danish submarine killer loses lawsuit over right to new relationships",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2023/1130/1419288-denmark-court",
+          "publishedAt": "2023-11-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-30",
+      "datePrecision": "day",
+      "title": "挑戰無期徒刑犯聯絡限制法敗訴",
+      "detail": "丹麥2022年立法規定，無期徒刑犯服刑前10年只能與定罪前就親近的人會面、通信或通話。麥德森主張該法侵害《歐洲人權公約》保障的私生活權利，尼克賓法斯特地方法院駁回，但准許他聯絡一名在定罪前認識的女性獄警。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Danish submarine killer loses lawsuit over right to new relationships",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2023/1130/1419288-denmark-court",
+          "publishedAt": "2023-11-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-13",
+      "datePrecision": "day",
+      "title": "東部高等法院維持非法通信罪罰金判決",
+      "detail": "麥德森在羈押期間寫了三封信給一名年輕女性，東部高等法院與一審相同，判他非法通信罪成立並處罰金。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Peter Madsen döms för brev till ung kvinna",
+          "publisher": "TV4 Nyheterna (TT)",
+          "url": "https://www.tv4.se/artikel/tt-250313-danmarkmadsen-b220fa6a/peter-madsen-doms-for-brev-till-ung-kvinna",
+          "publishedAt": "2025-03-13",
+          "lang": "sv"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "2023年6月的信件案與2025年3月高院判決是否為同一案件無法確認：RTÉ寫夾帶4封信給兩名女性，TT寫3封信給一名年輕女性（TT曾更正信件數）。TV4於2025-05-27的報導說他「現在」可以申請假釋審查，但服刑期間長短與12年規定對不上，所以不採用。NPR、The Local頁面無法開啟或需要登入。以英文、丹麥文搜尋2025年3月之後到2026-12的新消息，沒有找到新判決、假釋或其他進展。"
+}

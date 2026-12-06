@@ -1,0 +1,96 @@
+{
+  "id": "pRDmGb0HCKQ",
+  "caseName": "夏威夷海庫階梯失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "來自大島的18歲青年Daylenn「Moke」Pua於2015年在歐胡島海庫階梯（Haʻikū Stairs）一帶失蹤，至今下落不明，遺體未尋獲。",
+  "events": [
+    {
+      "date": "2015-02-27",
+      "datePrecision": "day",
+      "title": "18歲青年攀登海庫階梯後失聯",
+      "detail": "來自夏威夷大島的18歲青年Daylenn「Moke」Pua到訪歐胡島時，告訴家人要去攀登自1987年起封閉的海庫階梯（又稱「天堂階梯」）。他最後一次被看見是在懷阿奈（Waianae）搭乘公車，約上午11時貼出疑似在步道上的照片後便音訊全無，家人向檀香山警方報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Navy part of search for missing Big Island hiker",
+          "publisher": "Big Island Now",
+          "url": "https://bigislandnow.com/2015/03/05/navy-part-of-search-for-missing-big-island-hiker/",
+          "publishedAt": "2015-03-05",
+          "lang": "en"
+        },
+        {
+          "title": "Daylenn Pua missing on Haiku Stairs (Moke Pua)",
+          "publisher": "HuffPost",
+          "url": "https://www.huffpost.com/entry/daylenn-pua-missing-haiku-stairs-moke_n_6811430/amp",
+          "publishedAt": "2015-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-02",
+      "datePrecision": "day",
+      "title": "登山客聽到呼救聲，搜索延長",
+      "detail": "兩名登山客通報在特定地點聽到求救聲，檀香山消防局認為可信並前往搜索，但未發現任何蹤跡，搜索因此延長一天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Navy part of search for missing Big Island hiker",
+          "publisher": "Big Island Now",
+          "url": "https://bigislandnow.com/2015/03/05/navy-part-of-search-for-missing-big-island-hiker/",
+          "publishedAt": "2015-03-05",
+          "lang": "en"
+        },
+        {
+          "title": "Daylenn Pua missing on Haiku Stairs (Moke Pua)",
+          "publisher": "HuffPost",
+          "url": "https://www.huffpost.com/entry/daylenn-pua-missing-haiku-stairs-moke_n_6811430/amp",
+          "publishedAt": "2015-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-03-04",
+      "datePrecision": "day",
+      "title": "美國海軍以直升機協助搜索",
+      "detail": "應要求，美國海軍第37直升機海上打擊中隊出動配備多光譜偵測系統的直升機，在階梯上方稜線一帶進行搜索。消防局其後表示除非出現新線索，否則暫停搜救行動；家屬與志工則持續自行搜尋，警方負責失蹤人口案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Navy part of search for missing Big Island hiker",
+          "publisher": "Big Island Now",
+          "url": "https://bigislandnow.com/2015/03/05/navy-part-of-search-for-missing-big-island-hiker/",
+          "publishedAt": "2015-03-05",
+          "lang": "en"
+        },
+        {
+          "title": "Daylenn Pua missing on Haiku Stairs (Moke Pua)",
+          "publisher": "HuffPost",
+          "url": "https://www.huffpost.com/entry/daylenn-pua-missing-haiku-stairs-moke_n_6811430/amp",
+          "publishedAt": "2015-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-10",
+      "datePrecision": "day",
+      "title": "檀香山市府啟動拆除海庫階梯工程",
+      "detail": "檀香山市郡宣布以夏威夷傳統祈福儀式啟動海庫階梯拆除工程，由Nakoa Companies承包，預算約260萬美元，預計約6個月完成，約4,000級階梯將以直升機吊運拆除。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hawaiʻi begins removal of 'Stairway to Heaven' Haʻikū Stairs",
+          "publisher": "Hawaiʻi Public Radio",
+          "url": "https://www.hawaiipublicradio.org/local-news/2024-04-11/hawaii-begins-removal-of-stairway-to-heaven-haiku-stairs",
+          "publishedAt": "2024-04-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（2015年、夏威夷、探訪海庫階梯後下落不明）比對為Daylenn Pua案。失蹤日期有出入：部分資料稱2月26日（其最後社群貼文），本文採Big Island Now與HuffPost的2月27日。Star-Advertiser與navy.mil原始報導以WebFetch開啟時均回傳403，故未引用。影片發布（2025-03-28）後以英文搜尋『Daylenn Pua 2025/2026』、『remains』等，只找到All That's Interesting等回顧性文章（非可靠新聞來源），以及與本案無關的米利拉尼青少年失蹤遺骸新聞，未見尋獲遺體或警方新進展的可靠報導。階梯拆除是否已於2025年完工未找到可靠來源確認，故未列入。"
+}

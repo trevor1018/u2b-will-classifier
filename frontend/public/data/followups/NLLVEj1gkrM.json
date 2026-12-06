@@ -1,0 +1,184 @@
+{
+  "id": "NLLVEj1gkrM",
+  "caseName": "林白小鷹綁架案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "豪普特曼已於1936年伏法，官方立場仍視本案已結案；近年研究者多次提告，要求對贖金信封進行DNA檢測，新澤西州警以保護史料為由反對，2025年4月新提起的訴訟尚待判決。",
+  "events": [
+    {
+      "date": "1932-03-01",
+      "datePrecision": "day",
+      "title": "林白之子在霍普韋爾自宅遭綁架",
+      "detail": "1932年3月1日晚間約9時，飛行家查爾斯·林白20個月大的兒子，在新澤西州霍普韋爾附近的林白宅邸被人擄走。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1932-04-02",
+      "datePrecision": "day",
+      "title": "中間人康登支付5萬美元贖金",
+      "detail": "中間人約翰·康登博士將5萬美元交給自稱「John」的綁匪，換得一張收據與第13封勒贖信；這筆贖金以金券支付。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1932-05-12",
+      "datePrecision": "day",
+      "title": "嬰兒遺體在芒特羅斯附近被發現",
+      "detail": "嬰兒遺體在新澤西州默瑟郡芒特羅斯附近被發現，地點距林白宅邸東南方約4.5英里。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1934-09-19",
+      "datePrecision": "day",
+      "title": "追查贖金金券，豪普特曼在布朗克斯被捕",
+      "detail": "1934年9月15日，紐約一名加油站員工記下用贖金金券付款者的車牌號碼；警方循線追查，於9月19日在布朗克斯自宅外逮捕木匠布魯諾·理查德·豪普特曼，並在他家車庫搜出14,590美元贖金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        },
+        {
+          "title": "The Case Against Bruno Richard Hauptmann",
+          "publisher": "NYC Municipal Archives (Department of Records & Information Services)",
+          "url": "https://www.archives.nyc/blog/2025/6/27/the-case-against-bruno-richard-hauptmann",
+          "publishedAt": "2025-06-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1935-02-13",
+      "datePrecision": "day",
+      "title": "弗萊明頓審判：豪普特曼一級謀殺罪成立",
+      "detail": "審判於1935年1月3日在新澤西州弗萊明頓開庭，歷時約五週；2月13日陪審團裁定豪普特曼一級謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1936-04-03",
+      "datePrecision": "day",
+      "title": "豪普特曼坐電椅伏法，至死否認犯行",
+      "detail": "豪普特曼於1936年4月3日晚間8時47分在特倫頓的新澤西州立監獄以電椅處決；其遺孀安娜直到1994年去世前都堅稱他無辜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Lindbergh Kidnapping (FBI History – Famous Cases, archived)",
+          "publisher": "Federal Bureau of Investigation（美國政府網頁典藏 webharvest.gov）",
+          "url": "https://www.webharvest.gov/peth04/20041015080945/http:/www.fbi.gov/libref/historic/famcases/lindber/lindbernew.htm",
+          "lang": "en"
+        },
+        {
+          "title": "The Case Against Bruno Richard Hauptmann",
+          "publisher": "NYC Municipal Archives (Department of Records & Information Services)",
+          "url": "https://www.archives.nyc/blog/2025/6/27/the-case-against-bruno-richard-hauptmann",
+          "publishedAt": "2025-06-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-01",
+      "datePrecision": "month",
+      "title": "法官駁回研究者對贖金信封做DNA檢測的訴訟",
+      "detail": "新澤西州高等法院法官Robert Lougy駁回研究者Margaret Sudhakar的公共紀錄訴訟；她要求以「微創」方式檢測贖金信封與郵票上的唾液DNA。法官認為她無權進行可能部分毀損史料的鑑識檢測，並指公共紀錄法不是要求交出歷史文物供分析的管道。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge Shuts Down Chance to Re-Examine Lindbergh Kidnapping Case",
+          "publisher": "New Jersey Monthly",
+          "url": "https://njmonthly.com/articles/news/judge-shuts-down-lawsuit-couldve-reopened-lindbergh-kidnapping-case/",
+          "publishedAt": "2023-01-20",
+          "lang": "en"
+        },
+        {
+          "title": "Use modern forensics to settle questions in Lindbergh kidnapping case?",
+          "publisher": "NJ Spotlight News",
+          "url": "https://www.njspotlightnews.org/2023/01/could-dna-testing-settle-questions-in-lindbergh-kidnapping-case-judge-and-state-say-no/",
+          "publishedAt": "2023-01-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-11",
+      "datePrecision": "day",
+      "title": "研究者上訴，前法官新書提出爭議理論",
+      "detail": "律師Kurt Perhach請求新澤西州上訴法院撤銷2023年的一審判決，以便檢測贖金信封上的唾液DNA；豪普特曼的親屬已提供DNA樣本。同時，退休加州法官Lise Pearlman出書提出林白本人涉案的爭議理論，遭其他作者強烈批評。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Was wrong person executed in death of Lindbergh baby? Ex-judge's book and DNA quest raise issues",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/was-wrong-person-executed-in-death-of-lindbergh-baby-ex-judges-book-and-dna-quest-raise-issues",
+          "publishedAt": "2024-03-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-25",
+      "datePrecision": "day",
+      "title": "三名研究者再度提告，要求開放檔案並檢測DNA",
+      "detail": "堪薩斯大學歷史學者Jonathan Hagel、退休教師Michele Downie與作家Catherine Read在默瑟郡高等法院提起長達200頁的訴訟，要求州警開放已關閉約13個月的林白案檔案，並准許檢測13個贖金信封上的DNA。州警稱關閉只是暫時的，並以可能損害史料為由反對；報導也指出，先前的訴訟在上訴審同樣失利。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Researchers sue New Jersey over access to Lindbergh kidnapping records",
+          "publisher": "The Jersey Vindicator",
+          "url": "https://jerseyvindicator.org/2025/04/28/researchers-sue-new-jersey-over-access-to-lindbergh-kidnapping-records/",
+          "publishedAt": "2025-04-28",
+          "lang": "en"
+        },
+        {
+          "title": "Could DNA Testing Exonerate the Lindbergh Baby's Kidnapper?",
+          "publisher": "The Free Press",
+          "url": "https://www.thefp.com/p/lindbergh-baby-killing-new-dna-evidence",
+          "publishedAt": "2025-04-28",
+          "lang": "en"
+        },
+        {
+          "title": "KU professor joins lawsuit to pressure New Jersey to allow DNA testing of Lindbergh evidence",
+          "publisher": "Kansas Reflector (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/ku-professor-joins-lawsuit-pressure-194540042.html",
+          "publishedAt": "2025-06-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片2022-12-27發布。案件主要日期依FBI舊版歷史網頁（webharvest.gov典藏）；fbi.gov現行頁面與大英百科回傳403。Sudhakar案上訴（案號A-1764-22）據搜尋摘要於2024-12-23判決，但法院PDF無法開啟，故不列為獨立事件，只以Kansas Reflector「先前訴訟在上訴審失利」的敘述帶過。2025年訴訟：Free Press稱於「週五」提起（推定為2025-04-25），之後的判決結果未找到可靠報導；部分搜尋摘要稱一審已駁回、正在上訴，但無法以可開啟的可靠來源證實，故未列入。另有部落格聲稱本案「2025年已破解」，屬不可靠來源，不採用。截至2026-12-06未找到2026年的新發展。"
+}

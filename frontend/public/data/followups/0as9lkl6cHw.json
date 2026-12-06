@@ -1,0 +1,103 @@
+{
+  "id": "0as9lkl6cHw",
+  "caseName": "金家雪地遇險事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2006年CNET編輯詹姆斯·金（James Kim）一家受困奧勒岡州山區，妻子與兩名女兒獲救，詹姆斯徒步求援途中失溫身亡；事件早已結束。",
+  "events": [
+    {
+      "date": "2006-11-25",
+      "datePrecision": "day",
+      "title": "金家在奧勒岡偏遠山路受困雪中",
+      "detail": "詹姆斯·金一家四口從太平洋西北地區度假後開車返回舊金山，錯過前往海岸的岔路後駛入熊營路（Bear Camp Road）一帶的Siskiyou國家森林，車子陷在雪中動彈不得，從11月25日起失聯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragic End To Search For Missing Dad",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/tragic-end-to-search-for-missing-dad/",
+          "publishedAt": "2006-12-06",
+          "lang": "en"
+        },
+        {
+          "title": "Cops: Kims Stuck On Road Opened By Vandals",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cops-kims-stuck-on-road-opened-by-vandals/",
+          "publishedAt": "2006-12-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-12-02",
+      "datePrecision": "day",
+      "title": "詹姆斯徒步離車求援",
+      "detail": "受困一週後，詹姆斯於12月2日週六清晨獨自徒步出發尋求救援，承諾若找不到人會在下午1點前回來；他誤判了與最近城鎮的距離（實際約15英里而非4英里）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A father's fateful quest to save family",
+          "publisher": "The Seattle Times (from The Oregonian)",
+          "url": "https://archive.seattletimes.com/archive/20061210/ordeal10/a-fathers-fateful-quest-to-save-family",
+          "publishedAt": "2006-12-10",
+          "lang": "en"
+        },
+        {
+          "title": "Tragic End To Search For Missing Dad",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/tragic-end-to-search-for-missing-dad/",
+          "publishedAt": "2006-12-06",
+          "lang": "en"
+        },
+        {
+          "title": "Cops: Kims Stuck On Road Opened By Vandals",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cops-kims-stuck-on-road-opened-by-vandals/",
+          "publishedAt": "2006-12-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-12-04",
+      "datePrecision": "day",
+      "title": "妻子與兩名女兒獲救",
+      "detail": "搜救人員借助手機訊號縮小範圍，於週一下午在受困車輛附近找到凱蒂·金與兩名女兒，以直升機救出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragic End To Search For Missing Dad",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/tragic-end-to-search-for-missing-dad/",
+          "publishedAt": "2006-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-12-06",
+      "datePrecision": "day",
+      "title": "詹姆斯遺體在大風溪尋獲，死因失溫",
+      "detail": "搜救人員在距離車輛數英里的Big Windy Creek溪谷淺水中尋獲詹姆斯遺體，距羅格河約半英里；當局表示他死於失溫。警方也指出，這條冬季原本以上鎖柵門封閉的道路，因鎖被人剪斷而保持開放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tragic End To Search For Missing Dad",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/tragic-end-to-search-for-missing-dad/",
+          "publishedAt": "2006-12-06",
+          "lang": "en"
+        },
+        {
+          "title": "Cops: Kims Stuck On Road Opened By Vandals",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cops-kims-stuck-on-road-opened-by-vandals/",
+          "publishedAt": "2006-12-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2026-07-10。以英文搜尋2026年（含事件20週年）關於金家、熊營路的新報導、訴訟或立法，未找到可靠來源；也未找到可開啟的來源證實與本案相關的奧勒岡立法或家屬訴訟。維基百科資訊框寫詹姆斯死於2006-12-04，與當時新聞（12月6日尋獲遺體、法醫無法判定確切死亡時間）不一致，此處只寫尋獲日。遺體與車輛距離各報導不一（CBS寫約7英里，另有報導寫步行約10英里）。依隱私規則不寫兩名女兒的名字。"
+}

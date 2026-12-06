@@ -1,0 +1,146 @@
+{
+  "id": "L4egz_KMTa4",
+  "caseName": "山口連續殺人放火事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "保見光成的死刑已於2019年確定，其後的再審請求在山口地裁、廣島高裁接連遭駁回，目前仍為死刑確定者。",
+  "events": [
+    {
+      "date": "2013-07-21",
+      "datePrecision": "day",
+      "title": "周南市金峰集落兩戶民宅起火，共發現5具遺體",
+      "detail": "2013年7月21日，山口縣周南市金峰的集落有兩戶民宅燒毀，灰燼中發現3具遺體；22日又在同集落另外兩戶住宅各發現1具遺體。司法解剖顯示5人均是頭部等處遭鈍器毆打致死。同集落一名63歲男子在事發後下落不明，其住處窗上貼有可疑字條。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "山口５人殺害事件、男の身柄確保",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35035189.html",
+          "publishedAt": "2013-07-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-26",
+      "datePrecision": "day",
+      "title": "失蹤男子在山中被警方控制",
+      "detail": "7月26日，警方在距現場約1公里的山中找到這名63歲男子（保見光成），以重要關係人身分將其帶回調查。報導指他約20年前為照顧父母搬回集落，父母過世後與鄰居日漸孤立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "山口５人殺害事件、男の身柄確保",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35035189.html",
+          "publishedAt": "2013-07-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-07-28",
+      "datePrecision": "day",
+      "title": "山口地裁裁判員審判判處死刑",
+      "detail": "山口地裁裁判員審判依檢方求刑判處被告死刑。被告對全部罪名主張無罪，是否具備刑事責任能力是主要爭點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "山口県の5人殺害 被告に求刑通り死刑判決が言い渡される",
+          "publisher": "ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/10401597/",
+          "publishedAt": "2015-07-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-07",
+      "datePrecision": "month",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "一審、二審（廣島高裁）都認定其有完全責任能力並判處死刑；2019年7月最高法院第一小法庭駁回上訴，認為妄想對犯行影響不大。其後最高法院再駁回被告的判決訂正申請，死刑正式確定。遺族表示這是「理所當然的結果」，並指被告在審判中始終未曾道歉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "周南５人殺害事件、被告の再審請求棄却　山口地裁、理由は示さず",
+          "publisher": "中国新聞",
+          "url": "https://www.chugoku-np.co.jp/articles/-/87834",
+          "publishedAt": "2021-03-25",
+          "lang": "ja"
+        },
+        {
+          "title": "保見被告の死刑確定 周南５人殺害　訂正申し立て棄却",
+          "publisher": "中国新聞",
+          "url": "https://www.chugoku-np.co.jp/articles/-/87900",
+          "publishedAt": "2019-08-05",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-11",
+      "datePrecision": "month",
+      "title": "辯護團向山口地裁聲請再審",
+      "detail": "辯護團以犯行時欠缺責任能力為由向山口地裁聲請再審，提出含精神鑑定意見書在內約30件新證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "周南５人殺害事件、被告の再審請求棄却　山口地裁、理由は示さず",
+          "publisher": "中国新聞",
+          "url": "https://www.chugoku-np.co.jp/articles/-/87834",
+          "publishedAt": "2021-03-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-22",
+      "datePrecision": "day",
+      "title": "山口地裁駁回再審請求",
+      "detail": "山口地裁以3月22日的決定駁回再審請求，未公開理由。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "周南５人殺害事件、被告の再審請求棄却　山口地裁、理由は示さず",
+          "publisher": "中国新聞",
+          "url": "https://www.chugoku-np.co.jp/articles/-/87834",
+          "publishedAt": "2021-03-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-07",
+      "datePrecision": "month",
+      "title": "再審即時抗告遭廣島高裁駁回後，辯護團向最高法院特別抗告",
+      "detail": "報導指山口地裁2021年駁回再審後，辯護團向廣島高裁提起即時抗告，遭高裁駁回；2023年7月初得知辯護團已向最高法院提出特別抗告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "飼い主は死刑囚、雑種犬「ポパイ」の数奇な運命　逮捕前には「幸せになってね」とメッセージ",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_16221/",
+          "publishedAt": "2023-07-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-19",
+      "datePrecision": "day",
+      "title": "案發10週年，集落傷痕未癒",
+      "detail": "案發屆滿10年之際，報導指金峰地區人口在事件後持續減少，居民心中傷痕仍在，有居民持續種花希望讓集落「明亮起來」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "花を植え続け「金峰を明るく」　周南市の5人殺害10年、集落の傷痕今も",
+          "publisher": "中国新聞",
+          "url": "https://www.chugoku-np.co.jp/articles/-/334119",
+          "publishedAt": "2023-07-19",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "身分確認：周南市金峰5人殺害放火事件（2013年7月21日），被告保見光成（又拼作Homi Kosei/Mitsunari）。影片發布於2026-07-17；以日文、英文搜尋「保見光成 再審」「周南 5人殺害 2026」等，未找到影片後的可靠新報導（無執行、死亡或新再審的消息）。未收錄事項：tysテレビ山口（Yahoo!ニュース/goo轉載）報導最高法院第二小法庭（岡村和美裁判長）以「1月29日付」駁回特別抗告，推測為2025年1月，但原文頁面已404無法開啟驗證，故未列為事件；另一份死刑囚清單網站亦記為2025-01-29確定駁回，非可靠來源。廣島高裁駁回即時抗告的時間：弁護士ドットコム寫2022年11月，但tys摘要寫「昨年11月」，與2023年7月提出特別抗告的時序有出入，故事件只寫到2023年7月特別抗告。Japan Times與共同英文報導（2019-07-11最高法院判決）無法開啟（403/封鎖）。二審廣島高裁維持死刑的確切日期（一般記載為2016年9月）未能找到可開啟的來源。影片標題中的「窗戶詩句」即「つけびして 煙喜ぶ 田舎者」，弁護士ドットコム報導稱其與犯行無關。"
+}

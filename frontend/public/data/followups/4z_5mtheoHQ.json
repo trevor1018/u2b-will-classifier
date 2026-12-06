@@ -1,0 +1,114 @@
+{
+  "id": "4z_5mtheoHQ",
+  "caseName": "老撾洞穴淘金受困事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "7名受困者中已有5人於2026年5月底獲救；國際救援隊因洞穴結構不穩，於6月6日無限期暫停搜救，其餘2人仍下落不明。",
+  "events": [
+    {
+      "date": "2026-05-20",
+      "datePrecision": "day",
+      "title": "7名村民進入賽宋奔省洞穴淘金，遭洪水困住",
+      "detail": "7名寮國村民進入賽宋奔省隆占縣（距萬象約78英里）一處洞穴尋找黃金，大雨引發山洪封住出口，7人全數受困。ABC新聞則報導進洞日期為5月19日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Experts from Thai rescue join efforts to save 7 gold prospectors trapped in Laos cave",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/news/laos-cave-thai-rescue-seven-trapped/",
+          "publishedAt": "2026-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-25",
+      "datePrecision": "day",
+      "title": "曾參與泰國睡美人洞救援的專家抵達現場",
+      "detail": "兩名泰國救援專家與一名芬蘭專家抵達現場協助救援，三人都參與過2018年泰國睡美人洞（Tham Luang）「野豬足球隊」救援行動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Experts from Thai rescue join efforts to save 7 gold prospectors trapped in Laos cave",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/news/laos-cave-thai-rescue-seven-trapped/",
+          "publishedAt": "2026-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "datePrecision": "day",
+      "title": "救援人員找到至少5名生還者",
+      "detail": "救援人員於5月27日表示，已找到至少5名受困礦工，且都還活著。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Experts from Thai rescue join efforts to save 7 gold prospectors trapped in Laos cave",
+          "publisher": "CBS News (AFP)",
+          "url": "https://www.cbsnews.com/news/laos-cave-thai-rescue-seven-trapped/",
+          "publishedAt": "2026-05-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "datePrecision": "day",
+      "title": "第一名受困者由潛水員救出",
+      "detail": "受困9天後，第一名礦工於5月29日晚間8時37分由潛水員帶出洞外並送醫；洞內水質混濁、通道狹窄，潛水員往返一趟約需5小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "1 miner rescued in dangerous operation after over a week trapped in flooded Laos cave: 'He's healthy and he's alive'",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/trapped-miners-laos-cave-rescue/",
+          "publishedAt": "2026-05-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-30",
+      "datePrecision": "day",
+      "title": "另外4人脫困，5人生還、2人仍失蹤",
+      "detail": "抽水降低水位後，另外4名礦工於5月30日爬行、游過約1,000英尺的淹水通道出洞，在洞口接受治療；生還者共5人，仍有2人下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "5 miners rescued from Laos cave, 2 still missing",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/International/divers-rescue-trapped-villager-laos-cave-continue-evacuation/story?id=133416457",
+          "publishedAt": "2026-05-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-06",
+      "datePrecision": "day",
+      "title": "洞口結構不穩，國際救援隊暫停搜尋最後2人",
+      "detail": "芬蘭、法國、印尼、馬來西亞、日本、澳洲等國救援隊密集搜尋，包括一處新發現、深約196英尺的豎井，仍未找到最後2人；因洞口開始不穩，搜救於6月6日喊停。洞外的抽水與挖掘仍持續，並在各處放置食物，以防兩人自行脫困。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rescuers stop search for last two men lost in Laos cave",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/6/6/rescuers-stop-search-for-last-two-men-lost-in-laos-cave",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        },
+        {
+          "title": "Rescuers suspend search for 2 miners believed trapped in flooded cave in Laos",
+          "publisher": "ABC News",
+          "url": "https://www.goodmorningamerica.com/news/story/rescuers-suspend-search-2-miners-believed-trapped-flooded-133661308",
+          "publishedAt": "2026-06-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片2026-10-09發布，事件發生在2026年5至6月，全部早於影片。以英文、泰文、寮文搜尋「失蹤2人」「尋獲遺體」「恢復搜救」等關鍵字，皆未找到6月7日之後的可靠新報導。各來源對進洞日期說法不一：ABC新聞寫5月19日，CBS（AFP）與Al Jazeera寫5月20日。另有媒體轉述澳洲潛水員的推測：原本可能有8人進洞，其中3人自行脫困後因非法採礦而躲藏，此說未經證實，故未列入。Al Jazeera報導受困者是進洞獵捕蝙蝠作為食物並尋找黃金。"
+}

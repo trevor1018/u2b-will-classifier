@@ -1,0 +1,142 @@
+{
+  "id": "b-DqUTTc8Vg",
+  "caseName": "錫卡莫爾的十字路口",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "瑪麗亞·瑞道夫（Maria Ridulph）1957年遇害案在Jack McCullough於2016年獲釋、2017年獲無罪證明後重回未破狀態。",
+  "events": [
+    {
+      "date": "1957-12-03",
+      "datePrecision": "day",
+      "title": "7歲女孩雪夜失蹤",
+      "detail": "7歲的瑪麗亞·瑞道夫在伊利諾州錫卡莫爾（Sycamore）家附近的雪地中玩耍時被擄走失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Belfast-born man convicted of 1957 murder released from US jail",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/crime-and-law/belfast-born-man-convicted-of-1957-murder-released-from-us-jail-1.2614598",
+          "publishedAt": "2016-04-18",
+          "lang": "en"
+        },
+        {
+          "title": "Girl's Abduction and Murder Became 'Oldest Cold Case' in U.S. History. Here's How It Was Solved — Until It Wasn't",
+          "publisher": "People (via AOL)",
+          "url": "https://www.aol.com/girls-abduction-murder-became-oldest-170100082.html",
+          "publishedAt": "2024-12-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1958-04-26",
+      "datePrecision": "day",
+      "title": "遺體在伍德拜恩附近被發現",
+      "detail": "失蹤四個多月後，她的遺體在伊利諾州西北部伍德拜恩（Woodbine）附近一棵倒下的樹下被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Girl's Abduction and Murder Became 'Oldest Cold Case' in U.S. History. Here's How It Was Solved — Until It Wasn't",
+          "publisher": "People (via AOL)",
+          "url": "https://www.aol.com/girls-abduction-murder-became-oldest-170100082.html",
+          "publishedAt": "2024-12-22",
+          "lang": "en"
+        },
+        {
+          "title": "Belfast-born man convicted of 1957 murder released from US jail",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/crime-and-law/belfast-born-man-convicted-of-1957-murder-released-from-us-jail-1.2614598",
+          "publishedAt": "2016-04-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "前鄰居Jack McCullough被定罪",
+      "detail": "案件在2008年其繼妹聯繫警方後重啟，當年住在附近的Jack McCullough於2012年被判綁架、謀殺罪名成立，判處無期徒刑，被稱為美國史上被破獲的最古老冷案之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Belfast-born man convicted of 1957 murder released from US jail",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/crime-and-law/belfast-born-man-convicted-of-1957-murder-released-from-us-jail-1.2614598",
+          "publishedAt": "2016-04-18",
+          "lang": "en"
+        },
+        {
+          "title": "Girl's Abduction and Murder Became 'Oldest Cold Case' in U.S. History. Here's How It Was Solved — Until It Wasn't",
+          "publisher": "People (via AOL)",
+          "url": "https://www.aol.com/girls-abduction-murder-became-oldest-170100082.html",
+          "publishedAt": "2024-12-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-04",
+      "datePrecision": "month",
+      "title": "檢方認定證據不足，McCullough獲釋",
+      "detail": "迪卡爾布郡檢察官Richard Schmack重新審查後表示，證人時間線與電話紀錄顯示McCullough案發時在約65公里外的羅克福德，不可能犯案；法官撤銷2012年的定罪，McCullough獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Belfast-born man convicted of 1957 murder released from US jail",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/crime-and-law/belfast-born-man-convicted-of-1957-murder-released-from-us-jail-1.2614598",
+          "publishedAt": "2016-04-18",
+          "lang": "en"
+        },
+        {
+          "title": "Girl's Abduction and Murder Became 'Oldest Cold Case' in U.S. History. Here's How It Was Solved — Until It Wasn't",
+          "publisher": "People (via AOL)",
+          "url": "https://www.aol.com/girls-abduction-murder-became-oldest-170100082.html",
+          "publishedAt": "2024-12-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-04-12",
+      "datePrecision": "day",
+      "title": "法院發給無罪證明",
+      "detail": "迪卡爾布郡法官William Brady發給McCullough無罪證明（certificate of innocence），本案重新列為未破案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man wrongfully convicted in 1957 cold case murder declared innocent",
+          "publisher": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/1865330/",
+          "publishedAt": "2017-04-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-10",
+      "datePrecision": "month",
+      "title": "錫卡莫爾市以35萬美元和解",
+      "detail": "錫卡莫爾市同意支付35萬美元，和解McCullough對市府及警員的訴訟，他對州警、前郡檢察官等其他被告的聯邦訴訟則繼續進行。People報導稱他獲釋後一年內共取得逾400萬美元和解金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "McCullough lawsuit continues after settlement with Sycamore",
+          "publisher": "Loevy & Loevy（轉載Northwest Herald）",
+          "url": "https://www.loevy.com/?p=1086",
+          "publishedAt": "2017-11-10",
+          "lang": "en"
+        },
+        {
+          "title": "Girl's Abduction and Murder Became 'Oldest Cold Case' in U.S. History. Here's How It Was Solved — Until It Wasn't",
+          "publisher": "People (via AOL)",
+          "url": "https://www.aol.com/girls-abduction-murder-became-oldest-170100082.html",
+          "publishedAt": "2024-12-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（錫卡莫爾、1957年女孩雪夜失蹤、被『破獲』的古老冷案）比對為Maria Ridulph案。依隱私規則，未寫出McCullough的出生/舊名。死者家屬至今仍認為McCullough是兇手，此為家屬意見故未列入事件。2017-10和解來源為原告律所網站轉載Northwest Herald報導（原文未直接開啟）。影片發布（2026-01-30）後以英文搜尋Maria Ridulph 2026、new evidence/documentary、Jack McCullough近況等，只找到2025年9月以前的Podcast節目，未見任何可靠新聞報導；McCullough是否已過世也未找到可靠來源，故未列入。"
+}
