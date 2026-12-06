@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Github, Search, SlidersHorizontal, X, Youtube } from "lucide-react";
+import { Github, MessageSquareWarning, Search, SlidersHorizontal, X, Youtube } from "lucide-react";
+import { issueFormUrl } from "../lib/issueReport";
 import { activeFilterCount, useFilteredCases, useStore } from "../lib/store";
 
 const SEARCH_DEBOUNCE_MS = 150;
@@ -16,6 +17,7 @@ export function Header() {
   const panelOpen = useStore((s) => s.filterPanelOpen);
   const setPanelOpen = useStore((s) => s.setFilterPanelOpen);
   const nActive = useStore(activeFilterCount);
+  const reportUrl = issueFormUrl();
 
   // The box updates on every keystroke; the filter (and the map redraw it
   // triggers) only runs once typing pauses, which keeps typing responsive on
@@ -119,6 +121,19 @@ export function Header() {
           <Github className="h-4 w-4" />
           <span className="hidden sm:inline">原始碼</span>
         </a>
+        {reportUrl && (
+          <a
+            href={reportUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="問題回報（Google 表單，另開新分頁）"
+            aria-label="問題回報（Google 表單，另開新分頁）"
+            className="flex items-center gap-1.5 rounded-md border border-ink-700 p-1.5 text-gray-300 transition hover:border-accent-neon hover:text-accent-neon focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-neon sm:px-3"
+          >
+            <MessageSquareWarning className="h-4 w-4" />
+            <span className="hidden sm:inline">問題回報</span>
+          </a>
+        )}
       </div>
     </header>
   );

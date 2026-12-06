@@ -54,6 +54,11 @@ jobs:
 
       - name: Build
         working-directory: frontend
+        env:
+          VITE_ISSUE_FORM_URL: ${{ vars.VITE_ISSUE_FORM_URL }}
+          VITE_ISSUE_FORM_ENTRY_CASE_ID: ${{ vars.VITE_ISSUE_FORM_ENTRY_CASE_ID }}
+          VITE_ISSUE_FORM_ENTRY_CASE_NAME: ${{ vars.VITE_ISSUE_FORM_ENTRY_CASE_NAME }}
+          VITE_ISSUE_FORM_ENTRY_CASE_URL: ${{ vars.VITE_ISSUE_FORM_ENTRY_CASE_URL }}
         run: npm run build
 
       - name: Configure Pages

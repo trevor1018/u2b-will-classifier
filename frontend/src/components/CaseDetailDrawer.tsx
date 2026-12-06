@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { ExternalLink, Play, Sparkles, X } from "lucide-react";
+import { ExternalLink, MessageSquareWarning, Play, Sparkles, X } from "lucide-react";
 import { useStore } from "../lib/store";
 import { cleanDescription } from "../lib/description";
+import { caseIssueFormUrl } from "../lib/issueReport";
 import { FollowupTimeline } from "./FollowupTimeline";
 import {
   CASE_TYPE_COLOR,
@@ -84,6 +85,7 @@ export function CaseDetailDrawer() {
   if (!c) return null;
 
   const description = cleanDescription(c.description);
+  const reportUrl = caseIssueFormUrl(c);
 
   // Sibling episodes of the same multi-part case (上/下集), ordered 上→下.
   const siblings = c.episodeGroup
@@ -272,6 +274,18 @@ export function CaseDetailDrawer() {
           >
             <ExternalLink className="h-4 w-4" /> 在 YouTube 觀看
           </a>
+
+          {reportUrl && (
+            <a
+              href={reportUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="回報此案件問題（Google 表單，另開新分頁）"
+              className="mx-auto mt-3 flex w-fit items-center gap-1.5 rounded px-1 text-xs text-gray-400 underline-offset-2 transition hover:text-accent-neon hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-neon"
+            >
+              <MessageSquareWarning className="h-3.5 w-3.5" /> 回報此案件問題
+            </a>
+          )}
         </div>
       </aside>
     </div>

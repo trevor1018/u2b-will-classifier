@@ -96,9 +96,10 @@ u2b-will-classifier/
 │   │   │   ├── useMediaQuery.ts   桌機 / 手機版面切換
 │   │   │   ├── followups.ts       後續追蹤資料：型別、lazy 載入、索引
 │   │   │   ├── description.ts     濾掉影片說明裡的會員連結樣板
+│   │   │   ├── issueReport.ts     問題回報 Google 表單連結（含案件預填）
 │   │   │   └── dataLoader.ts      fetch /data/cases.json
 │   │   ├── components/
-│   │   │   ├── Header.tsx         搜尋 + 篩選開關 + 案件數
+│   │   │   ├── Header.tsx         搜尋 + 篩選開關 + 案件數 + 問題回報
 │   │   │   ├── FilterPanel.tsx    桌機側欄 / 手機底部抽屜
 │   │   │   ├── CaseDetailDrawer.tsx (YouTube embed)
 │   │   │   └── FollowupTimeline.tsx 抽屜內的「後續追蹤」時間軸
@@ -107,6 +108,7 @@ u2b-will-classifier/
 │   │   ├── App.tsx                一頁式版面
 │   │   ├── main.tsx
 │   │   └── index.css              dark theme + 不捲動的頁面 + Leaflet tweaks
+│   ├── tests/                     單元測試（npm test，Node 內建 test runner）
 │   ├── public/data/cases.json     → mock 或真實資料（gitignored 不適用）
 │   ├── public/data/followups/     → 每案一個 <videoId>.json 後續追蹤檔
 │   ├── scripts/build-fold-table.mjs 以 OpenCC 重建 src/lib/fold.ts（手動執行）
@@ -179,6 +181,23 @@ LLM 從標題（已含【標籤】+ 案件正式名稱）+ 描述 抽出來。Ha
 
 - Push `main` → Actions auto-builds → 部署到 `https://<user>.github.io/u2b-will-classifier/`
 - 想自動化每週 refresh：DEPLOY.md 有現成的 cron workflow 範本
+
+### 📝 問題回報表單（Google 表單）
+
+頁首右上角的「問題回報」與案件抽屜底部的「回報此案件問題」都連到同一份 Google 表單；後者會預先填好案件的影片 ID、案件名稱與影片網址。表單網址在 build 時由環境變數帶入，**沒設定 `VITE_ISSUE_FORM_URL` 時兩個入口都會隱藏**。
+
+| 變數 | 內容 |
+| --- | --- |
+| `VITE_ISSUE_FORM_URL` | 表單的填答網址，例如 `https://docs.google.com/forms/d/e/<表單ID>/viewform` |
+| `VITE_ISSUE_FORM_ENTRY_CASE_ID` | 「影片 ID」欄位的 entry id（只填數字） |
+| `VITE_ISSUE_FORM_ENTRY_CASE_NAME` | 「案件名稱」欄位的 entry id |
+| `VITE_ISSUE_FORM_ENTRY_CASE_URL` | 「影片網址」欄位的 entry id |
+
+取得 entry id：在表單編輯頁右上角「⋮」→「取得預先填入的連結」，每個欄位隨便填一個值後按「取得連結」，複製出的網址裡 `entry.123456789=…` 的數字就是該欄位的 entry id。沒設定的 entry id 對應欄位就不預填。
+
+- 部署：在 repo 的 Settings → Secrets and variables → Actions → **Variables** 新增上面四個同名變數（不是 secrets），`deploy.yml` 的 Build 步驟會讀進去
+- 本機：在 `frontend/.env.local` 寫入同樣的變數後 `npm run dev` / `npm run build`
+- 連結產生器的單元測試：`cd frontend && npm test`
 
 ---
 
