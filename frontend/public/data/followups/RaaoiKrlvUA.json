@@ -1,0 +1,133 @@
+{
+  "id": "RaaoiKrlvUA",
+  "caseName": "鄭南奎事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "連續殺人犯鄭南奎（정남규）2007年死刑定讞，2009年11月在首爾拘置所單人牢房自縊身亡，未被執行死刑；案件已終結，影片發布後僅見回顧報導。",
+  "events": [
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "兩年多間在首爾西南部連續襲擊",
+      "detail": "2004年1月至2006年4月約27個月間，他在首爾冠岳、九老、銅雀、永登浦等西南部地區及京畿道反覆襲擊婦女與兒童，共殺害13人、另造成多人重傷；早期多為街頭持刀襲擊，後期改為侵入民宅以鈍器攻擊熟睡者，因多在雨天週四犯案而有「雨天週四」傳聞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial Murderer Kills Himself in Jail",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20091122/serial-murderer-kills-himself-in-jail",
+          "lang": "en",
+          "publishedAt": "2009-11-22"
+        },
+        {
+          "title": "\"살인 즐기려면 건강해야\" 10㎞ 달리기·식단관리...아이·여성만 노렸다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/04/12/2026040315531579255",
+          "lang": "ko",
+          "publishedAt": "2026-04-12"
+        },
+        {
+          "title": "유영철을 넘어선 '살인 중독'…'비오는 목요일의 괴담'을 만든 희대의 연쇄살인마 정남규 [듣는 그날의 사건현장 - 범죄는 흔적을 남긴다]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/newsView.php?id=20260508500200",
+          "lang": "ko",
+          "publishedAt": "2026-05-08"
+        }
+      ]
+    },
+    {
+      "date": "2004-01-14",
+      "datePrecision": "day",
+      "title": "富川兩名男童遇害，連續犯案開始",
+      "detail": "鄭南奎在京畿道富川將兩名分別為13歲與12歲的男童從遊樂場帶到附近山上性侵後勒斃，遺體16天後被發現，這是他一連串犯行中有紀錄的最早殺人案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"살인 즐기려면 건강해야\" 10㎞ 달리기·식단관리...아이·여성만 노렸다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/04/12/2026040315531579255",
+          "lang": "ko",
+          "publishedAt": "2026-04-12"
+        },
+        {
+          "title": "유영철을 넘어선 '살인 중독'…'비오는 목요일의 괴담'을 만든 희대의 연쇄살인마 정남규 [듣는 그날의 사건현장 - 범죄는 흔적을 남긴다]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/newsView.php?id=20260508500200",
+          "lang": "ko",
+          "publishedAt": "2026-05-08"
+        }
+      ]
+    },
+    {
+      "date": "2006-04-22",
+      "datePrecision": "day",
+      "title": "侵入新林洞民宅行兇時被制伏逮捕",
+      "detail": "他侵入首爾新林洞一處多戶住宅以鈍器襲擊熟睡的20多歲男子，遭對方與其父親搏鬥制伏，隨後被警方逮捕；據報他在警車上稱還想繼續殺人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"살인 즐기려면 건강해야\" 10㎞ 달리기·식단관리...아이·여성만 노렸다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/04/12/2026040315531579255",
+          "lang": "ko",
+          "publishedAt": "2026-04-12"
+        },
+        {
+          "title": "유영철을 넘어선 '살인 중독'…'비오는 목요일의 괴담'을 만든 희대의 연쇄살인마 정남규 [듣는 그날의 사건현장 - 범죄는 흔적을 남긴다]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/newsView.php?id=20260508500200",
+          "lang": "ko",
+          "publishedAt": "2026-05-08"
+        }
+      ]
+    },
+    {
+      "date": "2007-04-12",
+      "datePrecision": "day",
+      "title": "死刑判決定讞",
+      "detail": "經約一年審理，鄭南奎被判死刑並於2007年4月定讞，此後關押於首爾拘置所單人牢房。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"살인 즐기려면 건강해야\" 10㎞ 달리기·식단관리...아이·여성만 노렸다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/04/12/2026040315531579255",
+          "lang": "ko",
+          "publishedAt": "2026-04-12"
+        },
+        {
+          "title": "유영철을 넘어선 '살인 중독'…'비오는 목요일의 괴담'을 만든 희대의 연쇄살인마 정남규 [듣는 그날의 사건현장 - 범죄는 흔적을 남긴다]",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/newsView.php?id=20260508500200",
+          "lang": "ko",
+          "publishedAt": "2026-05-08"
+        }
+      ]
+    },
+    {
+      "date": "2009-11-22",
+      "datePrecision": "day",
+      "title": "在首爾拘置所自縊身亡",
+      "detail": "11月21日清晨，他在京畿道義王的首爾拘置所單人牢房用塑膠垃圾袋搓成的繩子上吊，送醫後於22日死亡；未留遺書，筆記中有「政府沒有考慮廢除死刑」等字句，外界批評拘置所管理疏失。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial Murderer Kills Himself in Jail",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20091122/serial-murderer-kills-himself-in-jail",
+          "lang": "en",
+          "publishedAt": "2009-11-22"
+        },
+        {
+          "title": "\"살인 즐기려면 건강해야\" 10㎞ 달리기·식단관리...아이·여성만 노렸다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/04/12/2026040315531579255",
+          "lang": "ko",
+          "publishedAt": "2026-04-12"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片（鄭南奎事件、首爾、連續殺人）即為정남규案。TSV crimeYear 為2003，但可靠來源均記其犯行始於2004年1月；英文維基另提及更早的犯行，未採用。影片發布（2025-09-19）後只有回顧報導（머니투데이 2026-04-12、서울신문 2026-05-08），兩者均無新資訊（後者的語音與部分插圖為AI生成，但文字為記者署名報導），故 noFollowupFound=true，這兩篇只作為歷史事實來源。來源出入：受害人數13人或14人；死亡日期部分報導記為21日（自縊）或22日（死亡），此處依Korea Times記為22日死亡；重傷人數머니투데이稱20人。"
+}

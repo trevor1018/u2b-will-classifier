@@ -1,0 +1,149 @@
+{
+  "id": "wVyYd4BX3wo",
+  "caseName": "香港魔警徐步高案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2007年死因庭陪審團裁定休班警員徐步高非法殺死警員梁成恩、銀行護衛及警員曾國恒，徐本人在2006年尖沙咀槍戰中被曾國恒合法殺死；因徐已身亡，案件未進入刑事審判，影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2001-03-14",
+      "datePrecision": "day",
+      "title": "警員梁成恩遭伏擊殺害、佩槍被搶",
+      "detail": "23歲警員梁成恩前往荃灣石圍角邨處理一宗噪音投訴時遭槍殺，左輪佩槍與子彈被搶；警方懷疑他是被虛假報案引到現場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Officer 'lured to his death'",
+          "publisher": "The Standard（Internet Archive 存檔）",
+          "url": "https://web.archive.org/web/20110629122453/http://www.thestandard.com.hk/news_detail.asp?pp_cat=&art_id=8135&sid=&con_type=1&d_str=20010315&sear_year=2001",
+          "lang": "en",
+          "publishedAt": "2001-03-15"
+        },
+        {
+          "title": "香港警警枪战案最终裁决:徐步高不合法杀3人",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923724.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2001-12-05",
+      "datePrecision": "day",
+      "title": "荃灣麗城花園恒生銀行劫案，護衛遭槍殺",
+      "detail": "一名獨行槍手持.38口徑左輪打劫荃灣麗城花園的恒生銀行分行，槍殺31歲巴基斯坦籍護衛 Khan Zafar Iqbal 後帶走約50萬港元；警方與銀行懸紅200萬元緝兇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "$2m reward for bank killer info",
+          "publisher": "The Standard（Internet Archive 存檔）",
+          "url": "https://web.archive.org/web/20110629122613/http://www.thestandard.com.hk/news_detail.asp?pp_cat=&art_id=13735&sid=&con_type=1&d_str=20011212&sear_year=2001",
+          "lang": "en",
+          "publishedAt": "2001-12-12"
+        },
+        {
+          "title": "香港警警枪战案最终裁决:徐步高不合法杀3人",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923724.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2006-03-17",
+      "datePrecision": "day",
+      "title": "尖沙咀行人隧道槍戰，兩人死亡",
+      "detail": "凌晨約1時15分，尖沙咀廣東道與柯士甸道交界附近的行人隧道發生槍戰，33歲警員曾國恒頭部中槍不治，28歲警員冼家強重傷；開槍的休班警員徐步高同場身亡。現場檢獲的左輪手槍與梁成恩當年被搶的佩槍相同。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Update on open fire case in Tsim Sha Tsui",
+          "publisher": "香港特別行政區政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/200603/17/P200603170060.htm",
+          "lang": "en",
+          "publishedAt": "2006-03-17"
+        },
+        {
+          "title": "港警警枪战案死因研讯终落幕 警方:聆讯公正透明",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923763.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2007-02-26",
+      "datePrecision": "day",
+      "title": "三宗槍擊案合併死因研訊開審",
+      "detail": "東區裁判法院死因庭將梁成恩、銀行護衛、曾國恒及徐步高四人之死合併研訊，歷時約兩個月、逾百名證人作供。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "港警警枪战案死因研讯终落幕 警方:聆讯公正透明",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923763.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        },
+        {
+          "title": "Hong Kong jury links \"devil cop\" to three killings",
+          "publisher": "Reuters（via Oneindia）",
+          "url": "https://www.oneindia.com/2007/04/25/hong-kong-jury-links-devil-cop-to-three-killings-1177553222.html",
+          "lang": "en",
+          "publishedAt": "2007-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2007-04-25",
+      "datePrecision": "day",
+      "title": "陪審團裁定徐步高非法殺死三人",
+      "detail": "五人陪審團一致裁定梁成恩、銀行護衛及曾國恒均是被徐步高非法殺死，徐步高則因襲擊冼家強與曾國恒而被曾國恒合法殺死；研訊為期37日，警方表示尊重裁決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "香港警警枪战案最终裁决:徐步高不合法杀3人",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923724.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        },
+        {
+          "title": "港警警枪战案死因研讯终落幕 警方:聆讯公正透明",
+          "publisher": "中国新闻网",
+          "url": "https://www.chinanews.com/ga/shwx/news/2007/04-25/923763.shtml",
+          "lang": "zh-Hans",
+          "publishedAt": "2007-04-25"
+        },
+        {
+          "title": "Hong Kong jury links \"devil cop\" to three killings",
+          "publisher": "Reuters（via Oneindia）",
+          "url": "https://www.oneindia.com/2007/04/25/hong-kong-jury-links-devil-cop-to-three-killings-1177553222.html",
+          "lang": "en",
+          "publishedAt": "2007-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2014-02-27",
+      "datePrecision": "day",
+      "title": "倖存警員冼家強出版康復自傳",
+      "detail": "在槍戰中倖存的警長冼家強經過漫長艱辛的復康後出版著作《The Escape from Death》，以康復經歷勉勵年輕人，並將首版版稅捐予警察福利基金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garfield publishes book to inspire young people",
+          "publisher": "香港警務處《警聲》第1011期",
+          "url": "https://www.police.gov.hk/offbeat/1011/eng/1303.html",
+          "lang": "en",
+          "publishedAt": "2014-03-19"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（香港魔警徐步高）即為Tsui Po-ko案。影片發布（2025-09-30）後以中英文搜尋，僅見SCMP於2026年3月的20週年「On This Day」存檔回顧（scmp.com 403 無法開啟，未引用），無新調查、訴訟或官方公布等進展，故 noFollowupFound=true。來源出入：死因研訊天數中新網/Asia Sentinel 稱37日，英文維基稱36日；梁成恩年齡The Standard稱23歲、維基稱24歲；The Standard 首日報導稱事發於「葵涌屋邨」，維基與中新網記為荃灣石圍角邨。劫案日期依The Standard 2001-12-12報導「上星期三」推算為2001-12-05（與英文維基一致）。The Standard 舊文已下線，引用 Internet Archive 存檔（以curl開啟核對）。"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "Ht2XIaqrA1I",
+  "caseName": "匈牙利辛科塔怪物案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "白鐵匠基斯．貝拉（Kiss Béla）被認為在辛科塔殺害多名女性並將遺體藏於金屬桶中，但他從未落網；官方紀錄稱他1915年死於塞爾維亞戰俘營，生死至今未獲證實，案件始終未破。",
+  "events": [
+    {
+      "date": "1905",
+      "datePrecision": "year",
+      "title": "基斯．貝拉遷居辛科塔開設白鐵工坊",
+      "detail": "1877年生於伊扎克（Izsák）的基斯．貝拉於1905年遷居當時位於布達佩斯近郊的辛科塔（Cinkota），取得營業執照開設白鐵工坊；鄰居多認為他可靠友善。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1912",
+      "datePrecision": "year",
+      "title": "妻子離去後化名「Hofmann」以徵婚廣告結識女性",
+      "detail": "據報導，他較年輕的妻子瑪麗亞於1912年與一名樂師發生婚外情後離家；此後他以「Hofmann」化名透過報紙徵婚廣告結識多為外地來的貧窮女傭，許多到訪女性此後再未出現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fáskamrájában, hordókban rejtegette a meggyilkolt nőket a cinkotai bádogos",
+          "publisher": "Origo",
+          "url": "https://www.origo.hu/itthon/2022/07/faskamrajaban-hordokban-rejtegette-a-holttesteket-a-cinkotai-badogos-kiss-bela-sorozatgyilkos",
+          "lang": "hu",
+          "publishedAt": "2022-07-31"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1914",
+      "datePrecision": "year",
+      "title": "一戰爆發後從軍離家",
+      "detail": "1914年第一次世界大戰爆發後，基斯入伍（報導多稱為自願從軍），鎖上住宅與工坊離開辛科塔，此後再未返回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1915-02-05",
+      "datePrecision": "day",
+      "title": "官方紀錄稱死於塞爾維亞戰俘營",
+      "detail": "依紅十字會通知及辛科塔死亡登記，基斯於1915年2月5日在塞爾維亞瓦列沃（Valjevo）附近的戰俘營死於斑疹傷寒，遺體葬於無標記的集體墓穴、從未確認身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1916-05-09",
+      "datePrecision": "day",
+      "title": "房屋新屋主在柴房發現藏屍金屬桶",
+      "detail": "新屋主克雷辛斯基（Kresinszky Márton）整修房屋時，在柴房發現焊封的白鐵桶，打開後發現浸泡於酒精中的女性遺體；警方隨後在其餘桶中陸續發現女屍，多數頸部留有勒痕。首批發現為7具，警方推估受害者至少24人，各來源數字不一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Fáskamrájában, hordókban rejtegette a meggyilkolt nőket a cinkotai bádogos",
+          "publisher": "Origo",
+          "url": "https://www.origo.hu/itthon/2022/07/faskamrajaban-hordokban-rejtegette-a-holttesteket-a-cinkotai-badogos-kiss-bela-sorozatgyilkos",
+          "lang": "hu",
+          "publishedAt": "2022-07-31"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1916-05-14",
+      "datePrecision": "day",
+      "title": "受害者下葬並以「活人」身分通緝",
+      "detail": "身分已確認的受害者於1916年5月14日在辛科塔下葬，大批民眾到場。報導指當局雖已有其死亡紀錄，仍懸賞通緝基斯；之後在其住處發現的信件顯示有大量女性回應其徵婚廣告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Fáskamrájában, hordókban rejtegette a meggyilkolt nőket a cinkotai bádogos",
+          "publisher": "Origo",
+          "url": "https://www.origo.hu/itthon/2022/07/faskamrajaban-hordokban-rejtegette-a-holttesteket-a-cinkotai-badogos-kiss-bela-sorozatgyilkos",
+          "lang": "hu",
+          "publishedAt": "2022-07-31"
+        },
+        {
+          "title": "Izsáki volt a cinkotai sorozatgyilkos",
+          "publisher": "BAON（Bács-Kiskun vármegyei hírportál）",
+          "url": "https://www.baon.hu/helyi-kozelet/2025/10/sorozatgyilkos-szornyeteg-netflix-cinkotai-rem",
+          "lang": "hu",
+          "publishedAt": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "date": "1919",
+      "datePrecision": "year",
+      "title": "戰後多次傳出目擊但均未證實",
+      "detail": "此後陸續有人聲稱在布達佩斯瑪格麗特橋（1919年）、法國外籍兵團、北非及紐約（1930年代）見過他，但這些說法都未獲證實，他的下落與死因始終不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "100 éve halt meg a nőfaló cinkotai sorozatgyilkos",
+          "publisher": "Index.hu",
+          "url": "https://index.hu/tudomany/tortenelem/anagyhaboru/2015/02/06/100_eve_halt_meg_a_hirhedt_cinkotai_sorozatgyilkos/",
+          "lang": "hu",
+          "publishedAt": "2015-02-06"
+        },
+        {
+          "title": "Fáskamrájában, hordókban rejtegette a meggyilkolt nőket a cinkotai bádogos",
+          "publisher": "Origo",
+          "url": "https://www.origo.hu/itthon/2022/07/faskamrajaban-hordokban-rejtegette-a-holttesteket-a-cinkotai-badogos-kiss-bela-sorozatgyilkos",
+          "lang": "hu",
+          "publishedAt": "2022-07-31"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（匈牙利新科塔怪物，1916年）即為Kiss Béla「cinkotai bádogos」案。影片發布（2025-10-17）後以匈牙利文、英文搜尋，只找到回顧性報導（BAON 2025-10-27以Netflix《怪物》系列為引子的回顧、A&E 2025-12-03專題、Index 2025-07書評），無新證據、新調查或身分確認等實質進展，故 noFollowupFound=true；BAON 為影片後發表，但僅作為歷史事實來源。來源出入：受害人數7至24人以上不一；遷居辛科塔年份 Index/BAON 寫1905年，英文維基寫1900年；Index 稱警方1916年5月接受死亡通知後結案、懸賞3000克朗，BAON 則稱1916年5月14日起以活人身分偵辦、懸賞5000克朗，Origo 稱警方未正式結案；從軍是否自願各說不一。目擊年份（1919年起）採Origo/BAON記載，事件date用1919表示目擊傳聞開始。"
+}

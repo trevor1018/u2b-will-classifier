@@ -1,0 +1,151 @@
+{
+  "id": "mvyUqBh8tY8",
+  "caseName": "柳永哲事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "連環殺手柳永哲於2005年死刑定讞，因南韓自1997年底後未再執行死刑，他至今仍以未執行死刑犯身分關押在京畿道義王市的首爾拘置所；2026年10月法務部統計仍列他為52名未執行死刑犯之一。",
+  "events": [
+    {
+      "date": "2003-09",
+      "datePrecision": "month",
+      "title": "柳永哲開始連續殺人",
+      "detail": "2003年9月至2004年7月間，柳永哲在首爾等地殺害老人、婦女等多人，部分遺體遭肢解掩埋或焚燒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "유영철, '마지막 사형수' 될까",
+          "publisher": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/9985",
+          "lang": "ko",
+          "publishedAt": "2005-06-28"
+        },
+        {
+          "title": "유영철 사형 최종 확정",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2005060916522899096",
+          "lang": "ko",
+          "publishedAt": "2005-06-09"
+        }
+      ]
+    },
+    {
+      "date": "2004-07-15",
+      "datePrecision": "day",
+      "title": "因監禁應召女子被捕，一度逃脫後再落網",
+      "detail": "柳永哲因涉嫌在首爾驛三洞旅館監禁、毆打出差按摩女子，經應召站業者報案追查，於7月15日凌晨被緊急逮捕；偵訊中趁癲癇發作手銬鬆脫時逃走，約12小時後於16日上午在永登浦站臨檢時再度被捕，隨後自白為首爾連續殺人案兇手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "유영철 20명이상 살해",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2004071821101196657",
+          "lang": "ko",
+          "publishedAt": "2004-07-18"
+        }
+      ]
+    },
+    {
+      "date": "2004-07-18",
+      "datePrecision": "day",
+      "title": "警方挖掘遺體，確認逾20人遇害",
+      "detail": "警方在首爾奉元寺附近安山溪谷等地挖掘遺體，柳永哲在場觀看；他供稱殺害富裕老人及11名應召、按摩業女子。至7月21日確認的被害人已達20人，另有他自稱的第21名被害人待查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "유영철 20명이상 살해",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2004071821101196657",
+          "lang": "ko",
+          "publishedAt": "2004-07-18"
+        },
+        {
+          "title": "유영철, 직장여성도 살해했다",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/society/2004/07/21/20040721010008",
+          "lang": "ko",
+          "publishedAt": "2004-07-21"
+        }
+      ]
+    },
+    {
+      "date": "2004-12-13",
+      "datePrecision": "day",
+      "title": "一審判處死刑",
+      "detail": "首爾中央地方法院刑事合議21部認定柳永哲殺害20人，判處法定最高刑死刑；但「里門洞案」因自白可疑、可能為虛偽自白，與新村三溫暖竊盜案一併因證據不足判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "법원, 연쇄살인 유영철에 사형 선고",
+          "publisher": "프레시안",
+          "url": "https://pressian.com/pages/articles/75446",
+          "lang": "ko",
+          "publishedAt": "2004-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2005-06-09",
+      "datePrecision": "day",
+      "title": "大法院駁回檢方上訴，死刑最終確定",
+      "detail": "柳永哲未在7日內上訴，死刑在一審階段即告確定；檢方就里門洞案無罪部分上訴，大法院第一部於2005年6月9日駁回，案件終結，南韓死刑犯因此增至60人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "유영철 사형 최종 확정",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2005060916522899096",
+          "lang": "ko",
+          "publishedAt": "2005-06-09"
+        },
+        {
+          "title": "유영철, '마지막 사형수' 될까",
+          "publisher": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/9985",
+          "lang": "ko",
+          "publishedAt": "2005-06-28"
+        }
+      ]
+    },
+    {
+      "date": "2023-09",
+      "datePrecision": "month",
+      "title": "移監至設有刑場的首爾拘置所",
+      "detail": "法務部將柳永哲由大邱監獄移送至設有死刑執行設施的首爾拘置所，報導指時任法務部長官韓東勳表示是他下令，外界解讀為死刑仍具法律效力的訊號。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial killer death row inmate Yoo Young-cheol transferred to Seoul Detention Center with execution chamber",
+          "publisher": "The Asia Business Daily",
+          "url": "https://view.asiae.co.kr/en/article/2023092510512102407",
+          "lang": "en",
+          "publishedAt": "2023-09-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "datePrecision": "day",
+      "title": "法務部統計：仍為52名未執行死刑犯之一",
+      "detail": "法務部在世界反死刑日前公布，國內矯正機構關押的未執行死刑犯共52人、平均年齡58.7歲；報導指殺害20人的柳永哲仍關押在首爾拘置所，死刑未執行。南韓最後一次執行死刑是1997年12月30日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Fifty-two inmates remain on death row with an average age approaching 60",
+          "publisher": "Korea JoongAng Daily (Yonhap)",
+          "url": "https://www.koreajoongangdaily.com/korea/fiftytwo-inmates-remain-on-death-row-with-an-average-age-approaching-60/12907157",
+          "lang": "en",
+          "publishedAt": "2026-10-06"
+        },
+        {
+          "title": "30명 목숨 빼앗고도…유영철·강호순, 사형 집행 없이 늙어간다 [돋보기]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2026/10/07/20261007500111",
+          "lang": "ko",
+          "publishedAt": "2026-10-07"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片元資料crimeYear=1991、resolveYear=1994有誤；柳永哲案犯行期間為2003-09至2004-07，2005年死刑確定。被害人數各報導記為20人（法院認定）或21人（含里門洞案）。2023年移監報導未給確切日期（稱2023-09-25前一週），故用月份精度。影片發布（2025-10-24）後唯一可靠的新資訊是2026年10月法務部統計與相關報導，並無執行或其他司法變化。"
+}

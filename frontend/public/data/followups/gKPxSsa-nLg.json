@@ -1,0 +1,182 @@
+{
+  "id": "gKPxSsa-nLg",
+  "caseName": "日本琵琶湖連續碎屍事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2008年琵琶湖碎屍案的被害人川本秀行於2018年確認身分；另案殺人服刑中的杠共芳於2025年2月被捕、3月以殺人罪被起訴，至2026年12月未查到開庭或判決的可靠報導，本人則透過書信主張冤罪。",
+  "events": [
+    {
+      "date": "2008-05-17",
+      "datePrecision": "day",
+      "title": "近江八幡市琵琶湖岸發現男性雙腿",
+      "detail": "2008年5月17日，滋賀縣近江八幡市的琵琶湖岸發現一名男性的雙腿；至6月23日前，東近江市、大津市、草津市等地湖岸陸續發現頭部、雙手等遺體部位，共6處。滋賀縣警以殺人、棄屍案偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17年前の琵琶湖バラバラ殺人事件、別の殺人で服役中の男を逮捕 首を絞めて殺害疑い 滋賀県警",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1430399",
+          "publishedAt": "2025-02-27",
+          "lang": "ja"
+        },
+        {
+          "title": "17年前の琵琶湖バラバラ殺人事件、服役中の男を起訴 地検「長年にわたる捜査の結果」",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1443258",
+          "publishedAt": "2025-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-08",
+      "datePrecision": "month",
+      "title": "杠共芳因草津市另一宗殺人分屍案被捕",
+      "detail": "2018年8月，守山市烤肉店經營者杠共芳因殺害一名69歲知人男性、將遺體切斷後丟棄於草津市農業排水路等處而被捕、起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "琵琶湖バラバラ事件の被害者 別の事件の被告と知人関係",
+          "publisher": "産経ニュース",
+          "url": "https://www.sankei.com/article/20181201-W7QEAFJTAZNSTJMQCN3J6JXC24/",
+          "publishedAt": "2018-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-11",
+      "datePrecision": "month",
+      "title": "經DNA鑑定確認被害人身分",
+      "detail": "案發10年後的2018年11月，滋賀縣警透過DNA鑑定與身體特徵確認死者為野洲市的川本秀行（當時39歲）。其後報導指出，川本與當時因另案被起訴的杠共芳是在縣內建築工地認識的舊識。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "琵琶湖バラバラ事件の被害者 別の事件の被告と知人関係",
+          "publisher": "産経ニュース",
+          "url": "https://www.sankei.com/article/20181201-W7QEAFJTAZNSTJMQCN3J6JXC24/",
+          "publishedAt": "2018-12-01",
+          "lang": "ja"
+        },
+        {
+          "title": "17年前の琵琶湖バラバラ殺人事件、別の殺人で服役中の男を逮捕 首を絞めて殺害疑い 滋賀県警",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1430399",
+          "publishedAt": "2025-02-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-09",
+      "datePrecision": "month",
+      "title": "警察廳懸賞獎金第9度延長",
+      "detail": "警察廳決定將本案最高300萬日圓的搜查特別懸賞期限再延長1年（第9次更新），滋賀縣警製作強調川本秀行姓名與畫像的新海報，在全國約3萬處張貼徵求線索。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "琵琶湖バラバラ殺人、報奨金期限１年延長 情報提供を",
+          "publisher": "産経ニュース",
+          "url": "https://www.sankei.com/article/20190914-DVCP3XLFTZM3JA3YP2WHLY72UE/",
+          "publishedAt": "2019-09-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-02",
+      "datePrecision": "day",
+      "title": "草津案二審維持有期徒刑25年",
+      "detail": "草津市殺人分屍案一審大津地院（裁判員審判）判處杠共芳有期徒刑25年；2020年10月2日大阪高院駁回辯方以「間接證據不足」主張無罪的上訴，維持原判，刑期於2021年經最高法院確定，杠其後在岡山刑務所服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "男性殺害、遺体切断し遺棄 懲役２５年被告の控訴棄却",
+          "publisher": "産経ニュース",
+          "url": "https://www.sankei.com/article/20201002-5QTDNJS4KVJCVI5DJU2JFY43RM/",
+          "publishedAt": "2020-10-02",
+          "lang": "ja"
+        },
+        {
+          "title": "１７年前の琵琶湖切断遺体、７４歳の男を殺人容疑で逮捕…別の殺害・切断の罪で服役中",
+          "publisher": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/national/20250227-OYT1T50084/",
+          "publishedAt": "2025-02-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-27",
+      "datePrecision": "day",
+      "title": "滋賀縣警以殺人嫌疑逮捕服刑中的杠共芳",
+      "detail": "滋賀縣警搜查本部以涉嫌於2008年5月中旬勒斃川本秀行，逮捕正在服刑的杠共芳（74歲），兩人是縣內建築公司的前同事。遺族透過縣警表示接獲逮捕消息「真的很高興」。滋賀縣警也將此列為2025年的主要事件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "１７年前の琵琶湖切断遺体、７４歳の男を殺人容疑で逮捕…別の殺害・切断の罪で服役中",
+          "publisher": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/national/20250227-OYT1T50084/",
+          "publishedAt": "2025-02-27",
+          "lang": "ja"
+        },
+        {
+          "title": "滋賀県警察の主な出来事",
+          "publisher": "滋賀県警察",
+          "url": "https://www.pref.shiga.lg.jp/police/pa01/15705.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "datePrecision": "day",
+      "title": "嫌犯曾向支援者否認涉案",
+      "detail": "京都新聞報導，杠共芳服刑期間多次與支援者會面時，曾明確否認涉及川本案，表示「沒有做」。縣警未公開其對逮捕嫌疑的認否。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【独自】滋賀・琵琶湖バラバラ殺人 容疑の男「やっていない」 服役中の面会で関与否定",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1431052",
+          "publishedAt": "2025-02-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-19",
+      "datePrecision": "day",
+      "title": "大津地檢以殺人罪起訴",
+      "detail": "大津地檢以殺人罪起訴杠共芳，起訴書指其於2008年5月中旬在滋賀縣內或周邊壓迫川本秀行頸部致其窒息死亡；棄屍、損壞屍體罪已過3年追訴時效。地檢未公開被告認否。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17年前の琵琶湖バラバラ殺人事件、服役中の男を起訴 地検「長年にわたる捜査の結果」",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1443258",
+          "publishedAt": "2025-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "杠共芳透過獄中書信主張冤罪",
+      "detail": "2026年7月，弁護士ドットコム報導，經再審獲判無罪的青木惠子在批評再審法修正案的記者會上，公開多名主張無辜的受刑人寄給她的信，其中「琵琶湖碎屍殺人事件」的杠共芳寫道警方與檢方捏造冤罪，現行法下冤罪受害者「沒有活路」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「検察が隠す中に無実の証拠がある」再審法改正案、獄中からも批判や不安の叫び「私は絶対やってない」",
+          "publisher": "弁護士ドットコム",
+          "url": "https://www.bengo4.com/c_1009/n_20635/",
+          "publishedAt": "2026-07-10",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片描述（2008年、兩名釣客在琵琶湖發現人腿、一個多月內6處湖岸陸續發現頭顱雙手）與2008年近江八幡市琵琶湖碎屍案吻合；「連續」應指嫌犯另有2018年草津分屍案。杠共芳已被起訴（川本案）並在草津案確定有罪，故具名。2025-03-19起訴後，以日文搜尋「杠共芳」「琵琶湖 バラバラ 初公判/裁判/判決」至2026-12-06，均未找到初公判或判決報導；唯一影片後消息為弁護士ドットコム報導其獄中書信主張冤罪（該報導為其單方說法，未經法院認定）。草津案一審判決日期（2019年）與最高法院確定（2021年）僅見於2025年報導中的概述，未另找到當時報導。"
+}

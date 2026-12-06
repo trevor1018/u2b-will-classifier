@@ -1,0 +1,107 @@
+{
+  "id": "z5s8KKVh2d4",
+  "caseName": "豐川一家五口遇襲事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2010年愛知縣豐川市一家五人遭刺殺傷案（2死3重傷），兇手長子岩瀨高之於2012年11月經最高法院駁回上訴，確定判處有期徒刑30年，目前服刑中。影片發布後未見新報導。",
+  "events": [
+    {
+      "date": "2010-04-17",
+      "datePrecision": "day",
+      "title": "長子持刀刺傷家人五人，父親與1歲姪女死亡",
+      "detail": "2010年4月17日凌晨約2時，愛知縣豐川市一戶民宅內，長期閉門不出的30歲長子岩瀨高之持菜刀刺傷同住的五名家人：58歲的父親與1歲的姪女死亡，母親、弟弟的同居女友等人重傷。他還在自己房間放火，燒毀木造住宅二樓一部分。他當場以殺人未遂罪嫌被捕，供稱因網路合約被解約而憤怒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "愛知で家族5人刺され、2人死亡　殺人未遂容疑で長男を逮捕",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1701C_X10C10A4CC0000/",
+          "lang": "ja",
+          "publishedAt": "2010-04-17"
+        }
+      ]
+    },
+    {
+      "date": "2010-05-07",
+      "datePrecision": "day",
+      "title": "以放火罪嫌再逮捕，並進行精神鑑定",
+      "detail": "警方以對現住建築物放火的罪嫌再次逮捕他；名古屋地檢暫緩就殺人罪起訴，先安排精神鑑定以判斷其刑事責任能力。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "長男を放火容疑で再逮捕へ　豊川一家5人殺傷",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG06061_X00C10A5CC0000/",
+          "lang": "ja",
+          "publishedAt": "2010-05-07"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-30",
+      "datePrecision": "day",
+      "title": "裁判員審判中檢方求處無期徒刑",
+      "detail": "名古屋地方法院岡崎支部的裁判員審判中，檢方形容犯行「極為凶暴殘忍」，但考量被告表示悔意且有智能障礙，沒有求處死刑，而是求處無期徒刑；辯方主張被告有自閉症與智能障礙、責任能力受限且無殺意，要求判10年以下。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "愛知一家5人殺傷、無期懲役を求刑",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG30021_Q1A131C1CC0000/",
+          "lang": "ja",
+          "publishedAt": "2011-11-30"
+        }
+      ]
+    },
+    {
+      "date": "2011-12-07",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑30年",
+      "detail": "名古屋地方法院岡崎支部認定被告有殺意及刑事責任能力，但考量其自閉症類群障礙與悔意，判處有期徒刑的上限30年，未採納檢方求處的無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "一家5人殺傷、被告に懲役30年　名古屋地裁支部判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG07042_X01C11A2CC1000/",
+          "lang": "ja",
+          "publishedAt": "2011-12-07"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-06",
+      "datePrecision": "day",
+      "title": "名古屋高等法院維持30年刑期",
+      "detail": "名古屋高等法院（審判長柴田秀樹）認為裁判員參與評議的一審判決並無不合理之處，駁回辯方上訴，維持30年刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "愛知一家殺傷、二審も懲役30年　名古屋高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0603Z_W2A800C1CC1000/",
+          "lang": "ja",
+          "publishedAt": "2012-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2012-11-19",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，30年刑期確定",
+      "detail": "最高法院第二小法庭（審判長小貫芳信）裁定駁回被告上訴，一、二審的有期徒刑30年判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "愛知家族５人殺傷、懲役３０年確定へ…上告棄却",
+          "publisher": "読売新聞（YOMIURI ONLINE、Internet Archive保存版）",
+          "url": "https://web.archive.org/web/20121127184509/https://www.yomiuri.co.jp/national/news/20121121-OYT1T01108.htm",
+          "lang": "ja",
+          "publishedAt": "2012-11-21"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（豐川、一家五口、2010年）對應日本「豊川市一家5人殺傷事件」。兇手岩瀨高之已被起訴並經三審定罪，主流媒體曾具名報導，因此直接寫名；被害人只以身分描述。Wikipedia把首次開庭寫在2011-11-24，檢方求刑以日經報導為準。日經1701C報導寫重傷者為母親與弟弟的同居女友，另寫弟弟也被刺；高裁報導寫「母親與弟弟等三人重傷」，兩者在細節上略有出入。最高法院確定判決只找到讀賣新聞的Internet Archive保存版（以curl開啟，WebFetch無法存取archive.org）。已以日文搜尋2025年7月11日影片發布後的消息，沒有找到相關報導。"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ziacSljZ_aU",
+  "caseName": "埃平鎮女王希拉案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "希拉·拉巴爾（Sheila LaBarre）2008年被裁定兩項一級謀殺罪成立，判處終身監禁不得假釋，2010年上訴被新罕布夏州最高法院駁回，目前仍在服刑。影片發布後未見可靠的新報導。",
+  "events": [
+    {
+      "date": "2006-02-24",
+      "datePrecision": "day",
+      "title": "警方接獲肯尼斯·康蒂家屬報案",
+      "detail": "2006年2月24日，新罕布夏州埃平鎮（Epping）警方接到康蒂家屬兩通電話，稱兒子被拉巴爾從麻州威明頓帶走；麻州警方已將他列為失蹤人口，埃平警員隨即前往拉巴爾的農場查看。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. LaBarre, 160 N.H. 1 (2010)",
+          "publisher": "Caselaw Access Project, Harvard Law School Library",
+          "url": "https://static.case.law/nh/160/cases/0001-01.json",
+          "lang": "en",
+          "publishedAt": "2010-03-25"
+        }
+      ]
+    },
+    {
+      "date": "2006-04-25",
+      "datePrecision": "day",
+      "title": "初步聆訊公開證據：農場燒堆發現人骨",
+      "detail": "拉巴爾被控一級謀殺康蒂。他2月從麻州搬到拉巴爾位於埃平、佔地115英畝的牧場，一個月後失蹤。4月25日初步聆訊時公開的宣誓書指出，調查人員在牧場燒堆中發現人骨，屋內有血跡和帶血的刀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Police find human bones on woman's ranch",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna12482384",
+          "lang": "en",
+          "publishedAt": "2006-04-25"
+        },
+        {
+          "title": "Police Find Human Remains on Woman's Ranch",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/police-find-human-remains-on-womans-ranch",
+          "lang": "en",
+          "publishedAt": "2006-04-25"
+        }
+      ]
+    },
+    {
+      "date": "2008-02-12",
+      "datePrecision": "day",
+      "title": "以精神失常為由提出無罪抗辯",
+      "detail": "拉巴爾就謀殺康蒂及另一名同居男友麥可·德洛奇（Michael Deloge）的兩項一級謀殺罪，提出因精神失常而無罪的抗辯，等同承認州政府能證明她殺人，但主張自己在法律上不需負責。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman accused of killing beaus claims insanity",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna23132829",
+          "lang": "en",
+          "publishedAt": "2008-02-12"
+        }
+      ]
+    },
+    {
+      "date": "2008-06-20",
+      "datePrecision": "day",
+      "title": "陪審團否定精神失常抗辯，判終身監禁",
+      "detail": "經過五週審訊，布倫特伍德的陪審團否定精神失常抗辯，裁定她謀殺兩名男友罪成，判處終身監禁不得假釋。辯方稱她妄想自己是懲罰戀童癖的天使，控方則形容她殘酷且善於操弄。德洛奇於2005年遇害，遺骸同樣在農場被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder Conviction for Woman Who Claimed She Was Pedophile-Punishing Angel",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/murder-conviction-for-woman-who-claimed-she-was-pedophile-punishing-angel",
+          "lang": "en",
+          "publishedAt": "2008-06-20"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-25",
+      "datePrecision": "day",
+      "title": "州最高法院駁回上訴",
+      "detail": "新罕布夏州最高法院審理她指稱初審錯誤採納證據（包括警方搜查屋內的同意是否有效）的上訴，裁定維持原判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "State v. LaBarre, 160 N.H. 1 (2010)",
+          "publisher": "Caselaw Access Project, Harvard Law School Library",
+          "url": "https://static.case.law/nh/160/cases/0001-01.json",
+          "lang": "en",
+          "publishedAt": "2010-03-25"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-31",
+      "datePrecision": "day",
+      "title": "受害者母親向州檢察長遞交請願，指埃平警方失職",
+      "detail": "康蒂的母親向新罕布夏州檢察長辦公室遞交有600多人聯署的網上請願，指埃平警方曾多次有機會把兒子從農場救出卻沒有行動，屬「重大過失」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mother of LaBarre victim accuses police of negligence",
+          "publisher": "WMUR",
+          "url": "https://www.wmur.com/news/nh-news/Mother-of-LaBarre-victim-accuses-police-of-negligence/16446802",
+          "lang": "en",
+          "publishedAt": "2012-09-02"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "識別：影片標題「農場『女王』希拉」加上案件清單的「埃平」與2006年，對應美國新罕布夏州埃平鎮（Epping, NH）的Sheila LaBarre案。案件清單把國家標為「澳洲」是錯的，實際為美國。Fox 2008年報導同時寫她「49歲」與「59歲」，自相矛盾（2006年報導寫47歲）。請願事件日期依WMUR 2012-09-02報導所說的「週五」推算為2012-08-31。Wikipedia提到2012年在農場附近發現人類腳趾（Union Leader報導）一事，因連結無法開啟而未收錄。已以英文搜尋2025年7月19日影片發布後的新聞，只找到舊紀錄片或節目資訊，沒有可靠的新進展。"
+}

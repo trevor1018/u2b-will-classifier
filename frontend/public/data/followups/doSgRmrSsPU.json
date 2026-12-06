@@ -1,0 +1,137 @@
+{
+  "id": "doSgRmrSsPU",
+  "caseName": "香港荃威花園空姐衣櫃藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "港龍空姐陳曼儀2013年在荃灣寓所遭前男友莫俊賢扼死藏屍衣櫃；莫潛逃深圳近3年後落網移交，2018年謀殺罪成被判終身監禁，2020年上訴被駁回，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2013-12-04",
+      "datePrecision": "day",
+      "title": "空姐陳曼儀在荃灣寓所遇害",
+      "detail": "26歲港龍航空空姐陳曼儀於2013年12月4日在荃灣寓所遭前男友莫俊賢扼死，遺體被藏在睡房衣櫃內，莫隨後潛逃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "謀殺空姐囚終身 官斥被告毫無悔意不負責任",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180511/bkn-20180511140503373-0511_00822_001.html",
+          "publishedAt": "2018-05-11",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2013-12-08",
+      "datePrecision": "day",
+      "title": "父親在衣櫃發現遺體，警方追緝前男友",
+      "detail": "死者父親在女兒睡房衣櫃內發現遺體，警方以可能涉及兇殺調查，並追查相信已離港的前男友；香港警方其後懸賞30萬港元緝捕莫俊賢。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body of Dragonair air hostess found in wardrobe of Tsuen Wan flat",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/article/1376309/body-dragonair-air-hostess-found-wardrobe-tsuen-wan-flat",
+          "publishedAt": "2013-12-09",
+          "lang": "en"
+        },
+        {
+          "title": "港男殺空姐女友藏屍衣櫃案 廣東落網",
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/201702010211.aspx",
+          "publishedAt": "2017-02-01",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2016-10-29",
+      "datePrecision": "day",
+      "title": "莫俊賢在深圳龍崗落網",
+      "detail": "莫俊賢潛逃內地後在深圳打黑工維生並結識新女友，有人透過舉報熱線通知港警。廣東警方成立專案組，於2016年10月29日在深圳龍崗區橫崗一間美容美髮店將他抓獲，他供認殺害前女友並藏屍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "港男殺空姐女友藏屍衣櫃案 廣東落網",
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/201702010211.aspx",
+          "publishedAt": "2017-02-01",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "莫俊賢潛逃內地3年 女友「大肚」後行蹤敗露",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180508/bkn-20180508174703958-0508_00822_001.html",
+          "publishedAt": "2018-05-08",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-01",
+      "datePrecision": "day",
+      "title": "廣東警方在落馬洲移交疑犯",
+      "detail": "2017年2月1日下午，廣東警方在深港分界線把莫俊賢移交香港警方押解回港，他是2000年以來廣東移交香港的第174名香港籍通緝犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "港男殺空姐女友藏屍衣櫃案 廣東落網",
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/201702010211.aspx",
+          "publishedAt": "2017-02-01",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-08",
+      "datePrecision": "day",
+      "title": "陪審團以6比1裁定謀殺罪成",
+      "detail": "高等法院陪審團以6比1大多數裁定莫俊賢謀殺罪成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "謀殺空姐囚終身 官斥被告毫無悔意不負責任",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180511/bkn-20180511140503373-0511_00822_001.html",
+          "publishedAt": "2018-05-11",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-11",
+      "datePrecision": "day",
+      "title": "依例判處終身監禁",
+      "detail": "法官依例判處莫俊賢謀殺罪終身監禁，直言在被告身上看不到絲毫悔意，形容他是不負責任、只顧自己的人；他另就盜竊及企圖盜竊死者財物被判共9個月，同期執行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "謀殺空姐囚終身 官斥被告毫無悔意不負責任",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180511/bkn-20180511140503373-0511_00822_001.html",
+          "publishedAt": "2018-05-11",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2020-04-22",
+      "datePrecision": "day",
+      "title": "上訴庭駁回定罪上訴",
+      "detail": "莫俊賢以陪審團得知他案發前3個月曾「不當對待」死者、造成不公為由上訴；上訴庭認為原審法官已提醒陪審團不得因此作不利推論，審訊非常公平，駁回上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【衣櫃藏屍】空姐前男友謀殺罪成上訴被駁回",
+          "publisher": "am730",
+          "url": "https://www.am730.com.hk/article/25581",
+          "publishedAt": "2020-04-22",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案發地點為荃灣荃威花園（Allway Gardens）；SCMP只寫Tsuen Wan flat，am730寫荃灣寓所。遺體發現日期以SCMP 2013-12-09 06:30報導推定為12月8日，原文未明寫日期。懸賞30萬港元見於中央社2017-02-01報導，未寫懸賞日期。以中文搜尋「莫俊賢」「空姐 衣櫃 藏屍」2025-04-03影片發布後至2026-12-06的報導，未找到新進展（香港01部分舊文在2025年2月有更新時間戳，但內容為2017年舊聞）。"
+}

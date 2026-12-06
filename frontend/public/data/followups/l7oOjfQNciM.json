@@ -1,0 +1,135 @@
+{
+  "id": "l7oOjfQNciM",
+  "caseName": "紐黑文蔣凱文案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手、前麻省理工學院研究員潘秦軒（Qinxuan Pan）於2024年2月認罪謀殺，同年4月依認罪協議被判處35年徒刑，案件已定讞；影片發布後未見新的司法進展。",
+  "events": [
+    {
+      "date": "2021-02-06",
+      "datePrecision": "day",
+      "title": "耶魯研究生蔣凱文在紐黑文街頭遭槍殺",
+      "detail": "26歲的耶魯大學環境學院研究生、美國陸軍退伍軍人蔣凱文（Kevin Jiang）在康乃狄克州紐黑文市Lawrence街與Nicoll街交叉口附近、自己的車外身中多槍死亡，警方接獲多通911報案後趕到現場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Qinxuan Pan Pleads Guilty to Murder in 2021 Death of Yale Graduate Student",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/DCJ/Press-Room/Press-Releases/02292024Pan",
+          "lang": "en",
+          "publishedAt": "2024-02-29"
+        },
+        {
+          "title": "MIT grad, suspected of killing Yale student, arrested in Alabama",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/mit-grad-suspected-killing-yale-student-arrested-alabama-n1259459",
+          "lang": "en",
+          "publishedAt": "2021-05-14"
+        },
+        {
+          "title": "Former MIT researcher who killed Yale graduate student sentenced to 35 years in prison",
+          "publisher": "Boston.com (AP)",
+          "url": "https://www.boston.com/news/crime/2024/04/23/former-mit-researcher-who-killed-yale-graduate-student-sentenced-to-35-years-in-prison/",
+          "lang": "en",
+          "publishedAt": "2024-04-23"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-27",
+      "datePrecision": "day",
+      "title": "警方對潘秦軒發出謀殺罪逮捕令",
+      "detail": "紐黑文警方宣布已取得逮捕令，以謀殺罪起訴前麻省理工學院研究生潘秦軒；此前他已因在紐黑文持有贓車、在麻州竊車另有通緝。他於2月11日最後一次被目擊與家人在亞特蘭大近郊駕車。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "MIT grad, suspected of killing Yale student, arrested in Alabama",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/mit-grad-suspected-killing-yale-student-arrested-alabama-n1259459",
+          "lang": "en",
+          "publishedAt": "2021-05-14"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-14",
+      "datePrecision": "day",
+      "title": "潘秦軒在阿拉巴馬州落網",
+      "detail": "經過約三個月跨州追緝，美國法警署墨西哥灣岸區域逃犯追緝小組與蒙哥馬利市警方在阿拉巴馬州將潘秦軒逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "MIT grad, suspected of killing Yale student, arrested in Alabama",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/mit-grad-suspected-killing-yale-student-arrested-alabama-n1259459",
+          "lang": "en",
+          "publishedAt": "2021-05-14"
+        },
+        {
+          "title": "Former MIT researcher sentenced to prison in murder of Yale graduate student",
+          "publisher": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/qinxuan-pan-prison-yale-grad-student-murder-kevin-jiang",
+          "lang": "en",
+          "publishedAt": "2024-04-24"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-19",
+      "datePrecision": "day",
+      "title": "潘秦軒被引渡回康乃狄克州",
+      "detail": "美國法警將潘秦軒由阿拉巴馬州押解回紐黑文，準備出庭面對謀殺指控。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Qinxuan Pan Extradited To Connecticut To Face Charges In Murder Of Kevin Jiang, Yale Grad Student With Chicago Ties",
+          "publisher": "CBS Chicago",
+          "url": "https://cbsnews.com/chicago/news/quinxuan-pan-extradited-connecticut-murder-kevin-jiang-yale-student-chicago",
+          "lang": "en",
+          "publishedAt": "2021-05-20"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "datePrecision": "day",
+      "title": "潘秦軒認罪謀殺",
+      "detail": "潘秦軒在紐黑文高等法院Gerald L. Harmon法官面前承認謀殺罪，認罪協議約定總刑期35年，案件因此不經陪審團審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Qinxuan Pan Pleads Guilty to Murder in 2021 Death of Yale Graduate Student",
+          "publisher": "Connecticut Division of Criminal Justice",
+          "url": "https://portal.ct.gov/DCJ/Press-Room/Press-Releases/02292024Pan",
+          "lang": "en",
+          "publishedAt": "2024-02-29"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-23",
+      "datePrecision": "day",
+      "title": "依認罪協議被判35年徒刑",
+      "detail": "法官依認罪協議判處潘秦軒35年徒刑。他在庭上道歉並表示接受刑罰。報導指出，行兇動機始終未完全釐清；蔣凱文的未婚妻曾在麻省理工學院與潘相識，她向警方表示兩人只是朋友。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former MIT researcher who killed Yale graduate student sentenced to 35 years in prison",
+          "publisher": "Boston.com (AP)",
+          "url": "https://www.boston.com/news/crime/2024/04/23/former-mit-researcher-who-killed-yale-graduate-student-sentenced-to-35-years-in-prison/",
+          "lang": "en",
+          "publishedAt": "2024-04-23"
+        },
+        {
+          "title": "Former MIT researcher sentenced to prison in murder of Yale graduate student",
+          "publisher": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/qinxuan-pan-prison-yale-grad-student-murder-kevin-jiang",
+          "lang": "en",
+          "publishedAt": "2024-04-24"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介（紐黑文、耶魯、看似交通事故的精心謀殺）與Kevin Jiang案吻合。CT DCJ新聞稿稱原定2024-04-25宣判，但AP/Boston.com與CBS報導實際宣判日為2024-04-23（週二），採後者。Yale Daily News宣判報導因429未能開啟，未引用。以英文與中文搜尋2025-11-21影片發布後的進展（上訴、民事訴訟等），未找到任何可靠報導。未婚妻姓名雖見於報導，為隱私考量未寫入。"
+}

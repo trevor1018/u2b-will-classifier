@@ -1,0 +1,137 @@
+{
+  "id": "AyuwTh6qceU",
+  "caseName": "秀茂坪童黨燒屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1997年秀茂坪邨少年陸志偉被童黨虐殺焚屍案，1999年六名少年謀殺罪成被判終身監禁，2001年上訴庭維持終身監禁但下調最低刑期；影片發布後未找到可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1997-05-14",
+      "datePrecision": "day",
+      "title": "中三學生陸志偉在秀茂坪單位被虐打致死",
+      "detail": "中三學生陸志偉因勸一名常被童黨欺凌、智力較遲緩的成年男子報警，被視為「出賣」。1997年5月14日晚上9時10分他被誘到該男子位於秀茂坪邨的單位，遭十多名少年以水喉鐵、木棍、皮帶、摺凳等輪番虐打近三小時，約午夜死亡；屍體其後被潑硫酸、焚燒並棄置於垃圾桶，最終只尋回少量骨骼碎片。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gang tortured teenager to death, jury told",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/254673/gang-tortured-teenager-death-jury-told",
+          "publishedAt": "1998-09-10",
+          "lang": "en"
+        },
+        {
+          "title": "Six teens face life terms for torture killing",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/270630/six-teens-face-life-terms-torture-killing",
+          "publishedAt": "1999-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-05-18",
+      "datePrecision": "day",
+      "title": "八名少年被控謀殺，警方搜索打鼓嶺堆填區",
+      "detail": "案件在警方向那名被欺凌的成年男子查問後才曝光。八名15至17歲少年（包括兩名少女）被控謀殺，翌日在觀塘法院提堂，另有三人被扣查；警方到打鼓嶺堆填區搜尋陸志偉遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Eight teenagers to face court on murder count",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/196582/eight-teenagers-face-court-murder-count",
+          "publishedAt": "1997-05-19",
+          "lang": "en"
+        },
+        {
+          "title": "Youth no bar to life in jail, court rules",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/362984/youth-no-bar-life-jail-court-rules",
+          "publishedAt": "2001-11-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-06-04",
+      "datePrecision": "day",
+      "title": "一名被告承認誤殺及阻止合法埋葬屍體",
+      "detail": "14名被告之一在原訟法庭否認謀殺，但承認較輕的誤殺罪及阻止合法埋葬屍體罪，控方接納其認罪，他其後成為控方重要證人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Boy's body burned after torture killing",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/243423/boys-body-burned-after-torture-killing",
+          "publishedAt": "1998-06-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1998-09-09",
+      "datePrecision": "day",
+      "title": "13名少年在原訟法庭受審",
+      "detail": "十男三女共13名少年在原訟法庭就謀殺陸志偉受審，全部否認控罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gang tortured teenager to death, jury told",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/254673/gang-tortured-teenager-death-jury-told",
+          "publishedAt": "1998-09-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-01-27",
+      "datePrecision": "day",
+      "title": "陪審團裁定六人謀殺罪成",
+      "detail": "陪審團裁定13名被告中六人謀殺罪成，一人誤殺罪成，其餘被裁定有意圖傷人或襲擊致造成身體傷害罪成；其中三人另被裁定非法處理屍體罪成。由於沒有屍體作法醫證據，控方在無屍情況下證明謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Six teens face life terms for torture killing",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/270630/six-teens-face-life-terms-torture-killing",
+          "publishedAt": "1999-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-01-30",
+      "datePrecision": "day",
+      "title": "六人被判終身監禁",
+      "detail": "原訟法庭法官 Michael Wong Kin-chow 判處六名謀殺罪成的少年終身監禁，形容案件「恐怖、殘忍、兇狠」，並呼籲家長、教育當局正視青少年暴力問題；另有兩人待索取教導所報告，五人當庭獲釋，認罪的控方證人因誤殺被判監七年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Six get life for torture-murder",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/270931/six-get-life-torture-murder",
+          "publishedAt": "1999-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-11-13",
+      "datePrecision": "day",
+      "title": "上訴庭維持終身監禁但下調最低刑期",
+      "detail": "上訴庭法官 Frank Stock 裁定，未滿18歲的罪犯並非只有在被視為危害公眾時才可判終身監禁，維持上訴人的終身監禁判決，但認為原審訂下的最低刑期明顯過重而予以下調。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Youth no bar to life in jail, court rules",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/362984/youth-no-bar-life-jail-court-rules",
+          "publishedAt": "2001-11-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依隱私規則，被告（案發時均為少年，部分已刑滿或可能已獲釋）、當庭獲釋者及被欺凌的成年男子一律不具名；死者陸志偉之名為主流媒體廣泛報導。來源分歧：死者年齡 SCMP 多篇稱15歲、SCMP 1998-06-05 及維基百科稱16歲。SCMP 1999-01-31 稱六人「jailed for life」，但同文又寫部分人「will serve 26/23 years」，應指建議最低刑期，時間軸未寫具體年數。維基百科稱2001年上訴後其中一人謀殺罪改為嚴重傷人、刑期改為7年，但該資料所引 HKLII 判詞網站無法以自動方式開啟，故未列入。網上流傳各被告出獄近況（有線寬頻2022年報導亦屬「網傳」），無可靠來源，未採用。影片發布（2025-08-22）後以中英文搜尋2025-2026年報導（釋放、刑期覆核等），未找到可靠新進展。"
+}

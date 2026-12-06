@@ -1,0 +1,152 @@
+{
+  "id": "oafxj5-1CcY",
+  "caseName": "BTK殺手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "BTK殺手丹尼斯・雷德（Dennis Rader）2005年認罪並被判10個連續無期徒刑，仍在堪薩斯州監獄服刑；影片後主要進展為2025年10月Netflix推出由其女兒視角拍攝的紀錄片，未見新的起訴。",
+  "events": [
+    {
+      "date": "1974-01-15",
+      "datePrecision": "day",
+      "title": "奧特羅一家四口遇害，BTK犯行開始",
+      "detail": "1974年1月15日，雷德在堪薩斯州威奇托殺害約瑟夫、茱莉亞、喬伊與約瑟芬・奧特羅一家四口，揭開長達十多年的連續殺人。其後被害人包括凱瑟琳・布萊特、雪莉・雷爾福德、南西・福克斯、瑪琳・赫奇、薇琪・韋格勒與桃樂絲・戴維斯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "On This Day: Dennis Rader arrested 20 years ago, Feb. 25, 2005",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2025/02/25/this-day-dennis-rader-arrested-20-years-ago-feb-25-2005/",
+          "publishedAt": "2025-02-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1991-02-01",
+      "datePrecision": "day",
+      "title": "最後一名被害人桃樂絲・戴維斯遺體被發現",
+      "detail": "1991年2月1日發現桃樂絲・戴維斯遺體，她是已知最後一名被害人；BTK案此後長期成為懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "On This Day: Dennis Rader arrested 20 years ago, Feb. 25, 2005",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2025/02/25/this-day-dennis-rader-arrested-20-years-ago-feb-25-2005/",
+          "publishedAt": "2025-02-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-02-25",
+      "datePrecision": "day",
+      "title": "磁碟片線索曝光，雷德於帕克城被捕",
+      "detail": "雷德重新與媒體、警方通信後，他寄出的一張磁碟片含有可追查的資訊，被追溯到他擔任要職的路德教會。威奇托警方於2005年2月25日在帕克城住家附近將他逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "On This Day: Dennis Rader arrested 20 years ago, Feb. 25, 2005",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2025/02/25/this-day-dennis-rader-arrested-20-years-ago-feb-25-2005/",
+          "publishedAt": "2025-02-25",
+          "lang": "en"
+        },
+        {
+          "title": "'My Father: The BTK Killer' Profiles a Serial Killer's Child",
+          "publisher": "TIME",
+          "url": "https://time.com/7324041/my-father-btk-killer-netflix-documentary/",
+          "publishedAt": "2025-10-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-06-27",
+      "datePrecision": "day",
+      "title": "雷德對10起謀殺認罪",
+      "detail": "2005年6月27日，雷德就威奇托地區10起謀殺案認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "On This Day: Dennis Rader pleads guilty to 'BTK' slayings",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/2026/06/27/On-This-Day-Dennis-Rader-pleads-guilty-to-BTK-slayings/9341782526818/",
+          "publishedAt": "2026-06-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-08-18",
+      "datePrecision": "day",
+      "title": "被判10個連續無期徒刑",
+      "detail": "塞奇威克郡法官判處雷德10個連續無期徒刑，每起謀殺各一。由於犯案時堪薩斯州尚無死刑，他至少須服刑175年才有假釋資格，等同終身不得出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Today marks 20 years since ‘BTK’ serial killer sentenced to life in prison",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2025/08/19/today-marks-20-years-since-btk-sentenced-life-prison/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08",
+      "datePrecision": "month",
+      "title": "奧克拉荷馬警長稱雷德為1976年少女失蹤案「首要嫌疑人」",
+      "detail": "奧克拉荷馬州奧塞奇郡警長辦公室搜索雷德在帕克城的舊居後，宣布雷德是1976年波哈斯卡16歲少女辛西婭・金尼失蹤案等懸案的「首要嫌疑人」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sheriff says BTK Killer considered 'prime' suspect in 1976 disappearance of Oklahoma teen",
+          "publisher": "KMBC",
+          "url": "https://www.kmbc.com/article/sheriff-says-btk-killer-considered-prime-suspect-in-disappearance-of-oklahoma-teen/44892978",
+          "publishedAt": "2023-08-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-11",
+      "datePrecision": "day",
+      "title": "地區檢察官稱證據不足，不起訴雷德",
+      "detail": "奧塞奇與波尼郡地區檢察官費雪表示證據不足以就金尼案起訴雷德，並不認為他是嫌疑人，另有一名已死亡的人可能與案件有關；他請求奧克拉荷馬州調查局正式調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Oklahoma DA: BTK not a suspect in teen’s 1976 disappearance, but a dead man might be",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2023/09/11/oklahoma-district-attorney-responds-claims-linking-cold-cases-btk/",
+          "publishedAt": "2023-09-11",
+          "lang": "en"
+        },
+        {
+          "title": "DA says there's insufficient evidence to charge BTK killer in 1976 disappearance of Oklahoma girl",
+          "publisher": "KOCO",
+          "url": "https://www.koco.com/article/oklahoma-btk-killer-dennis-rader-insufficient-evidence-cynthia-kinney-disappearance/45084473",
+          "publishedAt": "2023-09-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-10",
+      "datePrecision": "day",
+      "title": "Netflix推出紀錄片《My Father, the BTK Killer》",
+      "detail": "Netflix於2025年10月10日上架以雷德女兒克莉・羅森（Kerri Rawson）視角講述的紀錄片。報導指出，雷德至今沒有被追加任何謀殺起訴；羅森持續與執法單位合作，調查父親是否涉及其他命案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'My Father: The BTK Killer' Profiles a Serial Killer's Child",
+          "publisher": "TIME",
+          "url": "https://time.com/7324041/my-father-btk-killer-netflix-documentary/",
+          "publishedAt": "2025-10-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "KWCH 2025-02-25報導稱雷德2023年被列為奧克拉荷馬與密蘇里懸案的首要嫌疑人，「當局後來認定雷德不是嫌疑人、嫌疑人已死亡」，此說法與KWCH 2023-09-11檢察官發言一致，但奧塞奇郡警長立場不同，兩方說法有衝突。2024年5月警長稱在雷德的填字遊戲中找到金尼姓名的報導（Guardian、KSN）無法開啟，故未採用。2025-08-18判刑20週年報導僅為回顧，無新資訊，未列為後續事件。2026年有關其女兒的家事法庭新聞屬與本案無關的親屬私事，依隱私規則不納入。未找到2025-05影片後關於金尼案或其他懸案的新起訴或新證據報導。"
+}

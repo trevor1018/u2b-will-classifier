@@ -1,0 +1,105 @@
+{
+  "id": "aJNLidYG_e0",
+  "caseName": "香港荃灣弒母殺妹案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2010年荃灣享和街案的15歲兇手於2012年被判無限期醫院令；據2024年底媒體引述消息，他經多年治療後病情好轉，已獲准由小欖精神病治療中心轉往青山醫院監管。影片發布後未見可靠的新報導。",
+  "events": [
+    {
+      "date": "2010-07-22",
+      "datePrecision": "day",
+      "title": "15歲少年在荃灣寓所殺害母親與妹妹",
+      "detail": "2010年7月21日深夜至22日凌晨，一名15歲少年在荃灣享和街安豐大廈的家中殺害母親與正放暑假的妹妹，之後曾在街上試圖襲擊途人未遂。他於22日凌晨約3時半報警自首，在荃灣海濱公園被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "劉青雲《爸爸》藍本「荃灣享和街弒母殺妹案」 15歲少年 「殺人救地球」 案中人現況如何?",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3401501/%E5%8A%89%E9%9D%92%E9%9B%B2%E7%88%B8%E7%88%B8%E8%97%8D%E6%9C%AC%E8%8D%83%E7%81%A3%E4%BA%AB%E5%92%8C%E8%A1%97%E5%BC%92%E6%AF%8D%E6%AE%BA%E5%A6%B9%E6%A1%88-15%E6%AD%B2%E5%B0%91%E5%B9%B4-%E6%AE%BA%E4%BA%BA%E6%95%91%E5%9C%B0%E7%90%83-%E6%A1%88%E4%B8%AD%E4%BA%BA%E7%8F%BE%E6%B3%81%E5%A6%82%E4%BD%95",
+          "lang": "zh-Hant",
+          "publishedAt": "2024-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-24",
+      "datePrecision": "day",
+      "title": "少年首次提堂，被控兩項謀殺罪",
+      "detail": "少年於荃灣裁判法院（少年法庭）首次應訊，被控兩項謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "劉青雲《爸爸》藍本「荃灣享和街弒母殺妹案」 15歲少年 「殺人救地球」 案中人現況如何?",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3401501/%E5%8A%89%E9%9D%92%E9%9B%B2%E7%88%B8%E7%88%B8%E8%97%8D%E6%9C%AC%E8%8D%83%E7%81%A3%E4%BA%AB%E5%92%8C%E8%A1%97%E5%BC%92%E6%AF%8D%E6%AE%BA%E5%A6%B9%E6%A1%88-15%E6%AD%B2%E5%B0%91%E5%B9%B4-%E6%AE%BA%E4%BA%BA%E6%95%91%E5%9C%B0%E7%90%83-%E6%A1%88%E4%B8%AD%E4%BA%BA%E7%8F%BE%E6%B3%81%E5%A6%82%E4%BD%95",
+          "lang": "zh-Hant",
+          "publishedAt": "2024-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2012-02-01",
+      "datePrecision": "day",
+      "title": "承認兩項誤殺罪，判無限期醫院令",
+      "detail": "案件在高等法院原訟法庭審理。被告否認謀殺，但以減責神志失常為由承認兩項誤殺罪，控方接納。四份精神科報告一致認為他行兇時患有思覺失調（精神分裂），法官判處無限期醫院令，送往小欖精神病治療中心。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Teen killed his mother, sister to 'save planet'",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/991475/teen-killed-his-mother-sister-save-planet",
+          "lang": "en",
+          "publishedAt": "2012-02-02"
+        },
+        {
+          "title": "劉青雲《爸爸》藍本「荃灣享和街弒母殺妹案」 15歲少年 「殺人救地球」 案中人現況如何?",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3401501/%E5%8A%89%E9%9D%92%E9%9B%B2%E7%88%B8%E7%88%B8%E8%97%8D%E6%9C%AC%E8%8D%83%E7%81%A3%E4%BA%AB%E5%92%8C%E8%A1%97%E5%BC%92%E6%AF%8D%E6%AE%BA%E5%A6%B9%E6%A1%88-15%E6%AD%B2%E5%B0%91%E5%B9%B4-%E6%AE%BA%E4%BA%BA%E6%95%91%E5%9C%B0%E7%90%83-%E6%A1%88%E4%B8%AD%E4%BA%BA%E7%8F%BE%E6%B3%81%E5%A6%82%E4%BD%95",
+          "lang": "zh-Hant",
+          "publishedAt": "2024-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-05",
+      "datePrecision": "day",
+      "title": "以本案為藍本的電影《爸爸》在香港上映",
+      "detail": "翁子光編導、劉青雲與谷祖琳主演的電影《爸爸》以本案為藍本，曾任香港亞洲電影節閉幕片並入圍東京國際電影節主競賽，2024年12月5日在香港上映。導演表示資料搜集時認識了案中父親，並獲對方支持拍攝。同期報導引述消息指，兇手經多年治療後病情好轉，已獲准由小欖轉往青山醫院監管（未註明日期）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "劉青雲《爸爸》藍本「荃灣享和街弒母殺妹案」 15歲少年 「殺人救地球」 案中人現況如何?",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3401501/%E5%8A%89%E9%9D%92%E9%9B%B2%E7%88%B8%E7%88%B8%E8%97%8D%E6%9C%AC%E8%8D%83%E7%81%A3%E4%BA%AB%E5%92%8C%E8%A1%97%E5%BC%92%E6%AF%8D%E6%AE%BA%E5%A6%B9%E6%A1%88-15%E6%AD%B2%E5%B0%91%E5%B9%B4-%E6%AE%BA%E4%BA%BA%E6%95%91%E5%9C%B0%E7%90%83-%E6%A1%88%E4%B8%AD%E4%BA%BA%E7%8F%BE%E6%B3%81%E5%A6%82%E4%BD%95",
+          "lang": "zh-Hant",
+          "publishedAt": "2024-12-06"
+        },
+        {
+          "title": "爸爸︱劇情原型人物近況曝光　翁子光曾訪問當事人父親獲支持拍攝",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/電影/1083368/爸爸-劇情原型人物近況曝光-翁子光曾訪問當事人父親獲支持拍攝",
+          "lang": "zh-Hant",
+          "publishedAt": "2024-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-27",
+      "datePrecision": "day",
+      "title": "劉青雲憑《爸爸》奪金像獎影帝",
+      "detail": "第43屆香港電影金像獎上，劉青雲憑《爸爸》第四度奪得最佳男主角，並在台上感謝2010年荃灣享和街案中的父親。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "金像獎2025｜劉青雲憑《爸爸》第四度封最佳男主角 拍《大時代》與老婆郭藹明結緣 報TVB藝訓班險失入學資格",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/realtime-entertainment/3430806/%E9%87%91%E5%83%8F%E7%8D%8E2025%E5%8A%89%E9%9D%92%E9%9B%B2%E6%86%91%E7%88%B8%E7%88%B8%E7%AC%AC%E5%9B%9B%E5%BA%A6%E5%B0%81%E6%9C%80%E4%BD%B3%E7%94%B7%E4%B8%BB%E8%A7%92-%E6%8B%8D%E5%A4%A7%E6%99%82%E4%BB%A3%E8%88%87%E8%80%81%E5%A9%86%E9%83%AD%E8%97%B9%E6%98%8E%E7%B5%90%E7%B7%A3-%E5%A0%B1TVB%E8%97%9D%E8%A8%93%E7%8F%AD%E9%9A%AA%E5%A4%B1%E5%85%A5%E5%AD%B8%E8%B3%87%E6%A0%BC",
+          "lang": "zh-Hant",
+          "publishedAt": "2025-04-27"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題稱《爸爸》原型為「荃灣弒母殺妹案」，即2010年7月荃灣享和街案；案件清單中的crimeYear 1982有誤。兇手當時未成年，雖然SCMP與星島曾刊出其姓名，此處仍只以身分描述，也不寫父親姓名。年齡說法：星島寫犯案時15歲；SCMP於2012年判刑時稱他16歲，並寫母親40歲、妹妹12歲。轉往青山醫院一事只有媒體引述「可靠消息」，沒有日期，因此只寫進currentStatus與2024年事件內文。已以中英文搜尋2025年8月7日影片發布後的新消息（醫院令覆核、出院等），沒有找到可靠報導。"
+}

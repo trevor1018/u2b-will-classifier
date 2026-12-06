@@ -1,0 +1,112 @@
+{
+  "id": "J67tP-MKsJ0",
+  "caseName": "杜塞爾多夫怪物",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「杜塞爾多夫吸血鬼」彼得·屈爾滕（Peter Kürten）1931年在科隆被斬首處決；2023年偵查法官的案卷在杜塞爾多夫重新出現並移交北威州檔案館，影片發布後未見新的實質進展。",
+  "events": [
+    {
+      "date": "1929",
+      "datePrecision": "year",
+      "title": "杜塞爾多夫連續殺人案爆發",
+      "detail": "屈爾滕在1929年至1930年間於杜塞爾多夫犯下其9起謀殺中的8起，另有多起殺人未遂，常伴隨性犯罪；因曾喝被害人的血，被媒體稱為「杜塞爾多夫吸血鬼」。案件震驚威瑪共和國，也啟發了弗里茨·朗的電影《M》。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Übergabe der \"Handakte\" Peter Kürten an das Landesarchiv",
+          "publisher": "Landeshauptstadt Düsseldorf",
+          "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/uebergabe-der-handakte-peter-kuerten-an-das-landesarchiv-1",
+          "publishedAt": "2023-04-12",
+          "lang": "de"
+        },
+        {
+          "title": "Das Ende des \"Vampirs von Düsseldorf\"",
+          "publisher": "n-tv",
+          "url": "https://www.n-tv.de/panorama/Das-Ende-des-Vampirs-von-Duesseldorf-article22648212.html",
+          "publishedAt": "2021-07-02",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1930-05-24",
+      "datePrecision": "day",
+      "title": "倖存者的信被誤投到警方，屈爾滕被捕",
+      "detail": "一名逃過一劫的女性在寫給朋友的信中描述遇襲經過，信被誤投而落入警方手中，刑警隨即鎖定時年46歲、失業的鑄鐵工屈爾滕。他的妻子透露與丈夫約在杜塞爾多夫羅胡斯教堂見面，屈爾滕在當地被捕並認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vor 90 Jahren - Der Serienmörder Peter Kürten wird verhaftet",
+          "publisher": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/vor-90-jahren-der-serienmoerder-peter-kuerten-wird-verhaftet-100.html",
+          "publishedAt": "2020-05-24",
+          "lang": "de"
+        },
+        {
+          "title": "Das Ende des \"Vampirs von Düsseldorf\"",
+          "publisher": "n-tv",
+          "url": "https://www.n-tv.de/panorama/Das-Ende-des-Vampirs-von-Duesseldorf-article22648212.html",
+          "publishedAt": "2021-07-02",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1931-04-22",
+      "datePrecision": "day",
+      "title": "判處死刑",
+      "detail": "屈爾滕在精神病院接受8週鑑定，被認定有虐待傾向但無精神病、具完全責任能力。審判後於1931年4月22日被判死刑，特赦請求遭駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vor 90 Jahren - Der Serienmörder Peter Kürten wird verhaftet",
+          "publisher": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/vor-90-jahren-der-serienmoerder-peter-kuerten-wird-verhaftet-100.html",
+          "publishedAt": "2020-05-24",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1931-07-02",
+      "datePrecision": "day",
+      "title": "在科隆克林格爾皮茨監獄被斬首",
+      "detail": "1931年7月2日清晨，屈爾滕在科隆克林格爾皮茨監獄以斷頭台處決。他的頭部後來被製成標本，二戰後輾轉運到美國，目前在威斯康辛州的「Ripley's Believe It or Not」展館展出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vor 90 Jahren - Der Serienmörder Peter Kürten wird verhaftet",
+          "publisher": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/vor-90-jahren-der-serienmoerder-peter-kuerten-wird-verhaftet-100.html",
+          "publishedAt": "2020-05-24",
+          "lang": "de"
+        },
+        {
+          "title": "Peter Kürten war der \"Vampir von Düsseldorf\"",
+          "publisher": "Rheinische Post",
+          "url": "https://rp-online.de/nrw/staedte/duesseldorf/peter-kuerten-war-der-vampir-von-duesseldorf_aid-25189255",
+          "publishedAt": "2018-08-19",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-12",
+      "datePrecision": "day",
+      "title": "偵查法官的「案卷」重現並移交州檔案館",
+      "detail": "當年偵查法官卡爾·赫特爾整理的案卷（含屈爾滕在羈押與鑑定期間寫的多封信、鑑定報告、訊問摘要與剪報等）輾轉進入杜塞爾多夫市檔案館，市府於2023年4月12日將其移交北萊茵-西發利亞州檔案館萊茵蘭分館。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Übergabe der \"Handakte\" Peter Kürten an das Landesarchiv",
+          "publisher": "Landeshauptstadt Düsseldorf",
+          "url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/uebergabe-der-handakte-peter-kuerten-an-das-landesarchiv-1",
+          "publishedAt": "2023-04-12",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片描述（19世紀末德國、外表整潔有禮的連環殺手，從小犯罪）與 cases.json 的 crimeYear 1870 不符，但「杜塞爾多夫怪物」即 Peter Kürten（1883–1931），描述中的童年犯罪、外表等特徵皆吻合，故據此建檔。被害人數：杜塞爾多夫市府寫9起謀殺（1929/30年8起），n-tv 寫至少9人、另約40起未遂。逮捕時協助破案的倖存女性在德國媒體中具名，正文僅以角色描述。以德文 Google News 搜尋2025年7月影片發布後的報導，只有 geo.de（2025-12，無法開啟）回顧專文及 RTL+ 節目等，沒有新事實，故 noFollowupFound 為 true。"
+}

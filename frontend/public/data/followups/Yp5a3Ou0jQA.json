@@ -1,0 +1,144 @@
+{
+  "id": "Yp5a3Ou0jQA",
+  "caseName": "多倫多男同殺手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "布魯斯．麥克阿瑟（Bruce McArthur）2019年承認八項一級謀殺罪，被判終身監禁、25年內不得假釋（約91歲才可申請）；2026年4月多倫多警方公布《Missing and Missed》改革建議已落實98項，但LGBTQ+社群認為信任仍未恢復。",
+  "events": [
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "2010至2017年間八名男子遇害",
+      "detail": "麥克阿瑟在2010至2017年間殺害八名與多倫多 Church-Wellesley 同志村有關的男子：Selim Esen、Andrew Kinsman、Majeed Kayhan、Dean Lisowick、Soroush Mahmudi、Skandaraj Navaratnam、Abdulbasir Faizi 及 Kirushnakumar Kanagaratnam，多數是來自南亞或中東的移民或難民。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial killer Bruce McArthur receives life sentence, no parole eligibility for 25 years",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4937703/bruce-mcarthur-sentence-parole",
+          "lang": "en",
+          "publishedAt": "2019-02-08"
+        },
+        {
+          "title": "Police tout progress on reform after Bruce McArthur case, but LGBTQ+ groups say distrust persists",
+          "publisher": "TorontoToday（轉載於 Sudbury.com）",
+          "url": "https://www.sudbury.com/beyond-local/toronto-police-progress-reform-missing-persons-lgbtq-groups-distrust-persist-12197328",
+          "lang": "en",
+          "publishedAt": "2026-04-28"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-18",
+      "datePrecision": "day",
+      "title": "66歲園藝師麥克阿瑟被捕",
+      "detail": "多倫多警方在其住所逮捕66歲自營園藝師麥克阿瑟，初步以涉嫌殺害 Andrew Kinsman 與 Selim Esen 兩項一級謀殺罪起訴，其後罪名增至八項。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspected serial killer charged in deaths of 2 missing men from Church-Wellesley Village",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/3973048/arrest-missing-men-toronto-village/",
+          "lang": "en",
+          "publishedAt": "2018-01-18"
+        },
+        {
+          "title": "Serial killer Bruce McArthur receives life sentence, no parole eligibility for 25 years",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4937703/bruce-mcarthur-sentence-parole",
+          "lang": "en",
+          "publishedAt": "2019-02-08"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-29",
+      "datePrecision": "day",
+      "title": "當庭承認八項一級謀殺罪",
+      "detail": "麥克阿瑟原定隔年受審，卻在多倫多法院就全部八項一級謀殺罪認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bruce McArthur pleads guilty to 8 counts of murder",
+          "publisher": "CTV News",
+          "url": "https://www.ctvnews.ca/canada/bruce-mcarthur-pleads-guilty-to-8-counts-of-murder-1.4273320",
+          "lang": "en",
+          "publishedAt": "2019-01-29"
+        },
+        {
+          "title": "Review of Toronto police missing persons cases will include crimes of serial killer Bruce McArthur",
+          "publisher": "Global News（The Canadian Press）",
+          "url": "https://globalnews.ca/news/5100522/toronto-police-missing-persons-review-bruce-mcarthur",
+          "lang": "en",
+          "publishedAt": "2019-03-26"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-08",
+      "datePrecision": "day",
+      "title": "判處終身監禁，25年內不得假釋",
+      "detail": "法官 John McMahon 就八項罪名各判終身監禁並同期執行，25年內不得申請假釋，即約91歲才可申請；檢方原求處50年不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial killer Bruce McArthur receives life sentence, no parole eligibility for 25 years",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4937703/bruce-mcarthur-sentence-parole",
+          "lang": "en",
+          "publishedAt": "2019-02-08"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-26",
+      "datePrecision": "day",
+      "title": "失蹤人口調查獨立審查納入此案",
+      "detail": "多倫多警察服務委員會一致通過擴大由前上訴法院法官 Gloria Epstein 主持的失蹤人口調查獨立審查範圍，納入麥克阿瑟案，檢視是否存在系統性偏見或歧視。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Review of Toronto police missing persons cases will include crimes of serial killer Bruce McArthur",
+          "publisher": "Global News（The Canadian Press）",
+          "url": "https://globalnews.ca/news/5100522/toronto-police-missing-persons-review-bruce-mcarthur",
+          "lang": "en",
+          "publishedAt": "2019-03-26"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-13",
+      "datePrecision": "day",
+      "title": "《Missing and Missed》報告指警方系統性失誤",
+      "detail": "Epstein 發表四冊、1,109頁的報告，提出151項建議；報告指警方錯失多次逮捕機會，失蹤案常未獲應有重視，部分警員對LGBTQ社群存有刻板印象，前警察總長2017年12月稱無連環殺手證據的說法「不準確且具誤導性」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Damning Toronto police missing persons review finds systemic discrimination factored into investigations",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/7754689/toronto-police-missing-persons-investigations-review-report",
+          "lang": "en",
+          "publishedAt": "2021-04-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "datePrecision": "day",
+      "title": "警方公布改革五週年進度，社群仍不信任",
+      "detail": "多倫多警方發布《Missing and Missed》五週年更新，稱已落實98項建議（約63%），包括社區對話圈與報案指南等；ASAAP、The 519 及省議員 Kristyn Wong-Tam 等批評進度不足，涉及弱勢群體的建議仍未落實。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Police tout progress on reform after Bruce McArthur case, but LGBTQ+ groups say distrust persists",
+          "publisher": "TorontoToday（轉載於 Sudbury.com）",
+          "url": "https://www.sudbury.com/beyond-local/toronto-police-progress-reform-missing-persons-lgbtq-groups-distrust-persist-12197328",
+          "lang": "en",
+          "publishedAt": "2026-04-28"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（多倫多男同殺手、2010年、連環殺人）比對即為Bruce McArthur案。影片發布2025-09-25後的唯一實質進展為2026-04-14多倫多警方五週年進度更新；TPS新聞稿（tps.ca/media-centre/news-releases/65672）因Cloudflare無法開啟，故改引TorontoToday報導（Sudbury.com轉載，以curl開啟核對，datePublished 2026-04-28）。建議總數有出入：報告原文與Global News為151項，TorontoToday同文中寫155項亦寫151項。另據搜尋摘要，TPS頁面稱截至2025年底已落實95項，未能開啟故未引用。未找到麥克阿瑟本人2025年後的任何新消息（假釋最早約2043年）。CBC、Washington Post、SCMP、Globe and Mail 皆無法開啟，未引用。"
+}

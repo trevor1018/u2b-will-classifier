@@ -1,0 +1,239 @@
+{
+  "id": "TFB3CRW_gYQ",
+  "caseName": "姬路监禁杀人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "姬路監禁殺害事件中，實行役上村隆的死刑已於2023年7月最高法院駁回上訴後確定、尚未執行；指示役的前柏青哥店經營者則被判無期徒刑確定。三名死者中兩人遺體至今未尋獲，影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2009-04",
+      "datePrecision": "month",
+      "title": "廣告公司前社長被帶到姬路關進鐵籠",
+      "detail": "依大阪高院判決認定，與指示役有金錢糾紛的廣告公司前社長於2009年4月被帶到姬路市的公寓，在室內特製的鐵管籠中遭監禁約1年2個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和元年(う)第585号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和3年5月19日 大阪高等裁判所判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90401.pdf",
+          "lang": "ja",
+          "publishedAt": "2021-05-19"
+        },
+        {
+          "title": "令和3年(あ)第855号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和5年7月3日 最高裁判所第二小法廷判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92403.pdf",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2010-04",
+      "datePrecision": "month",
+      "title": "無業男子在姬路遭綁架監禁致死",
+      "detail": "2010年4月，一名無業男子在姬路市遭綁架並被捆綁監禁於車內，最終窒息死亡；法院認定指示役懷疑此人涉及其父親之死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "令和3年(あ)第855号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和5年7月3日 最高裁判所第二小法廷判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92403.pdf",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2010-06",
+      "datePrecision": "month",
+      "title": "遭監禁的前社長被帶走後遭槍殺",
+      "detail": "判決認定前社長於2010年6月13日被蒙眼戴手銬帶離監禁處，其後在兵庫縣內或周邊遭實行役以手槍射殺，遺體被焚燒處理，至今未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "令和元年(う)第585号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和3年5月19日 大阪高等裁判所判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90401.pdf",
+          "lang": "ja",
+          "publishedAt": "2021-05-19"
+        },
+        {
+          "title": "令和3年(あ)第855号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和5年7月3日 最高裁判所第二小法廷判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92403.pdf",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2011-02",
+      "datePrecision": "month",
+      "title": "前暴力團成員在姬路遭勒斃",
+      "detail": "曾因指示役父親之死而服刑的前暴力團成員，先前遭綁架後一度脫逃，2011年2月在姬路市再度遭襲並被勒頸窒息死亡；三名死者中有兩人遺體始終未被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "『遺体なき殺人』実行犯の男 最高裁、上告棄却「3人殺害の結果、誠に重大」死刑確定へ",
+          "publisher": "ラジオ関西（ラジトピ）",
+          "url": "https://jocr.jp/raditopi/2023/07/03/514523/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "令和3年(あ)第855号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和5年7月3日 最高裁判所第二小法廷判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92403.pdf",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2018-11-08",
+      "datePrecision": "day",
+      "title": "指示役一審判無期徒刑、創裁判員審理最長紀錄",
+      "detail": "神戶地院姬路支部判處指示役的前柏青哥店經營者無期徒刑（檢方求處死刑），並對其中一起殺人罪判無罪；實際審理期間207天，為當時裁判員審判最長紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "裁判員裁判、審理最長207日　殺人などで男に無期判決 週4で公判・評議、負担に",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKZO37559320Z01C18A1CC1000/",
+          "lang": "ja",
+          "publishedAt": "2018-11-09"
+        },
+        {
+          "title": "平成31年(う)第159号 逮捕監禁致傷、生命身体加害略取、逮捕監禁、殺人、逮捕監禁致死被告事件 令和3年1月28日 大阪高等裁判所第1刑事部判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90092.pdf",
+          "lang": "ja",
+          "publishedAt": "2021-01-28"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "實行役上村隆一審被判死刑",
+      "detail": "神戶地院姬路支部裁判員審判依求刑判處實行役上村隆死刑，認定他是實行者中的核心人物，並對指示役被判無罪的前社長殺害案判其有罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "『遺体なき殺人』実行犯の男 最高裁、上告棄却「3人殺害の結果、誠に重大」死刑確定へ",
+          "publisher": "ラジオ関西（ラジトピ）",
+          "url": "https://jocr.jp/raditopi/2023/07/03/514523/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-28",
+      "datePrecision": "day",
+      "title": "大阪高院維持指示役無期徒刑",
+      "detail": "大阪高院駁回被告與檢方雙方上訴，維持一審無期徒刑及部分無罪的判決；指示役的無期徒刑其後已確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成31年(う)第159号 逮捕監禁致傷、生命身体加害略取、逮捕監禁、殺人、逮捕監禁致死被告事件 令和3年1月28日 大阪高等裁判所第1刑事部判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90092.pdf",
+          "lang": "ja",
+          "publishedAt": "2021-01-28"
+        },
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-19",
+      "datePrecision": "day",
+      "title": "大阪高院維持上村隆死刑",
+      "detail": "大阪高院駁回上村隆上訴，認定前社長遭監禁與槍殺等事實無誤，維持死刑判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和元年(う)第585号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和3年5月19日 大阪高等裁判所判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90401.pdf",
+          "lang": "ja",
+          "publishedAt": "2021-05-19"
+        },
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-03",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑確定",
+      "detail": "最高法院第二小法庭駁回上村隆上訴，指出其為實行役核心、奪走三條人命「結果誠屬重大」，死刑確定。辯方曾主張他地位從屬，比主謀更重的刑罰不當。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和3年(あ)第855号 殺人、生命身体加害略取、逮捕監禁致死、逮捕監禁被告事件 令和5年7月3日 最高裁判所第二小法廷判決",
+          "publisher": "裁判所（裁判例検索）",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92403.pdf",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "『遺体なき殺人』実行犯の男 最高裁、上告棄却「3人殺害の結果、誠に重大」死刑確定へ",
+          "publisher": "ラジオ関西（ラジトピ）",
+          "url": "https://jocr.jp/raditopi/2023/07/03/514523/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        },
+        {
+          "title": "3人死実行役の死刑確定へ　56歳男、最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE038I60T00C23A7000000/",
+          "lang": "ja",
+          "publishedAt": "2023-07-03"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "X調查的「姬路監禁殺人事件」（2009年）對應日文維基「姫路監禁殺害事件」（2009–2011，兵庫縣姬路市等地）。影片發布（2025-10-11）後以日文搜尋死刑執行、再審請求等，未找到任何相關報導；2026年8月21日日本執行的死刑是大阪柏青哥店縱火案的高見素直，與本案無關，故 noFollowupFound=true。指示役姓名僅見於部落格/彙整站與5ch，日經未具名，故未寫出其姓名。日文維基稱指示役無期徒刑於2022年經最高法院確定，但未找到可開啟的新聞來源，故只寫「已確定」（日經2023報導）。上村隆一審判決日（2019-03-15）僅見於搜尋摘要，未能開啟原始報導，故事件以年份表示。2010年4月死者的身分：日經稱「無職男性」，維基稱為前暴力團成員；判決書則以代號記載，此處依日經。判決書PDF由裁判所網站下載並以本地解析閱讀內容。"
+}
