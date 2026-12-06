@@ -258,7 +258,8 @@ def sanitize_classification(raw: Any) -> dict[str, Any]:
 
     Invalid values are dropped (absent/None), never raised, so one malformed
     LLM reply cannot crash a refresh. A non-dict reply yields {}. The optional
-    `points` multi-pin list is passed through when it is a list of dicts.
+    `points` multi-pin list keeps only points with valid lat/lon; non-string
+    label/city/country values are dropped from each kept point.
     """
     if not isinstance(raw, dict):
         return {}
@@ -279,9 +280,25 @@ def sanitize_classification(raw: Any) -> dict[str, Any]:
     if isinstance(tags, list):
         out["tags"] = [t for t in tags if isinstance(t, str)]
     points = raw.get("points")
-    if isinstance(points, list) and points and all(isinstance(p, dict) for p in points):
-        out["points"] = points
+    if isinstance(points, list):
+        clean = [p for p in map(_sanitize_point, points) if p is not None]
+        if clean:
+            out["points"] = clean
     return out
+
+
+def _sanitize_point(raw: Any) -> dict[str, Any] | None:
+    if not isinstance(raw, dict):
+        return None
+    lat = _clean_coord(raw.get("lat"), 90)
+    lon = _clean_coord(raw.get("lon"), 180)
+    if lat is None or lon is None:
+        return None
+    point = {**raw, "lat": lat, "lon": lon}
+    for key in ("label", "city", "country"):
+        if key in point and _clean_str(point[key]) is None:
+            del point[key]
+    return point
 
 
 UNKNOWN_CITY = {

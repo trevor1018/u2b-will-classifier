@@ -59,6 +59,27 @@ class SanitizeClassificationTest(unittest.TestCase):
         self.assertEqual(out, {"tags": ["a", "b"]})
         self.assertNotIn("tags", refresh.sanitize_classification({"tags": "a,b"}))
 
+    def test_valid_points_are_kept_unchanged(self):
+        points = [
+            {"lat": 27.1753, "lon": 78.0098, "country": "印度", "city": "阿格拉", "label": "故事 1"},
+            {"lat": 21.87, "lon": -78.49, "city": "加勒比海", "label": "中點"},
+        ]
+        self.assertEqual(refresh.sanitize_classification({"points": points}), {"points": points})
+
+    def test_invalid_points_are_dropped(self):
+        out = refresh.sanitize_classification({"points": [
+            {"lat": "35", "lon": 139.0},
+            {"lat": 95.0, "lon": 10.0},
+            {"lat": 10.0},
+            "not a point",
+            {"lat": 1, "lon": 2, "label": "<b>x</b>", "city": 5, "country": None},
+        ]})
+        self.assertEqual(out, {"points": [{"lat": 1.0, "lon": 2.0, "label": "<b>x</b>"}]})
+
+    def test_points_omitted_when_none_valid(self):
+        for bad in ([], [{"lat": None, "lon": 1}], "points", [3]):
+            self.assertNotIn("points", refresh.sanitize_classification({"points": bad}))
+
     def test_non_dict_reply_yields_empty(self):
         for bad in ([], "text", 3, None):
             self.assertEqual(refresh.sanitize_classification(bad), {})
