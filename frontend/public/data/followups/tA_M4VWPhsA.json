@@ -1,0 +1,149 @@
+{
+  "id": "tA_M4VWPhsA",
+  "caseName": "迪拜幣圈富豪夫婦失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "俄羅斯加密貨幣商人羅曼・諾瓦克與妻子安娜已確認於2025年10月在阿聯酋遭綁架殺害；三名俄籍被告中，達列金於2026年9月病逝，沙雷波夫偵查終結、起訴書已獲批准準備移送法院，沙赫特仍在偵查中。",
+  "events": [
+    {
+      "date": "2020-11",
+      "datePrecision": "month",
+      "title": "諾瓦克在聖彼得堡因詐欺被判刑六年",
+      "detail": "羅曼・諾瓦克因透過Transcrypt加密平台詐騙合作夥伴，2020年被聖彼得堡法院以兩項詐欺罪判處六年徒刑；2023年假釋出獄後移居阿聯酋，創立加密支付平台Fintopio。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Investigators Probe Killing of Convicted Crypto Fraudster in UAE",
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2025/11/07/russian-investigators-probe-killing-of-convicted-crypto-fraudster-in-uae-a91079",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "Петербургский суд отправил в СИЗО экс‑полицейского и двоих участников войны по делу об убийстве криптобизнесмена в ОАЭ",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2025/11/07/novak",
+          "publishedAt": "2025-11-07",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-02",
+      "datePrecision": "day",
+      "title": "夫婦赴哈塔「會見投資人」後失蹤",
+      "detail": "諾瓦克夫婦由司機載到杜拜哈塔（Hatta）山區湖邊，說是要與潛在投資人見面，隨後換乘另一輛車離開便音訊全無，親屬數日後報案。同月初，據報曾募集約5億美元的Fintopio宣布暫停錢包服務。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russian Investigators Probe Killing of Convicted Crypto Fraudster in UAE",
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2025/11/07/russian-investigators-probe-killing-of-convicted-crypto-fraudster-in-uae-a91079",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted Russian cryptocurrency fraudster and wife believed murdered in UAE",
+          "publisher": "Novaya Gazeta Europe",
+          "url": "https://novayagazeta.eu/en/articles/2025/11/07/convicted-russian-cryptocurrency-fraudster-and-wife-believed-murdered-in-uae-en-news",
+          "publishedAt": "2025-11-07",
+          "lang": "en"
+        },
+        {
+          "title": "Russian crypto felon and wife killed in Dubai amid $500m scam",
+          "publisher": "DL News",
+          "url": "https://www.dlnews.com/articles/people-culture/russian-crypto-felon-and-wife-killed-in-dubai-amid-500m-scam",
+          "publishedAt": "2025-11-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-07",
+      "datePrecision": "day",
+      "title": "俄調查委員會立案，三名嫌犯在聖彼得堡被羈押",
+      "detail": "俄羅斯調查委員會以殺人案立案，指夫婦被誘至租來的別墅，歹徒逼取加密錢包金鑰未果後將兩人殺害。聖彼得堡十月區法院裁定羈押沙赫特（前維堡區警察）、沙雷波夫與達列金（兩人為俄烏戰爭退伍軍人）三人，罪名為集團預謀、圖利殺害兩人；達列金認罪、沙雷波夫部分認罪、沙赫特否認。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Трое арестантов и тела в пустыне: новые подробности убийства Романа и Анны Новак",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/troe-arestantov-i-tela-v-pustyne-novye-podrobnosti-ubijstva-romana-i-anny-novak/",
+          "publishedAt": "2025-11-07",
+          "lang": "ru"
+        },
+        {
+          "title": "Петербургский суд отправил в СИЗО экс‑полицейского и двоих участников войны по делу об убийстве криптобизнесмена в ОАЭ",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2025/11/07/novak",
+          "publishedAt": "2025-11-07",
+          "lang": "ru"
+        },
+        {
+          "title": "В Эмиратах убит криптоинвестор из Санкт-Петербурга Роман Новак, называвший себя «другом Дурова»",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/feature/2025/11/07/v-emiratah-ubit-kriptoinvestor-iz-sankt-peterburga-roman-novak-nazyvavshiy-sebya-drugom-durova",
+          "publishedAt": "2025-11-07",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-09",
+      "datePrecision": "day",
+      "title": "媒體報導夫婦遺體在杜拜附近沙漠被發現",
+      "detail": "多家媒體報導，夫婦遺體遭肢解後埋在杜拜附近的沙漠；所有嫌犯均為俄羅斯公民，已被拘捕。兩人遺下的未成年子女由外祖父母照顧。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bodies of missing Russian cryptocurrency millionaire Roman Novak and wife found in Dubai desert",
+          "publisher": "VnExpress International",
+          "url": "https://e.vnexpress.net/news/tech/personalities/bodies-of-missing-russian-cryptocurrency-millionaire-roman-novak-and-wife-found-in-dubai-desert-4962120.html",
+          "publishedAt": "2025-11-09",
+          "lang": "en"
+        },
+        {
+          "title": "Russian crypto felon and wife killed in Dubai amid $500m scam",
+          "publisher": "DL News",
+          "url": "https://www.dlnews.com/articles/people-culture/russian-crypto-felon-and-wife-killed-in-dubai-amid-500m-scam",
+          "publishedAt": "2025-11-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "datePrecision": "day",
+      "title": "官方披露被告達列金已於9月病逝",
+      "detail": "據報導，俄羅斯監獄系統證實，三名主要被告之一、46歲的達列金已於2026年9月16日因長期慢性病死亡，死訊至10月16日才公開；死亡地點各報導說法不一（聖彼得堡醫院或看守所），目前無他殺證據。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murder of a Russian crypto businessman in the UAE: one of the accused died before trial",
+          "publisher": "Athens News",
+          "url": "https://en.rua.gr/2026/10/17/murder-of-a-russian-crypto-businessman-in-the-uae-one-of-the-accused-died-before-trial/",
+          "publishedAt": "2026-10-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "datePrecision": "day",
+      "title": "被告沙雷波夫偵查終結，起訴書獲批准",
+      "detail": "據報導，針對沙雷波夫的偵查已經終結、起訴書獲批准，案卷正準備移送法院；另一名被告沙赫特的偵查仍在進行，各被告認罪程度的說法不一。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murder of a Russian crypto businessman in the UAE: one of the accused died before trial",
+          "publisher": "Athens News",
+          "url": "https://en.rua.gr/2026/10/17/murder-of-a-russian-crypto-businessman-in-the-uae-one-of-the-accused-died-before-trial/",
+          "publishedAt": "2026-10-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片稱「失蹤案」，實際已確認為綁架殺人案。搜尋結果顯示：2026年11月12日聖彼得堡檢察院已將沙雷波夫案（罪名含受僱集團殺害兩人並搶劫、搶劫及持有毒品）移送聖彼得堡市法院，11月13日Fontanka另報導其供詞細節（據稱獲酬5萬美元、以電擊槍制伏被害人）；但Fontanka、RBC、Kommersant、RIA、Ridus、mr-7、news.mail.ru、gazeta.press、ren.tv等網站在本次研究中皆無法開啟（DNS失敗或逾時），因此未列為事件，只記錄於此，有待查證。各來源對行兇方式與遺體處理說法不一（肢解丟棄於購物中心旁垃圾箱、埋在沙漠、封入混凝土、勒斃等），遺體發現的確切日期也未確定，故以媒體報導日2025-11-09記錄。達列金的死亡地點也有出入：Athens News引述俄媒稱死於聖彼得堡醫院，LADbible則寫死於牢房，其網址暗示在阿聯酋監獄，此處採用前者。據報遺體已運回俄羅斯（Athens News），日期不明。截至2026-12-06未找到開庭或判決的可靠報導。 2026年10月兩則事件僅以Athens News（en.rua.gr，轉述Fontanka與Kommersant）為來源，屬轉述性質；原始俄媒（Fontanka、Kommersant、RBC、news.mail.ru、Gazeta）在本環境均因DNS無法連線，無法直接引用。原先引用的LADbible因屬病毒式娛樂網站已移除。搜尋摘要中news.mail.ru標題稱達列金死於聖彼得堡看守所（СИЗО），Gazeta摘要則稱死於醫院，故事件內不採單一說法。"
+}

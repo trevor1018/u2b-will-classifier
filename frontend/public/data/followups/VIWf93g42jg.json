@@ -1,0 +1,151 @@
+{
+  "id": "VIWf93g42jg",
+  "caseName": "東京樓梯懸案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "講談社前編輯朴鐘顕被控殺妻案，最高法院於2025年3月駁回上訴，懲役11年有罪判決確定；被告始終主張妻子是自殺，截至查證日未找到再審聲請等後續可靠報導。",
+  "events": [
+    {
+      "date": "2016-08-09",
+      "datePrecision": "day",
+      "title": "編輯之妻在文京區家中樓梯下身亡",
+      "detail": "講談社漫畫雜誌《Morning》副總編輯朴鐘顕位於東京都文京區的住家中，38歲妻子於8月9日清晨被發現心肺停止倒在樓梯下方，送醫後死亡。他起初稱妻子摔下樓梯，解剖認定頸部受壓窒息後，改稱妻子以外套綁在樓梯扶手上吊自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「やってないよ！」講談社・元モーニング編集次長が法廷で大暴れ《妻殺害に懲役11年の実刑判決》",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/43769",
+          "publishedAt": "2021-03-04",
+          "lang": "ja"
+        },
+        {
+          "title": "Supreme Court of Japan Voids Ruling Against Former Morning Magazine Editor Over Death of Wife",
+          "publisher": "Anime News Network",
+          "url": "https://animenewsnetwork.com/news/2022-11-21/supreme-court-of-japan-voids-ruling-against-former-morning-magazine-editor-over-death-of-wife/.192157",
+          "publishedAt": "2022-11-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-10",
+      "datePrecision": "day",
+      "title": "警視廳以殺人罪嫌逮捕朴鐘顕",
+      "detail": "警視廳以涉嫌勒斃妻子致窒息死亡，逮捕時年41歲的朴鐘顕；他主張妻子是自殺，講談社表示本人否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講談社編集次長、妻殺害容疑で逮捕報道　「進撃の巨人」見出しに違和感続出",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2017/01/10287691.html",
+          "publishedAt": "2017-01-10",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-03-06",
+      "datePrecision": "day",
+      "title": "東京地院一審判處懲役11年",
+      "detail": "東京地方法院認定朴鐘顕在家中勒死妻子，判處懲役11年（檢方求刑15年），審判長稱犯行惡質、自殺說不切實際。宣判後他在法庭高喊「我沒有做」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Attack on Titan' editor handed 11-year prison term for murder of wife",
+          "publisher": "Tokyo Reporter",
+          "url": "https://www.tokyoreporter.com/crime/attack-on-titan-editor-handed-11-year-prison-term-for-murder-of-wife/",
+          "publishedAt": "2019-03-07",
+          "lang": "en"
+        },
+        {
+          "title": "Ex-comic magazine editor gets 11-year prison term for killing wife",
+          "publisher": "News On Japan",
+          "url": "https://newsonjapan.com/article/124540.php",
+          "publishedAt": "2019-03-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01",
+      "datePrecision": "month",
+      "title": "東京高院二審維持懲役11年",
+      "detail": "東京高等法院於2021年1月底駁回上訴、維持懲役11年，朴鐘顕在法庭上大喊「我沒有做！」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「やってないよ！」講談社・元モーニング編集次長が法廷で大暴れ《妻殺害に懲役11年の実刑判決》",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/43769",
+          "publishedAt": "2021-03-04",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-21",
+      "datePrecision": "day",
+      "title": "最高法院撤銷二審、發回東京高院更審",
+      "detail": "最高法院認為二審關於被害人臉部血跡等論點審理未盡，撤銷懲役11年的二審判決，命東京高等法院重新審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Supreme Court of Japan Voids Ruling Against Former Morning Magazine Editor Over Death of Wife",
+          "publisher": "Anime News Network",
+          "url": "https://animenewsnetwork.com/news/2022-11-21/supreme-court-of-japan-voids-ruling-against-former-morning-magazine-editor-over-death-of-wife/.192157",
+          "publishedAt": "2022-11-21",
+          "lang": "en"
+        },
+        {
+          "title": "講談社元次長に懲役11年　妻殺害、差し戻し審判決",
+          "publisher": "日本經濟新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF187B70Y4A710C2000000/",
+          "publishedAt": "2024-07-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-18",
+      "datePrecision": "day",
+      "title": "發回更審仍判懲役11年",
+      "detail": "東京高等法院更審支持一審懲役11年判決，駁回辯方上訴；檢方主張他在寢室壓迫妻子頸部致死，辯方主張妻子在扭打受傷後於樓梯上吊。宣判時朴鐘顕在庭上高聲喊叫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講談社元次長に懲役11年　妻殺害、差し戻し審判決",
+          "publisher": "日本經濟新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF187B70Y4A710C2000000/",
+          "publishedAt": "2024-07-18",
+          "lang": "ja"
+        },
+        {
+          "title": "講談社元次長（48）に懲役11年判決　法廷で何度も叫び続けた理由",
+          "publisher": "週刊文春 電子版",
+          "url": "https://bunshun.jp/denshiban/articles/b9191",
+          "publishedAt": "2024-07-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "最高法院駁回上訴，懲役11年確定",
+      "detail": "最高法院第二小法庭（草野耕一審判長）4名法官一致駁回朴鐘顕的上訴，懲役11年的有罪判決確定。辯方主張妻子產後憂鬱、情緒不穩而自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "講談社元次長の上告棄却　妻殺害で懲役11年確定へ",
+          "publisher": "日本經濟新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUE10AA80Q5A310C2000000/",
+          "publishedAt": "2025-03-11",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "識別依據：影片簡介「知名動漫編輯之妻在家中離奇身亡…樓梯懸案」對應講談社前《Morning》副總編輯朴鐘顕案。注意TSV的城市「世田谷區」與年份2015有誤：可靠來源均為東京都文京區（千駄木）、2016年8月。日經報導稱最高法院「於11日以前」作出決定，未載明確切日期，故用月精度。妻子名字英文報導有Kanako/Kanoko兩種寫法；他是否為《進擊的巨人》責任編輯說法不一（J-CAST引述講談社否認，ANN稱他參與創辦連載該作的《別冊少年Magazine》）。影片發布（2025-04-29）後，以日文、韓文、英文搜尋「再審請求」、2025/2026年新動態，均未找到可靠報導；最高法院判決PDF連結404。"
+}

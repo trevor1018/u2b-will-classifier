@@ -1,0 +1,121 @@
+{
+  "id": "fBODQW1hTlA",
+  "caseName": "阿根廷世紀大劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2006年里約銀行阿卡蘇索分行劫案的五名被定罪者皆已服刑完畢或獲釋，大部分贓款至今下落不明；2022年Netflix推出紀錄片，2026年1月案件屆滿20週年。",
+  "events": [
+    {
+      "date": "2006-01-13",
+      "datePrecision": "day",
+      "title": "劫匪持玩具槍挾持人質，經下水道逃離里約銀行，數月後落網",
+      "detail": "2006年1月13日中午，一夥劫匪闖入布宜諾斯艾利斯省聖伊西德羅（San Isidro）阿卡蘇索的里約銀行（Banco Río）分行，挾持23名人質與警方談判數小時，事後發現所持槍枝為假槍。他們撬開140多個保險箱，經事先挖好的地道進入雨水下水道乘橡皮艇逃走，官方估計損失約1,800-1,900萬美元。數月後，成員德拉托雷的伴侶因得知他打算帶贓款與新歡逃往巴拉圭而向警方告發，一夥人因此陸續落網。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Argentina remembers the 'heist of the century', 20 years on",
+          "publisher": "Buenos Aires Times",
+          "url": "https://batimes.com.ar/news/argentina/argentina-remembers-the-heist-of-the-century-20-years-on.phtml",
+          "publishedAt": "2026-01-13",
+          "lang": "en"
+        },
+        {
+          "title": "ADN del crimen: el robo del siglo solo dejó un camino de víctimas inocentes",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/adn-del-crimen-el-robo-del-siglo-solo-dejo-un-camino-de-victimas-inocentes-nid09072022/",
+          "publishedAt": "2022-07-09",
+          "lang": "es"
+        },
+        {
+          "title": "A un año del golpe del siglo: el robo al Banco Río",
+          "publisher": "Infobae",
+          "url": "https://www.infobae.com/2007/01/14/296360-a-un-ano-del-golpe-del-siglo-el-robo-al-banco-rio/",
+          "publishedAt": "2007-01-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "datePrecision": "year",
+      "title": "五名被告被判刑",
+      "detail": "據《國家報》報導，2010年5月聖伊西德羅第一口頭法庭判處德拉托雷、薩洛埃切瓦里亞、加西亞·博爾斯特與阿勞霍（Fernando Araujo）9至14年徒刑；同年8月維特特在簡易審判中被判合併刑期21年6個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ADN del crimen: el robo del siglo solo dejó un camino de víctimas inocentes",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/adn-del-crimen-el-robo-del-siglo-solo-dejo-un-camino-de-victimas-inocentes-nid09072022/",
+          "publishedAt": "2022-07-09",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2013-08",
+      "datePrecision": "month",
+      "title": "維特特被驅逐回烏拉圭",
+      "detail": "烏拉圭籍的維特特服刑部分刑期後被驅逐出境返回烏拉圭，並被禁止再入境阿根廷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tiene prohibido venir al país, pero el autor del robo del siglo publicó intrigantes fotos de la ciudad de Rosario",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/tiene-prohibido-venir-al-pais-pero-el-autor-del-robo-del-siglo-publico-intrigantes-fotos-de-la-nid05042024/",
+          "publishedAt": "2024-04-05",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-10",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片《Los ladrones》全球上線",
+      "detail": "由Matías Gueilburt執導的紀錄片《Los ladrones: la verdadera historia del robo del siglo》在Netflix全球上線，阿勞霍、加西亞·博爾斯特、德拉托雷與維特特四名劫匪首次出鏡講述犯案經過，也訪問了當時的受害者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Netflix estrena Los ladrones: la verdadera historia del robo del siglo, el documental sobre el histórico asalto al Banco Río",
+          "publisher": "Crónica",
+          "url": "https://www.cronica.com.ar/cineyseries/Netflix-estrena-Los-ladrones-la-verdadera-historia-del-robo-del-siglo-el-documental-sobre-el-historico-asalto-al-Banco-Rio-20220808-0129.html",
+          "publishedAt": "2022-08-10",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-04",
+      "datePrecision": "day",
+      "title": "被禁入境的維特特在社群貼出羅薩里奧照片",
+      "detail": "維特特在X上貼出羅薩里奧中央隊主場球場的照片並寫下「在羅薩里奧很平靜」，暗示自己身在阿根廷；照片中並未出現本人，報導也未提及當局有任何回應。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Tiene prohibido venir al país, pero el autor del robo del siglo publicó intrigantes fotos de la ciudad de Rosario",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/tiene-prohibido-venir-al-pais-pero-el-autor-del-robo-del-siglo-publico-intrigantes-fotos-de-la-nid05042024/",
+          "publishedAt": "2024-04-05",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-13",
+      "datePrecision": "day",
+      "title": "劫案屆滿20週年，成員皆已重獲自由",
+      "detail": "《布宜諾斯艾利斯時報》20週年報導指出，五名被定罪者皆已減刑出獄或獲法律優惠釋放，僅約150萬美元贓款被追回；阿勞霍在布宜諾斯艾利斯從事影視製作並推動好萊塢改編計畫，維特特則在烏拉圭聖荷西經營珠寶店。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Argentina remembers the 'heist of the century', 20 years on",
+          "publisher": "Buenos Aires Times",
+          "url": "https://batimes.com.ar/news/argentina/argentina-remembers-the-heist-of-the-century-20-years-on.phtml",
+          "publishedAt": "2026-01-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（2006年、玩具槍、經下水道逃脫）確認為阿根廷2006年1月13日里約銀行阿卡蘇索分行「世紀大劫案」。來源說法不一：損失金額有800萬美元（Infobae 2007）與1,800-1,900萬美元（La Nación、BA Times）之別；判刑時間La Nación記為2010年，BA Times則稱2010-2013年間；維特特被驅逐出境時間La Nación 2022年報導稱2012年1月，2024年報導則稱2013年8月，此處採較新的2013年8月並標月精度。落網確切日期未能從已開啟來源確認（BA Times僅稱「數月後」），故併入劫案事件說明；至2007年1月，維特特在馬格達萊納監獄羈押候審並否認涉案（Infobae）。2020年1月上映的同名劇情片《El robo del siglo》早於影片發布，未列入。未找到2024年後關於成員再犯或新司法程序的可靠報導。"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "q0_TO-Apfk4",
+  "caseName": "佛州鐵軌旁的男子",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "鐵道殺手Ángel Maturino Reséndiz已於2006年在德州伏法；佛州Jesse Howell與Wendy Von Huben兩案由他自白並帶隊尋獲遺骸，佛州未對他起訴，案件實質終結，影片發布後無新進展報導。",
+  "events": [
+    {
+      "date": "1997-03-23",
+      "datePrecision": "day",
+      "title": "Jesse Howell陳屍佛州Belleview鐵軌旁",
+      "detail": "19歲的Jesse Howell遺體在佛州中部Belleview（Ocala以南）的鐵軌旁被發現；與他同行、搭貨運火車南下想找採橘工作的16歲女友Wendy Von Huben則下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Railroad Killer Helps Find Girl's Corpse",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/story?id=96493&page=1",
+          "publishedAt": "2000-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "'Railway killer' leads Florida cops to girl's body",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/2000/07/15/Railway-killer-leads-Florida-cops-to-girls-body/2207963633600/",
+          "publishedAt": "2000-07-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-07-13",
+      "datePrecision": "day",
+      "title": "「鐵道殺手」Reséndiz在艾爾帕索投案",
+      "detail": "被聯邦調查局通緝、涉及多起沿鐵路犯案謀殺的墨西哥籍流浪者Ángel Maturino Reséndiz，在德州艾爾帕索的國際橋上向德州騎警投案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Railroad Killer' Faces Execution Tuesday in Texas",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/story/railroad-killer-faces-execution-tuesday-in-texas.amp",
+          "publishedAt": "2006-06-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-05",
+      "datePrecision": "month",
+      "title": "Reséndiz因休士頓醫師命案在德州被判死刑",
+      "detail": "陪審團認定Reséndiz於1998年12月強暴殺害休士頓地區醫師Claudia Benton，他被判處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Railroad Killer Helps Find Girl's Corpse",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/story?id=96493&page=1",
+          "publishedAt": "2000-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "'Railroad Killer' Faces Execution Tuesday in Texas",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/story/railroad-killer-faces-execution-tuesday-in-texas.amp",
+          "publishedAt": "2006-06-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-07-15",
+      "datePrecision": "day",
+      "title": "Reséndiz自白並帶隊尋獲Von Huben遺骸",
+      "detail": "馬里昂郡警探先前去信詢問，Reséndiz回信承認殺害一男一少女；他在德州受訊時供稱以鐵路空氣煞車接頭打死Howell，約8小時後勒死Von Huben，並稱兩人是他最早下手的被害人。7月15日搜索隊依他的指示，在Sumter郡Oxford附近距鐵軌約35英尺處尋獲以毯子與迷彩外套包裹的遺骸，準備以家屬DNA比對；佛州表示不打算再起訴他。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Railway killer' leads Florida cops to girl's body",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Archives/2000/07/15/Railway-killer-leads-Florida-cops-to-girls-body/2207963633600/",
+          "publishedAt": "2000-07-15",
+          "lang": "en"
+        },
+        {
+          "title": "Railroad Killer Helps Find Girl's Corpse",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/story?id=96493&page=1",
+          "publishedAt": "2000-07-16",
+          "lang": "en"
+        },
+        {
+          "title": "Resendiz leads searchers to more remains",
+          "publisher": "News On 6（AP）",
+          "url": "https://www.newson6.com/story/5e36851a2f69d76f6209a6d7/resendiz-leads-searchers-to-more-remains-man-convicted-in-houston-murder-admits-killing-florida-teens-in-1997",
+          "publishedAt": "2000-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-06-27",
+      "datePrecision": "day",
+      "title": "Reséndiz在德州被執行死刑",
+      "detail": "Reséndiz因Claudia Benton命案在德州以注射方式伏法，晚間8時05分宣告死亡；他被認為與全美至少15起鐵路沿線謀殺有關，行刑前向被害人家屬請求原諒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Railroad Killer' executed in Texas",
+          "publisher": "NBC News（AP）",
+          "url": "https://www.nbcnews.com/id/13579833/ns/us_news-crime_and_courts/t/railroad-killer-executed-texas/",
+          "publishedAt": "2006-06-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "識別有一定不確定性：影片簡介只寫「貨運火車司機在森林中行駛時發現鐵軌旁躺著一名男子，報警後牽扯出一樁大案」，沒有人名與年份。比對後最吻合的是1997年佛州Belleview的Jesse Howell案（後續牽出鐵道殺手Reséndiz）。不過已開啟的可靠來源都沒有寫明是誰發現遺體，「火車司機發現」只在非可靠來源（Unsolved Mysteries fandom wiki，無法開啟）的搜尋摘要中看到。其他佛州鐵軌陳屍案（Rockledge、Fort Pierce、Ocala 2026等）都不符合「大案」描述。投案日期Fox News只寫「7月13日」，年份1999是依上下文判斷。Von Huben遺骸後續DNA確認結果未在已開啟來源中看到。德州刑事司法部（TDCJ）網站連線逾時。影片發布（2022-07-12）後有一些以鐵道殺手為主題的紀錄片／節目，例如Netflix《Catching Killers》第3季、ID頻道2024年的《People Magazine Investigates》Holly Dunn集，但未查證是否涉及佛州本案，所以未列入；NBC DFW於2025-10-22有篇回顧行刑的文章，沒有新資訊。"
+}

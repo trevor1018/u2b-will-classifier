@@ -1,0 +1,121 @@
+{
+  "id": "6YGQUq1-u7A",
+  "caseName": "米原污水井殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告森田繁成的殺人罪懲役17年已於2013年2月定讞；2025年3月報導指他仍在西日本的監獄服刑並堅稱冤枉，截至2026年12月未找到再審聲請或其他新司法程序的可靠報導。",
+  "events": [
+    {
+      "date": "2009-06-12",
+      "datePrecision": "day",
+      "title": "米原市污水槽內發現女性遺體",
+      "detail": "清晨6點左右，作業員在滋賀縣米原市一處地下水泥污水（屎尿處理）槽內抽取污泥時，發現一名28歲女性的遺體。司法解剖顯示她頭臉遭鈍器毆打後被丟入槽內，吸入污水窒息死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "汚泥タンクで28歳女性の遺体発見　不倫の末に起こった凄惨な殺人",
+          "publisher": "FRIDAYデジタル（講談社）",
+          "url": "https://friday.kodansha.co.jp/article/78979",
+          "publishedAt": "2019-11-19",
+          "lang": "ja"
+        },
+        {
+          "title": "米原タンク殺人、懲役17年が確定へ　最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0603X_W3A200C1CC1000/",
+          "publishedAt": "2013-02-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-19",
+      "datePrecision": "day",
+      "title": "被害人上司森田繁成被捕",
+      "detail": "滋賀縣警以殺人嫌疑逮捕被害人職場上司、與她有交往關係的森田繁成（當時40歲）；7月9日大津地檢以殺人罪起訴，他始終否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "汚泥タンクで28歳女性の遺体発見　不倫の末に起こった凄惨な殺人",
+          "publisher": "FRIDAYデジタル（講談社）",
+          "url": "https://friday.kodansha.co.jp/article/78979",
+          "publishedAt": "2019-11-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-12-02",
+      "datePrecision": "day",
+      "title": "裁判員審判一審判處懲役17年",
+      "detail": "大津地方法院（審判長坪井祐子）裁判員審判以間接證據判處森田懲役17年，檢方求刑無期徒刑。關鍵證據包括他事後送修的車上驗出與被害人DNA相符的血跡；審理10天，為當時最長的裁判員審判，部分被告詢問不公開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "米原の交際女性殺害に懲役17年判決　無罪主張退ける",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXNASDG0201T_S0A201C1CC0000/",
+          "publishedAt": "2010-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-07",
+      "datePrecision": "day",
+      "title": "大阪高院駁回上訴",
+      "detail": "大阪高等法院維持一審懲役17年，認定車上血跡是導致死亡的一連串暴行中沾附，強烈推定森田為犯人；辯方續主張無罪並上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "米原女性殺害、2審も実刑　大阪高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0702V_X01C11A0CC1000/",
+          "publishedAt": "2011-10-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-02-04",
+      "datePrecision": "day",
+      "title": "最高法院駁回上告，懲役17年定讞",
+      "detail": "最高法院第三小法庭（審判長大谷剛彥）以書面裁定駁回上告，一、二審的懲役17年判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "米原タンク殺人、懲役17年が確定へ　最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0603X_W3A200C1CC1000/",
+          "publishedAt": "2013-02-06",
+          "lang": "ja"
+        },
+        {
+          "title": "汚泥タンクで28歳女性の遺体発見　不倫の末に起こった凄惨な殺人",
+          "publisher": "FRIDAYデジタル（講談社）",
+          "url": "https://friday.kodansha.co.jp/article/78979",
+          "publishedAt": "2019-11-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-21",
+      "datePrecision": "day",
+      "title": "報導：受刑人仍在獄中堅稱冤枉",
+      "detail": "日刊現代刊出紀實作家片岡健的報導，指森田仍在西日本的監獄服刑並持續主張冤枉，稱審判長從一開始就認定有罪。報導未提及再審聲請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "米原汚水タンク女性殺害事件 有罪が確定した不倫相手の上司は今も冤罪を主張している",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/369394",
+          "publishedAt": "2025-03-21",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題「米原污水井殺人事件」對應日本通稱的「米原汚水タンク殺人事件」（2009年，滋賀縣米原市），依地點、年份與案情可確認。影片發布於2024-10-22，之後唯一找到的報導是日刊現代2025-03-21的受刑人訪談（付費牆後內容未讀到）。鹿砦社網站有同一作者2022年8月的徵求線索文章，屬出版社評論且在影片前，未列入。維基百科所列2009年報導多為已失效網址，而web.archive.org無法以工具開啟，故發現、逮捕日期採講談社FRIDAY數位版回顧文章。日經2011年判決報導經摘要稱網頁日期可能有誤，但文中「去年12月一審」與2011年10月相符。補查（2026-12-06）：網路搜尋額度已用完，無法以「再審請求」等關鍵字搜尋；改為逐頁瀏覽日刊現代片岡健專欄「声を放つ 当事者の証言」列表（2025年2月至2026年12月4日共約40篇），2025-03-21之後沒有關於本案的後續文章；日文維基百科條目（2026年6月更新）也只記到2013年定讞、未提再審聲請。因此仍未查到再審聲請，但未做關鍵字搜尋，無法完全排除。"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "LXP9e84APP0",
+  "caseName": "澳洲UFO研究員失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "飛行員弗雷德里克·瓦倫蒂奇（Frederick Valentich）與所駕Cessna 182L至今下落不明，官方始終未能確定失蹤原因；影片發布後僅有媒體回顧與紀錄節目，未見新證據。",
+  "events": [
+    {
+      "date": "1978-10-21",
+      "datePrecision": "day",
+      "title": "年輕飛行員在巴斯海峽上空失聯",
+      "detail": "20歲的瓦倫蒂奇傍晚駕駛租來的Cessna 182L從墨爾本Moorabbin機場起飛，飛越巴斯海峽前往金島。19:06起他向墨爾本飛航服務報告有不明飛行物在附近盤旋，並回報引擎運轉不順，19:12通訊在一陣金屬雜音後中斷。隨即展開約四天搜索，人與飛機均未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Strange Lights Before Cessna 182 Goes Missing. After 42 Years, the Mystery Lingers",
+          "publisher": "Plane & Pilot",
+          "url": "https://planeandpilotmag.com/mysteries-of-flight-alien-abduction-or-pilot-error/",
+          "publishedAt": "2020-11-23",
+          "lang": "en"
+        },
+        {
+          "title": "Leaving this world",
+          "publisher": "Flight Safety Australia (CASA)",
+          "url": "https://www.flightsafetyaustralia.com/?p=209431",
+          "publishedAt": "2025-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1983",
+      "datePrecision": "year",
+      "title": "海岸發現可能屬於該型機的整流罩片",
+      "detail": "失蹤約五年後，一片Cessna 182的引擎整流罩片被沖上岸。據Plane & Pilot報導，航空安全調查局判定其序號範圍包含瓦倫蒂奇的飛機，但無法確認即為該機。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Strange Lights Before Cessna 182 Goes Missing. After 42 Years, the Mystery Lingers",
+          "publisher": "Plane & Pilot",
+          "url": "https://planeandpilotmag.com/mysteries-of-flight-alien-abduction-or-pilot-error/",
+          "publishedAt": "2020-11-23",
+          "lang": "en"
+        },
+        {
+          "title": "Leaving this world",
+          "publisher": "Flight Safety Australia (CASA)",
+          "url": "https://www.flightsafetyaustralia.com/?p=209431",
+          "publishedAt": "2025-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-20",
+      "datePrecision": "day",
+      "title": "45週年電台專題回顧",
+      "detail": "布里斯本電台4BC在事件45週年播出專題，回顧瓦倫蒂奇的飛行經驗、出發前對他人說明的飛行目的前後不一，以及最後無線電通話內容。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "The 45th anniversary of Australia's greatest aviation mystery",
+          "publisher": "4BC (Nine Radio)",
+          "url": "https://www.4bc.com.au/podcast/the-45th-anniversary-of-australias-greatest-aviation-mystery/",
+          "publishedAt": "2023-10-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-19",
+      "datePrecision": "day",
+      "title": "ABC廣播紀錄節目《Last Light》播出",
+      "detail": "澳洲廣播公司ABC Radio National節目《The History Listen》播出紀錄片《Last Light - the Valentich disappearance》，訪問瓦倫蒂奇當年的女友、與他通話的飛航服務管制員及UFO研究者，探討事件對相關人士的長期影響；節目未提出新的事實發現。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Last Light - the Valentich disappearance",
+          "publisher": "ABC Radio National",
+          "url": "https://www.abc.net.au/listen/programs/the-history-listen/the-history-listen-valentish-lost-plane-ufo/102960720",
+          "publishedAt": "2023-12-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-24",
+      "datePrecision": "day",
+      "title": "澳洲民航安全局刊物重新檢視本案",
+      "detail": "澳洲民航安全局（CASA）旗下《Flight Safety Australia》刊文回顧本案，引述2012年才被發掘的1978年運輸部報告，稱搜索機曾發現一處漂浮物帶但隨後跟丟，並並陳空間迷向（如誤認金星）與蓄意失蹤等解釋，未作結論。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Leaving this world",
+          "publisher": "Flight Safety Australia (CASA)",
+          "url": "https://www.flightsafetyaustralia.com/?p=209431",
+          "publishedAt": "2025-02-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（1978年、凱普奧特威、UFO）判定為Frederick Valentich失蹤案；影片稱其為「UFO研究員」，實際身分為業餘飛行員（據報相信UFO）。整流罩片的發現地點來源有出入：Plane & Pilot稱在弗林德斯島（Flinders Island），Flight Safety Australia稱在金島（King Island）。搜索於1978年10月25日結束一說僅見於維基百科，故內文只寫「約四天」。影片發布（2021-11-02）後未找到新證據、新調查或官方結論的可靠報導；2026年48週年也未找到報導。澳洲國家檔案館部落格（naa.gov.au）多次連線逾時、Herald Sun與Snopes無法開啟，故未引用。另有童書《The Vanishing》（2024）與《Frederick Valentich: Double Dark》等出版品僅見書店頁面，未列入。"
+}

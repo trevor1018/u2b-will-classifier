@@ -1,0 +1,165 @@
+{
+  "id": "-P3Pc7fReEo",
+  "caseName": "梨花女大學生案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已破案：主謀尹吉子（윤길자）於2004年被判無期徒刑定讞，2013年其假借病情長期停止執行刑罰一事曝光後被重新收監；影片發布後未找到本案新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2002-03-06",
+      "datePrecision": "day",
+      "title": "梨花女大法學院學生清晨遭綁架",
+      "detail": "梨花女子大學法學院四年級生河智慧（하지혜，21歲）清晨約5:37出門前往游泳池時遭綁架。主謀為嶺南製粉會長夫人尹吉子，她妄信身為法官的女婿與河智慧（女婿的表妹）有染，在查無證據後仍指使他人殺人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'영남제분 청부살인 피해자' 21세 '하지혜'를 기억해주세요[그해 오늘]",
+          "publisher": "이데일리 (Daum 뉴스)",
+          "url": "https://v.daum.net/v/y0NIUzmBf0",
+          "publishedAt": "2023-03-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2002-03-16",
+      "datePrecision": "day",
+      "title": "遺體在河南市檢丹山被發現",
+      "detail": "河智慧被發現陳屍於京畿道河南市檢丹山一帶，臉部與頭部遭空氣槍射擊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'영남제분 청부살인 피해자' 21세 '하지혜'를 기억해주세요[그해 오늘]",
+          "publisher": "이데일리 (Daum 뉴스)",
+          "url": "https://v.daum.net/v/y0NIUzmBf0",
+          "publishedAt": "2023-03-06",
+          "lang": "ko"
+        },
+        {
+          "title": "'그것이 알고 싶다'…돈만 있으면 다 되는 세상?",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20130526000733",
+          "publishedAt": "2013-05-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2003-04-11",
+      "datePrecision": "day",
+      "title": "逃往中國的槍手被押解回國",
+      "detail": "行凶者逃往海外，被害人父親親自追查兇手下落；案發約一年後，實際行凶的尹南新（윤남신）、金容基（김용기）於2003年3月在中國落網，4月11日被押解回韓。兩人一審各判20年，二審加重為無期徒刑。尹吉子已於2002年8月先以拘禁罪被羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'영남제분 청부살인 피해자' 21세 '하지혜'를 기억해주세요[그해 오늘]",
+          "publisher": "이데일리 (Daum 뉴스)",
+          "url": "https://v.daum.net/v/y0NIUzmBf0",
+          "publishedAt": "2023-03-06",
+          "lang": "ko"
+        },
+        {
+          "title": "'그것이 알고 싶다'…돈만 있으면 다 되는 세상?",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20130526000733",
+          "publishedAt": "2013-05-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2004-06",
+      "datePrecision": "month",
+      "title": "大法院確定尹吉子無期徒刑",
+      "detail": "尹吉子以教唆殺人罪被判無期徒刑，2004年6月經大法院確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'여대생 청부살인' 사모님 남편·주치의 실형",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/82365",
+          "publishedAt": "2014-02-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-05-25",
+      "datePrecision": "day",
+      "title": "電視節目揭露主謀以病為由長住VIP病房",
+      "detail": "SBS《그것이 알고싶다》播出專題，揭露尹吉子自2007年起以乳癌、帕金森氏症等12種疾病為由反覆獲准停止執行刑罰，住院38次、長住延世大學附屬塞弗倫斯醫院VIP病房。輿論譁然後，檢方於2013年5月撤銷其停止執行並重新收監。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'그것이 알고 싶다'…돈만 있으면 다 되는 세상?",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20130526000733",
+          "publishedAt": "2013-05-27",
+          "lang": "ko"
+        },
+        {
+          "title": "'여대생 청부살인' 사모님 남편·주치의 실형",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/82365",
+          "publishedAt": "2014-02-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2014-02-07",
+      "datePrecision": "day",
+      "title": "主謀丈夫與主治醫師一審判刑",
+      "detail": "首爾西部地方法院以開立、行使虛偽診斷書等罪，判處尹吉子的丈夫、嶺南製粉會長柳原基（류원기）有期徒刑2年，主治醫師朴姓教授有期徒刑8個月。其後柳原基改判有期徒刑2年緩刑3年並於2017年10月確定，醫師則被判罰金500萬韓元確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'여대생 청부살인' 사모님 남편·주치의 실형",
+          "publisher": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/82365",
+          "publishedAt": "2014-02-07",
+          "lang": "ko"
+        },
+        {
+          "title": "'영남제분 청부살인 피해자' 21세 '하지혜'를 기억해주세요[그해 오늘]",
+          "publisher": "이데일리 (Daum 뉴스)",
+          "url": "https://v.daum.net/v/y0NIUzmBf0",
+          "publishedAt": "2023-03-06",
+          "lang": "ko"
+        },
+        {
+          "title": "'여대생 청부살인' 남편 영남제분 회장에 징역 2년",
+          "publisher": "경남신문 (연합뉴스)",
+          "url": "https://knnews.co.kr/news/articleView.php?idxno=1100139",
+          "publishedAt": "2014-02-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-20",
+      "datePrecision": "day",
+      "title": "被害人母親過世",
+      "detail": "河智慧的母親在京畿道河南市住處過世，警方研判無他殺或自殺跡象，據報長年深陷喪女之痛。家屬再度批評主謀曾享VIP病房待遇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"정의는 어디있나\" 한 깊어진 피해자 아버지의 절규",
+          "publisher": "세계일보 (연합뉴스)",
+          "url": "https://www.segye.com/newsView/20160224002161",
+          "publishedAt": "2016-02-24",
+          "lang": "ko"
+        },
+        {
+          "title": "'영남제분 청부살인 피해자' 21세 '하지혜'를 기억해주세요[그해 오늘]",
+          "publisher": "이데일리 (Daum 뉴스)",
+          "url": "https://v.daum.net/v/y0NIUzmBf0",
+          "publishedAt": "2023-03-06",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（名校女子凌晨失蹤、父親追凶、源於荒唐妄想、2002年首爾）判定為2002年梨花女大生河智慧遭空氣槍殺害的「女大生空氣槍殺人事件／嶺南製粉委託殺人事件」。TSV將本案標為missing/cold，但實際上已破案定讞。標題「追凶11年」的確切起訖未能考證（可能指至2013年停止執行醜聞曝光）。影片發布（2026-03-24）後以韓文搜尋「하지혜 2026」「윤길자 가석방／사망／근황」「여대생 공기총 살인사건 2026」等，均未找到本案新進展；insight.co.kr等頁面顯示2026年日期但內容為舊文，且屬聚合性網站，未採用。被害人父親據報2021年仍致信電視台，未找到其過世的可靠報導。尹吉子目前是否仍在監、是否假釋均無最新可靠報導。"
+}

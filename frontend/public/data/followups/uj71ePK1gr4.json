@@ -1,0 +1,190 @@
+{
+  "id": "uj71ePK1gr4",
+  "caseName": "印尼冰咖啡事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "潔西卡·翁梭的預謀殺人罪（20年徒刑）維持定讞；她2024年8月假釋出獄、須定期報到至2032年，第二次再審（PK）聲請於2025年8月遭最高法院駁回，影片發布後未見新的司法程序報導。",
+  "events": [
+    {
+      "date": "2016-01-06",
+      "datePrecision": "day",
+      "title": "米爾娜在咖啡館喝下冰咖啡後死亡",
+      "detail": "潔西卡·翁梭（Jessica Kumala Wongso）與友人約在雅加達大印尼購物中心（Grand Indonesia）的Olivier咖啡館見面，她提早到場並替好友 Wayan Mirna Salihin 點了越南冰咖啡；米爾娜喝下後倒地，送醫後死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Menelusuri Kembali Perjalanan Kasus 'Kopi Sianida' Jessica Kumala Wongso",
+          "publisher": "Hukumonline",
+          "url": "https://www.hukumonline.com/berita/a/menelusuri-kembali-perjalanan-kasus-kopi-sianida-jessica-kumala-wongso-lt66c476d922ecf",
+          "publishedAt": "2024-08-20",
+          "lang": "id"
+        },
+        {
+          "title": "Drama Sembilan Bulan Kasus Jessica",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20161027084033-12-168312/drama-sembilan-bulan-kasus-jessica",
+          "publishedAt": "2016-10-27",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2016-01-17",
+      "datePrecision": "day",
+      "title": "警方證實咖啡含氰化物",
+      "detail": "印尼國家警察鑑識中心報告指出米爾娜的咖啡含有氰化物，警方發言人證實；當時尚未鎖定下毒者。約一個月後警方將潔西卡列為嫌犯並羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kopi Mirna Positif Mengandung Sianida",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20160117184735-12-104851/kopi-mirna-positif-mengandung-sianida",
+          "publishedAt": "2016-01-17",
+          "lang": "id"
+        },
+        {
+          "title": "Drama Sembilan Bulan Kasus Jessica",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20161027084033-12-168312/drama-sembilan-bulan-kasus-jessica",
+          "publishedAt": "2016-10-27",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2016-10-27",
+      "datePrecision": "day",
+      "title": "一審依預謀殺人罪判刑20年",
+      "detail": "中雅加達地方法院認定潔西卡以氰化物毒殺米爾娜，依刑法第340條預謀殺人罪判處20年徒刑，與檢方求刑相同；潔西卡不服，律師 Otto Hasibuan 宣布上訴。其後最高法院上訴審（498 K/PID/2017）維持20年刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Divonis 20 Tahun Penjara",
+          "publisher": "detikNews",
+          "url": "https://news.detik.com/berita/d-3330513/jessica-divonis-20-tahun-penjara",
+          "publishedAt": "2016-10-27",
+          "lang": "id"
+        },
+        {
+          "title": "Jessica Wongso Usai Bebas Bersyarat: Terima Kasih atas Dukungannya",
+          "publisher": "detikNews",
+          "url": "https://news.detik.com/berita/d-7495893/jessica-wongso-usai-bebas-bersyarat-terima-kasih-atas-dukungannya",
+          "publishedAt": "2024-08-18",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-28",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片《冰咖啡謀殺案》上線",
+      "detail": "由Rob Sixsmith執導、新加坡Beach House Pictures製作的紀錄片《Ice Cold: Murder, Coffee and Jessica Wongso》在Netflix上線，訪問米爾娜的父親與雙胞胎姊妹、潔西卡的律師及報導記者等，提出審判中未解的疑問，使此案在印尼再度引發討論。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Netizen Kembali Soroti Kasus Jessica Wongso Usai Lihat Ice Cold",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/hiburan/20231003141548-220-1006558/netizen-kembali-soroti-kasus-jessica-wongso-usai-lihat-ice-cold",
+          "publishedAt": "2023-10-03",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-18",
+      "datePrecision": "day",
+      "title": "服刑約8年後假釋出獄",
+      "detail": "潔西卡獲累計58個月30天減刑後假釋出獄，須向東雅加達—北雅加達觀護所定期報到，監督期至2032年3月27日。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Wongso Usai Bebas Bersyarat: Terima Kasih atas Dukungannya",
+          "publisher": "detikNews",
+          "url": "https://news.detik.com/berita/d-7495893/jessica-wongso-usai-bebas-bersyarat-terima-kasih-atas-dukungannya",
+          "publishedAt": "2024-08-18",
+          "lang": "id"
+        },
+        {
+          "title": "Menelusuri Kembali Perjalanan Kasus 'Kopi Sianida' Jessica Kumala Wongso",
+          "publisher": "Hukumonline",
+          "url": "https://www.hukumonline.com/berita/a/menelusuri-kembali-perjalanan-kasus-kopi-sianida-jessica-kumala-wongso-lt66c476d922ecf",
+          "publishedAt": "2024-08-20",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-09",
+      "datePrecision": "day",
+      "title": "提出第二次再審（PK）聲請",
+      "detail": "律師 Otto Hasibuan 代表潔西卡向中雅加達地方法院遞交第二次再審（Peninjauan Kembali）聲請，主張有新證據及法官錯誤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jessica Wongso Ajukan PK ke PN Jakarta Pusat",
+          "publisher": "Liputan6",
+          "url": "https://www.liputan6.com/news/read/5744168/jessica-wongso-ajukan-pk-ke-pn-jakarta-pusat",
+          "publishedAt": "2024-10-10",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-29",
+      "datePrecision": "day",
+      "title": "第二次再審首次開庭，以咖啡館監視器畫面為新證據",
+      "detail": "中雅加達地方法院（審判長 Zulkifli Atjo）開庭審理潔西卡的第二次再審聲請。辯方主張審判時播放的Olivier咖啡館監視器畫面遭剪輯，並以米爾娜父親在2023年10月電視訪談中承認持有未在法庭播放的監視器片段為新證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rekaman CCTV Jadi Bukti Baru Jessica Wongso di Sidang PK",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20241029132528-12-1160780/rekaman-cctv-jadi-bukti-baru-jessica-wongso-di-sidang-pk",
+          "publishedAt": "2024-10-29",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-14",
+      "datePrecision": "day",
+      "title": "最高法院駁回第二次再審",
+      "detail": "印尼最高法院（審判長 Dwiarso Budi Santiarto）於8月14日駁回潔西卡的第二次再審聲請（案號78 PK/PID/2025），裁定於隔日公開；聲請以Olivier咖啡館監視器畫面為新證據。律師表示潔西卡對結果感到意外，團隊將待收到判決全文後研究理由，未宣布進一步法律行動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mahkamah Agung Tolak PK Kedua Jessica Wongso",
+          "publisher": "Liputan6",
+          "url": "https://www.liputan6.com/cek-fakta/read/6134281/mahkamah-agung-tolak-pk-kedua-jessica-wongso",
+          "publishedAt": "2025-08-16",
+          "lang": "id"
+        },
+        {
+          "title": "Respons Jessica Wongso setelah PK Kedua Ditolak MA",
+          "publisher": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20250816174429-12-1263237/respons-jessica-wongso-setelah-pk-kedua-ditolak-ma",
+          "publishedAt": "2025-08-16",
+          "lang": "id"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "datePrecision": "month",
+      "title": "因不斷被追問案件而關閉Threads帳號",
+      "detail": "假釋後經營社群媒體的潔西卡在Threads發文後，持續被網友追問氰化物咖啡案，她回應後關閉帳號。報導未提及任何新的司法程序。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ditanya Terus soal Kopi Sianida, Jessica Wongso Kena Mental dan Tutup Akun",
+          "publisher": "Suara.com",
+          "url": "https://www.suara.com/entertainment/2026/04/18/151500/ditanya-terus-soal-kopi-sianida-jessica-wongso-kena-mental-dan-tutup-akun",
+          "publishedAt": "2026-04-18",
+          "lang": "id"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2025-10-17，在第二次再審遭駁回（2025-08）之後。本次補查（2026-12-06）以網站內建標籤頁核對影片後報導：detik、Liputan6、CNN Indonesia的「jessica-wongso」標籤頁最新一則都停在2025-08-16（再審遭駁回與潔西卡的回應），Suara.com標籤頁在影片後只有2026-04-18關閉Threads帳號的娛樂新聞，屬生活動態而非司法進展；未見第三次再審、特赦、民事訴訟或案發10週年（2026-01）的新聞報導。新增兩項影片前里程碑：2023-09-28 Netflix紀錄片上線（Tempo、Jakarta Post回傳403，改用CNN Indonesia）、2024-10-29第二次再審首次開庭。detik 假釋報導經工具摘要稱她自「2016年6月30日」起被羈押，與一般所知2016年1月底被捕不符，故未採用該日期。最高法院駁回日期：Liputan6、CNN Indonesia都稱裁定日為2025年8月14日、8月15日公開；Suara 標題稱「中雅加達地院」駁回，應以最高法院為準。補查期間網路搜尋額度用完，影片後查核改以上述媒體標籤頁完成。"
+}

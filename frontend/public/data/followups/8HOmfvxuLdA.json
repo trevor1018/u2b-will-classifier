@@ -1,0 +1,158 @@
+{
+  "id": "8HOmfvxuLdA",
+  "caseName": "三豐百貨大樓事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "事故刑事責任早已審結；2026年首爾市推動在晚霞公園（舊蘭芝島掩埋場）設置罹難者追悼雕塑並選出作品，但麻浦區長9月公開要求重新檢討選址，截至查證時首爾市、麻浦區與遺屬的協商結果未見報導。",
+  "events": [
+    {
+      "date": "1995-06-29",
+      "datePrecision": "day",
+      "title": "三豐百貨大樓倒塌",
+      "detail": "首爾瑞草區的三豐百貨大樓於傍晚6點左右倒塌，最終造成502人死亡、937人受傷、6人失蹤，是韓國史上單一事故死亡人數最多的災難。當年報導將其歸因於偷工減料與違規變更用途，並有公務員收賄問題。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "터졌다 하면 “메가톤급”… 경악·충격/되돌아 본 ’95사건·사고",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/1995/12/30/19951230020001",
+          "publishedAt": "1995-12-30",
+          "lang": "ko"
+        },
+        {
+          "title": "Pain still persists 30 years after Sampoong Department Store Collapse",
+          "publisher": "경향신문 (Kyunghyang Shinmun)",
+          "url": "https://www.khan.co.kr/en/article/202506301743207",
+          "publishedAt": "2025-06-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995-07-26",
+      "datePrecision": "day",
+      "title": "三豐建設會長李準被拘留起訴",
+      "detail": "三豐建設會長李準（이준）被拘留起訴，罪名包括業務過失致死傷、業務侵占與行賄等；檢方求刑20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘502명 사망’ 삼풍백화점 회장, 어떤 처벌 받았나",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20140420000677",
+          "publishedAt": "2014-04-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1995-12-27",
+      "datePrecision": "day",
+      "title": "一審判處李準有期徒刑10年6個月",
+      "detail": "一審判處李準有期徒刑10年6個月；多數建設公司職員獲緩刑釋放。至當年年底，賠償協商仍未全部完成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "터졌다 하면 “메가톤급”… 경악·충격/되돌아 본 ’95사건·사고",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/1995/12/30/19951230020001",
+          "publishedAt": "1995-12-30",
+          "lang": "ko"
+        },
+        {
+          "title": "‘502명 사망’ 삼풍백화점 회장, 어떤 처벌 받았나",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20140420000677",
+          "publishedAt": "2014-04-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "李準刑滿出獄",
+      "detail": "此前首爾高等法院二審以證據不足判業務侵占無罪，刑期減為7年6個月。李準於2003年刑滿出獄，約半年後因腎病等健康惡化去世。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘502명 사망’ 삼풍백화점 회장, 어떤 처벌 받았나",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20140420000677",
+          "publishedAt": "2014-04-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-29",
+      "datePrecision": "day",
+      "title": "30週年追悼式",
+      "detail": "遺屬會等團體在首爾瑞草區梅軒市民之林的慰靈塔前舉行30週年追悼式，世越號遺屬等人出席。調查顯示63%遺屬仍反覆出現憤怒、無力感等情緒困擾，約82.3%從未接受專業心理支援。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pain still persists 30 years after Sampoong Department Store Collapse",
+          "publisher": "경향신문 (Kyunghyang Shinmun)",
+          "url": "https://www.khan.co.kr/en/article/202506301743207",
+          "publishedAt": "2025-06-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "datePrecision": "day",
+      "title": "首爾市公開徵集晚霞公園追悼雕塑",
+      "detail": "首爾市以「不再孤單的名字，一同記住」為題公開徵集三豐罹難者追悼雕塑與空間設計，地點在麻浦區世界盃公園的晚霞公園（노을공원）雕塑公園一帶。該地原為垃圾掩埋場，報導指仍埋有未尋獲罹難者的遺骸與遺物。市府計畫6月選定作者、11月舉行揭幕。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "서울시, 삼풍백화점 참사 희생자 추모 조형 작품 공개모집",
+          "publisher": "파이낸셜뉴스（뉴시스）",
+          "url": "https://www.fnnews.com/news/202604140928181622",
+          "publishedAt": "2026-04-14",
+          "lang": "ko"
+        },
+        {
+          "title": "삼풍백화점 참사 노을공원 추모조형작품 공모 1차심사 결과 공고",
+          "publisher": "서울특별시",
+          "url": "https://news.seoul.go.kr/safe/?p=518094",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "追悼作品徵件公布最終結果",
+      "detail": "首爾市公告追悼雕塑徵件的最終結果，入選作品獲製作與設置費2億韓元，作者費700萬韓元；公告頁未列出獲選作者姓名。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "삼풍백화점 참사 노을공원 추모조형작품 공모 최종 결과 공고",
+          "publisher": "서울특별시",
+          "url": "https://news.seoul.go.kr/safe/archives/518139",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "datePrecision": "day",
+      "title": "麻浦區長要求重新檢討追悼雕塑選址",
+      "detail": "麻浦區長柳東均召開記者會，認為計畫未充分聽取居民意見，且晚霞公園與事故關聯不大，要求重新檢討。首爾市官員表示，徵件是應未尋獲遺體的遺屬長年要求而辦理，作品實際上已大致完成，將與麻浦區及居民溝通。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "삼풍백화점 추모조형물 왜 노을공원에?…유동균 마포구청장 “재검토해야”",
+          "publisher": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10874560",
+          "publishedAt": "2026-09-15",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2025-12-26。1995年12月30日首爾新聞年終回顧所列傷亡（458死、933傷、104失蹤）是當時統計，最終數字依2025年京鄉新聞與2026年Herald經濟為502死、937傷、6失蹤。李準二審日期與死亡確切日期未找到可開啟的來源，故以2003年（出獄年）年精度呈現；英文維基百科所稱1995-12-27一審判決已由首爾新聞1995-12-30報導佐證。首爾市最終結果公告頁僅顯示更新日2026-06-19，未載得獎者。2026年6月29日31週年追悼式未找到可開啟的報導。晚霞公園雕塑原定11月揭幕：補查（2026-12-06）時網路搜尋額度已用完，改為開啟首爾市安全新聞「삼풍백화점」標籤頁（僅有2026-06-19最終結果公告1篇）、Herald經濟報導頁、韓英文維基百科，皆未見設置或揭幕的消息，因此是否已揭幕仍未查證。韓文維基百科（引2025年學術論文）提到2025年6月遺屬會與「우리함께」中心曾發起在晚霞公園設置追悼標石的連署，但無可開啟的新聞佐證，未列為事件。30週年追悼式已有京鄉新聞報導佐證。"
+}

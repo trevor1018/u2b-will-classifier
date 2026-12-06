@@ -1,0 +1,142 @@
+{
+  "id": "ULW4xp5nPIk",
+  "caseName": "澳洲海莉·多德案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手法蘭西斯·瓦克（Francis Wark）經重審被判過失殺人罪、刑期18年，上訴已於2023年5月被駁回；海莉·多德遺體至今未尋獲，依西澳「無屍不假釋」法，他不透露遺體下落便不得假釋。",
+  "events": [
+    {
+      "date": "1999-07-29",
+      "datePrecision": "day",
+      "title": "17歲少女海莉·多德在西澳巴金加拉附近失蹤",
+      "detail": "17歲的海莉·多德（Hayley Dodd）最後一次被目擊是在西澳珀斯以北約200公里的巴金加拉（Badgingarra）附近沿路步行，此後下落不明，遺體至今未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Tell us where she is': Family's plea to Hayley Dodd's killer after guilty verdict",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/tell-us-where-she-is-familys-plea-to-hayley-dodds-killer-after-guilty-verdict/bd1oeruf0",
+          "publishedAt": "2018-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "懸案複查時在車座套中發現安卡形耳環",
+      "detail": "警方在懸案複查中重新檢驗她失蹤一週後扣押的小貨車長座椅套，發現一枚與海莉所戴款式相符的安卡（ankh）形耳環；該車是瓦克在她失蹤當天駕駛的車輛。耳環與一根毛髮成為將瓦克與本案連結的關鍵證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Tell us where she is': Family's plea to Hayley Dodd's killer after guilty verdict",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/tell-us-where-she-is-familys-plea-to-hayley-dodds-killer-after-guilty-verdict/bd1oeruf0",
+          "publishedAt": "2018-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-30",
+      "datePrecision": "day",
+      "title": "瓦克一審被判謀殺罪、終身監禁",
+      "detail": "西澳最高法院法官Lindy Jenkins在無陪審團審理後，於2018年1月22日裁定瓦克謀殺罪成立，並於1月30日判處終身監禁、最低服刑21年。瓦克當時已因2007年在昆士蘭強暴一名女子而在服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Tell us where she is': Family's plea to Hayley Dodd's killer after guilty verdict",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/tell-us-where-she-is-familys-plea-to-hayley-dodds-killer-after-guilty-verdict/bd1oeruf0",
+          "publishedAt": "2018-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Convicted rapist sentenced to life for teenager Hayley Dodd's murder",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/convicted-rapist-sentenced-to-life-for-teenager-hayley-dodds-murder/g68cr9dlo",
+          "publishedAt": "2018-01-30",
+          "lang": "en"
+        },
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "上訴法院撤銷謀殺定罪、下令重審",
+      "detail": "瓦克就謀殺定罪提出上訴成功，西澳上訴法院撤銷定罪並下令重新審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04",
+      "datePrecision": "month",
+      "title": "重審改判過失殺人罪18年，警方再搜前農場",
+      "detail": "重審陪審團判瓦克謀殺罪不成立、過失殺人罪成立，法官Stephen Hall判處18年徒刑，為西澳過失殺人罪最重刑期。警方並因瓦克在重審時的供述，重新搜索他在巴金加拉的前住所（包括大型水塔下方），但未尋獲遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Francis Wark: Trial evidence sparks new WA teen Hayley Dodd search",
+          "publisher": "Geraldton Guardian",
+          "url": "https://www.geraldtonguardian.com.au/news/crime/search-for-remains-of-wa-teen-continues-c-2647182",
+          "publishedAt": "2021-04-21",
+          "lang": "en"
+        },
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-02",
+      "datePrecision": "day",
+      "title": "上訴法院駁回瓦克對定罪與刑期的上訴",
+      "detail": "西澳上訴法院由三名法官組成的合議庭駁回瓦克對過失殺人定罪及18年刑期的上訴，認定其犯行屬過失殺人中「最惡劣的類別」（worst category）。依「無屍不假釋」法，他若不透露遺體下落，須服滿刑期至2037年。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Appeal for Hayley Dodd's killer dismissed",
+          "publisher": "The Queenslander (AAP)",
+          "url": "https://theqldr.com.au/?p=73173",
+          "publishedAt": "2023-05-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV中的地點（悉尼）與年份（2004）與實際案情不符：海莉·多德案發生於1999年西澳巴金加拉，但影片標題「一隻耳環告破18年懸案」與案名一致，判斷即為此案。瓦克被起訴時間AAP稿寫2015年，未能以其他可開啟來源核對，故未單列事件。2020年撤銷定罪的確切日期未能從可開啟的來源確認（inkl、ACM旗下報紙、PerthNow均拒絕存取）。2023年5月上訴被駁回後，以英文搜尋高等法院特別上訴許可、2024年25週年、新的搜尋行動等均未找到可靠報導；搜尋結果中一則「2025年搜尋」實為2021年4月的搜索行動。"
+}
