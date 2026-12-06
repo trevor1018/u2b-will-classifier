@@ -1,0 +1,185 @@
+{
+  "id": "4tkFw84JLFg",
+  "caseName": "西班牙阿頌塔案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "生母羅莎里奧·波爾托已於2020年在獄中自殺；養父阿方索·巴斯特拉仍在薩拉曼卡Topas監獄服18年徒刑，2026年首次獲准的出獄假遭上級法院撤銷，同年8月再申請的3天假在監獄治療委員會改投反對票後仍待法官裁定。",
+  "events": [
+    {
+      "date": "2013-09-21",
+      "datePrecision": "day",
+      "title": "12歲華裔養女阿頌塔死亡，遺體在特奧被發現",
+      "detail": "12歲的阿頌塔·巴斯特拉（Asunta Basterra）於2013年9月21日死亡，遺體在拉科魯尼亞省特奧（Teo）的一條林道旁被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El jurado declara culpables a los padres de Asunta Basterra de la muerte de su hija",
+          "publisher": "Consejo General del Poder Judicial",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-jurado-declara-culpables-a-los-padres-de-Asunta-Basterra-de-la-muerte-de-su-hija",
+          "publishedAt": "2015-10-30",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2015-10-30",
+      "datePrecision": "day",
+      "title": "陪審團一致裁定養父母有罪",
+      "detail": "拉科魯尼亞省法院陪審團一致裁定養父阿方索·巴斯特拉與養母羅莎里奧·波爾托須為女兒之死負責，認定被害人毫無防衛機會，並反對給予特赦；兩人其後各被判處18年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El jurado declara culpables a los padres de Asunta Basterra de la muerte de su hija",
+          "publisher": "Consejo General del Poder Judicial",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-jurado-declara-culpables-a-los-padres-de-Asunta-Basterra-de-la-muerte-de-su-hija",
+          "publishedAt": "2015-10-30",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-16",
+      "datePrecision": "day",
+      "title": "加利西亞高等法院維持18年徒刑",
+      "detail": "加利西亞高等法院駁回兩人上訴，維持各18年徒刑；法院認定是母親在未獲父親協助下悶死女童，但計畫由兩人共同策劃，因此刑度相同。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El TSXG confirma la condena para los padres de Asunta",
+          "publisher": "Diario del Derecho (Iustel) / Europa Press",
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1151351",
+          "publishedAt": "2016-03-17",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2016-10-11",
+      "datePrecision": "day",
+      "title": "西班牙最高法院駁回上訴，判決確定",
+      "detail": "最高法院刑事庭以多數決駁回巴斯特拉與波爾托對加利西亞高等法院判決的上訴，兩人各18年徒刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El Tribunal Supremo confirma la sentencia del \"caso Asunta\"",
+          "publisher": "Consejo General del Poder Judicial",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-del--caso-Asunta--",
+          "publishedAt": "2016-10-11",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2020-11-18",
+      "datePrecision": "day",
+      "title": "養母羅莎里奧·波爾托在布列瓦監獄自殺身亡",
+      "detail": "阿維拉省布列瓦（Brieva）監獄人員在早晨點名時發現羅莎里奧·波爾托在牢房內上吊身亡；她先後關押於A Lama、Teixeiro與Brieva監獄，此前曾有多次自殺未遂紀錄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hallan ahorcada a la madre de Asunta, Rosario Porto, en la cárcel de Brieva",
+          "publisher": "Diario de León",
+          "url": "https://www.diariodeleon.es/nacional/201118/1402210/hallan-ahorcada-madre-asunta-rosario-porto-carcel-brieva.html",
+          "publishedAt": "2020-11-18",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-02",
+      "datePrecision": "month",
+      "title": "巴斯特拉應本人要求移監至薩拉曼卡Topas監獄",
+      "detail": "巴斯特拉自2025年2月起關押在薩拉曼卡的Topas監獄，此次自Teixeiro移監是應其本人要求，並經監獄治療委員會與監獄總署批准。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Novedades en el Caso Asunta: Alfonso Basterra podría salir de prisión y recibe un permiso de 4 días de libertad en Topas",
+          "publisher": "La Región",
+          "url": "https://www.laregion.es/espana/novedades-caso-asunta-alfonso-basterra_1_20260330-4219391.html",
+          "publishedAt": "2026-03-30",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-24",
+      "datePrecision": "day",
+      "title": "監獄監督法官首次批准巴斯特拉4天出獄假（未確定）",
+      "detail": "薩拉曼卡監獄監督法院接受巴斯特拉辯方對監獄當局拒絕其普通出獄假的申訴，批准4天假期；該裁定可上訴，確定前不得執行，消息於3月30日公開。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Un juez concede el primer permiso penitenciario a Alfonso Basterra, aunque la decisión aún no es firme",
+          "publisher": "elDiario.es",
+          "url": "https://www.eldiario.es/castilla-y-leon/tribunales/juez-concede-primer-permiso-penitenciario-alfonso-basterra-decision-no-firme_1_13109595.html",
+          "publishedAt": "2026-03-30",
+          "lang": "es"
+        },
+        {
+          "title": "La Audiencia de Salamanca deniega un permiso penitenciario concedido a un condenado por el asesinato de su hija",
+          "publisher": "Consejo General del Poder Judicial (TSJ de Castilla y León)",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Salamanca-deniega-un-permiso-penitenciario-concedido-a-un-condenado-por-el-asesinato-de-su-hija",
+          "publishedAt": "2026-05-08",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-08",
+      "datePrecision": "day",
+      "title": "薩拉曼卡省法院接受檢方上訴，撤銷出獄假",
+      "detail": "薩拉曼卡省法院接受檢方上訴，撤銷3月24日的裁定；理由是罪行嚴重、剩餘刑期仍長，且巴斯特拉持續否認犯行。法院雖承認其表現良好，仍認為批准出獄假過早且不合理，應尊重以多數票反對的監獄治療委員會意見。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "La Audiencia de Salamanca deniega un permiso penitenciario concedido a un condenado por el asesinato de su hija",
+          "publisher": "Consejo General del Poder Judicial (TSJ de Castilla y León)",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Salamanca-deniega-un-permiso-penitenciario-concedido-a-un-condenado-por-el-asesinato-de-su-hija",
+          "publishedAt": "2026-05-08",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "datePrecision": "day",
+      "title": "巴斯特拉再申請3天出獄假，治療委員會一度投贊成票",
+      "detail": "巴斯特拉於2026年8月再申請3天出獄假，Topas監獄治療委員會這次投下贊成票，並將申請送交監獄監督法官審理；前一次申請則以8比1遭否決。檢方指出，他要到2027年3月才服滿刑期四分之三，全部刑期至2031年才屆滿。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Evalúan otro permiso pedido por Alfonso Basterra, en prisión por asesinar a su hija Asunta",
+          "publisher": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/galicia/2026/09/16/evaluan-permiso-pedido-alfonso-basterra-134348195.html",
+          "publishedAt": "2026-09-16",
+          "lang": "es"
+        },
+        {
+          "title": "Caso Asunta Basterra: Trece años después, su padre y asesino aspira a tres días de permiso",
+          "publisher": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/09/20/caso-asunta-basterra-trece-anos-despues-su-padre-y-asesino-aspira-a-tres-dias-de-permiso/",
+          "publishedAt": "2026-09-20",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "datePrecision": "day",
+      "title": "治療委員會改投反對票，申請待法官裁定",
+      "detail": "Topas監獄治療委員會改變立場、改為反對巴斯特拉的3天出獄假：他原本申報住在馬德里友人家，後來改報的地址經查是其律師事務所，委員會認為他沒有實際住所，假期可能遭濫用。申請仍待監獄監督法官裁定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "La Junta de Tratamiento de la cárcel vota en contra del permiso para Alfonso Basterra",
+          "publisher": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/09/30/la-junta-de-tratamiento-de-la-carcel-vota-en-contra-del-permiso-para-alfonso-basterra/",
+          "publishedAt": "2026-09-30",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片2025-10-07發布。CGPJ新聞稿記載死亡日為2013-09-21；Diario de León（2020）則寫遺體於9月22日被發現，兩者並無矛盾（死亡與發現日期不同），本處依CGPJ。判處18年刑期一事以加利西亞高等法院維持原判的報導佐證，量刑判決本身的確切日期（2015年11月）未另行開啟來源核實。3月出獄假：CGPJ稱裁定日期為3月24日，媒體於3月30日報導。另有Telecinco報導（2026-09-15）提及他出書，因網站回傳403無法開啟，故未採用。截至2026-12-06的搜尋，未找到法官對8月3天出獄假申請的裁定報導。2024年Netflix影集《El caso Asunta》早於影片，未列入。"
+}

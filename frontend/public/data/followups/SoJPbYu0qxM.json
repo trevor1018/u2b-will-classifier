@@ -1,0 +1,158 @@
+{
+  "id": "SoJPbYu0qxM",
+  "caseName": "日本埼玉路面塌陷事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "縣調查委員會2026年2月最終報告認定塌陷肇因於下水道管腐蝕；道路2026年4月暫時恢復雙向通行，全面修復仍在施工；罹難司機家屬向埼玉縣求償約1.25億日圓，縣方在庭上承認責任，賠償金額仍在審理中。",
+  "events": [
+    {
+      "date": "2025-01-28",
+      "datePrecision": "day",
+      "title": "八潮市路口塌陷，卡車墜落",
+      "detail": "2025年1月28日上午9時50分左右，埼玉縣八潮市縣道路口中央突然塌陷，一輛卡車墜入，74歲司機受困於下水道管內，污水與硫化氫阻礙救援。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pipe Corrosion Confirmed as Cause of 2025 Saitama Sinkhole",
+          "publisher": "Jiji Press / Adnkronos",
+          "url": "https://english.adnkronos.com/2026/02/19/pipe-corrosion-confirmed-as-cause-of-2025-saitama-sinkhole/",
+          "publishedAt": "2026-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-14",
+      "datePrecision": "day",
+      "title": "埼玉縣成立原因究明委員會",
+      "detail": "埼玉縣設立「八潮市道路塌陷事故原因究明委員會」，由城西大學校長藤野陽三擔任委員長，從工程角度調查塌陷原因，3月14日召開首次會議。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "八潮市で発生した道路陥没事故に関する原因究明委員会",
+          "publisher": "埼玉県",
+          "url": "https://www.pref.saitama.lg.jp/c1502/news/nakagawa0314.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-02",
+      "datePrecision": "day",
+      "title": "事故約3個月後尋獲司機遺體",
+      "detail": "救援人員花了三個月建造地下通道後，在下水道管內變形的駕駛艙中尋獲74歲司機的遺體。八潮市長表達哀悼並承諾加速道路重建。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The body of a truck driver whose vehicle fell into a sinkhole in Japan is recovered after 3 months",
+          "publisher": "Associated Press (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/body-truck-driver-whose-vehicle-103723303.html",
+          "publishedAt": "2025-05-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "datePrecision": "day",
+      "title": "委員會中間報告：硫化氫腐蝕下水道管",
+      "detail": "委員會中間彙整認定硫化氫腐蝕下水道管上部，土砂從縫隙滲入形成空洞並逐漸擴大，最終導致路面塌陷；但未能判定管線是在塌陷前或後破裂。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Saitama sinkhole attributed to hydrogen sulfide corrosion",
+          "publisher": "Jiji Press / The Nation Thailand",
+          "url": "https://www.nationthailand.com/blogs/news/world/40055034",
+          "publishedAt": "2025-09-05",
+          "lang": "en"
+        },
+        {
+          "title": "八潮市で発生した道路陥没事故に関する原因究明委員会",
+          "publisher": "埼玉県",
+          "url": "https://www.pref.saitama.lg.jp/c1502/news/nakagawa0314.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "datePrecision": "day",
+      "title": "最終報告書：下水道管腐蝕為肇因",
+      "detail": "委員長將最終報告書交給大野元裕知事。報告認定塌陷肇因於下水道管腐蝕；若投以更多注意，可預見腐蝕與損壞風險上升，但塌陷本身未必可預測；縣2021年度以攝影機檢查時未能拍到該管段，導致低估腐蝕風險。知事承諾與中央合作改善檢查技術。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「八潮市で発生した道路陥没事故に関する原因究明委員会」の委員長から知事に最終報告書が手交されました",
+          "publisher": "埼玉県",
+          "url": "https://www.pref.saitama.lg.jp/c1502/news/page/news2026021901.html",
+          "publishedAt": "2026-02-19",
+          "lang": "ja"
+        },
+        {
+          "title": "Pipe Corrosion Confirmed as Cause of 2025 Saitama Sinkhole",
+          "publisher": "Jiji Press / Adnkronos",
+          "url": "https://english.adnkronos.com/2026/02/19/pipe-corrosion-confirmed-as-cause-of-2025-saitama-sinkhole/",
+          "publishedAt": "2026-02-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-15",
+      "datePrecision": "day",
+      "title": "封閉約1年3個月後暫時恢復通行",
+      "detail": "縣道54號松戸草加線在塌陷處架設臨時橋，約600公尺路段於4月15日上午10時恢復雙向各一車道通行；北側車道仍封閉進行下水道與雨水管修復，全面修復工程持續中。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「八潮の道路陥没事故」現場が通行再開! 1年3か月にもおよぶ“全面通行止め”がいよいよ解除に 八潮市内の埼玉県道54号「松戸草加線」2車線運用で復旧",
+          "publisher": "くるまのニュース",
+          "url": "https://kuruma-news.jp/post/1045055",
+          "publishedAt": "2026-04-15",
+          "lang": "ja"
+        },
+        {
+          "title": "八潮市の「陥没した道路」約1年3か月ぶり“暫定復旧” 市街ど真ん中 外環道へアクセスする貴重な横軸が復活",
+          "publisher": "乗りものニュース",
+          "url": "https://trafficnews.jp/post/649156",
+          "publishedAt": "2026-04-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "datePrecision": "day",
+      "title": "司機家屬向埼玉縣提告求償",
+      "detail": "罹難司機家屬向埼玉地方法院起訴管理下水道管的埼玉縣，主張硫化氫腐蝕使下水道管欠缺應有安全性，求償約1億2500萬日圓；家屬並表示事故後司機一度仍能對話，救援停滯讓他們承受極大痛苦。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "埼玉陥没事故の運転手遺族が提訴 県に損害賠償1億円超求め",
+          "publisher": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2048925",
+          "publishedAt": "2026-10-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "datePrecision": "day",
+      "title": "國賠訴訟開庭，縣方承認責任",
+      "detail": "家屬求償訴訟在埼玉地方法院（さいたま地裁）開庭，埼玉縣承認責任，之後將就賠償金額提出主張。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "埼玉 八潮 道路陥没事故裁判 県が責任認める さいたま地裁",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261120de79035",
+          "publishedAt": "2026-11-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2025-05-09。共同通信報導於2026-10-21見報，但記載起訴日為7月28日，此處採起訴日。NHK 11月20日報導頁面僅取得標題與摘要。委員會報告書與概要版PDF無法解析文字，結論以時事通信報導與縣新聞稿為據。有報導稱全面修復需5–7年，但未開啟該來源，未收錄。司機姓名未公開於所引來源，未寫。"
+}

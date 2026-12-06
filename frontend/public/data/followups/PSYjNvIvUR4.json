@@ -1,0 +1,245 @@
+{
+  "id": "PSYjNvIvUR4",
+  "caseName": "西蒙內塔羅馬謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "羅馬檢方2022年重啟偵查，法官2024年底駁回結案聲請並下令補充調查；2026年對8名從未被調查者做DNA比對結果皆為陰性，媒體報導檢方握有疑似兇手的DNA，但案件仍以「不明人士」偵辦中，尚無嫌犯。",
+  "events": [
+    {
+      "date": "1990-08-07",
+      "datePrecision": "day",
+      "title": "西蒙內塔・切薩羅尼在羅馬波馬街辦公室遇害",
+      "detail": "20歲的西蒙內塔・切薩羅尼（Simonetta Cesaroni）在羅馬普拉蒂區卡洛・波馬街2號的辦公室遭刺殺，身中29刀，當晚由姊姊寶拉發現遺體。數天後大樓管理員被捕，關押26天後獲釋，他褲子上的血跡後來證實是他自己的；1991年4月26日，對他和另外五人的指控被撤銷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        },
+        {
+          "title": "Simonetta Cesaroni, nuove indagini dopo 35 anni su delitto via Poma: l'assassino potrebbe avere presto un nome",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2025/08/05/simonetta-cesaroni-nuove-indagini-dopo-35-anni-su-delitto-via-poma-lassassino-potrebbe-avere-presto-un-nome/",
+          "lang": "it",
+          "publishedAt": "2025-08-05"
+        },
+        {
+          "title": "Delitto via Poma, verranno sentiti 26 nuovi testimoni e consulenti sull’omicidio di Simonetta Cesaroni",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2024/12/21/delitto-via-poma-verranno-sentiti-26-nuovi-testimoni-e-consulenti-sullomicidio-di-simonetta-cesaroni/",
+          "lang": "it",
+          "publishedAt": "2024-12-21"
+        }
+      ]
+    },
+    {
+      "date": "1993",
+      "datePrecision": "year",
+      "title": "管理員與另一名嫌犯均因罪證不足脫罪",
+      "detail": "住在同棟大樓的一名年輕人因一名奧地利商人（後被揭為詐騙犯）的說法成為嫌犯，1993年他與大樓管理員均因罪證不足脫罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-09",
+      "datePrecision": "day",
+      "title": "大樓管理員在出庭作證前自殺",
+      "detail": "曾被捕後獲釋的大樓管理員，在預定於被害人前男友的審判中出庭作證前三天自殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        },
+        {
+          "title": "Delitto via Poma, verranno sentiti 26 nuovi testimoni e consulenti sull’omicidio di Simonetta Cesaroni",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2024/12/21/delitto-via-poma-verranno-sentiti-26-nuovi-testimoni-e-consulenti-sullomicidio-di-simonetta-cesaroni/",
+          "lang": "it",
+          "publishedAt": "2024-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "前男友一審被判24年",
+      "detail": "經帕爾馬RIS鑑識分析後成為主要嫌犯的被害人前男友，一審被判有罪，刑期24年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "前男友二審改判無罪",
+      "detail": "被害人前男友在上訴審獲判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2014",
+      "datePrecision": "year",
+      "title": "最高法院維持前男友無罪",
+      "detail": "義大利最高法院維持前男友的無罪判決，全案再度陷入無解。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        },
+        {
+          "title": "Simonetta Cesaroni, nuove indagini dopo 35 anni su delitto via Poma: l'assassino potrebbe avere presto un nome",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2025/08/05/simonetta-cesaroni-nuove-indagini-dopo-35-anni-su-delitto-via-poma-lassassino-potrebbe-avere-presto-un-nome/",
+          "lang": "it",
+          "publishedAt": "2025-08-05"
+        }
+      ]
+    },
+    {
+      "date": "2022",
+      "datePrecision": "year",
+      "title": "羅馬檢方重啟偵查",
+      "detail": "羅馬檢察署重新展開本案偵查，媒體廣泛報導。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2023",
+      "datePrecision": "year",
+      "title": "檢方聲請結案",
+      "detail": "檢方聲請將新一輪偵查結案（archiviazione）。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-20",
+      "datePrecision": "day",
+      "title": "預審法官駁回結案聲請，下令訊問26名證人",
+      "detail": "羅馬預審法官朱莉亞・阿爾切里（Giulia Arcieri）駁回檢察官的結案聲請，下令重新訊問26名證人與顧問，包括現任國家警察副總長卡爾米內・貝爾菲奧雷、1990年時的命案組主管安東尼奧・德爾格雷科、多名記者、犯罪學家及一名前情報人員。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto via Poma, verranno sentiti 26 nuovi testimoni e consulenti sull’omicidio di Simonetta Cesaroni",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2024/12/21/delitto-via-poma-verranno-sentiti-26-nuovi-testimoni-e-consulenti-sullomicidio-di-simonetta-cesaroni/",
+          "lang": "it",
+          "publishedAt": "2024-12-21"
+        },
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-05",
+      "datePrecision": "day",
+      "title": "35週年前夕：法官下令緊急搜索並以新技術檢驗舊證物",
+      "detail": "報導指出，阿爾切里法官下令四處緊急搜索與扣押，並訊問26人；舊證物將以現代技術重新分析。35週年時仍未鎖定嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Simonetta Cesaroni, nuove indagini dopo 35 anni su delitto via Poma: l'assassino potrebbe avere presto un nome",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2025/08/05/simonetta-cesaroni-nuove-indagini-dopo-35-anni-su-delitto-via-poma-lassassino-potrebbe-avere-presto-un-nome/",
+          "lang": "it",
+          "publishedAt": "2025-08-05"
+        },
+        {
+          "title": "Delitto di via Poma, chi ha ucciso Simonetta Cesaroni? La storia del caso e cosa sappiamo",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-via-poma-simonetta-cesaroni",
+          "lang": "it",
+          "publishedAt": "2025-08-07"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "8名從未被調查者的DNA比對結果為陰性",
+      "detail": "據偵查消息，6月間對5女3男、共8名與命案辦公室人員關係密切、但從未被調查過的人士採集DNA，與證物上的基因圖譜比對，結果皆為陰性。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto di via Poma, analizzato il Dna di 8 persone mai indagate prima. Ma i risultati sono negativi",
+          "publisher": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/cronaca/delitto-via-poma-cesaroni-analisi-dna-7-persone-p1gsd427",
+          "lang": "it",
+          "publishedAt": "2026-07-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "datePrecision": "day",
+      "title": "報導稱檢方握有疑似兇手的DNA",
+      "detail": "義大利國營電視RAI節目《La vita in diretta》證實數月前流出的消息：羅馬檢方掌握一份與被害人DNA混合的生物跡證，認為屬於兇手，但尚未查出比對對象。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "“La Procura ha il DNA dell’assassino di Simonetta Cesaroni”: svolta nel delitto di Via Poma",
+          "publisher": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/09/07/la-procura-ha-il-dna-dellassassino-di-simonetta-cesaroni-svolta-nel-delitto-di-via-poma/8498924/",
+          "lang": "it",
+          "publishedAt": "2026-09-07"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2021-10-26，2022年起的事件均屬影片後。前男友一審（2011年1月）、二審（2012年4月）與最高法院（2014年2月）的確切日期在可開啟來源中只寫到年份，因此用年份精度。檢方2023年聲請結案一事，AGI曾在2024-01-05報導，但頁面403無法開啟，只能以Sky TG24的年份為據。2026年9月關於「檢方握有兇手DNA」的消息來自電視節目，屬未經檢方正式證實的報導。報導中與DNA比對有關的人數有7人與8人兩種說法（Il Fatto等提到前7次比對皆陰性），本文採Quotidiano Nazionale的8人。Carabinieri報告曾把一名與案件相關的人士列為優先調查對象，檢方稱只是「假設與聯想」，當事人否認；依隱私規則未列名、未列為事件。已獲判無罪或獲釋的人（管理員、同棟年輕人、前男友）依隱私規則在正文中不寫姓名。"
+}

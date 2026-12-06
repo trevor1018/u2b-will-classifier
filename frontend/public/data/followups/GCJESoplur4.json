@@ -1,0 +1,183 @@
+{
+  "id": "GCJESoplur4",
+  "caseName": "紀州唐璜案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前妻一審（2024年）、二審（2026年3月）均獲判無罪，大阪高檢已於2026年4月上告最高法院，刑事部分尚未定讞；另野崎將全部遺產捐給田邊市的遺書，已於2026年9月經最高法院確定有效。",
+  "events": [
+    {
+      "date": "2018-05-24",
+      "datePrecision": "day",
+      "title": "「紀州唐璜」野崎幸助急性興奮劑中毒身亡",
+      "detail": "和歌山縣田邊市富商野崎幸助（77歲）於2018年5月24日因急性興奮劑（覺醒劑）中毒死亡，距與小他55歲的妻子結婚僅約105天。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日本「紀州唐璜」野崎幸助命案 小55歲妻子獲判無罪",
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202412120307.aspx",
+          "publishedAt": "2024-12-12",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "「紀州のドン・ファン」死亡、大阪高検が上告　元妻無罪に不服",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF062E40W6A400C2000000/",
+          "publishedAt": "2026-04-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-04",
+      "datePrecision": "month",
+      "title": "警方以殺人嫌疑逮捕前妻",
+      "detail": "2021年4月，和歌山縣警以涉嫌殺人逮捕野崎的前妻，懷疑她讓野崎口服大量興奮劑（遺體無注射痕跡）；同年她以殺人等罪被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Widow arrested over alleged murder of Japan's 'Don Juan'",
+          "publisher": "Gulf News (AFP)",
+          "url": "https://gulfnews.com/world/asia/widow-arrested-over-alleged-murder-of-japans-don-juan-1.1619596727226",
+          "publishedAt": "2021-04-28",
+          "lang": "en"
+        },
+        {
+          "title": "「紀州のドン・ファン」死亡、大阪高検が上告　元妻無罪に不服",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF062E40W6A400C2000000/",
+          "publishedAt": "2026-04-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "datePrecision": "year",
+      "title": "遺書有效性民事訴訟一審：認定為本人筆跡",
+      "detail": "野崎死後發現一份親筆遺書，表示將全部遺產捐給田邊市，市府2019年表示接受；野崎的兄長等親屬主張遺書偽造而提告，和歌山地裁2024年依筆跡鑑定認定遺書為本人所寫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」遺言、有効確定　田辺市に遺産１３億円寄付―最高裁",
+          "publisher": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026100200879&g=soc",
+          "publishedAt": "2026-10-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-12",
+      "datePrecision": "day",
+      "title": "和歌山地裁裁判員審判判前妻無罪",
+      "detail": "檢方求處無期徒刑，和歌山地裁判決無罪，法官指出無法排除野崎誤服過量興奮劑的可能，認定前妻犯案仍有合理懷疑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "日本「紀州唐璜」野崎幸助命案 小55歲妻子獲判無罪",
+          "publisher": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202412120307.aspx",
+          "publishedAt": "2024-12-12",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "「紀州のドン・ファン」殺人容疑の元妻に無罪判決　控訴なら今後の焦点は？元刑事が解説",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2024/12/12/0018439163.shtml",
+          "publishedAt": "2024-12-12",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "datePrecision": "year",
+      "title": "遺書訴訟二審維持有效",
+      "detail": "大阪高裁2025年維持一審判決，認定遺書有效。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」遺言、有効確定　田辺市に遺産１３億円寄付―最高裁",
+          "publisher": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026100200879&g=soc",
+          "publishedAt": "2026-10-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "datePrecision": "month",
+      "title": "刑事二審首次開庭即結審",
+      "detail": "檢方以一審事實誤認為由上訴；2025年12月大阪高裁首次開庭，駁回檢方調查新證據與詰問證人的聲請，當日結審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」元妻は高裁でも無罪判決…控訴棄却で“恥の上塗り”となった検察の大誤算",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/385610",
+          "publishedAt": "2026-03-24",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "datePrecision": "day",
+      "title": "大阪高裁維持無罪，駁回檢方上訴",
+      "detail": "大阪高裁判決維持一審無罪、駁回檢方上訴，認為一審「無法證明被告為犯人」的判斷並無不合理；檢方始終未能證明興奮劑是以何種方式讓被害人攝取。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」元妻は高裁でも無罪判決…控訴棄却で“恥の上塗り”となった検察の大誤算",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/385610",
+          "publishedAt": "2026-03-24",
+          "lang": "ja"
+        },
+        {
+          "title": "「紀州のドン・ファン」死亡、大阪高検が上告　元妻無罪に不服",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF062E40W6A400C2000000/",
+          "publishedAt": "2026-04-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "datePrecision": "day",
+      "title": "大阪高檢上告最高法院",
+      "detail": "大阪高檢在上告期限當天（4月6日）向最高法院提起上告，表示要「在上告審求取適正的判決」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」死亡、大阪高検が上告　元妻無罪に不服",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF062E40W6A400C2000000/",
+          "publishedAt": "2026-04-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "datePrecision": "day",
+      "title": "最高法院確定遺書有效，13億日圓遺產捐給田邊市",
+      "detail": "最高法院第三小法庭以9月30日的決定駁回野崎兄長的上告，遺書有效的判決確定，約13億日圓遺產將捐給田邊市。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「紀州のドン・ファン」遺言、有効確定　田辺市に遺産１３億円寄付―最高裁",
+          "publisher": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026100200879&g=soc",
+          "publishedAt": "2026-10-02",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "隱私處理：前妻刑事部分兩審無罪、尚未定讞，正文不寫其姓名（來源標題與報導中可見）。逮捕日期：AFP稿稱於週三逮捕、頁面更新日為2021-04-28，故以月份精度記載。刑事二審首次開庭日只知為2025年12月（日刊ゲンダイ），可能與影片發布日2025-12-16相近，afterVideo設為false。前妻另因詐欺案被判刑3年6個月確定（日刊ゲンダイ等報導），與本案無直接關係，未列入。截至2026-12-06以日文搜尋「紀州のドン・ファン 最高裁 上告審」，未見刑事上告審結果的報導。"
+}

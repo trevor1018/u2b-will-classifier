@@ -1,0 +1,135 @@
+{
+  "id": "QILhZWoLaHk",
+  "caseName": "摩納哥堡壘縱火案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "縱火的美籍護理師泰德·馬赫（Ted Maher）2002年在摩納哥被判縱火致死罪成立，2007年獲釋；2025年他另在美國新墨西哥州因教唆謀殺妻子被判9年徒刑，影片發布後未見本案新的可靠報導。",
+  "events": [
+    {
+      "date": "1999-12-03",
+      "datePrecision": "day",
+      "title": "銀行家艾德蒙·薩夫拉在摩納哥頂樓公寓火災中身亡",
+      "detail": "1999年12月3日凌晨，億萬富豪銀行家艾德蒙·薩夫拉（Edmond Safra）位於摩納哥的戒備森嚴頂樓公寓起火，薩夫拉與護理師薇薇安·托倫特（Vivian Torrente）因吸入濃煙死亡。護理師泰德·馬赫放火並自殘刺傷自己，起初向同事謊稱有武裝入侵者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder In Monaco: An American On Trial",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/murder-in-monaco-an-american-on-trial/",
+          "publishedAt": "2003-07-08",
+          "lang": "en"
+        },
+        {
+          "title": "The puzzling true story behind ‘Murder in Monaco’, dropping Wednesday on Netflix",
+          "publisher": "Monaco Life",
+          "url": "https://monacolife.net/the-puzzling-true-story-behind-murder-in-monaco-dropping-wednesday-on-netflix",
+          "publishedAt": "2025-12-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-12",
+      "datePrecision": "month",
+      "title": "馬赫被判縱火致死罪成立，判刑10年",
+      "detail": "摩納哥法院審理後，陪審團認定馬赫縱火導致兩人死亡，判處10年徒刑。馬赫在庭上承認在垃圾桶點火，但辯稱只是想觸發煙霧警報、藉「救人」邀功，並無殺人意圖。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A Nice End To Failed Escape",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/a-nice-end-to-failed-escape/",
+          "publishedAt": "2003-01-22",
+          "lang": "en"
+        },
+        {
+          "title": "Murder In Monaco: An American On Trial",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/murder-in-monaco-an-american-on-trial/",
+          "publishedAt": "2003-07-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-01-22",
+      "datePrecision": "day",
+      "title": "馬赫越獄後於法國尼斯被捕",
+      "detail": "馬赫與另一名囚犯鋸斷牢房鐵窗逃出摩納哥監獄，當局封鎖出境道路展開搜捕，他隨後在法國尼斯落網。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A Nice End To Failed Escape",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/a-nice-end-to-failed-escape/",
+          "publishedAt": "2003-01-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-10",
+      "datePrecision": "month",
+      "title": "馬赫服刑8年後獲釋返美",
+      "detail": "馬赫服刑約8年後於2007年10月獲釋並返回美國。他至今堅稱自己是被迫認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The puzzling true story behind ‘Murder in Monaco’, dropping Wednesday on Netflix",
+          "publisher": "Monaco Life",
+          "url": "https://monacolife.net/the-puzzling-true-story-behind-murder-in-monaco-dropping-wednesday-on-netflix",
+          "publishedAt": "2025-12-16",
+          "lang": "en"
+        },
+        {
+          "title": "A Murder in Monaco: How a Trusted Insider Betrayed a Billionaire Banker",
+          "publisher": "A&E",
+          "url": "https://www.aetv.com/articles/murder-in-monaco-edmond-safra",
+          "publishedAt": "2025-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "datePrecision": "year",
+      "title": "馬赫在美國因教唆謀殺妻子被定罪，判刑9年",
+      "detail": "馬赫2023年因竊盜等案在美國新墨西哥州入獄，2025年被陪審團認定教唆一級謀殺（意圖找人殺害其分居妻子並偽裝成芬太尼過量）罪成立，判處9年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A Murder in Monaco: How a Trusted Insider Betrayed a Billionaire Banker",
+          "publisher": "A&E",
+          "url": "https://www.aetv.com/articles/murder-in-monaco-edmond-safra",
+          "publishedAt": "2025-12-11",
+          "lang": "en"
+        },
+        {
+          "title": "American jailed for billionaire's Monaco death, plot to kill wife exposed in long con, expert says",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/american-jailed-billionaires-monaco-death-plot-kill-wife-exposed-long-con-expert-says",
+          "publishedAt": "2026-01-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-17",
+      "datePrecision": "day",
+      "title": "Netflix紀錄片《Murder in Monaco》上線",
+      "detail": "由霍奇斯·烏斯里（Hodges Usry）執導的Netflix紀錄片《Murder in Monaco》上線，重新檢視本案，並收錄馬赫堅稱遭脅迫認罪的說法，使案件再度受到關注。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The puzzling true story behind ‘Murder in Monaco’, dropping Wednesday on Netflix",
+          "publisher": "Monaco Life",
+          "url": "https://monacolife.net/the-puzzling-true-story-behind-murder-in-monaco-dropping-wednesday-on-netflix",
+          "publishedAt": "2025-12-16",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2026-09-08。以英文與法文搜尋2026年9月後關於Ted Maher／Safra案的新聞（上訴、獲釋、死亡、新證據等），未找到可靠報導；最近的相關報導為2026年1月Fox News。定罪月份來源不一：Monaco Life寫2002年11月，CBS（2003年1月）寫12月，此處採12月。新墨西哥州案的判決日：Prism News寫2025-06-17、Wikipedia本文寫7月，地方報Current-Argus無法開啟，故僅以年份標示；Prism News稱新墨西哥州上訴法院維持原判，但未能以可靠來源查證，未收錄。Wikipedia提及馬赫後來改名，依隱私規則不寫新名字。Biography報導他目前在阿布奎基醫療矯正機構治療喉癌，未獨立查證，未收錄。"
+}

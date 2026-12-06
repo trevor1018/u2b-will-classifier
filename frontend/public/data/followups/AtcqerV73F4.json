@@ -1,0 +1,91 @@
+{
+  "id": "AtcqerV73F4",
+  "caseName": "藤澤市母女事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已破案：犯人藤間靜波因殺害藤澤市母女三人等共5人，被判處死刑並定讞，已於2007年12月7日在東京拘置所執行。",
+  "events": [
+    {
+      "date": "1982-06",
+      "datePrecision": "month",
+      "title": "犯人被捕，隨後以殺害5人等罪名起訴",
+      "detail": "犯人於1982年6月被捕，同年7月起陸續以殺害5名被害人及一連串竊盜案被起訴，由橫濱地方法院審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高裁判所第二小法廷 平成7年6月28日 決定（控訴取下げ無効・差戻し）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50166.pdf",
+          "publishedAt": "1995-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1988-03-10",
+      "datePrecision": "day",
+      "title": "橫濱地方法院判處死刑",
+      "detail": "橫濱地方法院對被告宣告死刑，被告當天即提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高裁判所第二小法廷 平成7年6月28日 決定（控訴取下げ無効・差戻し）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50166.pdf",
+          "publishedAt": "1995-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1991-04-23",
+      "datePrecision": "day",
+      "title": "被告在精神不穩下撤回上訴",
+      "detail": "二審法院於1991年4月決定採用精神鑑定後，被告拒絕鑑定，並不顧律師勸阻提出撤回上訴書。東京高等法院於1992年1月31日認定撤回有效，宣告訴訟終結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高裁判所第二小法廷 平成7年6月28日 決定（控訴取下げ無効・差戻し）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50166.pdf",
+          "publishedAt": "1995-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1995-06-28",
+      "datePrecision": "day",
+      "title": "最高法院認定撤回上訴無效，發回東京高院",
+      "detail": "最高法院第二小法庭認定，被告因拘禁反應產生妄想，在保護自身權利的能力明顯受限的狀態下撤回上訴，因此撤回無效，撤銷原裁定並將案件發回東京高等法院繼續審理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高裁判所第二小法廷 平成7年6月28日 決定（控訴取下げ無効・差戻し）",
+          "publisher": "最高裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50166.pdf",
+          "publishedAt": "1995-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007-12-07",
+      "datePrecision": "day",
+      "title": "藤間靜波伏法，法務省首度公布受刑人姓名",
+      "detail": "日本法務省於2007年12月7日執行3名死刑犯的死刑，並首度公布受刑人姓名。其中47歲的藤間靜波，法務省說明他因一名16歲少女拒絕其追求，而殺害了少女及其母親與妹妹。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan hangs three murderers",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/japan-hangs-three-murderers-1.815864",
+          "publishedAt": "2007-12-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介寫的是「20世紀80年代神奈川縣，母女三人遇害、下班回家的丈夫是唯一倖存者並一度被懷疑」，與日文維基百科「藤沢市母娘ら5人殺害事件」（1982年5月27日；共犯切斷電話線；父親約20:40返家發現遺體並報警）相符，因此判定是同一案件。cases.json標的crimeYear 1980與status cold都與實際不符：本案已破案並執行死刑。最高法院1995年裁定書沒有寫被告姓名與案件名稱，但所載事實（1982年6月被捕、被害人5名、橫濱地院1988年3月10日判死刑）與維基百科記載一致。1982-05-27案發日、2000-01-25東京高院維持死刑、2004-06-15最高法院駁回上訴等日期都只見於維基百科，未能開啟原始報導，所以沒有列為事件。Japan Times與Jurist頁面回傳403。影片於2026-03-13發布，犯人早已伏法；以日文搜尋後續報導也沒有找到任何新進展。"
+}

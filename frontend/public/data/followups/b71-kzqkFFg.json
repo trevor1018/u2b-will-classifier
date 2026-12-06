@@ -1,0 +1,224 @@
+{
+  "id": "b71-kzqkFFg",
+  "caseName": "默道克家族謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "南卡州最高法院已於2026年5月以法院書記官干預陪審團為由撤銷默道克的謀殺罪判決；重審改在桑特郡進行，預定2027年4月5日開庭。他仍因財務犯罪服刑（聯邦40年）。",
+  "events": [
+    {
+      "date": "2021-06-07",
+      "datePrecision": "day",
+      "title": "默道克報案稱妻兒在自家莊園遭槍殺",
+      "detail": "律師亞歷克斯・默道克（Alex Murdaugh）報警，稱妻子瑪姬（52歲）與兒子保羅（22歲）在自家莊園狗舍附近遭槍殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2021-09-04",
+      "datePrecision": "day",
+      "title": "默道克策劃讓人槍殺自己以騙保",
+      "detail": "官方指出，默道克安排他人射殺自己，好讓倖存的兒子領取1000萬美元壽險，但子彈只擦傷頭部。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2021-10-14",
+      "datePrecision": "day",
+      "title": "默道克因侵吞和解金被捕",
+      "detail": "默道克在佛州勒戒中心被捕，涉嫌侵吞已故管家之子應得的逾400萬美元保險和解金；之後財務相關指控增至71項、金額近850萬美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2022-07-14",
+      "datePrecision": "day",
+      "title": "默道克被起訴謀殺妻兒",
+      "detail": "大陪審團起訴默道克謀殺妻兒，指他以步槍殺妻、以霰彈槍殺子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-02",
+      "datePrecision": "day",
+      "title": "陪審團判兩項謀殺罪成立",
+      "detail": "經六週審理，陪審團在不到三小時的評議後判默道克兩項謀殺罪成立；次日（3月3日）被判終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-29",
+      "datePrecision": "day",
+      "title": "法官駁回以陪審團被干預為由的重審聲請",
+      "detail": "默道克方指控科勒頓郡法院書記官貝基・希爾（Becky Hill）干預陪審團，聲請重審，遭法官駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        },
+        {
+          "title": "SC Supreme Court grants new murder trial for Alex Murdaugh",
+          "publisher": "WIS News 10",
+          "url": "https://www.wistv.com/2026/05/13/sc-supreme-court-orders-new-trial-alex-murdaugh/",
+          "lang": "en",
+          "publishedAt": "2026-05-13"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "datePrecision": "day",
+      "title": "聯邦法院因財務犯罪判刑40年",
+      "detail": "聯邦地區法官理查・格格爾（Richard Gergel）就默道克認罪的22項竊取客戶與律所財物罪名判處40年徒刑，高於檢方建議，並須賠償近900萬美元，與州法院的27年刑期同期執行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted murderer Alex Murdaugh gets 40 years in federal prison for stealing from clients and his law firm",
+          "publisher": "PBS NewsHour（Associated Press）",
+          "url": "https://www.pbs.org/newshour/nation/convicted-murderer-alex-murdaugh-gets-40-years-in-federal-prison-for-stealing-from-clients-and-his-law-firm",
+          "lang": "en",
+          "publishedAt": "2024-04-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-11",
+      "datePrecision": "day",
+      "title": "默道克向南卡州最高法院請求撤銷定罪",
+      "detail": "默道克請求南卡州最高法院撤銷其謀殺罪判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "datePrecision": "day",
+      "title": "南卡州最高法院撤銷謀殺罪判決並下令重審",
+      "detail": "南卡州最高法院一致認定，書記官希爾對陪審員的不當言論打擊默道克的可信度，等於「把手指放在正義的天秤上」，剝奪他受公平審判的權利，因此撤銷兩項謀殺罪判決與終身監禁並下令重審。州檢察長艾倫・威爾遜表示不認同，但將盡快重審；默道克仍因財務犯罪在獄中服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "SC Supreme Court grants new murder trial for Alex Murdaugh",
+          "publisher": "WIS News 10",
+          "url": "https://www.wistv.com/2026/05/13/sc-supreme-court-orders-new-trial-alex-murdaugh/",
+          "lang": "en",
+          "publishedAt": "2026-05-13"
+        },
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "datePrecision": "day",
+      "title": "法官暫定2027年4月5日開始重審",
+      "detail": "法官黛博拉・麥卡斯林（Debra McCaslin）暫定重審於4月5日開始選任陪審團，8月14日處理審前動議；辯方要求移地審理並讓默道克穿便服出庭。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Murdaugh Retrial: A timeline of events in the cases against Alex Murdaugh",
+          "publisher": "The Associated Press（WCBD／Yahoo News轉載）",
+          "url": "https://www.yahoo.com/news/us/articles/murdaugh-retrial-timeline-events-cases-084451416.html",
+          "lang": "en",
+          "publishedAt": "2026-06-30"
+        },
+        {
+          "title": "Judge picks new location for Alex Murdaugh's double-murder retrial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/judge-picks-new-location-alex-murdaughs-double-murder/story?id=136286360",
+          "lang": "en",
+          "publishedAt": "2026-09-08"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "datePrecision": "day",
+      "title": "重審改在桑特郡舉行",
+      "detail": "麥卡斯林法官先前已裁定重審不得在第14司法巡迴區進行，認為默道克在科勒頓郡無法獲得公平審判；她選定距原審地約80英里的桑特郡，理由包括維安、法庭與科技設施，重審日期仍為2027年4月5日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge picks new location for Alex Murdaugh's double-murder retrial",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/judge-picks-new-location-alex-murdaughs-double-murder/story?id=136286360",
+          "lang": "en",
+          "publishedAt": "2026-09-08"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "title": "法官再次駁回撤銷起訴書的聲請",
+      "detail": "麥卡斯林法官駁回辯方要求重新考慮撤銷謀殺起訴書的動議，此前她已在11月駁回撤銷起訴的聲請，也拒絕就T恤與彈藥證據舉行證據聽證；重審仍訂於2027年4月5日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
+          "publisher": "WIS News 10",
+          "url": "https://www.wistv.com/2026/12/04/judge-denies-murdaughs-request-an-evidentiary-hearing-second-request-dismiss-murder-indictments/",
+          "lang": "en",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2023-03-28（謀殺罪判決之後），2024年起的事件屬影片後。AP時間線把聯邦量刑寫成2024年4月2日，但AP當天（4月1日）的報導（PBS轉載）寫的是4月1日（週一），本文採4月1日。州法院財務犯罪27年刑期（2023年11月認罪）僅在PBS文中提及，未列為單獨事件。書記官貝基・希爾本人後來是否被起訴或認罪，本研究未核實，未列入。CNN與NBC的報導無法開啟（451）。重審日期以2026-12-04的報導為準；截至2026-12-06未見改期。"
+}
