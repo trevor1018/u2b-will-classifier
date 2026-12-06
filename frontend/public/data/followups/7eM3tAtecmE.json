@@ -1,0 +1,130 @@
+{
+  "id": "7eM3tAtecmE",
+  "caseName": "克拉斯諾達爾食人族",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "巴克舍耶夫夫婦僅被法院認定一起2017年殺人案；丈夫德米特里2020年死於獄中醫院，妻子娜塔莉亞2019年被判10年徒刑；媒體流傳的「自1999年起吃掉30人」說法從未獲官方證實。影片發布後未見可靠新報導。",
+  "events": [
+    {
+      "date": "2017-09-11",
+      "datePrecision": "day",
+      "title": "道路工人拾獲存有肢解照片的手機",
+      "detail": "克拉斯諾達爾列賓街的道路工人撿到一支手機，內有一名男子與斷手、女性頭皮合影的照片，手機主人德米特里·巴克舍耶夫（Дмитрий Бакшеев）隨後被拘留。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В Краснодаре задержали семейную пару по подозрению в каннибализме. На их счету может быть до 30 убитых и съеденных людей",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/feature/2017/09/25/v-krasnodare-zaderzhali-semeynuyu-paru-po-podozreniyu-v-kannibalizme-na-ih-schetu-mozhet-byt-do-30-ubityh-i-s-edennyh-lyudey",
+          "publishedAt": "2017-09-25",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-25",
+      "datePrecision": "day",
+      "title": "夫婦被捕，「30名受害者」傳聞未獲證實",
+      "detail": "9月18日在克拉斯諾達爾一所軍事航空學校發現一具遭肢解的女性遺體，巴克舍耶夫與妻子娜塔莉亞均遭羈押，當局以殺人罪立案。媒體Mash引述消息稱兩人自1999年起殺害並食用多達30人，但俄羅斯偵查委員會僅確認一起命案，其餘說法既無法證實也無法否認。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В Краснодаре задержали семейную пару по подозрению в каннибализме. На их счету может быть до 30 убитых и съеденных людей",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/feature/2017/09/25/v-krasnodare-zaderzhali-semeynuyu-paru-po-podozreniyu-v-kannibalizme-na-ih-schetu-mozhet-byt-do-30-ubityh-i-s-edennyh-lyudey",
+          "publishedAt": "2017-09-25",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-27",
+      "datePrecision": "day",
+      "title": "妻子以教唆殺人罪被判10年",
+      "detail": "經陪審團認定有罪後，克拉斯諾達爾普里庫班區法院以教唆殺人罪判處娜塔莉亞·巴克舍耶娃在一般管制監獄服刑10年，另加1年6個月限制自由；判決認定她出於嫉妒要求丈夫殺害一名女性熟人。她不認罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Суд приговорил к 10 годам колонии обвиняемую по делу «кубанских каннибалов»",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2019/02/27/baksheeva-10",
+          "publishedAt": "2019-02-27",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2019-06-28",
+      "datePrecision": "day",
+      "title": "丈夫被判12年2個月",
+      "detail": "普里庫班區法院以殺害葉蓮娜·瓦赫魯舍娃及侮辱遺體罪，判處德米特里·巴克舍耶夫在嚴格管制監獄服刑12年2個月。辯方主張他不認識死者，只是在空地撿到裝有遺體的袋子並自拍，表示將上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Обвиняемого по делу «кубанских каннибалов» приговорили к 12 годам и 2 месяцам колонии",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2019/06/28/kuban",
+          "publishedAt": "2019-06-28",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2020-02-17",
+      "datePrecision": "day",
+      "title": "德米特里死於獄中結核病醫院",
+      "detail": "德米特里·巴克舍耶夫在羅斯托夫州聯邦監獄管理局第19號結核病醫院死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Осужденный по делу «кубанских каннибалов» умер в тюремной больнице",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2020/02/17/baksheev",
+          "publishedAt": "2020-02-17",
+          "lang": "ru"
+        },
+        {
+          "title": "В Ростове‑на‑Дону будут судить врача, обвиняемую в смерти фигуранта дела «кубанских каннибалов» Дмитрия Бакшеева",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2022/01/10/baksheev",
+          "publishedAt": "2022-01-10",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2022-01-10",
+      "datePrecision": "day",
+      "title": "獄醫因其死亡被起訴",
+      "detail": "第19號醫院一名內分泌科醫師被以過失致死罪起訴，案件移送羅斯托夫十月區法院；偵查認定她在2020年2月對患有糖尿病與結核病的巴克舍耶夫醫療處置有缺失。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В Ростове‑на‑Дону будут судить врача, обвиняемую в смерти фигуранта дела «кубанских каннибалов» Дмитрия Бакшеева",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2022/01/10/baksheev",
+          "publishedAt": "2022-01-10",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-05",
+      "datePrecision": "day",
+      "title": "遺孀獲判30萬盧布賠償",
+      "detail": "羅斯托夫十月區法院判給娜塔莉亞·巴克舍耶娃30萬盧布精神損害賠償（她求償500萬盧布）；她已在2021年4月針對醫院醫護人員立案的刑事案件中被列為被害人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Жена «кубанского каннибала» Дмитрия Бакшеева получила компенсацию за смерть мужа в тюремной больнице",
+          "publisher": "Новая газета Европа",
+          "url": "https://novayagazeta.eu/amp/articles/2023/09/05/zhena-kubanskogo-kannibala-dmitriia-baksheeva-poluchila-kompensatsiiu-za-smert-muzha-v-tiuremnoi-bolnitse-news",
+          "publishedAt": "2023-09-05",
+          "lang": "ru"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "身分判定：影片標題「克拉斯諾達爾食人族」即俄媒所稱「краснодарские/кубанские каннибалы」巴克舍耶夫夫婦案（2017年案發）。cases.json的crimeYear=1999應是取自媒體流傳的「自1999年起作案」說法（Mash爆料及一張標註1999-12-28的照片），而非實際定罪年份；查無其他同名的1999年克拉斯諾達爾食人案，故判定為同一案件，但未能觀看影片確認。食人與多名受害者說法從未被起訴或定罪，內文僅以傳聞描述。英文維基稱德米特里死於2020-02-16，Mediazona與新報（歐洲）均為2月17日，採後者。死因據辯護律師引述鑑定為第1型糖尿病併酮酸中毒（未直接開啟該來源，故未寫入內文）。該醫院前院長2024年2月因過失被判2年移民村監禁，但報導未明確該判決針對巴克舍耶夫之死，故未列入。被起訴獄醫的判決結果未找到可開啟的可靠來源。娜塔莉亞的刑期可能約在2026-2027年屆滿，但未找到任何出獄報導。俄文、英文搜尋2025-2026年新聞均無結果；news.mail.ru與theins.ru無法連線。"
+}
