@@ -47,8 +47,11 @@ def _check_point(vid: str, p: Any) -> None:
 
 
 def _check_field(vid: str, field: str, value: Any) -> None:
-    if field in ("caseName", "country", "city"):
+    if field in ("caseName", "country"):
         ok = isinstance(value, str) and value.strip() != ""
+    elif field == "city":
+        # null clears a generic / unknown city (e.g. 不詳, or city == country).
+        ok = value is None or (isinstance(value, str) and value.strip() != "")
     elif field == "lat":
         ok = _is_number(value) and -90 <= value <= 90
     elif field == "lon":
