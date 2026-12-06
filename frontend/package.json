@@ -9,6 +9,7 @@
     "prebuild": "node ../scripts/build_followup_index.mjs",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b",
+    "test": "node --experimental-strip-types --test tests/",
     "preview": "vite preview"
   },
   "dependencies": {

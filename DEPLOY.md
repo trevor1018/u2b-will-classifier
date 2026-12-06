@@ -34,6 +34,10 @@ git push -u origin main
 如果你的 repo 名字不同（例如 fork 後改名），改成 `/<repo-name>/`。
 `frontend/index.html` 的 canonical / `og:url` / `og:image` / `twitter:image` 是寫死的絕對網址（`https://trevor1018.github.io/u2b-will-classifier/`），帳號或 repo 名字不同時也要一併改掉，否則分享預覽卡會指向原站。
 
+### 4. 問題回報表單（選做）
+
+頁首與案件抽屜的問題回報連結需要在 repo 的 Actions **Variables** 設定 `VITE_ISSUE_FORM_URL` 等變數，沒設定時連結會隱藏。設定方式見 README「📝 問題回報表單（Google 表單）」。
+
 ---
 
 ## Auto-deploy
