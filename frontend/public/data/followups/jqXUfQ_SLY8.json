@@ -1,0 +1,128 @@
+{
+  "id": "jqXUfQ_SLY8",
+  "caseName": "法國汙井案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主嫌讓-皮耶·特雷貝爾（Jean-Pierre Treiber）於2010年2月在獄中自殺，原定2010年4月的重罪法庭審判因此取消、公訴消滅；案件從未經法院審理定讞，影片發布後未見可靠新進展報導。",
+  "events": [
+    {
+      "date": "2004-11-01",
+      "datePrecision": "day",
+      "title": "傑拉爾丁·吉羅與卡蒂婭·雷爾比耶失蹤",
+      "detail": "法國演員羅蘭·吉羅（Roland Giraud）之女傑拉爾丁·吉羅（36歲）與友人卡蒂婭·雷爾比耶（32歲）在吉羅家鄉間小屋度過週末後，於2004年11月1日失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France's showbiz lesbian murder mystery rumbles on",
+          "publisher": "Taipei Times（轉載 The Observer）",
+          "url": "https://www.taipeitimes.com/News/world/archives/2006/02/13/2003292853",
+          "publishedAt": "2006-02-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-11-23",
+      "datePrecision": "day",
+      "title": "林務員特雷貝爾持被害人信用卡被捕",
+      "detail": "森林看守員讓-皮耶·特雷貝爾因使用兩名女子的信用卡消費並提領逾2000歐元而於2004年11月23日被捕；他辯稱是兩人主動交給他卡片與密碼。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France's showbiz lesbian murder mystery rumbles on",
+          "publisher": "Taipei Times（轉載 The Observer）",
+          "url": "https://www.taipeitimes.com/News/world/archives/2006/02/13/2003292853",
+          "publishedAt": "2006-02-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-12-09",
+      "datePrecision": "day",
+      "title": "兩名女子遺體在特雷貝爾住處井坑中尋獲",
+      "detail": "兩人遺體在特雷貝爾位於約納省維爾訥沃（Villeneuve-sur-Yonne）住處的排水井／坑中被發現，附近尚有燒焦的遺物；捆綁被害人的電工膠帶上驗出他的DNA。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France's showbiz lesbian murder mystery rumbles on",
+          "publisher": "Taipei Times（轉載 The Observer）",
+          "url": "https://www.taipeitimes.com/News/world/archives/2006/02/13/2003292853",
+          "publishedAt": "2006-02-13",
+          "lang": "en"
+        },
+        {
+          "title": "Murder suspect famed for jail escape found dead",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/murder-suspect-famed-for-jail-escape-found-dead-1.625209",
+          "publishedAt": "2010-02-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-09-08",
+      "datePrecision": "day",
+      "title": "特雷貝爾藏身紙箱越獄",
+      "detail": "候審中的特雷貝爾躲進自己在歐塞爾（Auxerre）監獄工坊製作的紙箱，隨送貨車被運出監獄，展開逾兩個月的逃亡，引發法國大規模追捕及對司法與監獄體系的批評。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fugitive murder suspect who gripped France captured",
+          "publisher": "Swissinfo（Reuters）",
+          "url": "https://www.swissinfo.ch/eng/fugitive-murder-suspect-who-gripped-france-captured/7675238",
+          "publishedAt": "2009-11-20",
+          "lang": "en"
+        },
+        {
+          "title": "Jean-Pierre Treiber s'est pendu dans sa cellule à Fleury-Mérogis",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/20100220-jean-pierre-treiber-sest-pendu-cellule-a-fleury-merogis",
+          "publishedAt": "2010-02-20",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2009-11-20",
+      "datePrecision": "day",
+      "title": "特雷貝爾在默倫落網",
+      "detail": "經過約兩個多月的追捕，特雷貝爾在巴黎近郊的默倫（Melun）被捕，另有三名涉嫌協助其藏匿的人一同被逮。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fugitive murder suspect who gripped France captured",
+          "publisher": "Swissinfo（Reuters）",
+          "url": "https://www.swissinfo.ch/eng/fugitive-murder-suspect-who-gripped-france-captured/7675238",
+          "publishedAt": "2009-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-02-20",
+      "datePrecision": "day",
+      "title": "特雷貝爾在獄中自殺，審判告終",
+      "detail": "特雷貝爾被發現在弗勒里-梅羅吉（Fleury-Mérogis）看守所牢房內上吊身亡，他始終否認犯案；原定2010年4月在約納省重罪法庭受審，其死亡使案件未能進入審判，司法部下令行政調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jean-Pierre Treiber s'est pendu dans sa cellule à Fleury-Mérogis",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/20100220-jean-pierre-treiber-sest-pendu-cellule-a-fleury-merogis",
+          "publishedAt": "2010-02-20",
+          "lang": "fr"
+        },
+        {
+          "title": "Murder suspect famed for jail escape found dead",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/murder-suspect-famed-for-jail-escape-found-dead-1.625209",
+          "publishedAt": "2010-02-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（知名女星之女、紙箱越獄、寫信挑釁）比對為2004年特雷貝爾案（Géraldine Giraud／Katia Lherbier）。案發地實為勃艮第約納省維爾訥沃，而非TSV所列盧瓦爾河谷。遺體發現日期來源有出入：Observer/Taipei Times 記為2004-12-09，France 24 記為2004年11月，此處採前者。2005年起另有共犯嫌疑人（Marie-Christine Van Kempen）的報導，但無可開啟的可靠來源說明其後續，故未列入。Slate.fr（逃亡期間寫信給媒體等報導）無法開啟（403），未採用。以法文搜尋2026年6月後新聞，未見新進展。"
+}

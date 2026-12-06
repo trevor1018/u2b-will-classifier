@@ -1,0 +1,98 @@
+{
+  "id": "oEZx1e7A0qk",
+  "caseName": "千里眼傳奇命運",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "明治末年「千里眼事件」主角御船千鶴子已於1911年服毒身亡，事件以學界否定透視能力、福來友吉被迫離開東京帝國大學告終，屬已結束的歷史事件。",
+  "events": [
+    {
+      "date": "1886",
+      "datePrecision": "year",
+      "title": "御船千鶴子出生於熊本縣",
+      "detail": "御船千鶴子生於熊本縣宇土郡松合村。1908年起，姊夫讓她練習深呼吸以開發透視能力。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "第1章　千里眼実験を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/1.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1910-04-08",
+      "datePrecision": "day",
+      "title": "福來友吉赴熊本進行透視實驗",
+      "detail": "經熊本人士引介，東京帝國大學助教授福來友吉在2月以郵寄方式預備測試後，4月與京都帝大的今村新吉一同前往熊本對千鶴子進行實驗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "第1章　千里眼実験を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/1.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1910-09-14",
+      "datePrecision": "day",
+      "title": "東京公開實驗，結果引發爭議",
+      "detail": "9月5日京都實驗中，千鶴子無法透視密封物而落淚；9月14、15、17日在東京舉行公開實驗（第一與第三場對學者、第二場對記者），17日她讀出三個字。物理學家山川健次郎等人參與檢驗，學界最終以《千里眼實驗錄》否定千里眼。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "第1章　千里眼実験を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/1.html",
+          "lang": "ja"
+        },
+        {
+          "title": "第2章　学者たちの論争を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/2.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1911-01-18",
+      "datePrecision": "day",
+      "title": "御船千鶴子在熊本家中服毒自盡",
+      "detail": "千鶴子於熊本自宅服毒身亡。同年2月26日，另一名被稱具千里眼能力的長尾郁子也病逝；當時報紙幾乎每天報導千里眼話題，甚至出現描寫千鶴子自殺情節的戲劇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "第1章　千里眼実験を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/1.html",
+          "lang": "ja"
+        },
+        {
+          "title": "第3章　千里眼ブームを読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/3.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1913-10-27",
+      "datePrecision": "day",
+      "title": "福來友吉被東京帝大命令休職",
+      "detail": "持續研究透視與念寫的福來友吉被東京帝國大學命令休職，並於1915年退職。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "第1章　千里眼実験を読む｜本の万華鏡 第13回 千里眼事件とその時代",
+          "publisher": "国立国会図書館",
+          "url": "https://www.ndl.go.jp/kaleido/entry/13/1.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片主題為明治時期「千里眼」御船千鶴子（與長尾郁子、福來友吉）。所用國立國會圖書館電子展示頁面未標示發布日期。千鶴子為《七夜怪談》（リング）中貞子之母山村志津子原型的說法流傳甚廣，但未找到可開啟的可靠來源證實，故未寫入。影片發布（2025-06-06）後唯一相關新聞為《七夜怪談》作者鈴木光司於2026-05-08病逝（世界日報/聯合新聞網報導），因與千鶴子本身無直接關聯且缺乏連結來源，未列入事件。"
+}

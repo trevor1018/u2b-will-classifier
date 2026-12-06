@@ -1,0 +1,130 @@
+{
+  "id": "vmloQXiZZBI",
+  "caseName": "2025盧浮宮盜竊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "四名涉嫌參與行竊的男子已被起訴並羈押待審，但被盜的八件法國王室珠寶（估值約8800萬歐元）至今下落不明，幕後主使身分未明，尚未見正式審判日期。",
+  "events": [
+    {
+      "date": "2025-10-19",
+      "datePrecision": "day",
+      "title": "盧浮宮阿波羅長廊珠寶遭竊",
+      "detail": "10月19日上午，竊賊利用升降設備爬上塞納河畔的外牆，破窗進入阿波羅長廊，盜走八件王室珠寶，包括瑪麗—阿梅莉與奧坦絲王后的藍寶石冠冕與項鍊、瑪麗—路易絲的祖母綠項鍊與耳環及歐仁妮皇后的冠冕與胸針。歐仁妮皇后的皇冠在逃跑時掉落於館外被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "What jewels did the Louvre thieves steal?",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/top/576393/what-jewels-did-the-louvre-thieves-steal",
+          "publishedAt": "2025-10-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-29",
+      "datePrecision": "day",
+      "title": "兩名主嫌被起訴並羈押",
+      "detail": "兩名住在奧貝維利耶（Aubervilliers）的男子以有組織竊盜及犯罪結社罪名被正式調查（mis en examen）並羈押，其中一人是在戴高樂機場準備前往阿爾及利亞時被捕；檢察官形容兩人僅作出「最低限度」的供述。同日另有五人被捕，其中一名38歲女子隨後以共犯罪名被起訴，其餘三人獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cambriolage du Louvre: deux personnes mises en examen, trois remises en liberté sur les cinq interpellées mercredi",
+          "publisher": "La Libre Belgique (AFP)",
+          "url": "https://www.lalibre.be/international/europe/2025/11/01/cambriolage-du-louvre-une-suspecte-agee-de-38-ans-mise-en-examen-CCEEM527EFDLXPTKG5L3KYHESQ/",
+          "publishedAt": "2025-11-01",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-28",
+      "datePrecision": "day",
+      "title": "第四名涉嫌成員被起訴入獄",
+      "detail": "一名39歲男子11月25日在馬耶訥省拉瓦勒的工地被捕，28日以有組織竊盜及犯罪結社罪名被起訴並羈押，至此共有四名涉嫌的行竊團夥成員被起訴；珠寶仍未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Casse du Louvre : le quatrième membre présumé du commando mis en examen et incarcéré",
+          "publisher": "L'Avenir (AFP)",
+          "url": "https://www.lavenir.net/actu/monde/2025/11/28/casse-du-louvre-le-quatrieme-membre-presume-du-commando-mis-en-examen-et-incarcere-6NUCLST56BB2HLEYEKYT7PAHRA/",
+          "publishedAt": "2025-11-28",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "datePrecision": "day",
+      "title": "盧浮宮館長德卡爾辭職",
+      "detail": "館長羅倫斯·德卡爾（Laurence des Cars）在竊案、員工罷工與門票詐欺醜聞等壓力下辭職，獲馬克宏接受。她曾在竊案翌日請辭但遭文化部長拒絕；官方報告指出館方安全維護嚴重延宕。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Louvre director Laurence des Cars resigns in wake of heist and ticketing scandal",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2026/02/24/louvre-director-laurence-des-cars-resigns-heist-strikes-ticket-scandal",
+          "publishedAt": "2026-02-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "datePrecision": "day",
+      "title": "比利時出現新線索",
+      "detail": "比利時警方在一宗無直接關聯的貨物竊案中，於東歐籍嫌犯手機內發現盧浮宮（含阿波羅長廊）照片，法比兩國隨即啟動歐洲調查令交換證據；是否有贓物流入比利時銷贓管道尚未證實。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cambriolage au Louvre : une nouvelle piste explorée en Belgique",
+          "publisher": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/actualites/monde/2026/06/01/cambriolage-au-louvre-une-nouvelle-piste-exploree-en-belgique-AX7MFC6SVZESZFYJ4WXYZT4YKY/",
+          "publishedAt": "2026-06-01",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-12",
+      "datePrecision": "day",
+      "title": "兩名主嫌供稱受神祕主使者僱用",
+      "detail": "據《世界報》報導，兩名被認為進入館內的嫌犯在2026年6月再次受訊時表示，事前數天才被一名身分不明的主使者招募，承諾酬勞1.5萬至2萬歐元，並在奧貝維利耶地下停車場交出贓物；兩人拒絕透露主使者及其他共犯身分。調查人員擔心珠寶已被拆解以出售寶石。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Les braqueurs du Louvre font de nouvelles révélations sur le cambriolage: \"Le commanditaire n'était pas satisfait\"",
+          "publisher": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/actualites/monde/2026/07/13/les-braqueurs-du-louvre-font-de-nouvelles-revelations-sur-le-cambriolage-le-commanditaire-netait-pas-satisfait-J7QDUGUMNJAZHJNNTSJG6M3NJM/",
+          "publishedAt": "2026-07-13",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "datePrecision": "day",
+      "title": "竊案一週年：珠寶仍下落不明",
+      "detail": "一週年之際，法新社報導四名嫌犯仍羈押待審，珠寶最後蹤跡是奧貝維利耶一處地下停車場的監視器畫面，搜索多處均無所獲，仍列於國際刑警組織失竊藝術品資料庫；兩名主嫌改口稱後來被捕的兩人並未到場，但後者之一的DNA出現在升降機遙控器上。主使者身分與銷贓者仍未查明，未見審判日期。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Louvre : un an après le casse, l'énigme du commanditaire",
+          "publisher": "DH Les Sports+ (AFP)",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/10/13/louvre-un-an-apres-le-casse-lenigme-du-commanditaire-IAJ2XV5U6RBNBH42CVAFSAJNVY/",
+          "publishedAt": "2026-10-13",
+          "lang": "fr"
+        },
+        {
+          "title": "Louvre's $100m crown jewels still missing one year after daring heist",
+          "publisher": "The Express Tribune (AFP)",
+          "url": "https://tribune.com.pk/story/2635899/louvres-100m-crown-jewels-still-missing-one-year-after-daring-heist",
+          "publishedAt": "2026-10-20",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "被盜件數：法國文化部稱八件被盜，另有歐仁妮皇后皇冠掉落館外尋獲（部分報導合計為九件）。AFP一週年報導稱四名主嫌均於案發10天內被捕，但2025-11-28 AFP報導顯示第四人是11月25日才被捕，兩者不一致。一週年事件日期以2026-10-19週年日標示，來源分別發表於10月13日與10月20日。檢方新聞稿PDF無法解析文字，未引用。另有一主嫌因2019年毀損案在博比尼受審並延期，與本案無直接關係未列入。依隱私規則，未列出獲釋者身分，嫌犯僅以職稱/年齡描述。截至2026-12-06未找到2026年11月後的新進展或審判日期。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x0xNZoy88Qo",
+  "caseName": "印度男孩拉胡爾掉入廢棄水井事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2022年6月掉入80英尺廢棄管井的11歲男孩拉胡爾·薩胡，經逾100小時救援後生還，6月下旬康復出院；此後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2022-06-10",
+      "datePrecision": "day",
+      "title": "11歲男孩掉入自家後院廢棄管井",
+      "detail": "恰蒂斯加爾邦詹吉爾-昌帕縣馬爾卡羅達區皮赫里德村的11歲男孩拉胡爾·薩胡，約下午2時掉入自家後院一口深約80英尺的廢棄管井，卡在約60英尺深處；救援於當天下午4時展開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chhattisgarh borewell rescue: Differently-abled boy shows remarkable grit, pulled out after 5 days",
+          "publisher": "The Tribune (PTI)",
+          "url": "https://www.tribuneindia.com/news/nation/chhattisgarh-borewell-rescue-differently-abled-boy-shows-remarkable-grit-pulled-out-after-5-days-404172",
+          "publishedAt": "2022-06-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-14",
+      "datePrecision": "day",
+      "title": "歷經約104小時救援，男孩生還獲救",
+      "detail": "地方政府、警方、國家災害應變部隊（NDRF）、邦災害應變部隊、陸軍及東南煤田公司專家等逾500人參與，挖掘約65英尺平行豎井後橫向打通坑道，期間經管線輸送氧氣、以繩索遞送飲食。拉胡爾於週二午夜前後被救出，送往比拉斯布爾的阿波羅醫院，接受敗血症治療，情況穩定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chhattisgarh borewell rescue: Differently-abled boy shows remarkable grit, pulled out after 5 days",
+          "publisher": "The Tribune (PTI)",
+          "url": "https://www.tribuneindia.com/news/nation/chhattisgarh-borewell-rescue-differently-abled-boy-shows-remarkable-grit-pulled-out-after-5-days-404172",
+          "publishedAt": "2022-06-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-25",
+      "datePrecision": "day",
+      "title": "拉胡爾康復出院",
+      "detail": "拉胡爾於週六自比拉斯布爾的醫院出院返家。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Boy Trapped In Borewell, In Chhattisgarh, For 100 Hours Was Discharged From The Hospital",
+          "publisher": "Outlook India",
+          "url": "https://www.outlookindia.com/national/boy-trapped-in-borewell-in-chhattisgarh-for-100-hours-was-discharged-from-the-hospital-news-204682",
+          "publishedAt": "2022-06-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "出院日依 Outlook 2022-06-25（週六）報導「週六出院」推定。救出時間各報導略有差異（PTI 稱週二晚約11時55分，另有報導稱11時58分）。NDRF 官網的行動頁面因憑證錯誤無法開啟，未引用。以英文與印地文搜尋影片發布（2024-10-01）後的消息，未找到任何新報導。"
+}

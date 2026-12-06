@@ -1,0 +1,160 @@
+{
+  "id": "JbMADynJQOU",
+  "caseName": "韓國江華島母女失聯案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：主犯河某於二審由死刑改判無期徒刑，安某、李某無期徒刑，駕車的延某有期徒刑5年，大法院於2009年7月定讞；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2008-06-17",
+      "datePrecision": "day",
+      "title": "母女遭綁架、被迫提領1億韓元",
+      "detail": "仁川江華郡47歲的尹姓母親與16歲女兒遭同鄉青年綁架，母親被迫向女兒學校要求讓女兒提早離校，並至銀行提領現金1億韓元，之後母女失聯。報導指嫌犯得知其家中有大筆積蓄、且家中只有女性，因而鎖定下手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Mother, Daughter Found Dead: Police",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20080701/missing-mother-daughter-found-dead-police",
+          "publishedAt": "2008-07-01",
+          "lang": "en"
+        },
+        {
+          "title": "강화도 모녀 살해사건 용의자는 이웃 청년",
+          "publisher": "전북일보（연합뉴스）",
+          "url": "https://www.jjan.kr/articleAmp/20080711274994",
+          "publishedAt": "2008-07-11",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2008-06-18",
+      "datePrecision": "day",
+      "title": "家屬向警方報案失蹤",
+      "detail": "被害人的婆婆於6月18日向江華警察署報案。警方約動員500人搜索，並依據鄰居記下的車牌、查詢學校電話的通聯紀錄及銀行職員證詞追查嫌犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강화도 알부자' 모녀 납치해 현금 1억원 빼앗고 성폭행·살해한 동네 청년들",
+          "publisher": "인사이트（뉴스1）",
+          "url": "https://www.insight.co.kr/news/471289",
+          "publishedAt": "2024-06-17",
+          "lang": "ko"
+        },
+        {
+          "title": "Missing Mother, Daughter Found Dead: Police",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20080701/missing-mother-daughter-found-dead-police",
+          "publishedAt": "2008-07-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-07-01",
+      "datePrecision": "day",
+      "title": "母女遺體在江華島堤防被發現",
+      "detail": "失聯約兩週後，母女遺體於7月1日上午在江華島一處堤防附近被發現，遺體已嚴重腐爛，警方轉為殺人案偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Mother, Daughter Found Dead: Police",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/20080701/missing-mother-daughter-found-dead-police",
+          "publishedAt": "2008-07-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-07-11",
+      "datePrecision": "day",
+      "title": "四名嫌犯在安山落網",
+      "detail": "警方在京畿道安山一帶逮捕河某（27歲）、安某（26歲）等4名嫌犯，其中安某住在被害人同村，4人為同校前後輩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "강화도 모녀 살해사건 용의자는 이웃 청년",
+          "publisher": "전북일보（연합뉴스）",
+          "url": "https://www.jjan.kr/articleAmp/20080711274994",
+          "publishedAt": "2008-07-11",
+          "lang": "ko"
+        },
+        {
+          "title": "'강화도 알부자' 모녀 납치해 현금 1억원 빼앗고 성폭행·살해한 동네 청년들",
+          "publisher": "인사이트（뉴스1）",
+          "url": "https://www.insight.co.kr/news/471289",
+          "publishedAt": "2024-06-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2008-07-13",
+      "datePrecision": "day",
+      "title": "嫌犯供出兩年前殺害同父異母妹妹",
+      "detail": "偵訊中河某與安某供稱，兩年前曾在始興綁架殺害河某19歲的同父異母妹妹並埋屍，警方在始華湖附近尋獲其遺骸；兩人事後還曾向其父勒索5000萬韓元未果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "강화 살해범, 2년전 이복동생도 살해했다",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/200807131814315",
+          "publishedAt": "2008-07-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2009-01-23",
+      "datePrecision": "day",
+      "title": "一審：主犯判處死刑",
+      "detail": "仁川地方法院判處主犯河某死刑，安某與李某無期徒刑，僅負責駕車的延某有期徒刑5年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강화도 알부자' 모녀 납치해 현금 1억원 빼앗고 성폭행·살해한 동네 청년들",
+          "publisher": "인사이트（뉴스1）",
+          "url": "https://www.insight.co.kr/news/471289",
+          "publishedAt": "2024-06-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2009-04-23",
+      "datePrecision": "day",
+      "title": "二審：主犯改判無期徒刑",
+      "detail": "首爾高等法院將河某改判無期徒刑，其餘3人維持一審刑度。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강화도 알부자' 모녀 납치해 현금 1억원 빼앗고 성폭행·살해한 동네 청년들",
+          "publisher": "인사이트（뉴스1）",
+          "url": "https://www.insight.co.kr/news/471289",
+          "publishedAt": "2024-06-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2009-07-09",
+      "datePrecision": "day",
+      "title": "大法院判決定讞",
+      "detail": "大法院確定4人刑度，河某、安某、李某服無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'강화도 알부자' 모녀 납치해 현금 1억원 빼앗고 성폭행·살해한 동네 청년들",
+          "publisher": "인사이트（뉴스1）",
+          "url": "https://www.insight.co.kr/news/471289",
+          "publishedAt": "2024-06-17",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（江華島、1億現金、母女失聯、嫌犯供出舊案）比對為2008年江華島母女綁架殺害案。二審法院與判決日期僅見於News1（經Insight轉載，2024年回顧文，文中將丈夫車禍年份誤植為2018年），未能以判決書交叉確認。影片所述「嫌犯內鬥」等細節未找到可靠來源。另2026年10月首爾新聞報導的「江華島埋屍與連續失蹤」為不同案件，未納入。以韓文搜尋至2026-12-06，影片發布（2026-07-07）後未見本案新進展。"
+}

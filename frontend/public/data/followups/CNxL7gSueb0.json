@@ -1,0 +1,128 @@
+{
+  "id": "CNxL7gSueb0",
+  "caseName": "香港龍蝦灣謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1989年西貢龍蝦灣謀殺案潛逃37年的第四名疑犯梅耀強2026年2月由泰國遣返香港並被控謀殺，還押候訊；截至查核日未見審訊或判決的可靠報導。",
+  "events": [
+    {
+      "date": "1989-08-31",
+      "datePrecision": "day",
+      "title": "西貢龍蝦灣發現被綑綁埋沙男屍",
+      "detail": "在附近遊玩的兒童於西貢龍蝦灣發現一名26歲酒樓部長的遺體，死者被綑綁並半埋於沙中。警方於8月31日及9月1日先後在港拘捕兩名疑犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "37 years on: 1989 Lung Ha Wan murder case revisited after key suspect arrested",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/323717/37-years-on-1989-Lung-Ha-Wan-murder-case-revisited-after-key-suspect-arrested",
+          "publishedAt": "2026-02-05",
+          "lang": "en"
+        },
+        {
+          "title": "龍蝦灣謀殺案1989｜主謀隱姓埋名藏身曼谷多年　去年12月泰警發現",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/突發/60319547/龍蝦灣謀殺案1989-主謀隱姓埋名藏身曼谷多年-去年12月泰警發現",
+          "publishedAt": "2026-02-05",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "1991",
+      "datePrecision": "year",
+      "title": "首批兩名被告一人誤殺罪成、一人無罪",
+      "detail": "當年被捕的兩人中，一人被裁定誤殺罪成判囚8年，另一人獲判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "龍蝦灣謀殺案1989｜主謀隱姓埋名藏身曼谷多年　去年12月泰警發現",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/突發/60319547/龍蝦灣謀殺案1989-主謀隱姓埋名藏身曼谷多年-去年12月泰警發現",
+          "publishedAt": "2026-02-05",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2000-05",
+      "datePrecision": "month",
+      "title": "第三名疑犯在內地落網移交香港",
+      "detail": "潛逃逾11年的第三名楊姓疑犯在內地被捕，於深圳皇崗口岸移交香港警方；他於2001年經陪審團以5比2裁定謀殺罪成，判處終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "龍蝦灣謀殺案1989｜主謀隱姓埋名藏身曼谷多年　去年12月泰警發現",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/突發/60319547/龍蝦灣謀殺案1989-主謀隱姓埋名藏身曼谷多年-去年12月泰警發現",
+          "publishedAt": "2026-02-05",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "37 years on: 1989 Lung Ha Wan murder case revisited after key suspect arrested",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/323717/37-years-on-1989-Lung-Ha-Wan-murder-case-revisited-after-key-suspect-arrested",
+          "publishedAt": "2026-02-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-02",
+      "datePrecision": "day",
+      "title": "第四名疑犯在曼谷被泰國警方拘捕",
+      "detail": "泰國警方於2025年12月通知港警在曼谷發現以假身份匿藏多年的62歲梅姓疑犯，他於案發翌日非法離港；2026年2月2日泰警以非法入境將他拘捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "37 years on: 1989 Lung Ha Wan murder case revisited after key suspect arrested",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/323717/37-years-on-1989-Lung-Ha-Wan-murder-case-revisited-after-key-suspect-arrested",
+          "publishedAt": "2026-02-05",
+          "lang": "en"
+        },
+        {
+          "title": "龍蝦灣謀殺案1989｜主謀隱姓埋名藏身曼谷多年　去年12月泰警發現",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/突發/60319547/龍蝦灣謀殺案1989-主謀隱姓埋名藏身曼谷多年-去年12月泰警發現",
+          "publishedAt": "2026-02-05",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "datePrecision": "day",
+      "title": "疑犯遣返抵港被捕，翌日被控謀殺",
+      "detail": "疑犯被泰國遣返，抵港後即被警方以涉嫌謀殺拘捕；2月6日警方暫控他一項謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man holding charged with murder",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/202602/06/P2026020600566.htm",
+          "publishedAt": "2026-02-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-07",
+      "datePrecision": "day",
+      "title": "東區裁判法院首次提堂，押後再訊",
+      "detail": "被告於東區裁判法院首次提堂，毋須答辯，案件押後至4月10日於觀塘裁判法院再訊，以待警方進一步調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "62-year-old suspect charged with 1989 Lung Ha Wan murder appears in court today",
+          "publisher": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/323859/62-year-old-suspect-charged-with-1989-Lung-Ha-Wan-murder-appears-in-court-today",
+          "publishedAt": "2026-02-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "死者年齡報導不一（25或26歲）。部分報導稱疑犯潛逃32年，多數為37年。1991年判決年份僅見於香港01。影片標題所述「TVB女主播轉行警隊」的警官身份未另行查證。以中英文搜尋影片發布（2026-05-22）後的提訊、轉介高等法院或審訊消息，未找到可靠報導。"
+}

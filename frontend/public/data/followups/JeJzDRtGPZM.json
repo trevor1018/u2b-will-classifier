@@ -1,0 +1,98 @@
+{
+  "id": "JeJzDRtGPZM",
+  "caseName": "法國富豪日內瓦離奇死亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "法國銀行家愛德華·斯特恩（Édouard Stern）遭情婦塞西爾·布羅薩（Cécile Brossard）槍殺，她2009年被日內瓦法院判謀殺罪處8年半徒刑，2010年11月獲假釋出獄；此案已結案，影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2005-03-01",
+      "datePrecision": "day",
+      "title": "銀行家斯特恩被發現陳屍日內瓦頂樓公寓",
+      "detail": "50歲的法國銀行家愛德華·斯特恩被發現死於日內瓦頂樓公寓，身中四槍，遺體穿著乳膠裝。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in banker murder case",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/suspect-arrested-in-banker-murder-case/4414638",
+          "publishedAt": "2005-03-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-03-16",
+      "datePrecision": "day",
+      "title": "前情婦被捕並承認開槍",
+      "detail": "日內瓦預審法官於3月15日發出逮捕令，一名法國女子於16日清晨被警方拘押，法官表示她已承認殺人，並稱動機可能是個人或金錢因素。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suspect arrested in banker murder case",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/suspect-arrested-in-banker-murder-case/4414638",
+          "publishedAt": "2005-03-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-10",
+      "datePrecision": "day",
+      "title": "日內瓦重罪法庭開審",
+      "detail": "布羅薩在開庭時向斯特恩家屬道歉；辯方主張屬激情犯罪（最高10年），檢方以謀殺起訴，指斯特恩曾承諾給她100萬美元，兩人因這筆錢起爭執。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Trial begins in sex-games slaying of French banker",
+          "publisher": "The Herald (Everett) / Associated Press",
+          "url": "https://www.heraldnet.com/news/trial-begins-in-sex-games-slaying-of-french-banker/",
+          "publishedAt": "2009-06-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-18",
+      "datePrecision": "day",
+      "title": "布羅薩謀殺罪成立，判刑8年半",
+      "detail": "12人陪審團否定激情犯罪的辯護，裁定布羅薩謀殺罪成立；法院判處8年半徒刑，檢方原求刑11年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Stern trial ends with guilty verdict",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/stern-trial-ends-with-guilty-verdict/7463656",
+          "publishedAt": "2009-06-18",
+          "lang": "en"
+        },
+        {
+          "title": "Ex-mistress jailed over sex-games slaying",
+          "publisher": "NBC News / Associated Press",
+          "url": "https://www.nbcnews.com/id/wbna31425583",
+          "publishedAt": "2009-06-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-11-10",
+      "datePrecision": "day",
+      "title": "服刑三分之二後獲假釋",
+      "detail": "據其律師表示，日內瓦法官以表現良好為由，准許服滿三分之二刑期的布羅薩提前獲釋，並禁止她十年內入境瑞士。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman jailed for Stern killing released early",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/woman-jailed-for-stern-killing-released-early/28759498",
+          "publishedAt": "2010-11-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "發現遺體日期多數報導為2005年3月1日，維基百科則列死亡日期為2月28日（推定前一晚遇害）。swissinfo 2009-06-18 報導稱陪審團於前一天（約6月17日）作出有罪裁定，AP 報導則稱6月18日宣判刑期，此處以宣判日為準。影片發布（2026-11-24）後以英、法文搜尋，未找到任何新報導。"
+}

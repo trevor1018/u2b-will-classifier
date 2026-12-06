@@ -1,0 +1,128 @@
+{
+  "id": "yIA6XVJqH9E",
+  "caseName": "2006年澳洲金礦坍塌事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "事件早已結束，獲救礦工之一陶德·羅素（Todd Russell）於2026年11月病逝，享年54歲；2026年4月為事件20週年，礦場新業主預計2026年底恢復採金。",
+  "events": [
+    {
+      "date": "2006-04-25",
+      "datePrecision": "day",
+      "title": "比肯斯菲爾德金礦落石坍塌",
+      "detail": "2006年澳紐軍團日（4月25日），塔斯馬尼亞州比肯斯菲爾德（Beaconsfield）金礦因小規模地震引發落石，礦工拉里·奈特（Larry Knight）罹難，陶德·羅素與布蘭特·韋伯（Brant Webb）受困於地下近1公里處，數天後同事才聽見兩人微弱的呼救聲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beaconsfield 20 years on: premier pays tribute",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/beaconsfield-20-years-on-premier-pays-tribute",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        },
+        {
+          "title": "Beaconsfield 20 years on: the Australian spirit of grit and humour remembered",
+          "publisher": "SBS News",
+          "url": "https://sbs.com.au/news/article/beaconsfield-20-years-on-the-australian-spirit-of-grit-and-humour-remembered/q6r1muf9f",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-05-09",
+      "datePrecision": "day",
+      "title": "兩名受困礦工獲救升井",
+      "detail": "經過約兩週的艱難救援，羅素與韋伯於2006年5月9日凌晨先後被救出地面，於清晨5時58分「打卡下班」，救援過程受全球媒體關注。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beaconsfield 20 years on: premier pays tribute",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/beaconsfield-20-years-on-premier-pays-tribute",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        },
+        {
+          "title": "Beaconsfield 20 years on: the Australian spirit of grit and humour remembered",
+          "publisher": "SBS News",
+          "url": "https://sbs.com.au/news/article/beaconsfield-20-years-on-the-australian-spirit-of-grit-and-humour-remembered/q6r1muf9f",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-02-26",
+      "datePrecision": "day",
+      "title": "驗屍官公布調查結論",
+      "detail": "塔斯馬尼亞驗屍官認定2006年4月25日的落石無法預見，礦業公司不須為奈特之死負直接責任，但批評公司在半年前的地震事件後未做徹底風險評估，並指州礦場檢查人力不足、採礦法規亟需修改；奈特的兄弟對結論表示失望。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mine criticised but not to blame for death",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/5802/mine-criticised-but-not-to-blame-for-death",
+          "publishedAt": "2009-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "比肯斯菲爾德金礦關閉",
+      "detail": "該金礦於2012年關閉，後由Arete Capital Partners收購。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Beaconsfield 20 years on: premier pays tribute",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/beaconsfield-20-years-on-premier-pays-tribute",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-25",
+      "datePrecision": "day",
+      "title": "事件20週年紀念",
+      "detail": "塔斯馬尼亞州州長羅克利夫（Jeremy Rockliff）在社群媒體發文紀念坍塌20週年，稱「幾乎每位30歲以上的澳洲人都記得當時身在何處」。報導並指出礦場新業主預計在2026年底前恢復採金。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Beaconsfield 20 years on: premier pays tribute",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/beaconsfield-20-years-on-premier-pays-tribute",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        },
+        {
+          "title": "Beaconsfield 20 years on: the Australian spirit of grit and humour remembered",
+          "publisher": "SBS News",
+          "url": "https://sbs.com.au/news/article/beaconsfield-20-years-on-the-australian-spirit-of-grit-and-humour-remembered/q6r1muf9f",
+          "publishedAt": "2026-04-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "datePrecision": "day",
+      "title": "獲救礦工陶德·羅素病逝",
+      "detail": "2006年獲救的兩名礦工之一陶德·羅素病逝，享年54歲。他多年來身體欠佳，2025年宣布入院治療，11月初表示將返家與親友度過最後時光；塔斯馬尼亞州州長在社群媒體致哀。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Beaconsfield survivor Todd Russell dies",
+          "publisher": "InDaily (AAP)",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/11/10/beaconsfield-survivor-todd-russell-dies",
+          "publishedAt": "2026-11-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題稱「321小時」，報導多稱受困約兩週（4月25日至5月9日）。羅素病名未見公開報導。礦場是否已實際於2026年底恢復生產，截至2026-12-06未找到可靠確認。"
+}

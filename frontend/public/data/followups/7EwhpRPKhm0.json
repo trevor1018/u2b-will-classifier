@@ -1,0 +1,130 @@
+{
+  "id": "7EwhpRPKhm0",
+  "caseName": "霍莉·波波失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "札克·亞當斯（Zach Adams）2017年被判殺害霍莉·波波；關鍵證人翻供後他再度聲請重審，2026年7月遭法官駁回，定罪維持。",
+  "events": [
+    {
+      "date": "2011-04-13",
+      "datePrecision": "day",
+      "title": "護理系學生霍莉·波波自家中失蹤",
+      "detail": "20歲的田納西大學馬丁分校護理系學生霍莉·波波於2011年4月13日清晨在田納西州達登（Darden）自家失蹤，她的哥哥稱看見她被一名男子帶走。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "TBI Announced Suspect and Charges in Holly Bobo Case",
+          "publisher": "Tennessee Bureau of Investigation",
+          "url": "https://tbinewsroom.com/2014/03/06/tbi-announced-suspect-and-charges-in-holly-bobo-case/",
+          "publishedAt": "2014-03-06",
+          "lang": "en"
+        },
+        {
+          "title": "Holly Bobo: Remains of Missing Nursing Student Found, Officials Say",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/holly-bobo-remains-missing-nursing-student-found-officials-say-n198836",
+          "publishedAt": "2014-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-03-05",
+      "datePrecision": "day",
+      "title": "札克·亞當斯被起訴謀殺與綁架",
+      "detail": "迪凱特郡特別大陪審團於2014年3月5日起訴29歲的札克·亞當斯（Zachary Rye Adams）重罪一級謀殺及特別加重綁架罪；田納西州調查局（TBI）表示可能還有其他嫌犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "TBI Announced Suspect and Charges in Holly Bobo Case",
+          "publisher": "Tennessee Bureau of Investigation",
+          "url": "https://tbinewsroom.com/2014/03/06/tbi-announced-suspect-and-charges-in-holly-bobo-case/",
+          "publishedAt": "2014-03-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-09-07",
+      "datePrecision": "day",
+      "title": "採人參者在林中發現遺骸",
+      "detail": "兩名男子在迪凱特郡鄉間道路附近發現人類頭骨，地點靠近亞當斯家族的土地；TBI於隔日（9月8日）確認為霍莉·波波的遺骸。當時傑森·奧特里（Jason Autry）亦已被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Holly Bobo: Remains of Missing Nursing Student Found, Officials Say",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/holly-bobo-remains-missing-nursing-student-found-officials-say-n198836",
+          "publishedAt": "2014-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-22",
+      "datePrecision": "day",
+      "title": "陪審團判札克·亞當斯八項罪名成立",
+      "detail": "在田納西州薩凡納（Savannah）審理的陪審團裁定亞當斯包括重罪謀殺在內的八項罪名成立；依控辯協議，他免於死刑，被判終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Holly Bobo verdict: Zachary Adams sentenced to life in prison for 2011 slaying",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/holly-bobo-verdict-zachary-adams-sentenced-to-life-in-prison-for-2011-slaying/",
+          "publishedAt": "2017-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-22",
+      "datePrecision": "day",
+      "title": "關鍵證人奧特里翻供，亞當斯聲請定罪後救濟",
+      "detail": "亞當斯的律師向哈丁郡巡迴法院提出定罪後救濟聲請，附上奧特里的翻供陳述；奧特里稱他為避免終身監禁而編造了證詞。田納西州刑事上訴法院已於2022年駁回亞當斯首次上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Key witness in Holly Bobo murder trial says his testimony was a lie, court documents show",
+          "publisher": "CBS News",
+          "url": "https://cbsnews.com/news/holly-bobo-murder-trial-witness-jason-autry-recants-testimony-court-documents",
+          "publishedAt": "2024-02-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "datePrecision": "month",
+      "title": "亞當斯重審聲請進入最後聽證",
+      "detail": "亞當斯的辯護團隊再度要求重審，並要求法院審視奧特里在獄中錄下的翻供影片，主張新審判可證明亞當斯清白。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted murderer Zach Adams seeks new trial in Holly Bobo case",
+          "publisher": "WSMV",
+          "url": "https://www.wsmv.com/2025/12/31/convicted-murderer-zach-adams-seeks-new-trial-holly-bobo-case/?outputType=amp",
+          "publishedAt": "2025-12-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "法官駁回亞當斯重審聲請",
+      "detail": "2026年7月，法官駁回亞當斯的重審聲請，謀殺定罪維持；波波家屬表示判決帶來「某種程度的平靜」，TBI也表示對法院裁定感到滿意。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Convicted murderer in Holly Bobo case has appeal denied",
+          "publisher": "WSMV",
+          "url": "https://www.wsmv.com/2026/07/17/convicted-murderer-holly-bobo-case-has-appeal-denied/",
+          "publishedAt": "2026-07-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Court TV 對2025年5月與11月聽證（亞當斯出庭否認犯案、原審律師作證）的報導無法開啟（403），故未單獨列事件。WSMV 2026-07-17 報導僅說裁定在「本週」作出，未給確切日期，故以月份精度標示；報導另提及2025年5月法官曾裁定奧特里的獄中影片因非宣誓陳述不得採為證據。"
+}

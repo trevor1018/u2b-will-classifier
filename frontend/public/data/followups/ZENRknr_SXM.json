@@ -1,0 +1,128 @@
+{
+  "id": "ZENRknr_SXM",
+  "caseName": "泰國谷谷村失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「龍蓬」（Lung Phol，女童姨丈）2025年8月經第四區上訴法院改判故意殺人等罪、合計26年徒刑，最高法院拒絕其交保；其妻「巴丹」維持無罪。截至查核日未見最高法院終審判決的報導。",
+  "events": [
+    {
+      "date": "2020-05-11",
+      "datePrecision": "day",
+      "title": "3歲女童「粉紅」在穆達漢府谷谷村家中失蹤",
+      "detail": "穆達漢府谷谷村（Ban Kok Kok）3歲女童「粉紅」（น้องชมพู่）自家中失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Uncle Pol' gets 26 years after appeals court increases sentence for murder of niece",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40053958",
+          "publishedAt": "2025-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-05-14",
+      "datePrecision": "day",
+      "title": "遺體在附近山上被發現",
+      "detail": "失蹤約三天後，女童遺體在距家約1.5公里的普帕永國家公園山上被發現。此後案件引發全國關注，被懷疑的姨丈一度獲大批民眾支持，短暫成為名人，接拍廣告、唱歌與演戲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Uncle Pol' gets 26 years after appeals court increases sentence for murder of niece",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40053958",
+          "publishedAt": "2025-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-20",
+      "datePrecision": "day",
+      "title": "警方調查近兩年後法院開始審理",
+      "detail": "警方調查近兩年後，穆達漢府法院於2022年6月20日開始聽取證詞，被告為龍蓬及其妻「巴丹」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Uncle Pol' gets 26 years after appeals court increases sentence for murder of niece",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40053958",
+          "publishedAt": "2025-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-20",
+      "datePrecision": "day",
+      "title": "一審判龍蓬20年，巴丹無罪",
+      "detail": "穆達漢府法院認定故意殺人不成立，但以過失致死及誘拐未滿15歲兒童兩罪各判10年、合計20年並須賠償；其妻全部無罪。區首席法官與府首席法官另附不同意見，認為證據有合理懷疑應判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "พิพากษาจำคุก \"ลุงพล\" รวม 20 ปี \"ป้าแต๋น\" รอด รายละเอียดเป็นอย่างไร",
+          "publisher": "Sanook",
+          "url": "https://www.sanook.com/news/9148998/",
+          "publishedAt": "2023-12-20",
+          "lang": "th"
+        },
+        {
+          "title": "'Uncle Pol' gets 26 years after appeals court increases sentence for murder of niece",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40053958",
+          "publishedAt": "2025-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-13",
+      "datePrecision": "day",
+      "title": "上訴法院改判故意殺人，加重至26年",
+      "detail": "第四區上訴法院認定龍蓬將女童帶離父母並遺留山上致死，屬可預見結果的故意殺人，判15年；誘拐兒童維持10年；並推翻一審、認定其移動遺體隱匿屍體罪成立判1年，合計26年。其妻維持無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "เปิดคำพิพากษา จำคุก 26 ปี \"ลุงพล\" ผิด 3 ข้อหาคดี \"น้องชมพู่\"",
+          "publisher": "ไทยรัฐ",
+          "url": "https://www.thairath.co.th/news/crime/2876365",
+          "publishedAt": "2025-08-13",
+          "lang": "th"
+        },
+        {
+          "title": "'Uncle Pol' gets 26 years after appeals court increases sentence for murder of niece",
+          "publisher": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/general/40053958",
+          "publishedAt": "2025-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-14",
+      "datePrecision": "day",
+      "title": "最高法院拒絕龍蓬上訴期間交保",
+      "detail": "龍蓬於判決後聲請交保以便向最高法院上訴，最高法院以案情嚴重、刑期重而有逃亡之虞為由駁回，他須在獄中等待終審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "สรุปผลคำพิพากษา คดี'ลุงพล'พฤติการณ์ชัด-ข้อต่อสู้มีพิรุธเพียบ",
+          "publisher": "แนวหน้า",
+          "url": "https://www.naewna.com/local/907013",
+          "publishedAt": "2025-08-15",
+          "lang": "th"
+        },
+        {
+          "title": "\"คำพิพากษา\" คดีน้องชมพู่ ศาลฎีกาชี้คดีร้ายแรง-โทษหนัก ไม่ให้ประกันตัว \"ลุงพล\"",
+          "publisher": "Thai PBS",
+          "url": "https://www.thaipbs.or.th/news/content/355385",
+          "publishedAt": "2025-08-15",
+          "lang": "th"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題「帥氣姨夫被疑作案，後來卻變成萬人追捧的網紅」與穆達漢府谷谷村3歲女童「น้องชมพู่」案吻合。影片發布日2025-09-02之後以泰文、英文搜尋最高法院（ฎีกา）審理或判決消息，未找到可靠報導。最高法院拒絕交保的日期依แนวหน้า為2025-08-14，Thai PBS未載明確切日期。女童正式姓名僅見於英文報導，本檔未使用。"
+}

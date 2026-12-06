@@ -1,0 +1,87 @@
+{
+  "id": "SgYFFWK5Fbc",
+  "caseName": "敲擊者民間傳說",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "敲擊者（Knockers）為康沃爾礦工民間傳說而非具體案件，隨移民傳至美國西部演變為「Tommyknockers」；影片發布後無相關新發展。",
+  "events": [
+    {
+      "date": "1865",
+      "datePrecision": "year",
+      "title": "羅伯特・亨特民俗集收錄康沃爾敲擊者傳說",
+      "detail": "羅伯特・亨特（Robert Hunt）的康沃爾民間故事集於1865年首次出版，是記錄敲擊者傳說的重要十九世紀文獻之一；研究者指出也有早於十九世紀民俗學者的相關記載。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Knockers, Tommyknockers and the Question of Ghosts",
+          "publisher": "Institute of Cornish Studies, University of Exeter",
+          "url": "https://www.exeter.ac.uk/research/centres/ics/research/cornish-diaspora/knockerstommyknockersandthequestionofghosts/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1870",
+      "datePrecision": "year",
+      "title": "威廉・博特雷爾陸續出版敲擊者故事",
+      "detail": "威廉・博特雷爾（William Bottrell）於1870、1873及1880年出版的康沃爾傳說集中收錄多則敲擊者故事。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Knockers, Tommyknockers and the Question of Ghosts",
+          "publisher": "Institute of Cornish Studies, University of Exeter",
+          "url": "https://www.exeter.ac.uk/research/centres/ics/research/cornish-diaspora/knockerstommyknockersandthequestionofghosts/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1942",
+      "datePrecision": "year",
+      "title": "加州礦業傳統研究記錄Tommyknockers",
+      "detail": "民俗學者韋蘭・漢德（Wayland Hand）1942年發表加州礦業傳統研究，以七頁篇幅討論隨康沃爾移民礦工傳入美國西部的Tommyknockers。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Knockers, Tommyknockers and the Question of Ghosts",
+          "publisher": "Institute of Cornish Studies, University of Exeter",
+          "url": "https://www.exeter.ac.uk/research/centres/ics/research/cornish-diaspora/knockerstommyknockersandthequestionofghosts/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1949-11",
+      "datePrecision": "month",
+      "title": "《Coal》雜誌刊載康沃爾礦工與敲擊者的故事",
+      "detail": "英國《Coal》雜誌1949年11月刊載康沃爾錫礦工人不敬敲擊者而遭厄運、以及失蹤礦工據稱被敲擊者引導脫困的故事，英格蘭國家煤礦博物館曾引述此文介紹該傳說。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Voices in the Coalshed: Tommyknockers",
+          "publisher": "National Coal Mining Museum for England",
+          "url": "https://www.ncm.org.uk/news/voices-in-the-coalshedtommyknockers/",
+          "publishedAt": "2022-10-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1992-04",
+      "datePrecision": "month",
+      "title": "《Western Folklore》刊出敲擊者與Tommyknockers研究",
+      "detail": "民俗學者羅納德・詹姆斯（Ronald M. James）於《Western Folklore》發表論文，探討敲擊者如何隨工業化與康沃爾移民在全球礦區演變，成為此主題的代表性研究。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Knockers, Tommyknockers and the Question of Ghosts",
+          "publisher": "Institute of Cornish Studies, University of Exeter",
+          "url": "https://www.exeter.ac.uk/research/centres/ics/research/cornish-diaspora/knockerstommyknockersandthequestionofghosts/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "屬民間傳說而非具體案件，僅列可靠學術／博物館來源支持的文獻史里程碑。TSV中crimeYear=1700為估計值，無來源支持具體年份。1956年加州礦工請求釋放Tommyknockers等軼事僅見於維基百科與傳說網站，未採用。影片發布日2021-11-26之後沒有可稱為「後續進展」的事件。"
+}

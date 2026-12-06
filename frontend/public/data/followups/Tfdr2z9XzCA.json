@@ -1,0 +1,91 @@
+{
+  "id": "Tfdr2z9XzCA",
+  "caseName": "寵物目擊凶案過程（合集）",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "合集中兩則可辨識的案件均已定讞：印度阿格拉妮蘭·夏爾馬命案兩名被告於2023年被判無期徒刑；美國密西根州馬丁·杜蘭命案的妻子格倫娜·杜蘭於2017年被判終身監禁不得假釋。",
+  "events": [
+    {
+      "date": "2014-02-20",
+      "datePrecision": "day",
+      "title": "阿格拉報社編輯妻子遇害，鸚鵡反應引出嫌犯",
+      "detail": "印度北方邦阿格拉一家印地文日報編輯維傑·夏爾馬的45歲妻子妮蘭·夏爾馬與家中的狗被發現遭刺死。案發後，家中會說話的鸚鵡每當死者姪子阿舒托許來訪或被提起時就會尖叫，引起維傑懷疑並報警。警方訊問阿舒托許並查核其通聯紀錄後，他供認與一名同夥入屋行竊，因怕被姑姑認出而將其刺死（2014年2月27日報導時已被拘押）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "India: Parrot Helps Cops Solve Murder Mystery",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/india-parrot-helps-cops-solve-murder-mystery-1438192",
+          "publishedAt": "2014-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-05",
+      "datePrecision": "month",
+      "title": "密西根州男子馬丁·杜蘭遭槍殺，鸚鵡疑目擊",
+      "detail": "密西根州紐維哥郡46歲男子馬丁·杜蘭身中五槍身亡，妻子格倫娜頭部中槍但倖存，檢方認為是她自殺未遂。死者前妻表示，家中非洲灰鸚鵡「巴德」事後以死者聲音重複「別開槍」等語。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wife convicted of murder apparently witnessed by pet parrot",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/wife-convicted-of-murder-apparently-witnessed-by-pet-parrot",
+          "publishedAt": "2017-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07",
+      "datePrecision": "month",
+      "title": "格倫娜·杜蘭被陪審團判一級謀殺罪成立",
+      "detail": "紐維哥郡陪審團裁定格倫娜·杜蘭一級謀殺及持槍重罪成立；鸚鵡並未作為證據在法庭上使用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wife convicted of murder apparently witnessed by pet parrot",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/wife-convicted-of-murder-apparently-witnessed-by-pet-parrot",
+          "publishedAt": "2017-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-08-28",
+      "datePrecision": "day",
+      "title": "格倫娜·杜蘭被判終身監禁",
+      "detail": "來自桑德萊克的格倫娜·杜蘭被判終身監禁，其律師表示將提出上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Wife sentenced in murder apparently witnessed by parrot",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/wife-sentenced-in-murder-apparently-witnessed-by-parrot",
+          "publishedAt": "2017-08-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-23",
+      "datePrecision": "day",
+      "title": "阿格拉法院判兩名被告無期徒刑",
+      "detail": "阿格拉額外地方法院法官判處死者姪子阿舒托許·戈斯瓦米（36歲）與其友羅尼·馬西（34歲）無期徒刑，距案發已逾九年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Agra court sentences two to life imprisonment in editor's wife murder case",
+          "publisher": "ETV Bharat",
+          "url": "https://etvbharat.com/english/bharat/agra-court-sentences-two-to-life-imprisonment-in-editors-wife-murder-case/na20230326224039241241620",
+          "publishedAt": "2023-03-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "此為合集影片，依 country/city 欄位（印度阿格拉、美國密西根州桑德萊克）辨識出兩則：阿格拉鸚鵡案（妮蘭·夏爾馬命案）與密西根鸚鵡「巴德」案（馬丁·杜蘭命案）；影片中若有其他寵物故事未另行研究。杜蘭判刑日依 CBS 2017-08-29 報導「週一」推算為 2017-08-28。密西根最高法院有 2019 年 People v. Duram 的程序裁定紀錄，但未能開啟確認上訴結果，未列入。兩案在影片發布（2024-04-02）後均未找到新的可靠報導。部分報導稱判決係依據被告自白與後續證據，並非鸚鵡「作證」。"
+}

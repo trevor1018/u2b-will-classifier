@@ -1,0 +1,98 @@
+{
+  "id": "p9iCBS-Py0k",
+  "caseName": "奧克蘭倉庫行李箱雙屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "母親Hakyung Lee2025年被裁定謀殺兩名子女罪成，判處終身監禁；2026年9月上訴法院將最低不得假釋期由17年減為10年，她仍以特殊病人身份在精神病院接受強制治療。",
+  "events": [
+    {
+      "date": "2018",
+      "datePrecision": "year",
+      "title": "母親殺害兩名年幼女兒",
+      "detail": "丈夫於2017年因癌症去世後，Hakyung Lee在2018年殺害8歲的女兒Yuna Jo與6歲的Minu Jo，並將遺體藏於行李箱。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New Zealand mother jailed for life over ‘suitcase murders’ of her children",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/26/new-zealand-mother-jailed-for-life-over-suitcase-murders-of-her-children",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        },
+        {
+          "title": "Hakyung Lee found guilty over deaths of children found in Auckland storage unit suitcases",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-09-23/nz-suitcase-verdict-hakyung-lee-trial/105658224",
+          "publishedAt": "2025-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08",
+      "datePrecision": "month",
+      "title": "拍得倉庫的家庭開箱發現遺體",
+      "detail": "奧克蘭一個家庭在拍賣中買下一個欠租遭棄置的倉儲單位，打開行李箱後發現兩名兒童遺體並報警。Hakyung Lee其後在南韓蔚山被追查拘捕，並被引渡回紐西蘭受審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New Zealand mother jailed for life over ‘suitcase murders’ of her children",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/26/new-zealand-mother-jailed-for-life-over-suitcase-murders-of-her-children",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-23",
+      "datePrecision": "day",
+      "title": "陪審團否決精神失常抗辯，裁定兩項謀殺罪成",
+      "detail": "Hakyung Lee承認殺害女兒，但以精神失常為抗辯；奧克蘭的陪審團經約三小時商議，裁定她兩項謀殺罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hakyung Lee found guilty over deaths of children found in Auckland storage unit suitcases",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2025-09-23/nz-suitcase-verdict-hakyung-lee-trial/105658224",
+          "publishedAt": "2025-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-26",
+      "datePrecision": "day",
+      "title": "判處終身監禁，最低17年不得假釋",
+      "detail": "高等法院法官文寧（Geoffrey Venning）判處Hakyung Lee終身監禁、最低不得假釋期17年，並准許她先在戒備精神科設施接受強制治療，待精神狀況許可再返回監獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New Zealand mother jailed for life over ‘suitcase murders’ of her children",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/26/new-zealand-mother-jailed-for-life-over-suitcase-murders-of-her-children",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "datePrecision": "day",
+      "title": "上訴法院將最低不得假釋期減至10年",
+      "detail": "上訴法院新公布的裁決認為，與殺害三名女兒的勞倫·迪卡森案相比，Hakyung Lee的刑期差距「明顯不公」，精神疾病是其犯案的主要因素，遂將最低不得假釋期由17年減為10年；終身監禁及特殊病人令維持不變。上訴僅針對刑期，未涉及定罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Hakyung Lee, who killed her children, has non-parole period cut from 17 to 10 years",
+          "publisher": "RNZ (NZ Herald)",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/1245767/hakyung-lee-who-killed-her-children-has-non-parole-period-cut-from-17-to-10-years",
+          "publishedAt": "2026-09-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "上訴法院裁決的實際作出日期報導未載明，此處以 RNZ 報導公布日 2026-09-03 標示。南韓拘捕與引渡的確切日期未在已開啟來源中載明，故併入發現遺體事件。"
+}

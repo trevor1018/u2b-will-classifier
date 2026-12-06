@@ -1,0 +1,137 @@
+{
+  "id": "n1BSu5QaPOw",
+  "caseName": "賈茜謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "行兇的殺手已於2005年被定罪；被控幕後主使的母親與舅舅2019年自加拿大引渡回印度受審，截至2025年6月審判仍在旁遮普邦馬勒科特拉法院進行、兩人獲保釋，未見判決報導。",
+  "events": [
+    {
+      "date": "2000-06-08",
+      "datePrecision": "day",
+      "title": "賈茜在旁遮普遭僱兇殺害",
+      "detail": "在加拿大出生的賈絲溫德·考爾（Jassi）因違背家人意願秘密嫁給蘇克溫德·辛格（Mithu），2000年6月8日在旁遮普邦桑格魯爾縣納里克村附近遭僱用的殺手伏擊，喉嚨被割、遺體被棄於水渠，丈夫重傷倖存。警方指控其母親與舅舅在加拿大下令行兇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25 years after Canadian citizen Jassi's murder, justice remains elusive",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/punjab/25-years-after-canadian-citizen-jassis-murder-justice-remains-elusive",
+          "publishedAt": "2025-06-08",
+          "lang": "en"
+        },
+        {
+          "title": "Mother and uncle of Jassi Sidhu extradited to India to face honour killing charges",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4882057/jassi-sidhu-extradition/",
+          "publishedAt": "2019-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "母親與舅舅被宣告為通緝逃犯",
+      "detail": "賈茜的母親馬爾基特·考爾（Malkiat Kaur Sidhu）與舅舅蘇吉特·辛格·巴德沙（Surjit Singh Badesha）於2003年被印度宣告為「proclaimed offenders」，此後引渡程序在加拿大拖延多年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jassi case: 19 yrs on, charges framed against mother, uncle",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/archive/punjab/jassi-case-19-yrs-on-charges-framed-against-mother-uncle-834035",
+          "publishedAt": "2019-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "七名殺手被定罪",
+      "detail": "2005年，七名被控執行暗殺的男子在印度被定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mother and uncle of Jassi Sidhu extradited to India to face honour killing charges",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4882057/jassi-sidhu-extradition/",
+          "publishedAt": "2019-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-23",
+      "datePrecision": "day",
+      "title": "母親與舅舅自加拿大引渡至印度",
+      "detail": "加拿大司法部確認，皇家騎警於2019年1月23日將兩人押送至新德里，次日清晨在英迪拉·甘地國際機場移交桑格魯爾警方。兩人此前於2017年幾乎被引渡，但因法院最後一刻的裁定而暫緩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mother and uncle of Jassi Sidhu extradited to India to face honour killing charges",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/4882057/jassi-sidhu-extradition/",
+          "publishedAt": "2019-01-24",
+          "lang": "en"
+        },
+        {
+          "title": "Jassi murder: 2 accused extradited from Canada; in Sangrur police custody",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/archive/punjab/jassi-murder-2-accused-extradited-from-canada-in-sangrur-police-custody-718540",
+          "publishedAt": "2019-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-09",
+      "datePrecision": "month",
+      "title": "桑格魯爾法院對兩人正式起訴",
+      "detail": "桑格魯爾法院以謀殺、殺人未遂及刑事共謀等罪名對母親與舅舅框定指控，檢方計畫傳喚23名證人；法院先前於9月5日駁回母親的保釋申請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jassi case: 19 yrs on, charges framed against mother, uncle",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/archive/punjab/jassi-case-19-yrs-on-charges-framed-against-mother-uncle-834035",
+          "publishedAt": "2019-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-03",
+      "datePrecision": "day",
+      "title": "丈夫Mithu完成法庭交互詰問",
+      "detail": "辯方在桑格魯爾法院對賈茜的丈夫Mithu進行約兩個半小時的交互詰問並結束。報導指母親已獲旁遮普與哈里亞納高等法院准予保釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jassi murder case: 21 years after murder of Canadian citizen, cross examination concludes",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/punjab/jassi-murder-case-21-years-after-murder-of-canadian-citizen-cross-examination-concludes-333830",
+          "publishedAt": "2021-11-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-08",
+      "datePrecision": "day",
+      "title": "遇害25週年，審判仍未結束",
+      "detail": "《論壇報》報導，案件審判仍在馬勒科特拉法院進行，兩名被告在新冠疫情期間獲保釋，仍有20多名證人待詰問；Mithu則另涉多起案件，其家人稱將抗爭到底。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "25 years after Canadian citizen Jassi's murder, justice remains elusive",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/punjab/25-years-after-canadian-citizen-jassis-murder-justice-remains-elusive",
+          "publishedAt": "2025-06-08",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案發地為旁遮普邦桑格魯爾縣（今屬馬勒科特拉一帶），並非TSV所列的新德里；新德里僅是2019年引渡移交地點。來源間有出入：秘密結婚時間《論壇報》不同報導分別寫1999年3月（2019年9月、2021年報導）、2000年3月（2019年1月報導）與1999年4月（2025年報導），故事件中未寫婚期；2025年《論壇報》誤稱引渡在2018年1月，Global News與2019年《論壇報》均為2019年1月23日。加拿大最高法院2017年裁定可引渡（India v. Badesha）及2012年在BC省被捕等細節，因CBC與最高法院網站無法開啟而未列為事件。以英文、旁遮普文搜尋至2026-12-06，影片發布（2026-06-02）後未找到判決或其他新進展的可靠報導。"
+}

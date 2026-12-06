@@ -1,0 +1,145 @@
+{
+  "id": "FlxktAobzDI",
+  "caseName": "艾琳·帕特森牛排中毒案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "艾琳·帕特森三項謀殺與一項謀殺未遂罪成立；2026年10月維多利亞州上訴法院駁回其定罪上訴，並改判終身監禁不得假釋，她已於2026年11月27日向澳洲高等法院申請特別上訴許可，尚待裁定。",
+  "events": [
+    {
+      "date": "2023-07-29",
+      "datePrecision": "day",
+      "title": "利昂加塔家中午餐後三人中毒身亡",
+      "detail": "艾琳·帕特森在維多利亞州利昂加塔（Leongatha）的住處招待前夫的父母唐與蓋兒·帕特森、蓋兒的妹妹希瑟·威爾金森及其丈夫伊恩用餐。三人之後在醫院死亡，伊恩·威爾金森住院近兩個月後倖存。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman charged with murder over suspected mushroom poisoning deaths in Australia",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/asia-pacific/2023/11/02/woman-arrested-three-months-after-dinner-guests-died",
+          "publishedAt": "2023-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-02",
+      "datePrecision": "day",
+      "title": "艾琳·帕特森被捕並遭起訴謀殺",
+      "detail": "警方以三項謀殺及五項謀殺未遂罪名起訴帕特森，其中三項謀殺未遂指控涉及2021、2022年另一名男子的事件。她被羈押，隔日於莫維爾（Morwell）裁判法院出庭。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman charged with murder over suspected mushroom poisoning deaths in Australia",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/asia-pacific/2023/11/02/woman-arrested-three-months-after-dinner-guests-died",
+          "publishedAt": "2023-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-07",
+      "datePrecision": "day",
+      "title": "陪審團裁定四項罪名全部成立",
+      "detail": "在莫維爾進行約九週的維多利亞州最高法院審判後，陪審團經七天評議，裁定帕特森三項謀殺罪及一項謀殺伊恩·威爾金森未遂罪成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Erin Patterson found guilty of all charges in mushroom murder trial",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/erin-patterson-mushroom-trial-guilty/t4m05or2g",
+          "publishedAt": "2025-07-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-08",
+      "datePrecision": "day",
+      "title": "判處終身監禁、33年不得假釋",
+      "detail": "法官就三項謀殺罪判處終身監禁、謀殺未遂罪判25年，合併執行，最低服刑期33年（扣除已羈押約兩年）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Erin Patterson handed life sentence, as court hears lack of remorse 'pours salt on wounds'",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/erin-pattersons-sentencing-convicted-mushroom-killer/q9mjuk7th",
+          "publishedAt": "2025-09-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-11",
+      "datePrecision": "month",
+      "title": "提出定罪上訴，檢方亦就刑期上訴",
+      "detail": "帕特森正式向維多利亞州上訴法院遞交文件，要求推翻定罪；維州檢察長辦公室則表示將以刑期「明顯過輕」為由提出上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Erin Patterson lodges appeal request in attempt to fight mushroom murder convictions",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/577724/erin-patterson-lodges-appeal-request-in-attempt-to-fight-mushroom-murder-convictions",
+          "publishedAt": "2025-11-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "datePrecision": "day",
+      "title": "上訴法院開庭審理雙方上訴",
+      "detail": "上訴法院開始為期兩天的聆訊，辯方主張交叉詰問不公、陪審員與警方及檢方人員同住一間飯店等問題構成重大司法不公；檢方則主張33年最低刑期過輕，應判終身不得假釋。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mushroom murderer back in court to fight convictions",
+          "publisher": "InDaily",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/08/19/mushroom-murderer-appeal",
+          "publishedAt": "2026-08-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "datePrecision": "day",
+      "title": "定罪上訴遭駁回，改判終身不得假釋",
+      "detail": "維多利亞州上訴法院三名法官駁回帕特森的定罪上訴，並接受檢方的刑期上訴，改判終身監禁且不設假釋期；她成為澳洲第二位被判終身不得假釋的女性。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Australian court rejects ‘mushroom murderer’ Erin Patterson’s appeal",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/30/australian-mushroom-murderer-erin-patterson-loses-appeal-bid",
+          "publishedAt": "2026-10-30",
+          "lang": "en"
+        },
+        {
+          "title": "Erin Patterson appeals - judgment",
+          "publisher": "Supreme Court of Victoria",
+          "url": "https://www.supremecourt.vic.gov.au/news/erin-patterson-appeals-judgment",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "datePrecision": "day",
+      "title": "向澳洲高等法院申請特別上訴許可",
+      "detail": "帕特森在期限最後一天向高等法院提出特別上訴許可申請，尋求推翻謀殺與謀殺未遂定罪；若獲准將另開正式上訴聆訊，若遭拒則上訴程序終結。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Killer Erin Patterson takes appeal fight to High Court",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/victoria/killer-erin-patterson-takes-appeal-fight-to-high-court-c-23222345",
+          "publishedAt": "2026-11-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV 將城市標為悉尼，但案發地實為維多利亞州南吉普斯蘭的利昂加塔（Leongatha），審判在莫維爾進行。上訴判決日期：最高法院官網與 Al Jazeera 為2026年10月30日（週五），The Nightly 寫10月31日，採官方日期。最高法院判決摘要 PDF 無法解析文字，未作為來源。截至2026-12-06未找到高等法院就特別上訴許可作出裁定的報導。上訴遞交確切日期（約2025年11月3日）RNZ 未明載，故以月為精度。"
+}

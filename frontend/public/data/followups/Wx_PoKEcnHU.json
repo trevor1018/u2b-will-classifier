@@ -1,0 +1,75 @@
+{
+  "id": "Wx_PoKEcnHU",
+  "caseName": "倉敷市兒島殺人放火事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1995年岡山縣倉敷市兒島上之町高齡夫婦遭殺害、住宅被縱火一案至今未破，兒島警察署每年案發週年前後發傳單徵求線索，截至2026年3月底累計收到293條情報。",
+  "events": [
+    {
+      "date": "1995-04",
+      "datePrecision": "month",
+      "title": "兒島上之町民宅全燒，焚毀現場發現無頭夫婦遺體",
+      "detail": "1995年4月，倉敷市兒島上之町角南春彥（時年70歲）的住宅全燒，焚毀現場發現他與妻子翠（時年66歲）的遺體，兩具遺體均無頭部。警方以殺人及縱火案偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "未解決のまま28年　倉敷市の高齢夫婦殺人・放火事件　警察が情報提供を呼び掛け　岡山",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/14894518",
+          "publishedAt": "2023-04-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-27",
+      "datePrecision": "day",
+      "title": "案發28年，警方在車站發傳單",
+      "detail": "週年前夕，13名警員在JR兒島站與上之町站發放傳單徵求線索。截至2023年3月31日累計收到270條情報，但2022年僅4條。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "未解決のまま28年　倉敷市の高齢夫婦殺人・放火事件　警察が情報提供を呼び掛け　岡山",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/14894518",
+          "publishedAt": "2023-04-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-26",
+      "datePrecision": "day",
+      "title": "案發29年，警方再度徵求線索",
+      "detail": "13名警員在JR兒島站與上之町站發放傳單；累計情報275條，2023年僅5條，案件仍未有人被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "倉敷市児島　殺人・放火事件から29年　警察が情報提供を呼び掛け　岡山",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/15245492",
+          "publishedAt": "2024-04-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-27",
+      "datePrecision": "day",
+      "title": "案發31年，兒島署發傳單呼籲提供情報",
+      "detail": "兒島警察署在案發31年之際發放傳單徵求線索，截至2026年3月底累計收到293條情報；刑事課長表示至今仍未能逮捕犯人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "殺人放火事件から31年　事件解明へ情報呼び掛けるチラシを配布　岡山・倉敷市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/16528398",
+          "publishedAt": "2026-04-27",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "KSB報導以「28日」為週年節點，案發日可能為1995年4月28日左右，但未見明確記載，故以月份精度標示。未找到岡山縣警官網的本案頁面。影片發布（2026-11-10）後未找到任何新報導。被害人姓氏讀音各報導英譯不一（Sunami 等），以漢字為準。"
+}

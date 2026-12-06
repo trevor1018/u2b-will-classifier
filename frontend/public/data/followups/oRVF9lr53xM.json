@@ -1,0 +1,215 @@
+{
+  "id": "oRVF9lr53xM",
+  "caseName": "麥肯齊汽車撞擊案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "麥肯齊・希里拉（Mackenzie Shirilla）以謀殺罪服刑15年至終身；俄亥俄州最高法院2026年拒審其定罪後救濟上訴並駁回複議，她的新律師正請求州最高法院受理重開上訴案，截至2026年10月底報導法院尚未決定是否受理。",
+  "events": [
+    {
+      "date": "2022-07-31",
+      "datePrecision": "day",
+      "title": "時速逾95英里撞向磚造建築，兩名乘客死亡",
+      "detail": "時年17歲的希里拉在俄亥俄州斯特朗斯維爾（Strongsville）於限速35英里的路段以超過95英里時速駕車撞向一棟磚造建築，車上的男友多米尼克・魯索（20歲）與友人戴維恩・弗拉納根（19歲）死亡，她本人生還。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-14",
+      "datePrecision": "day",
+      "title": "放棄陪審團審判，法官判決謀殺等罪成立",
+      "detail": "希里拉放棄陪審團審判，凱霍加郡普通訴訟法院法官認定她蓄意撞車，判決謀殺、重傷害、加重車輛殺人等罪名成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "Ohio woman sentenced to 15 years to life over deaths of boyfriend, friend in 100 mph car crash",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/mackenzie-shirilla-sentenced-ohio-crash-15-years-to-life-in-deaths-of-boyfriend-friend",
+          "publishedAt": "2023-08-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-21",
+      "datePrecision": "day",
+      "title": "判處15年至終身監禁",
+      "detail": "法官瑪格麗特・魯索稱這是「自私、蓄意且殘忍的決定」，就兩條人命各判15年至終身監禁、合併執行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ohio woman sentenced to 15 years to life over deaths of boyfriend, friend in 100 mph car crash",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/mackenzie-shirilla-sentenced-ohio-crash-15-years-to-life-in-deaths-of-boyfriend-friend",
+          "publishedAt": "2023-08-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-26",
+      "datePrecision": "day",
+      "title": "第八區上訴法院維持定罪",
+      "detail": "俄亥俄州第八區上訴法院認定證據充分，駁回她關於證據不足、審判錯誤及法醫修改死亡方式等上訴理由，維持謀殺與重傷害定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court of appeals upholds Mackenzie Shirilla's murder conviction in deadly Strongsville crash",
+          "publisher": "WKYC",
+          "url": "https://wkyc.com/article/news/crime/mackenzie-shirilla-murder-conviction-upheld-court-of-appeals-strongsville-crash-dominic-russo-davion-flanagan/95-8204022a-49b0-42da-b1eb-c3b3dc89eb1f",
+          "publishedAt": "2024-09-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-24",
+      "datePrecision": "day",
+      "title": "定罪後救濟聲請晚一天提出",
+      "detail": "律師以原審律師未充分調查其姿勢性心搏過速症候群（POTS）等理由提出定罪後救濟聲請，但期限為2024年10月23日，因未計入閏年而晚一天提交，法院以逾期為由駁回，未審酌實質內容。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ohio Supreme Court denies Mackenzie Shirilla's latest appeal bid in double murder case",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/ohio-supreme-court-denies-mackenzie-shirilla-latest-appeal-bid-double-murder-case",
+          "publishedAt": "2026-09-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "datePrecision": "day",
+      "title": "俄亥俄州最高法院拒絕受理定罪後救濟上訴",
+      "detail": "州最高法院拒絕審理，維持「初審法院無管轄權審酌該逾期聲請」的見解，大法官德懷恩（R. Patrick DeWine）提出不同意見。她的首次假釋聽證預定於2037年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ohio Supreme Court declines to review Mackenzie Shirilla's case",
+          "publisher": "WOWT (Gray News / WOIO)",
+          "url": "https://www.wowt.com/2026/06/25/ohio-supreme-court-declines-review-mackenzie-shirillas-case/?outputType=amp",
+          "publishedAt": "2026-06-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "datePrecision": "day",
+      "title": "新律師聲請重開上訴",
+      "detail": "希里拉的新律師（2026年4月27日接手）向第八區上訴法院聲請重開直接上訴，主張原上訴律師未就原審律師失職提出主張，並以同一律師持續代理為由請求豁免90天期限。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "datePrecision": "day",
+      "title": "上訴法院駁回重開上訴聲請",
+      "detail": "第八區上訴法院以聲請逾期、且未顯示有合理可能改變結果為由駁回。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "datePrecision": "day",
+      "title": "州最高法院駁回複議聲請",
+      "detail": "首席大法官甘迺迪（Sharon Kennedy）駁回律師7月6日提出、請求重新考慮6月拒審決定的動議，逾期一天的定罪後救濟聲請遭駁回的結果維持不變。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mackenzie Shirilla's lawyers motion for Ohio Court to reconsider appeal, denied",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/09/01/mackenzie-shirillas-lawyers-motion-ohio-court-reconsider-appeal-denied/",
+          "publishedAt": "2026-09-01",
+          "lang": "en"
+        },
+        {
+          "title": "Ohio Supreme Court denies Mackenzie Shirilla's latest appeal bid in double murder case",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/ohio-supreme-court-denies-mackenzie-shirilla-latest-appeal-bid-double-murder-case",
+          "publishedAt": "2026-09-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "datePrecision": "day",
+      "title": "再向州最高法院請求審理重開上訴案",
+      "detail": "律師向俄亥俄州最高法院提出管轄備忘錄，主張原上訴律師失職，並指法醫未經法院命令將死亡方式由意外改為他殺、排除受害者曾搶方向盤的簡訊等問題。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "Mackenzie Shirilla once again appeals to Ohio Supreme Court",
+          "publisher": "FOX 8 WJW (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/us/articles/mackenzie-shirilla-once-again-appeals-200958100.html",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "datePrecision": "day",
+      "title": "檢方請求州最高法院不予受理",
+      "detail": "凱霍加郡檢察官辦公室指重開聲請逾期669天，持續由同一律師代理不構成正當理由，且主張欠缺實質理由，請求最高法院拒絕受理；截至10月27日報導，法院尚未決定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Attorneys for Mackenzie Shirilla seek to reopen appeal in deadly Strongsville crash",
+          "publisher": "Cleveland 19 News (WOIO)",
+          "url": "https://www.cleveland19.com/2026/10/27/attorneys-mackenzie-shirilla-seek-reopen-appeal-deadly-strongsville-crash/",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        },
+        {
+          "title": "Mackenzie Shirilla once again appeals to Ohio Supreme Court",
+          "publisher": "FOX 8 WJW (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/us/articles/mackenzie-shirilla-once-again-appeals-200958100.html",
+          "publishedAt": "2026-10-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "州最高法院曾另於約2025年拒絕受理其直接上訴（FOX 8報導僅標示「2年前」，無確切日期），未列為事件。有搜尋結果提及2026年7月向聯邦法院提出人身保護令聲請，但未能開啟可靠來源確認，未採用。各報導對6月拒審屬直接上訴或定罪後救濟的描述不一，本檔依WOIO/Fox News描述為定罪後救濟。截至2026-12-06未找到州最高法院對重開上訴案的受理決定。"
+}
