@@ -1,0 +1,146 @@
+{
+  "id": "5RvK3H9Zuog",
+  "caseName": "悉尼娃娃臉殺手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "塞夫·岡薩雷斯（Sef Gonzales）因2001年在悉尼北萊德殺害父母與妹妹，正服三個終身監禁（不得假釋）。2025年8月新州最高法院將他的案件轉交刑事上訴法院，作為量刑上訴審理；截至2026-12-06未查到上訴結果的可靠報導。",
+  "events": [
+    {
+      "date": "2001-07-10",
+      "datePrecision": "day",
+      "title": "北萊德住宅發生一家三口遇害案",
+      "detail": "岡薩雷斯在悉尼北萊德的家中殺害18歲的妹妹、母親與父親，並在牆上噴漆偽裝成種族仇恨犯罪，之後自己報警稱發現屍體，從一開始就被警方視為頭號嫌疑人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man guilty of killing parents, sister",
+          "publisher": "The Age",
+          "url": "https://www.theage.com.au/national/man-guilty-of-killing-parents-sister-20040521-gdxw0e.html",
+          "lang": "en",
+          "publishedAt": "2004-05-21"
+        }
+      ]
+    },
+    {
+      "date": "2002-06",
+      "datePrecision": "month",
+      "title": "岡薩雷斯被捕起訴",
+      "detail": "2002年6月，新州警方以殺害父母與妹妹的罪名起訴當時21歲的岡薩雷斯，他被羈押於Long Bay還押中心。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sydney cops have strong case vs Sef",
+          "publisher": "The Philippine Star",
+          "url": "https://philstar.com/headlines/2002/06/15/164686/sydney-cops-have-strong-case-vs-sef",
+          "lang": "en",
+          "publishedAt": "2002-06-15"
+        }
+      ]
+    },
+    {
+      "date": "2004-05-20",
+      "datePrecision": "day",
+      "title": "陪審團裁定三項謀殺罪成立",
+      "detail": "經過六週審訊，新州最高法院陪審團商議不到一天，即裁定岡薩雷斯謀殺父母與妹妹罪成。控方指他因學業失敗、擔心失去生活方式並覬覦約150萬澳元的家產而預謀行兇，案發前一週還曾試圖毒害家人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man guilty of killing parents, sister",
+          "publisher": "The Age",
+          "url": "https://www.theage.com.au/national/man-guilty-of-killing-parents-sister-20040521-gdxw0e.html",
+          "lang": "en",
+          "publishedAt": "2004-05-21"
+        }
+      ]
+    },
+    {
+      "date": "2004-09",
+      "datePrecision": "month",
+      "title": "判處三個終身監禁",
+      "detail": "2004年9月，岡薩雷斯被判三個終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gonzales wins appeal",
+          "publisher": "The Sydney Morning Herald",
+          "url": "https://www.smh.com.au/national/gonzales-wins-appeal-20070606-gdqbih.html",
+          "lang": "en",
+          "publishedAt": "2007-06-06"
+        },
+        {
+          "title": "Triple-murderer loses 3rd bid for inquiry",
+          "publisher": "Lithgow Mercury (AAP)",
+          "url": "https://www.lithgowmercury.com.au/story/7184414/triple-murderer-loses-3rd-bid-for-inquiry/",
+          "lang": "en",
+          "publishedAt": "2021-03-26"
+        }
+      ]
+    },
+    {
+      "date": "2007-06",
+      "datePrecision": "month",
+      "title": "獲准上訴",
+      "detail": "岡薩雷斯以警方在案發當晚問話前未作警誡、檢控方犯錯等理由獲准上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Gonzales wins appeal",
+          "publisher": "The Sydney Morning Herald",
+          "url": "https://www.smh.com.au/national/gonzales-wins-appeal-20070606-gdqbih.html",
+          "lang": "en",
+          "publishedAt": "2007-06-06"
+        }
+      ]
+    },
+    {
+      "date": "2007-11-27",
+      "datePrecision": "day",
+      "title": "刑事上訴法院駁回上訴",
+      "detail": "新州刑事上訴法院駁回他對定罪及三個終身監禁的上訴，認定沒有司法不公。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sef Gonzales loses appeal",
+          "publisher": "The Sydney Morning Herald",
+          "url": "https://www.smh.com.au/national/sef-gonzales-loses-appeal-20071127-gdrozg.html",
+          "lang": "en",
+          "publishedAt": "2007-11-27"
+        }
+      ]
+    },
+    {
+      "date": "2021-03-26",
+      "datePrecision": "day",
+      "title": "第三次申請特別調查遭駁回",
+      "detail": "岡薩雷斯先後於2018、2019年申請對定罪進行特別調查均遭駁回；2021年3月新州最高法院法官Des Fagan再次駁回其第三次申請，認為沒有需要進一步行動的特殊事實。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Triple-murderer loses 3rd bid for inquiry",
+          "publisher": "Lithgow Mercury (AAP)",
+          "url": "https://www.lithgowmercury.com.au/story/7184414/triple-murderer-loses-3rd-bid-for-inquiry/",
+          "lang": "en",
+          "publishedAt": "2021-03-26"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-28",
+      "datePrecision": "day",
+      "title": "最高法院同意轉交量刑上訴",
+      "detail": "新州最高法院法官Sarah McNaughton以「減刑因素存疑」為由，同意將案件轉交刑事上訴法院作為量刑上訴審理。岡薩雷斯聲稱兒時遭神父性侵、長期患有創傷後壓力症（PTSD），此證據在量刑時未被提出；法官形容證據「單薄」，並指自行代表的他在現有材料下勝算不大。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sef Gonzales wins right to appeal life sentence over murders of his family",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2025-08-28/triple-murderer-sef-gonzales-wins-right-to-appeal-life-sentence/105706012",
+          "lang": "en",
+          "publishedAt": "2025-08-28"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "識別：「娃娃臉殺手」（baby-faced killer）是澳洲媒體對Sef Gonzales常用的稱呼，例如LiSTNR《Crime Insiders》2025-08-28的節目「'Baby faced' killer Sef Gonzales could walk free」（Podcast，不作為來源）。與影片「悉尼」「謀殺」相符；案件清單的城市「立灣」推測是Ryde（北萊德）的譯名，未能直接證實。年齡說法不一：ABC寫案發時19歲，其他報導與出生日期（1980年9月）推算為20歲；Philippine Star寫被捕時21歲。2004年9月判刑的日期（多處寫9月17日）沒有找到可開啟的當時報導，因此用月精度，以SMH 2007年報導與AAP 2021年報導為據。2018、2019年的申請只有AAP報導帶過，沒有另立事件。已搜尋2025年8月後刑事上訴法院的判決（NSW Caselaw查詢逾時、AustLII擋自動抓取、新聞搜尋無結果），未找到結果，因此視為仍待審理。SMH/The Age頁面以curl開啟（WebFetch被擋）。"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "jkklJcKQJKA",
+  "caseName": "東海村JCO臨界事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1999年JCO臨界事故造成2名作業員死亡，2003年水戶地方法院判處公司罰金及6名員工緩刑；東海村每年9月30日舉行默哀，2026年已是事故第27年。",
+  "events": [
+    {
+      "date": "1999-09-30",
+      "datePrecision": "day",
+      "title": "JCO東海事業所發生臨界事故",
+      "detail": "住友金屬礦山子公司JCO的東海事業所以違規程序製造鈾燃料，引發日本首起臨界事故，3名作業員受到大劑量輻射照射。現場350公尺內居民在事故發生約5小時後被要求避難，臨界狀態持續約20小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tokaimura Criticality Accident 1999",
+          "publisher": "World Nuclear Association",
+          "url": "https://www.world-nuclear.org/information-library/safety-and-security/safety-of-plants/tokaimura-criticality-accident.aspx",
+          "lang": "en"
+        },
+        {
+          "title": "JCO臨界事故から20年 茨城・東海村職員らが黙とう",
+          "publisher": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000165389.html",
+          "publishedAt": "2019-09-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1999-12",
+      "datePrecision": "month",
+      "title": "第一名受曝作業員死亡",
+      "detail": "受曝最嚴重的作業員在事故約12週後死亡；另一名重症作業員則在約7個月後（2000年春）死亡。第三名作業員存活。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tokaimura Criticality Accident 1999",
+          "publisher": "World Nuclear Association",
+          "url": "https://www.world-nuclear.org/information-library/safety-and-security/safety-of-plants/tokaimura-criticality-accident.aspx",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-03-28",
+      "datePrecision": "day",
+      "title": "科學技術廳吊銷JCO事業許可",
+      "detail": "日本政府科學技術廳調查後，無限期撤銷JCO的鈾加工事業許可。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan Withdraws Business License of Uranium Plant Operator",
+          "publisher": "Democracy Now!",
+          "url": "https://www.democracynow.org/2000/3/28/headlines/japan_withdraws_business_license_of_uranium_plant_operator",
+          "publishedAt": "2000-03-28",
+          "lang": "en"
+        },
+        {
+          "title": "Tokaimura Criticality Accident 1999",
+          "publisher": "World Nuclear Association",
+          "url": "https://www.world-nuclear.org/information-library/safety-and-security/safety-of-plants/tokaimura-criticality-accident.aspx",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-03-03",
+      "datePrecision": "day",
+      "title": "水戶地方法院判決：公司罰金、6名員工緩刑",
+      "detail": "水戶地方法院就違法作業導致事故一案宣判，對JCO處罰金100萬圓，對前東海事業所所長處緩刑及罰金，另5名幹部也獲緩刑。批評者認為判決過輕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Judgement on JCO Criticality Accident: Missing Links still Remain (Nuke Info Tokyo No. 94)",
+          "publisher": "原子力資料情報室（CNIC）",
+          "url": "https://cnic.jp/english/?p=555",
+          "lang": "en"
+        },
+        {
+          "title": "Japanese Court Issues Penalties Over Criticality Accident",
+          "publisher": "NucNet",
+          "url": "https://www.nucnet.org/news/japanese-court-issues-penalties-over-criticality-accident",
+          "publishedAt": "2003-03-04",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-30",
+      "datePrecision": "day",
+      "title": "事故25週年，JCO再度致歉",
+      "detail": "東海村長山田修與約120名職員默哀一分鐘。JCO發表聲明再次致歉，表示會以安全為先，持續管理設施與低放射性廢棄物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "茨城・東海村のJCO臨界事故25年で黙とう",
+          "publisher": "日本経済新聞（共同）",
+          "url": "https://www.nikkei.com/article/DGXZQOUF3017C0Q4A930C2000000/",
+          "publishedAt": "2024-09-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-30",
+      "datePrecision": "day",
+      "title": "事故26週年，東海村職員默哀",
+      "detail": "東海村役場約115名職員（包括未經歷事故的年輕職員）默哀一分鐘，山田修村長訓示「原子力防災是村的重要責任」。報導重申事故造成2人死亡、包括救援消防員及周邊居民在內共663人受曝。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "JCO臨界事故発生26年、東海村で黙とう",
+          "publisher": "LuckyFM茨城放送",
+          "url": "https://lucky-ibaraki.com/news_list/744638/",
+          "publishedAt": "2025-09-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "datePrecision": "day",
+      "title": "事故27週年，村長宣布舉行廣域避難訓練",
+      "detail": "東海村約110名職員默哀一分鐘。山田村長在記者會上宣布，為因應核設施嚴重事故，11月將舉行4年來首次以村民為對象的廣域避難訓練。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "JCO臨界事故発生27年、東海村で黙とう",
+          "publisher": "LuckyFM茨城放送",
+          "url": "https://lucky-ibaraki.com/news_list/855283/",
+          "publishedAt": "2026-09-30",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "死者人數各來源一致為2人；受曝人數說法不一（LuckyFM 寫663人、テレ朝寫約660人、Democracy Now 2000年報導寫440人、WNA 寫評估436人劑量），正文採用最新報導的663人。第一名死者的死亡月份依 WNA「12週後」推算為1999年12月（一般報導為1999年12月21日），未找到可開啟的日文主流報導直接核實確切日期，故只標到月份。2003年判決的罰金與緩刑細節來自 CNIC（反核團體，但內容為法院判決事實）及 NucNet 摘要；Japan Times 報導因 Cloudflare 阻擋未能開啟，未引用。科學技術廳撤銷許可日期另見 ATOMICA 年表（2000年3月28日），但 PDF 未能轉文字核對。2026年11月東海村廣域避難訓練以東海第二核電廠事故為設想，與JCO事故無直接關係，未單列。"
+}

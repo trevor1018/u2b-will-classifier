@@ -1,0 +1,185 @@
+{
+  "id": "fLIww5AnPDQ",
+  "caseName": "俄羅斯狼人殺手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前警察米哈伊爾·波普科夫（「安加爾斯克狂魔」）在服無期徒刑期間持續招認舊案，2025年12月再因2008年雙屍案被加判10年，2026年3月上訴被駁回；官方通報的被害人數已達89至91人。",
+  "events": [
+    {
+      "date": "1992",
+      "datePrecision": "year",
+      "title": "安加爾斯克連續殺害女性開始",
+      "detail": "據偵查機關認定，波普科夫自1992年起在伊爾庫茨克州安加爾斯克一帶殺害女性，直到1998年前仍是現職民警；被害人遺體多被棄置於森林、墓地及路旁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "«Ангарский маньяк» признался в новых убийствах женщин",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/angarskij-manyak-priznalsya-v-novyh-ubijstvah-zhenshhin/",
+          "publishedAt": "2025-08-28",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2012-06",
+      "datePrecision": "month",
+      "title": "DNA比對鎖定，在開往海參崴的列車上被捕",
+      "detail": "警方自2010年底起按名單逐一採集DNA比對，2012年3月輪到波普科夫，比對結果指向他。他在前往海參崴買車途中，於抵達前兩站在列車上被捕，未作抵抗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Как в Ангарске 20 лет пытались поймать самого страшного маньяка в истории России. Репортаж «Медузы»",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/feature/2017/03/15/kak-v-angarske-20-let-pytalis-poymat-samogo-strashnogo-manyaka-v-istorii-rossii-reportazh-meduzy",
+          "publishedAt": "2017-03-15",
+          "lang": "ru"
+        },
+        {
+          "title": "«Ангарский маньяк» признался в новых убийствах женщин",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/angarskij-manyak-priznalsya-v-novyh-ubijstvah-zhenshhin/",
+          "publishedAt": "2025-08-28",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-14",
+      "datePrecision": "day",
+      "title": "首次判處無期徒刑（22起謀殺）",
+      "detail": "伊爾庫茨克州法院以22起謀殺及2起殺人未遂判處波普科夫無期徒刑，於特別制度矯正營服刑；偵查並未就此結束。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Как в Ангарске 20 лет пытались поймать самого страшного маньяка в истории России. Репортаж «Медузы»",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/feature/2017/03/15/kak-v-angarske-20-let-pytalis-poymat-samogo-strashnogo-manyaka-v-istorii-rossii-reportazh-meduzy",
+          "publishedAt": "2017-03-15",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2018-12-10",
+      "datePrecision": "day",
+      "title": "再以60起謀殺判處第二個無期徒刑",
+      "detail": "2017年他被追加起訴1992至2007年間的60起案件並全部認罪。2018年12月伊爾庫茨克州法院判處第二個無期徒刑，並剝奪其民警少尉軍銜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "«Ангарского маньяка» приговорили ко второму пожизненному сроку за 60 убийств",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/news/2018/12/10/angarskogo-manyaka-prigovorili-ko-vtoromu-pozhiznennomu-sroku-za-60-ubiystv",
+          "publishedAt": "2018-12-10",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-22",
+      "datePrecision": "day",
+      "title": "再因三名女性遇害加判10年",
+      "detail": "伊爾庫茨克列寧區法院判定他在1997、1998年及2003年殺害三名女性，加判10年。這是他的第四份判決；2021年他也曾因1995年兩起命案被判9年8個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "«Ангарскому маньяку» добавили еще 10 лет колонии к двум пожизненным срокам",
+          "publisher": "Новая газета Европа",
+          "url": "https://novayagazeta.eu/articles/2023/11/22/angarskomu-maniaku-dobavili-eshche-10-let-kolonii-k-dvum-pozhiznennym-srokam-news",
+          "publishedAt": "2023-11-22",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-07",
+      "datePrecision": "month",
+      "title": "承認2011年公園殺人案",
+      "detail": "2025年7月，波普科夫承認2011年5月在安加爾斯克「現代人」文化宮後方公園，與一名女性路人爭吵後以斧頭砍殺並焚屍。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "«Ангарский маньяк» признался в новых убийствах женщин",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/angarskij-manyak-priznalsya-v-novyh-ubijstvah-zhenshhin/",
+          "publishedAt": "2025-08-28",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-28",
+      "datePrecision": "day",
+      "title": "公園案判9年半，同時招認2008年雙屍案",
+      "detail": "公園殺人案（第87名被害人）判處9年半，幾乎同一時間他又招認2008年8月在安加爾斯克莫斯科公路旁以繩索勒死兩名27歲女性。調查委員會重啟2008年中止的刑案，他對此完全認罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "«Ангарский маньяк» признался в новых убийствах женщин",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/angarskij-manyak-priznalsya-v-novyh-ubijstvah-zhenshhin/",
+          "publishedAt": "2025-08-28",
+          "lang": "ru"
+        },
+        {
+          "title": "Итого 89 жертв: «ангарский маньяк» получил новый срок за двойное убийство",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/itogo-89-zhertv-angarskij-manyak-poluchil-novyj-srok-za-dvojnoe-ubijstvo/",
+          "publishedAt": "2025-12-01",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-01",
+      "datePrecision": "day",
+      "title": "2008年雙屍案加判10年，已知被害人增至89人",
+      "detail": "伊爾庫茨克州法院以殺害兩人罪判處他10年特別制度矯正營，但依數罪併罰仍為無期徒刑。報導指已知被害人因此增至89人，另有3人遭殺害未遂。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Итого 89 жертв: «ангарский маньяк» получил новый срок за двойное убийство",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/itogo-89-zhertv-angarskij-manyak-poluchil-novyj-srok-za-dvojnoe-ubijstvo/",
+          "publishedAt": "2025-12-01",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-15",
+      "datePrecision": "day",
+      "title": "辯方以追訴時效、年邁為由提起上訴",
+      "detail": "辯護律師就2008年雙屍案判決提起上訴，主張已過追訴時效，並提及被告年邁及健康狀況。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Последний приговор ангарскому маньяку оставили в силе: что известно",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/poslednij-prigovor-angarskomu-manyaku-ostavili-v-sile-chto-izvestno/",
+          "publishedAt": "2026-03-04",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "datePrecision": "day",
+      "title": "上訴遭駁回，最新判決確定",
+      "detail": "伊爾庫茨克州法院新聞處宣布維持10年判決。報導指他被追究的罪行合計91起謀殺及3起未遂，數罪併罰最終仍為特別制度矯正營無期徒刑並剝奪軍銜。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Последний приговор ангарскому маньяку оставили в силе: что известно",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/poslednij-prigovor-angarskomu-manyaku-ostavili-v-sile-chto-izvestno/",
+          "publishedAt": "2026-03-04",
+          "lang": "ru"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片描述（伊爾庫茨克州安加爾斯克的連環殺手）對應 Mikhail Popkov「安加爾斯克狂魔」。被害人數說法不一：RTVI 2025-12-01 寫89人＋3起未遂，RTVI 2026-03-04 引法院新聞處寫91起謀殺＋3起未遂（Google News 標題亦有『90 убийств』『91 женщину』等說法），currentStatus 以「89至91人」表述。Google News 另見2026年4月6日多家地方媒體報導他被押往莫爾多瓦特別制度矯正營（IrkutskMedia、ФедералПресс、Вечерняя Казань等），但這些網站在本環境無法解析或開啟，未能核實，故未列入。interfax.ru、rbc.ru、m24.ru 亦無法連線，未引用。2021年9年8個月判決只依新報紙歐洲版附帶提及。"
+}

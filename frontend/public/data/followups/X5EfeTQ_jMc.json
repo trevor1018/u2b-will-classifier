@@ -1,0 +1,135 @@
+{
+  "id": "X5EfeTQ_jMc",
+  "caseName": "阿根廷納希爾情殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "納希爾·加拉爾薩（Nahir Galarza）因槍殺費爾南多·帕斯托里佐被判無期徒刑並已確定，在巴拉那第6號監獄服刑；2026年7月新任辯護律師向恩特雷里奧斯省高等法院聲請再審，截至查證時尚未見法院裁定的報導。",
+  "events": [
+    {
+      "date": "2017-12-29",
+      "datePrecision": "day",
+      "title": "瓜萊瓜伊丘街頭槍殺案",
+      "detail": "2017年12月29日凌晨約5時10分至15分，納希爾·加拉爾薩在恩特雷里奧斯省瓜萊瓜伊丘用父親的配槍朝費爾南多·帕斯托里佐背部和胸部各開一槍，帕斯托里佐倒臥在機車旁死亡。加拉爾薩隨後承認開槍，但聲稱是「意外」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La Corte Suprema dejó firme la condena a perpetua contra Nahir Galarza por matar a su novio",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1041452/sociedad/corte-suprema-dejo-firme-condena-perpetua-contra-nahir-galarza-matar-novio.html",
+          "publishedAt": "2024-07-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2018-07-03",
+      "datePrecision": "day",
+      "title": "一審判處無期徒刑",
+      "detail": "瓜萊瓜伊丘審判法院一致判定加拉爾薩犯下對曾有伴侶關係者的加重殺人罪，判處無期徒刑，成為阿根廷被判無期徒刑最年輕的女性。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Confirman la condena a prisión perpetua de Nahir Galarza, que seguirá presa",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/confirman-condena-prision-perpetua-nahir-galarza-seguira-nid2339957/",
+          "lang": "es"
+        },
+        {
+          "title": "La Corte Suprema dejó firme la condena a perpetua contra Nahir Galarza por matar a su novio",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1041452/sociedad/corte-suprema-dejo-firme-condena-perpetua-contra-nahir-galarza-matar-novio.html",
+          "publishedAt": "2024-07-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2019-07",
+      "datePrecision": "month",
+      "title": "康科迪亞上訴法院維持原判",
+      "detail": "康科迪亞刑事上訴法院第二庭駁回辯方上訴，維持一審以伴侶關係加重的罪名認定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La Corte Suprema dejó firme la condena a perpetua contra Nahir Galarza por matar a su novio",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1041452/sociedad/corte-suprema-dejo-firme-condena-perpetua-contra-nahir-galarza-matar-novio.html",
+          "publishedAt": "2024-07-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-04",
+      "datePrecision": "day",
+      "title": "恩特雷里奧斯省高等法院駁回非常上訴",
+      "detail": "省高等法院刑事庭駁回辯護律師以未採性別觀點等理由提出的非常上訴，省內審級用盡，無期徒刑判決在省內確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El STJ confirmó la condena a prisión perpetua de Nahir Galarza",
+          "publisher": "Análisis Digital",
+          "url": "https://www.analisisdigital.com.ar/judiciales/2020/03/04/el-stj-confirmo-la-condena-cadena-perpetua-de-nahir-galarza",
+          "publishedAt": "2020-03-04",
+          "lang": "es"
+        },
+        {
+          "title": "Confirman la condena a prisión perpetua de Nahir Galarza, que seguirá presa",
+          "publisher": "La Nación",
+          "url": "https://www.lanacion.com.ar/seguridad/confirman-condena-prision-perpetua-nahir-galarza-seguira-nid2339957/",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-02",
+      "datePrecision": "day",
+      "title": "最高法院駁回非常上訴，判決確定",
+      "detail": "阿根廷最高法院大法官羅倫塞蒂、馬克達與羅薩蒂認定辯方非常上訴不受理，無期徒刑完全確定；報導指她最早要到2052年才可能服完刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La Corte Suprema dejó firme la condena a perpetua contra Nahir Galarza por matar a su novio",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1041452/sociedad/corte-suprema-dejo-firme-condena-perpetua-contra-nahir-galarza-matar-novio.html",
+          "publishedAt": "2024-07-02",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "datePrecision": "day",
+      "title": "獄中受訪：承擔責任但否認蓄意",
+      "detail": "加拉爾薩在巴拉那監獄接受串流頻道 Olga 專訪，表示承擔殺害帕斯托里佐的責任，但堅稱並非蓄意，也不是「意外」而是「走火」；她也談到在獄中的學業與生活。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"Preferiría que no\": la inesperada confesión de Nahir Galarza desde la cárcel",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1140300/seguridad/preferiria-no-inesperada-confesion-nahir-galarza-desde-carcel.html",
+          "publishedAt": "2026-06-09",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "新任律師向省高等法院聲請再審",
+      "detail": "2025年底接手的律師愛德華多·赫拉德依恩特雷里奧斯刑事訴訟法第527條，向省高等法院第一刑事庭聲請重新審查確定判決，主張關鍵的手機鑑定證據無效、伴侶關係加重要件適用過重，且審判缺乏性別觀點。法院須先決定是否受理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "La defensa de Nahir Galarza pidió revisar su condena a prisión perpetua por el crimen de Fernando Pastorizzo",
+          "publisher": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1147116/seguridad/defensa-nahir-galarza-pidio-revisar-condena-prision-perpetua-crimen-fernando-pastorizzo.html",
+          "publishedAt": "2026-07-27",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片描述（2017年阿根廷瓜萊瓜伊丘清晨兩聲槍響）對應 Nahir Galarza 殺害 Fernando Pastorizzo 案。最高法院駁回非常上訴的時間：La Gaceta 2024-07-02 報導為當時，但 La Gaceta 2026-07-27 文中寫「去年七月」，兩者矛盾，採用即時報導的2024年7月。另有報導稱最高法院之後也以逾期駁回辯方的回復聲請，未能開啟可靠原文核實，未列入。2026年7月再審聲請後，搜尋到8月有多篇評論性報導，但截至2026-12-06未找到省高等法院就受理與否作出裁定的可靠報導。2026年10月 Perfil 等標題『Yo no lo maté, fue otra persona』實為2024年舊訪談內容重刊，未列入。加拉爾薩與辯方對被害人的指控屬未經法院認定的說法，正文不予轉述。"
+}

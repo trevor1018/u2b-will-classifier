@@ -1,0 +1,129 @@
+{
+  "id": "xvCnEy4gzK0",
+  "caseName": "連環殺手西奧多案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "西奧多·強森（Theodore Johnson）2018年因謀殺第三名伴侶被判終身監禁，上訴法院將最低刑期提高至30年；2021年死因研訊批評當局風險管理失靈，此後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1981",
+      "datePrecision": "year",
+      "title": "在伍爾弗漢普頓殺害妻子",
+      "detail": "1981年，強森在伍爾弗漢普頓一處九樓住宅內攻擊妻子，並將她從陽台推下致死。他被控謀殺，但以受挑釁為由改判誤殺罪，僅被判處三年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Theodore Johnson: 26-year sentence for triple killer who murdered ‘beautiful and loving' grandmother in Dartmouth Park",
+          "publisher": "Camden New Journal",
+          "url": "https://www.camdennewjournal.co.uk/article/theodore-johnson-26-year-sentence-for-triple-killer-who-murdered-beautiful-and-loving-grandmother-in-dartmouth-park",
+          "publishedAt": "2018-01-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1992",
+      "datePrecision": "year",
+      "title": "在芬斯伯里公園勒死第二名伴侶",
+      "detail": "強森得知同居伴侶打算離開他後，在芬斯伯里公園的住所將她勒死，當時兩人年幼的女兒就在另一個房間。他自殺未遂後自首，以責任減輕為由承認誤殺罪，被處以醫院令送往安全精神病院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Theodore Johnson: 26-year sentence for triple killer who murdered ‘beautiful and loving' grandmother in Dartmouth Park",
+          "publisher": "Camden New Journal",
+          "url": "https://www.camdennewjournal.co.uk/article/theodore-johnson-26-year-sentence-for-triple-killer-who-murdered-beautiful-and-loving-grandmother-in-dartmouth-park",
+          "publishedAt": "2018-01-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-10",
+      "datePrecision": "month",
+      "title": "附條件獲釋，須主動申報新戀情",
+      "detail": "強森於1997年10月附條件獲釋，條件是必須向醫療及社工監督人員申報任何新的戀愛關係。但他早在1990年代中期就與安琪拉·貝斯特（Angela Best）交往，近二十年來始終隱瞞此事。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Theodore Johnson: 26-year sentence for triple killer who murdered ‘beautiful and loving' grandmother in Dartmouth Park",
+          "publisher": "Camden New Journal",
+          "url": "https://www.camdennewjournal.co.uk/article/theodore-johnson-26-year-sentence-for-triple-killer-who-murdered-beautiful-and-loving-grandmother-in-dartmouth-park",
+          "publishedAt": "2018-01-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-12-15",
+      "datePrecision": "day",
+      "title": "在倫敦達特茅斯公園殺害前女友安琪拉·貝斯特",
+      "detail": "51歲的安琪拉·貝斯特得知強森的暴力前科後與他分手，2016年12月15日她到強森位於達特茅斯公園山的住所協助他辦事，遭他以羊角錘重擊後勒斃。強森隨後臥軌自殺未遂，重傷獲救，2017年1月底被控謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Theodore Johnson: 26-year sentence for triple killer who murdered ‘beautiful and loving' grandmother in Dartmouth Park",
+          "publisher": "Camden New Journal",
+          "url": "https://www.camdennewjournal.co.uk/article/theodore-johnson-26-year-sentence-for-triple-killer-who-murdered-beautiful-and-loving-grandmother-in-dartmouth-park",
+          "publishedAt": "2018-01-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-05",
+      "datePrecision": "day",
+      "title": "老貝利法院判處終身監禁、最低服刑26年",
+      "detail": "強森承認謀殺後，倫敦中央刑事法院（老貝利）判處他終身監禁，最低服刑26年。法官指出他隱瞞與被害人的關係是重大加重因素，並稱三度殺害伴侶「幾乎前所未見」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Theodore Johnson: 26-year sentence for triple killer who murdered ‘beautiful and loving' grandmother in Dartmouth Park",
+          "publisher": "Camden New Journal",
+          "url": "https://www.camdennewjournal.co.uk/article/theodore-johnson-26-year-sentence-for-triple-killer-who-murdered-beautiful-and-loving-grandmother-in-dartmouth-park",
+          "publishedAt": "2018-01-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-08",
+      "datePrecision": "day",
+      "title": "上訴法院認定量刑過輕，最低刑期提高至30年",
+      "detail": "副檢察總長羅伯特·巴克蘭以「量刑過輕」為由將案件提交上訴法院，法院將強森的最低服刑期由26年提高至30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Triple killer to spend longer behind bars",
+          "publisher": "GOV.UK (Attorney General's Office)",
+          "url": "https://www.gov.uk/government/news/triple-killer-to-spend-longer-behind-bars",
+          "publishedAt": "2018-03-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06",
+      "datePrecision": "month",
+      "title": "死因研訊：若當局知悉戀情，被害人「很可能」不會遇害",
+      "detail": "驗屍官瑪麗·哈塞爾裁定，當局管理強森風險幾乎完全依賴他自我申報戀情，沒有任何機構負責調查；若關係被揭露，安琪拉·貝斯特「很可能」不會遇害。驗屍官並向司法部發出防止未來死亡報告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Angela Best inquest: coroner’s conclusion criticises inadequate system for managing risk to women posed by two times killer",
+          "publisher": "Deighton Pierce Glynn",
+          "url": "https://www.dpglaw.co.uk/news/angela-best-inquest-coroners-conclusion-criticises-inadequate-system-for-managing-risk-to-women-posed-by-two-times-killer/",
+          "publishedAt": "2021-06-04",
+          "lang": "en"
+        },
+        {
+          "title": "Angela Best",
+          "publisher": "Courts and Tribunals Judiciary",
+          "url": "https://www.judiciary.uk/publications/angela-best/",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片描述（牙買加男子、1980年代起在英國殺害三名親密伴侶、兩次受審獲輕判）比對為 Theodore Johnson 案。第二起命案年份依 Camden New Journal「sent to a secure psychiatric for his second killing in 1992」記為1992年。Camden New Journal 將第一任妻子稱為 Yvonne Best，其他報導（如維基百科）稱 Yvonne Johnson，姓氏有出入，故正文不寫其全名。認罪日期各報導指2018年1月1日或2日公開，未單列。以英文 Google News 搜尋2025年5月影片發布後的新聞，最新只到2021年死因研訊，未發現可靠的後續報導（如死亡、假釋等）。DPG Law 為被害人家屬代表律師事務所，屬當事方，但內容與司法機構網站的防止未來死亡報告頁面一致。"
+}

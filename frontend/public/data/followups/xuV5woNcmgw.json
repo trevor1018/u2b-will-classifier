@@ -1,0 +1,167 @@
+{
+  "id": "xuV5woNcmgw",
+  "caseName": "松川事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被起訴的20人已於1963年由最高法院確定全員無罪，真正破壞鐵軌的人始終未查明；最後一位在世的前被告已於2022年去世，影片發布後未找到可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1949-08-17",
+      "datePrecision": "day",
+      "title": "東北本線金谷川—松川間列車脫軌翻覆",
+      "detail": "1949年8月17日凌晨3時9分左右，青森開往上野的上行412次旅客列車（約630名乘客）在福島縣東北本線金谷川站與松川站之間突然脫軌翻覆，司機、副司機等3名乘務員死亡。事件發生後不久，國鐵與東芝松川工廠的工會成員共20人被逮捕起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "昭和29年(あ)第1671号 判決（昭和34年8月10日 最高裁判所大法廷）",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-57786.pdf",
+          "publishedAt": "1959-08-10",
+          "lang": "ja"
+        },
+        {
+          "title": "戦後最大の謀略、松川事件とは？",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik07/2008-08-16/2008081612_01faq_0.html",
+          "publishedAt": "2008-08-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1959-08-10",
+      "datePrecision": "day",
+      "title": "最高法院大法庭撤銷二審有罪判決、發回更審",
+      "detail": "一審、二審均判處包括死刑在內的有罪判決。1959年8月10日最高法院大法庭認定二審判決有足以影響判決的重大事實誤認疑慮，撤銷與被告相關部分，將案件發回仙台高等法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "昭和29年(あ)第1671号 判決（昭和34年8月10日 最高裁判所大法廷）",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-57786.pdf",
+          "publishedAt": "1959-08-10",
+          "lang": "ja"
+        },
+        {
+          "title": "戦後最大の謀略、松川事件とは？",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik07/2008-08-16/2008081612_01faq_0.html",
+          "publishedAt": "2008-08-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1961",
+      "datePrecision": "year",
+      "title": "仙台高院更審判決全員無罪",
+      "detail": "發回更審的仙台高等法院審酌新證據後，認定公訴事實「終究未能證明」，判決被告全員無罪；檢方再提上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "松川事件 差戻後上告審判決（昭和38年9月12日 最高裁判所第一小法廷）",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-57787.pdf",
+          "publishedAt": "1963-09-12",
+          "lang": "ja"
+        },
+        {
+          "title": "松川事件/「資料」を世界記憶遺産に/福島大と「会」　申請書を送付",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik17/2017-05-11/2017051114_01_1.html",
+          "publishedAt": "2017-05-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1963-09-12",
+      "datePrecision": "day",
+      "title": "最高法院駁回檢方上訴，全員無罪確定",
+      "detail": "1963年9月12日最高法院第一小法庭判決「駁回本件上訴」，仙台高院的全員無罪判決因此確定。此後未再有人因列車翻覆被起訴，真兇至今不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "松川事件 差戻後上告審判決（昭和38年9月12日 最高裁判所第一小法廷）",
+          "publisher": "裁判所",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-57787.pdf",
+          "publishedAt": "1963-09-12",
+          "lang": "ja"
+        },
+        {
+          "title": "戦後最大の謀略、松川事件とは？",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik07/2008-08-16/2008081612_01faq_0.html",
+          "publishedAt": "2008-08-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1970-08",
+      "datePrecision": "month",
+      "title": "國家賠償訴訟二審勝訴",
+      "detail": "前被告方面提起追究國家責任的國家賠償訴訟，一審與1970年8月的二審均勝訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "戦後最大の謀略、松川事件とは？",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik07/2008-08-16/2008081612_01faq_0.html",
+          "publishedAt": "2008-08-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-10-12",
+      "datePrecision": "day",
+      "title": "福島大學舉辦無罪確定50週年全國集會",
+      "detail": "全員無罪確定50週年的全國集會在收藏「松川資料室」的福島大學舉行，約800人參加，數位前被告與家人到場致詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "民主化運動の継承を/松川事件無罪５０年　集会開く/福島大会場で",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik13/2013-10-13/2013101314_01_1.html",
+          "publishedAt": "2013-10-13",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-05-10",
+      "datePrecision": "day",
+      "title": "福島大學申請「松川資料」登錄世界記憶",
+      "detail": "福島大學1988年設立「松川資料室」，收藏逾10萬件事件、審判與救援運動資料。2017年5月10日福島大學與推動團體寄出國內公募申請書，爭取以「松川事件・松川裁判・松川運動の記録」登錄聯合國教科文組織「世界記憶」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "松川事件/「資料」を世界記憶遺産に/福島大と「会」　申請書を送付",
+          "publisher": "しんぶん赤旗",
+          "url": "https://www.jcp.or.jp/akahata/aik17/2017-05-11/2017051114_01_1.html",
+          "publishedAt": "2017-05-11",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-10",
+      "datePrecision": "day",
+      "title": "最後一位在世的前被告去世",
+      "detail": "20名前被告中最後一位在世者於2022年10月10日因衰老去世，享年99歲，消息於2023年1月見報。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "阿部市次さん死去　列車転覆を巡り20人全員が無罪となった49年の松川事件で存命だった最後の元被告",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/228374",
+          "publishedAt": "2023-01-31",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依隱私規則，獲判無罪的前被告一律不具名（東京新聞標題含其姓名，屬原文來源標題）。一審（多數資料稱1950年12月福島地院判5人死刑）與二審（1953年12月仙台高院）的確切日期與刑度，未找到可開啟且清楚載明的可靠來源（法政大學大原社研PDF無法解析文字），故只依赤旗所述「一審、二審均含死刑的有罪判決」寫入1959年事件。1961年仙台高院更審判決日（一般稱8月8日）亦未在已開啟來源中找到，故標示至年。部分事件僅有しんぶん赤旗（日本共產黨機關報）一個來源，因其為長期發行的全國性報紙且內容與最高法院判決書相符而採用，但其對事件為「謀略」的定性屬該報立場，未寫入時間軸。法院判決書PDF經下載後以文字解析確認主文與日期。福島民友2019年英文報導已404、福島民報共同通信稿亦404。影片發布（2025-09-05）後以日文搜尋2025-2026年相關報導（週年慰靈、資料室、世界記憶登錄結果等），未找到可靠的新進展；2017年世界記憶申請之後結果亦未找到可靠來源。"
+}

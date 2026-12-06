@@ -1,0 +1,82 @@
+{
+  "id": "En4v0YRQrAc",
+  "caseName": "元朗牛潭尾情殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已婚司機李曉偉2011年3月被高等法院陪審團一致裁定謀殺前女友罪成，依法判處終身監禁（HCCC 405/2009）；此後未見上訴結果或其他後續的可靠報導。",
+  "events": [
+    {
+      "date": "2009-01-21",
+      "datePrecision": "day",
+      "title": "22歲女子下班後失蹤，遭勒斃棄屍牛潭尾",
+      "detail": "22歲的陳家恩1月21日離開銅鑼灣怡和街的工作地點後失蹤，家人翌日報警。據後來的庭審案情，已婚的旅遊巴司機前男友當天開車接載她，兩人在青衣青康路下車爭執，他將她勒斃後裝入垃圾袋，搭的士到元朗牛潭尾濾水廠附近的引水道沙井棄屍，並切去死者十指以毀滅證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested for murder",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/200901/31/P200901310129_print.htm",
+          "publishedAt": "2009-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "殺女友棄屍司機囚終身",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20110323/00176_030.html",
+          "publishedAt": "2011-03-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2009-01-31",
+      "datePrecision": "day",
+      "title": "37歲男子被捕，警方在牛潭尾尋獲遺體",
+      "detail": "沙田警區重案組1月30日在馬鞍山拘捕一名37歲男子，初步調查懷疑他與死者爭執後將她殺害。警方31日清晨在落馬洲牛潭尾山坡的集水設施內尋獲懷疑是失蹤女子的遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested for murder",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/200901/31/P200901310129_print.htm",
+          "publishedAt": "2009-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-02-01",
+      "datePrecision": "day",
+      "title": "男子被控謀殺",
+      "detail": "警方正式落案控告該名37歲男子謀殺，案件翌日在荃灣裁判法院提堂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man charged with murder",
+          "publisher": "香港特區政府新聞公報（香港警務處）",
+          "url": "https://www.info.gov.hk/gia/general/200902/01/P200902010218_print.htm",
+          "publishedAt": "2009-02-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-03-22",
+      "datePrecision": "day",
+      "title": "陪審團一致裁定謀殺罪成，判終身監禁",
+      "detail": "高等法院審訊近兩個月，七人陪審團退庭約五小時後一致裁定被告李曉偉謀殺罪成，法官依法判處終身監禁。控方指他案發前曾借車、預備垃圾袋並以預付卡致電死者，認為屬預謀殺人；被告被押離法庭時大喊「差佬屈人」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "殺女友棄屍司機囚終身",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20110323/00176_030.html",
+          "publishedAt": "2011-03-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案名經中文維基百科「2000年代香港命案列表」中的同名條目「元朗牛潭尾情殺案」作為線索，再以東方日報2011-03-23判刑報導及政府新聞公報核實。cases.json 的 resolveYear 為2010，但判刑實為2011年3月22日。被告年齡：被捕時警方公布37歲，2011年判刑報導寫39歲。東方日報2013年『探射燈』專題依被告供詞重構案情，包含對死者的負面描述，屬被告一方說法，未採用。以中文、英文搜尋均未找到上訴或2025年6月影片發布後的任何新報導；未能在司法機構判案書資料庫中直接查到 HCCC 405/2009 判詞或上訴紀錄。"
+}

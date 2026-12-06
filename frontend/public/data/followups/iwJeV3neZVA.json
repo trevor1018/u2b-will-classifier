@@ -1,0 +1,137 @@
+{
+  "id": "iwJeV3neZVA",
+  "caseName": "舒川連續殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2018年底在忠清南道舒川郡殺害生父、逃亡途中又在仁川殺害一對八旬老夫婦的主犯已確定判處無期徒刑，教唆共犯確定判處有期徒刑30年；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2018-12-28",
+      "datePrecision": "day",
+      "title": "主犯在舒川郡長項邑殺害獨居生父",
+      "detail": "當時31歲的主犯在共犯唆使與協助下，於2018年12月28日深夜前往舒川郡長項邑獨居父親（65歲）的住處，以凶器刺傷雙腿、以鐵鎚擊頭後勒斃。兩人隨後以盜來的信用卡購買金飾變賣分贓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'친부·노부부 살해' 30대, 어머니·이모·고모도 살해하려 했다",
+          "publisher": "파이낸셜뉴스（뉴스1）",
+          "url": "https://www.fnnews.com/news/201911201645456866",
+          "publishedAt": "2019-11-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-02",
+      "datePrecision": "day",
+      "title": "父親遺體被發現，主犯潛逃",
+      "detail": "2019年1月2日，舒川一處民宅發現一名60多歲男子死亡約6天的遺體，雙腿有多處刀傷；母親報警後犯行曝光，主犯在共犯唆使下潛逃，並在首爾多次物色按摩店員工下手未遂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3명 살해하고 “감이 온다”…‘킬러’라 불린 남자",
+          "publisher": "동아일보（뉴스1）",
+          "url": "https://www.donga.com/news/Society/article/all/20201123/104097251/1",
+          "publishedAt": "2020-11-23",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-04",
+      "datePrecision": "day",
+      "title": "逃亡途中闖入仁川民宅殺害81歲老夫婦",
+      "detail": "主犯為籌措逃亡資金，闖入仁川一處住宅，以凶器殺害一對互不相識的81歲老夫婦，搶走信用卡、現金7萬5千韓元與戒指。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'친부·노부부 살해' 30대, 어머니·이모·고모도 살해하려 했다",
+          "publisher": "파이낸셜뉴스（뉴스1）",
+          "url": "https://www.fnnews.com/news/201911201645456866",
+          "publishedAt": "2019-11-20",
+          "lang": "ko"
+        },
+        {
+          "title": "“킬 수 늘려. 찐따로 살 거야?” 연쇄살인범 만든 그 놈 메시지 [그해 오늘]",
+          "publisher": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01098806635842784&mediaCodeNo=257",
+          "publishedAt": "2023-12-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-06",
+      "datePrecision": "day",
+      "title": "主犯在釜山落網",
+      "detail": "忠清南道警察廳於2019年1月6日下午在釜山以殺害尊親屬嫌疑逮捕主犯，他隨後供出在仁川的追加犯行；據報他被捕前仍在搜尋附近按摩店準備再犯。共犯亦於1月9日在首爾被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "60대 친부 살해한 용의자, 도주 중 인천서 2명 추가 살해",
+          "publisher": "굿모닝충청",
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=206422",
+          "publishedAt": "2019-01-07",
+          "lang": "ko"
+        },
+        {
+          "title": "3명 살해하고 “감이 온다”…‘킬러’라 불린 남자",
+          "publisher": "동아일보（뉴스1）",
+          "url": "https://www.donga.com/news/Society/article/all/20201123/104097251/1",
+          "publishedAt": "2020-11-23",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-07-18",
+      "datePrecision": "day",
+      "title": "檢方求處主犯死刑、共犯無期徒刑",
+      "detail": "大田地方法院洪城支院一審中，檢方以犯行「與連續殺人犯柳永哲一樣殘忍」為由，求處主犯死刑、共犯無期徒刑，並指精神鑑定結果顯示主犯並非心神耗弱。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "서천 친부·노부부 살해 30대 사형 구형…\"유영철만큼 잔혹\"",
+          "publisher": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20190718099100063",
+          "publishedAt": "2019-07-18",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-08-20",
+      "datePrecision": "day",
+      "title": "一審判主犯無期徒刑、共犯30年",
+      "detail": "大田地院洪城支院以殺害尊親屬、強盜殺人等罪判處主犯無期徒刑，協助並策劃犯行的共犯判處有期徒刑30年；法院認為手段殘忍，但死刑只應在特殊情況下適用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"범행수법 잔인하다\"… 법원, 친부·노부부 연쇄살인 30대 무기징역",
+          "publisher": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/23556717",
+          "publishedAt": "2019-08-20",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-27",
+      "datePrecision": "day",
+      "title": "二審維持原判，其後大法院駁回上訴確定",
+      "detail": "大田高院二審維持主犯無期徒刑，指其犯行「社會絕對無法原諒，足以考慮死刑」；共犯辯稱只是因害怕而假裝協助，法院不採信。兩人再上訴，大法院以量刑並無明顯不當駁回，刑期確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“킬 수 늘려. 찐따로 살 거야?” 연쇄살인범 만든 그 놈 메시지 [그해 오늘]",
+          "publisher": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01098806635842784&mediaCodeNo=257",
+          "publishedAt": "2023-12-27",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "辨識依據：影片描述只寫忠清南道舒川郡發生震驚韓國的血腥事件，cases.json 的 resolveYear 為2019、caseType 為連續殺人；以韓文搜尋「서천 연쇄살인」唯一相符且已結案的是本案（2018-12至2019-01舒川弒父及仁川老夫婦命案）。但 cases.json 的 crimeYear 標為1986，與本案不符（可能是分類器誤植；兩名被告約生於1985-1988年），未找到1986年舒川連續殺人案的可靠資料，辨識仍有不確定性。韓國媒體對兩名被告一律匿名（A씨、B씨），故以角色稱呼。仁川命案日期：파이낸셜뉴스（뉴스1）寫1月4日，이데일리寫1月5日，此處採1月4日。大法院確定判決日期未找到原始報導。以韓文搜尋2025-04-30影片發布後至2026-12-06的報導，未找到本案新進展（2025年另有舒川「無差別殺人」案，與本案無關）。"
+}

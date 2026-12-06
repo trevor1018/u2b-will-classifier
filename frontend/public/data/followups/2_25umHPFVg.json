@@ -1,0 +1,204 @@
+{
+  "id": "2_25umHPFVg",
+  "caseName": "香港和興大廈情殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2009年長沙灣青山道和興大廈同居女友被斬213刀致死案，被告三度被裁定謀殺罪成、三度上訴得直；終審法院於2021年7月拒絕第四次審訊，改判誤殺罪成並即時釋放，案件已終結。影片發布後未見新的報導。",
+  "events": [
+    {
+      "date": "2009-09-12",
+      "datePrecision": "day",
+      "title": "和興大廈單位內同居女友遭斬213刀身亡",
+      "detail": "被告懷疑同居女友另結新歡，在大廈後樓梯發現用過的避孕套後與她爭吵，在長沙灣青山道和興大廈的住所單位內以菜刀斬她逾200刀（報導指213刀）致死，隨後洗澡更衣返回內地。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "懷疑女友帶情夫上門偷歡　已婚漢涉斬女友逾200刀謀殺案開審",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/176483/%E6%87%B7%E7%96%91%E5%A5%B3%E5%8F%8B%E5%B8%B6%E6%83%85%E5%A4%AB%E4%B8%8A%E9%96%80%E5%81%B7%E6%AD%A1-%E5%B7%B2%E5%A9%9A%E6%BC%A2%E6%B6%89%E6%96%AC%E5%A5%B3%E5%8F%8B%E9%80%BE200%E5%88%80%E8%AC%80%E6%AE%BA%E6%A1%88%E9%96%8B%E5%AF%A9",
+          "lang": "zh-Hant",
+          "publishedAt": "2018-04-10"
+        },
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        },
+        {
+          "title": "213刀斬死女友 終院改判誤殺 被告獲釋",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20210722-0722_00176_270/213%E5%88%80%E6%96%AC%E6%AD%BB%E5%A5%B3%E5%8F%8B--%E7%B5%82%E9%99%A2%E6%94%B9%E5%88%A4%E8%AA%A4%E6%AE%BA--%E8%A2%AB%E5%91%8A%E7%8D%B2%E9%87%8B",
+          "lang": "zh-Hant",
+          "publishedAt": "2021-07-22"
+        }
+      ]
+    },
+    {
+      "date": "2009-09-13",
+      "datePrecision": "day",
+      "title": "被告返港時被捕",
+      "detail": "被告翌日由內地返港時被捕，據控方指他在警誡下承認殺人，並歸咎死者挑釁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "懷疑女友帶情夫上門偷歡　已婚漢涉斬女友逾200刀謀殺案開審",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/176483/%E6%87%B7%E7%96%91%E5%A5%B3%E5%8F%8B%E5%B8%B6%E6%83%85%E5%A4%AB%E4%B8%8A%E9%96%80%E5%81%B7%E6%AD%A1-%E5%B7%B2%E5%A9%9A%E6%BC%A2%E6%B6%89%E6%96%AC%E5%A5%B3%E5%8F%8B%E9%80%BE200%E5%88%80%E8%AC%80%E6%AE%BA%E6%A1%88%E9%96%8B%E5%AF%A9",
+          "lang": "zh-Hant",
+          "publishedAt": "2018-04-10"
+        }
+      ]
+    },
+    {
+      "date": "2010-10",
+      "datePrecision": "month",
+      "title": "第一次審訊裁定謀殺罪成",
+      "detail": "被告在高等法院首次受審，陪審團裁定謀殺罪成，判處終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        },
+        {
+          "title": "不忿被恥笑性能力　刀殺出軌女友判囚終身　新移民上訴得直准重審",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/70062/%E4%B8%8D%E5%BF%BF%E8%A2%AB%E6%81%A5%E7%AC%91%E6%80%A7%E8%83%BD%E5%8A%9B-%E5%88%80%E6%AE%BA%E5%87%BA%E8%BB%8C%E5%A5%B3%E5%8F%8B%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB-%E6%96%B0%E7%A7%BB%E6%B0%91%E4%B8%8A%E8%A8%B4%E5%BE%97%E7%9B%B4%E5%87%86%E9%87%8D%E5%AF%A9",
+          "lang": "zh-Hant",
+          "publishedAt": "2017-02-07"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "上訴庭撤銷定罪並下令重審",
+      "detail": "上訴庭以誤用傳聞證據為由裁定上訴得直，撤銷謀殺定罪並下令重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Retrial or Not? The Troubles of Exercising Discretion",
+          "publisher": "The Journal of Criminal Law (via vLex)",
+          "url": "https://vlex.co.uk/vid/retrial-or-not-the-925688512",
+          "lang": "en",
+          "publishedAt": "2022-04-01"
+        }
+      ]
+    },
+    {
+      "date": "2014-03",
+      "datePrecision": "month",
+      "title": "第二次審訊再被裁定謀殺罪成",
+      "detail": "重審陪審團再次裁定被告謀殺罪成，上訴庭以多數維持定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        },
+        {
+          "title": "Retrial or Not? The Troubles of Exercising Discretion",
+          "publisher": "The Journal of Criminal Law (via vLex)",
+          "url": "https://vlex.co.uk/vid/retrial-or-not-the-925688512",
+          "lang": "en",
+          "publishedAt": "2022-04-01"
+        }
+      ]
+    },
+    {
+      "date": "2017-02-07",
+      "datePrecision": "day",
+      "title": "終審法院以引導陪審團失誤撤銷定罪",
+      "detail": "終審法院（FACC 9/2016）裁定原審法官就「挑釁」中「做出他所做的事」一語未給陪審團適當指引，定罪不穩妥，撤銷謀殺定罪並發還高等法院重審；判詞並建議在非簡單案件中同時提供口頭及書面指引，日後成為謀殺案的重要先例。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "不忿被恥笑性能力　刀殺出軌女友判囚終身　新移民上訴得直准重審",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/70062/%E4%B8%8D%E5%BF%BF%E8%A2%AB%E6%81%A5%E7%AC%91%E6%80%A7%E8%83%BD%E5%8A%9B-%E5%88%80%E6%AE%BA%E5%87%BA%E8%BB%8C%E5%A5%B3%E5%8F%8B%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB-%E6%96%B0%E7%A7%BB%E6%B0%91%E4%B8%8A%E8%A8%B4%E5%BE%97%E7%9B%B4%E5%87%86%E9%87%8D%E5%AF%A9",
+          "lang": "zh-Hant",
+          "publishedAt": "2017-02-07"
+        },
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        }
+      ]
+    },
+    {
+      "date": "2018-04",
+      "datePrecision": "month",
+      "title": "第三次審訊第三度謀殺罪成",
+      "detail": "第三次審訊（HCCC 37/2017）於2018年4月10日開審，被告承認誤殺但否認謀殺，控方不接納；陪審團第三度裁定謀殺罪成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "懷疑女友帶情夫上門偷歡　已婚漢涉斬女友逾200刀謀殺案開審",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/176483/%E6%87%B7%E7%96%91%E5%A5%B3%E5%8F%8B%E5%B8%B6%E6%83%85%E5%A4%AB%E4%B8%8A%E9%96%80%E5%81%B7%E6%AD%A1-%E5%B7%B2%E5%A9%9A%E6%BC%A2%E6%B6%89%E6%96%AC%E5%A5%B3%E5%8F%8B%E9%80%BE200%E5%88%80%E8%AC%80%E6%AE%BA%E6%A1%88%E9%96%8B%E5%AF%A9",
+          "lang": "zh-Hant",
+          "publishedAt": "2018-04-10"
+        },
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        }
+      ]
+    },
+    {
+      "date": "2020-11-20",
+      "datePrecision": "day",
+      "title": "上訴庭第三度撤銷定罪並下令第四次審訊",
+      "detail": "上訴庭（CACC 131/2018）裁定原審法官未就被告精神狀態妥善引導陪審團，第三度撤銷謀殺定罪，並以多數決下令進行第四次審訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3法官犯錯謀殺案須第4度審訊",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20201121/mobile/odn-20201121-1121_00176_058.html",
+          "lang": "zh-Hant",
+          "publishedAt": "2020-11-21"
+        },
+        {
+          "title": "Retrial or Not? The Troubles of Exercising Discretion",
+          "publisher": "The Journal of Criminal Law (via vLex)",
+          "url": "https://vlex.co.uk/vid/retrial-or-not-the-925688512",
+          "lang": "en",
+          "publishedAt": "2022-04-01"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-21",
+      "datePrecision": "day",
+      "title": "終審法院改判誤殺、被告即時獲釋",
+      "detail": "終審法院（FACC 5/2021）認為上訴庭下令第四次審訊是錯誤行使酌情權：被告已受審三次、羈押近12年，以誤殺計已超出一般刑期，證人記憶亦隨時間減退，第四次審訊會對他造成沉重壓力。法院撤銷重審令，改判誤殺罪成並下令即時釋放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "213刀斬死女友 終院改判誤殺 被告獲釋",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20210722-0722_00176_270/213%E5%88%80%E6%96%AC%E6%AD%BB%E5%A5%B3%E5%8F%8B--%E7%B5%82%E9%99%A2%E6%94%B9%E5%88%A4%E8%AA%A4%E6%AE%BA--%E8%A2%AB%E5%91%8A%E7%8D%B2%E9%87%8B",
+          "lang": "zh-Hant",
+          "publishedAt": "2021-07-22"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介（和興大廈、愛人刀光相向、法庭最終判決震驚所有人）對應2009年長沙灣青山道376-378號和興大廈命案（終審法院FACC 5/2021等案），最終終審法院改判誤殺並即時釋放。被告其後獲釋，雖其姓名已見於法院判詞及東方日報、香港01等主流報導，為審慎起見正文未寫出被告及死者姓名。報導對刀數記為213刀或逾200刀；香港01 2017年報導寫爭執日為2009-09-11，其他報導寫案發2009-09-12。香港01 2017年報導誤稱2014年由上訴庭定罪，實為原訟庭第二次審訊定罪、上訴庭維持。第三次定罪確切日期（網誌稱2018-04-26）未能在可開啟的可靠來源中確認，故用月份精度。HKLII判詞頁面需JavaScript無法讀取。以中英文搜尋2025-10-31影片發布後的消息，未找到相關報導。"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "1sIXcdhVs_U",
+  "caseName": "俄羅斯學院狂人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "伊爾庫次克「學院城狂人」案兩名兇手中，阿努夫里耶夫（Artyom Anoufriev）被判無期徒刑服刑中；利特金（Nikita Lytkin）於2021年在監獄自殺身亡。影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2010-12",
+      "datePrecision": "month",
+      "title": "伊爾庫次克學院城連續襲擊路人",
+      "detail": "2010年12月至2011年4月間，兩名青少年阿努夫里耶夫與利特金在伊爾庫次克的學院城（Akademgorodok）一帶，於傍晚持鎚子與球棒隨機襲擊路人，造成6人死亡、多人受傷，死者包括一名12歲男孩。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В иркутской колонии покончил с собой один из «академовских маньяков». Он отбывал 20-летний срок за убийство шести человек",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/news/2021/12/01/v-irkutskoy-kolonii-pokonchil-s-soboy-odin-iz-akademovskih-manyakov-on-otbyval-20-letniy-srok-za-ubiystvo-shesti-chelovek",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        },
+        {
+          "title": "РИА «Новости»: в иркутской колонии покончил с собой «академовский маньяк» Никита Лыткин, осужденный на 20 лет за шесть убийств",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2021/12/01/litkin",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2013-04",
+      "datePrecision": "month",
+      "title": "伊爾庫次克州法院判決：一人無期、一人24年",
+      "detail": "伊爾庫次克州法院認定兩人犯下6起謀殺、9起殺人未遂、3起搶劫、褻瀆遺體及組織極端主義團體等罪，判處阿努夫里耶夫無期徒刑、利特金24年徒刑；利特金的刑期後來經俄羅斯最高法院減為20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "РИА «Новости»: в иркутской колонии покончил с собой «академовский маньяк» Никита Лыткин, осужденный на 20 лет за шесть убийств",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2021/12/01/litkin",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        },
+        {
+          "title": "В иркутской колонии покончил с собой один из «академовских маньяков». Он отбывал 20-летний срок за убийство шести человек",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/news/2021/12/01/v-irkutskoy-kolonii-pokonchil-s-soboy-odin-iz-akademovskih-manyakov-on-otbyval-20-letniy-srok-za-ubiystvo-shesti-chelovek",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-30",
+      "datePrecision": "day",
+      "title": "利特金在獄中自殺身亡",
+      "detail": "在安加爾斯克第7號特別管制矯正營服刑的利特金於11月28日在監舍內自殺未遂，送醫後於11月30日死亡；伊爾庫次克州聯邦監獄局證實一名1993年出生的「L姓受刑人」自殺並展開調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В иркутской колонии покончил с собой один из «академовских маньяков». Он отбывал 20-летний срок за убийство шести человек",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/news/2021/12/01/v-irkutskoy-kolonii-pokonchil-s-soboy-odin-iz-akademovskih-manyakov-on-otbyval-20-letniy-srok-za-ubiystvo-shesti-chelovek",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        },
+        {
+          "title": "РИА «Новости»: в иркутской колонии покончил с собой «академовский маньяк» Никита Лыткин, осужденный на 20 лет за шесть убийств",
+          "publisher": "Медиазона",
+          "url": "https://zona.media/news/2021/12/01/litkin",
+          "lang": "ru",
+          "publishedAt": "2021-12-01"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片元資料寫城市別斯蘭、crimeYear=2023，但簡介（俄羅斯「科學城」、多起武裝襲擊、警方失職、一張記憶卡揭開真相）與片名「學院狂人」對應伊爾庫次克Akademgorodok的「Академовские маньяки／Academy maniacs」案（2010–2011）：英文維基百科記載利特金叔叔在其相機記憶卡中發現行兇影片後報警，兩人於2011-04-05被捕，以及警方未立案、誤判意外、屈打成招一名無辜流浪漢等失職。但這些細節（逮捕經過、警方失職、最高法院2013-10-03減刑日期）在可開啟的可靠來源中未能直接查證——.ru網域（lenta.ru、fontanka.ru、gazeta.ru、sledcom.ru等）在本環境無法解析，故只引用Meduza與Mediazona。簡介稱「俄羅斯南部」與伊爾庫次克（東西伯利亞）不符，推測為頻道或元資料誤差；辨識信心中高。死亡日期來源不一：Meduza稱11月28日自殺未遂、30日死亡；Mediazona轉述RIA稱11月8日自殺未遂、兩天後死亡；維基百科另有12月1日／3日說法，採Meduza（引TASS、RIA與FSIN）。以俄文、英文搜尋2025-11-07影片發布後關於阿努夫里耶夫的消息，未找到可開啟的可靠報導（搜尋結果中gazeta.ru 2026-07-31一文因網域無法連線未能確認內容）。"
+}
