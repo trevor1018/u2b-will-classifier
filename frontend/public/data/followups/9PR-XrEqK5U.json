@@ -1,0 +1,107 @@
+{
+  "id": "9PR-XrEqK5U",
+  "caseName": "李亨浩誘拐殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "案件至今未破，2006年1月公訴時效已屆滿；2025年11月東亞日報報導，警方正嘗試以AI聲音分析技術重新追查勒贖電話中的「那傢伙的聲音」。",
+  "events": [
+    {
+      "date": "1991-01-29",
+      "datePrecision": "day",
+      "title": "9歲李亨浩在狎鷗亭洞遭綁架",
+      "detail": "首爾江南區狎鷗亭洞一處公寓社區遊樂場前，國小學童李亨浩遭綁架。綁匪先後要求7000萬韓元與附車用電話的汽車等贖金，並向家屬撥打約60通恐嚇電話。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"애착 없어?\" 60번 협박 전화한 '그놈 목소리'…아이는 이미 죽였다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2024/01/29/2024012810394189088",
+          "publishedAt": "2024-01-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1991-03-13",
+      "datePrecision": "day",
+      "title": "遺體於漢江堤防排水溝尋獲",
+      "detail": "綁架43天後，李亨浩的遺體在漢江堤防排水溝被發現；調查研判他在被綁架後不久即遭殺害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"애착 없어?\" 60번 협박 전화한 '그놈 목소리'…아이는 이미 죽였다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2024/01/29/2024012810394189088",
+          "publishedAt": "2024-01-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-01-29",
+      "datePrecision": "day",
+      "title": "公訴時效屆滿",
+      "detail": "案件15年公訴時效屆滿，兇手未落網。其後雖通過廢除殺人罪公訴時效的法案，但無法溯及本案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"애착 없어?\" 60번 협박 전화한 '그놈 목소리'…아이는 이미 죽였다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2024/01/29/2024012810394189088",
+          "publishedAt": "2024-01-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "電影《那傢伙的聲音》上映",
+      "detail": "以本案為題材的電影《그놈 목소리》上映，使案件重新受到社會關注。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"애착 없어?\" 60번 협박 전화한 '그놈 목소리'…아이는 이미 죽였다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2024/01/29/2024012810394189088",
+          "publishedAt": "2024-01-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "首爾警察廳懸案組重啟調查",
+      "detail": "警方宣布重新調查本案，由首爾地方警察廳懸案專責組追查，但未能查明嫌犯身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"애착 없어?\" 60번 협박 전화한 '그놈 목소리'…아이는 이미 죽였다[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2024/01/29/2024012810394189088",
+          "publishedAt": "2024-01-29",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-25",
+      "datePrecision": "day",
+      "title": "報導指警方以AI聲音分析尋求突破",
+      "detail": "東亞日報報導，當年警方曾以聲紋鎖定嫌疑人但因證據不足釋放；隨著AI技術快速進步，本案正嘗試藉AI聲音分析技術尋找突破口。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘그놈 목소리’ 이젠 AI가 쫓아… 20년 미제 50만건 과학수사 희망",
+          "publisher": "동아일보（Daum轉載）",
+          "url": "https://v.daum.net/v/20251125030347548",
+          "publishedAt": "2025-11-25",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "公訴時效屆滿日各報導有1月28日或29日之別，此處採用머니투데이的1月29日。部分報導提及聲紋與被害人一名親屬相符但其有不在場證明，該人未被起訴，依隱私規則不予寫入。東亞日報報導未說明具體AI方法或是否已正式重啟偵查。"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "KO02ajH3s50",
+  "caseName": "青蛙少年失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "公訴時效已於2006年屆滿，大邱警方自2019年重啟調查仍無嫌犯；2025年11月報導指國立科學搜查研究院重新鑑定及約百件民眾線報均未找到嫌犯，案件仍為懸案。",
+  "events": [
+    {
+      "date": "1991-03-26",
+      "datePrecision": "day",
+      "title": "五名小學生上臥龍山後失蹤",
+      "detail": "地方選舉投票日當天，大邱城西國小五名學生上臥龍山找蠑螈卵後未再返家。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "눈물 마를 날 없는 32년…내일 '개구리 소년' 추모제",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20230326_0002241113",
+          "publishedAt": "2023-03-26",
+          "lang": "ko"
+        },
+        {
+          "title": "'Frog Boys' case shows how staffing shortfalls hinder cold cases despite forensic advances",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/frog-boys-case-shows-how-staffing-shortfalls-hinder-cold-cases-despite-forensic-advances/12110545",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2002-09",
+      "datePrecision": "month",
+      "title": "臥龍山發現五人遺骸，法醫判定他殺",
+      "detail": "失蹤約11年半後，五人遺骸在臥龍山山腰被發現。慶北大學法醫團隊結論為「遭銳器等造成的明顯他殺」，但警方始終未找到造成頭骨傷痕的凶器。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "눈물 마를 날 없는 32년…내일 '개구리 소년' 추모제",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20230326_0002241113",
+          "publishedAt": "2023-03-26",
+          "lang": "ko"
+        },
+        {
+          "title": "31년 장기 미제 '개구리 사건 사건' 수사했던 경찰이 '타살' 아니라고 주장한 이유",
+          "publisher": "인사이트",
+          "url": "https://www.insight.co.kr/news/395719",
+          "publishedAt": "2022-05-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006",
+      "datePrecision": "year",
+      "title": "公訴時效屆滿",
+      "detail": "本案公訴時效於2006年屆滿。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "눈물 마를 날 없는 32년…내일 '개구리 소년' 추모제",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20230326_0002241113",
+          "publishedAt": "2023-03-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "datePrecision": "year",
+      "title": "大邱警方懸案組重啟調查",
+      "detail": "依警察廳長指示，大邱地方警察廳懸案調查組重新調查本案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "눈물 마를 날 없는 32년…내일 '개구리 소년' 추모제",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20230326_0002241113",
+          "publishedAt": "2023-03-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-03",
+      "datePrecision": "month",
+      "title": "臥龍山旁設立追悼與兒童安全祈願碑",
+      "detail": "失蹤30週年之際，臥龍山附近的仙院公園設立追悼及兒童安全祈願碑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "눈물 마를 날 없는 32년…내일 '개구리 소년' 추모제",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20230326_0002241113",
+          "publishedAt": "2023-03-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-05",
+      "datePrecision": "month",
+      "title": "前偵辦警官主張非他殺引家屬團體反彈",
+      "detail": "記者著作引述當年大邱警方重案組長看法，認為頭骨損傷可能是死後被洪水沖動的石塊所致、孩子們可能迷路失溫而死；尋找失蹤者的民間團體負責人斥為荒謬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "31년 장기 미제 '개구리 사건 사건' 수사했던 경찰이 '타살' 아니라고 주장한 이유",
+          "publisher": "인사이트",
+          "url": "https://www.insight.co.kr/news/395719",
+          "publishedAt": "2022-05-17",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-26",
+      "datePrecision": "day",
+      "title": "重新鑑定與民眾線報仍未找到嫌犯",
+      "detail": "報導指警方2019年重啟的調查仍陷停滯，國立科學搜查研究院的重新鑑定及約100件民眾線報均未找到嫌犯，警方計畫定期再申請鑑定；五名父親中已有三人過世。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'Frog Boys' case shows how staffing shortfalls hinder cold cases despite forensic advances",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/frog-boys-case-shows-how-staffing-shortfalls-hinder-cold-cases-despite-forensic-advances/12110545",
+          "publishedAt": "2025-11-26",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "遺骸發現的確切日期（常見為2002年9月26日）未在已開啟來源中載明，故標為月份。2022年報導中前警官的非他殺說法為個人主張，與法醫結論不同。父親過世消息（2022年、2023年）均早於影片，未列入。2025年11月報導本身是現況說明，非新突破。"
+}

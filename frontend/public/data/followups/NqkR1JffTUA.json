@@ -1,0 +1,105 @@
+{
+  "id": "NqkR1JffTUA",
+  "caseName": "禹范坤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手禹范坤案發當晚引爆手榴彈自盡；2024年首次舉行官方慰靈祭，2025年4月追悼公園完工，慶南警察廳長在慰靈祭上代表警方正式道歉，追悼公園並成為警察教育的參訪地點。",
+  "events": [
+    {
+      "date": "1982-04-26",
+      "datePrecision": "day",
+      "title": "宜寧郡宮柳面警察槍擊案",
+      "detail": "27歲巡警禹范坤從宮柳派出所旁的預備軍武器庫取出卡賓槍、子彈與手榴彈，自當晚9時40分起在宮柳面四個村落掃射村民，持續近8小時；當時政府管制報導。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "열받은 순경 총기 난사, 62명 참사…'동거녀 실수' 탓 발단",
+          "publisher": "뉴스1（Daum轉載）",
+          "url": "https://v.daum.net/v/20240426050013923",
+          "publishedAt": "2024-04-26",
+          "lang": "ko"
+        },
+        {
+          "title": "우순경 사건 43년 만에 추모공원 완공…경남경찰은 “모든 분께 사죄”",
+          "publisher": "서울신문",
+          "url": "https://m.go.seoul.co.kr/news/2025/04/27/20250427500032",
+          "publishedAt": "2025-04-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1982-04-27",
+      "datePrecision": "day",
+      "title": "禹范坤引爆手榴彈自盡",
+      "detail": "4月27日清晨，禹范坤在坪村里一戶民宅引爆手榴彈，與該戶家人一同死亡。現場死亡56人，另有6人事後傷重不治，報導多以56人死亡計。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "열받은 순경 총기 난사, 62명 참사…'동거녀 실수' 탓 발단",
+          "publisher": "뉴스1（Daum轉載）",
+          "url": "https://v.daum.net/v/20240426050013923",
+          "publishedAt": "2024-04-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-26",
+      "datePrecision": "day",
+      "title": "案發42年後首次舉行官方慰靈祭",
+      "detail": "宜寧郡與遺族合作建立慰靈塔，於事件42週年當天舉行揭幕暨首次慰靈祭；此前從未有公私團體舉辦追悼活動。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "열받은 순경 총기 난사, 62명 참사…'동거녀 실수' 탓 발단",
+          "publisher": "뉴스1（Daum轉載）",
+          "url": "https://v.daum.net/v/20240426050013923",
+          "publishedAt": "2024-04-26",
+          "lang": "ko"
+        },
+        {
+          "title": "우순경 사건 43년 만에 추모공원 완공…경남경찰은 “모든 분께 사죄”",
+          "publisher": "서울신문",
+          "url": "https://m.go.seoul.co.kr/news/2025/04/27/20250427500032",
+          "publishedAt": "2025-04-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-26",
+      "datePrecision": "day",
+      "title": "追悼公園完工，警方43年來首次正式道歉",
+      "detail": "宜寧4·26追悼公園竣工典禮暨第二次慰靈祭約500人出席，慶南警察廳長金成熙代表警察組織向遺族道歉，坦言警方近半世紀未能好好道歉，會後並與約50名遺族代表會面再次致歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "우순경 사건 43년 만에 추모공원 완공…경남경찰은 “모든 분께 사죄”",
+          "publisher": "서울신문",
+          "url": "https://m.go.seoul.co.kr/news/2025/04/27/20250427500032",
+          "publishedAt": "2025-04-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-17",
+      "datePrecision": "day",
+      "title": "追悼公園成為警察教育參訪地",
+      "detail": "警察大學67名總警晉升教育學員至追悼公園獻花默哀；該公園已列入警察歷史巡禮路線，當年另有逾220名警察到訪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "의령 4·26추모공원, 아픈 역사를 마주하는 경찰 교육 현장으로",
+          "publisher": "서울신문",
+          "url": "https://m.go.seoul.co.kr/news/2025/12/19/20251219500173",
+          "publishedAt": "2025-12-19",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "死亡人數各報導不一：首爾新聞記為56人死亡、34人受傷；News1記為現場56人加事後6人共62人死亡、33人受傷。2026年慰靈祭未另行查證。"
+}

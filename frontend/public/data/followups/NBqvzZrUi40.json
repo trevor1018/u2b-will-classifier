@@ -1,0 +1,128 @@
+{
+  "id": "NBqvzZrUi40",
+  "caseName": "抱川狐狸嶺車禍雙屍事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已偵破：兩名女童是被因債務走投無路的父母在企圖全家自殺失敗後勒斃，父母開車墜谷生還後棄屍逃亡，2013年4月落網，以殺害直系血親罪各判有期徒刑10年確定，據報已於2023年4月刑滿出獄；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2011-02",
+      "datePrecision": "month",
+      "title": "父母勒斃兩名女兒後開車墜谷",
+      "detail": "背負債務的一對夫妻在抱川山井湖附近車內燒炭企圖全家自殺未果，勒斃12歲與10歲的兩名女兒，再開車從狐狸嶺（여우고개）一帶衝下約70公尺深的山谷；夫妻繫安全帶生還，女兒遺體被拋出車外，兩人棄屍逃亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "자매 살해 후 도주한 부모 2년만에 검거",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/201304110506077",
+          "publishedAt": "2013-04-11",
+          "lang": "ko"
+        },
+        {
+          "title": "[투데이 인사이드] 평범한 부모는 왜 두 딸을 죽였나… 포천 자매 살해사건 재구성",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2013/04/16/20130416002002",
+          "publishedAt": "2013-04-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2011-02-25",
+      "datePrecision": "day",
+      "title": "親屬報案，警方誤判為離家出走",
+      "detail": "親屬收到夫妻寄出的「全家同歸於盡」信件後向一山警方報案，但警方因父親曾在提款機提款，初期當作離家出走處理。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[투데이 인사이드] 평범한 부모는 왜 두 딸을 죽였나… 포천 자매 살해사건 재구성",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2013/04/16/20130416002002",
+          "publishedAt": "2013-04-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2011-12-30",
+      "datePrecision": "day",
+      "title": "登山客在山谷發現車輛與女童白骨",
+      "detail": "約十個月後，登山客在抱川市二東面狐狸嶺山谷發現變形的轎車與兩名女童的白骨化遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[투데이 인사이드] 평범한 부모는 왜 두 딸을 죽였나… 포천 자매 살해사건 재구성",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2013/04/16/20130416002002",
+          "publishedAt": "2013-04-16",
+          "lang": "ko"
+        },
+        {
+          "title": "생활고에 어린 두 딸 목졸라 살해…'포천자매살인사건' 부모에 징역 10년",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201311121150301",
+          "publishedAt": "2013-11-12",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-04-10",
+      "datePrecision": "day",
+      "title": "逃亡兩年兩個月後在釜山落網",
+      "detail": "警方全國通緝後，居民看到通緝傳單提供線報，夫妻在釜山一處農場被捕，4月12日以殺人及遺棄屍體罪嫌遭羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[투데이 인사이드] 평범한 부모는 왜 두 딸을 죽였나… 포천 자매 살해사건 재구성",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2013/04/16/20130416002002",
+          "publishedAt": "2013-04-16",
+          "lang": "ko"
+        },
+        {
+          "title": "자매 살해 후 도주한 부모 2년만에 검거",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/201304110506077",
+          "publishedAt": "2013-04-11",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-11-12",
+      "datePrecision": "day",
+      "title": "二審維持各判有期徒刑10年",
+      "detail": "一審國民參與審判中7名陪審員一致認定有罪，法院判夫妻各有期徒刑10年；檢辯雙方均上訴，首爾高等法院駁回上訴，指子女是擁有不可侵犯生命權的獨立人格。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "생활고에 어린 두 딸 목졸라 살해…'포천자매살인사건' 부모에 징역 10년",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201311121150301",
+          "publishedAt": "2013-11-12",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-04-09",
+      "datePrecision": "day",
+      "title": "夫妻刑滿出獄",
+      "detail": "據首爾新聞回顧報導，夫妻服完刑期，於2023年4月9日刑滿出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“제 손으로 아이들 숨 끊어야”… 여우고개 백골 자매 비정한 천륜 [듣는 그날의 사건현장]",
+          "publisher": "서울신문",
+          "url": "https://m.go.seoul.co.kr/news/plan/listenthecase/2026/08/09/20260809500059",
+          "publishedAt": "2026-08-09",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片案名「抱川狐狸嶺車禍雙屍事件」對應韓媒所稱「포천 자매 살인사건」（여우고개/여우재고개 백골 자매）。韓媒對犯案日期有2月14日與2月16日兩種說法，女兒年齡亦有12歲/13歲之別。2026年8月首爾新聞回顧連載為影片後報導，但僅重述案情及2023年出獄，非新進展，故noFollowupFound為true。父母已刑滿出獄，依隱私規則不寫姓名。"
+}

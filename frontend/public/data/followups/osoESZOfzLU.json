@@ -1,0 +1,162 @@
+{
+  "id": "osoESZOfzLU",
+  "caseName": "洛杉磯豪門兄弟弒親案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "梅南德茲兄弟於2025年5月改判50年至無期徒刑而取得假釋資格，但同年8月假釋均遭駁回、9月重審聲請亦被法院駁回；2026年9月假釋委員會同意將下次假釋聽證暫定提前至2027年3月，兩人目前仍在服刑。",
+  "events": [
+    {
+      "date": "1989-08-20",
+      "datePrecision": "day",
+      "title": "梅南德茲夫婦在比佛利山豪宅遭槍殺",
+      "detail": "娛樂業高層荷西·梅南德茲與妻子姬蒂在比佛利山住家客廳遭霰彈槍射殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1990-03-08",
+      "datePrecision": "day",
+      "title": "兄弟二人相繼被捕",
+      "detail": "比佛利山警方宣布逮捕哥哥萊爾，弟弟艾瑞克數日後亦遭羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1996-03-20",
+      "datePrecision": "day",
+      "title": "第二次審判定罪，判處無期徒刑不得假釋",
+      "detail": "首次審判以陪審團無法達成裁決告終；第二次審判中兄弟二人被判一級謀殺罪成立，判處終身監禁不得假釋。辯方主張長期受父親性侵而自衛，檢方則認為動機是錢財。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-24",
+      "datePrecision": "day",
+      "title": "洛杉磯地檢署聲請改判",
+      "detail": "洛杉磯郡檢察長加斯康宣布將聲請把兄弟二人改判為50年至無期徒刑；2023年5月兩人已另提聲請，要求推翻定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "新任檢察長轉為反對改判",
+      "detail": "接任的洛杉磯郡檢察長霍克曼宣布反對前任提出的改判聲請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-13",
+      "datePrecision": "day",
+      "title": "法官改判50年至無期徒刑，取得假釋資格",
+      "detail": "洛杉磯高等法院法官傑西克依青年犯罪者相關法律，將兩人改判為50年至無期徒刑，使其立即具備假釋資格；兩人在庭上承認殺害父母並為說謊道歉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Menendez brothers admit guilt, say they've changed as judge resentences them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-admit-guilt-changed-judge-resentences-them-rcna206675",
+          "publishedAt": "2025-05-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-22",
+      "datePrecision": "day",
+      "title": "兄弟二人假釋聲請相繼遭駁回",
+      "detail": "加州假釋委員會於8月21日駁回艾瑞克的假釋，次日駁回萊爾，理由包括獄中違規（如持有違禁手機），認為仍對公共安全構成風險，兩人須等待三年才能再申請。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "California board denies Lyle Menendez parole after rejecting his brother Erik's appeal",
+          "publisher": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/nation/california-board-denies-lyle-menendez-parole-after-rejecting-his-brother-eriks-appeal",
+          "publishedAt": "2025-08-23",
+          "lang": "en"
+        },
+        {
+          "title": "Menendez brothers timeline: A look at the murders, the trials and the efforts to free them",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/menendez-brothers-timeline-trials-murders-free-prison-effort-rcna179362",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-15",
+      "datePrecision": "day",
+      "title": "法院駁回以新證據聲請重審",
+      "detail": "洛杉磯高等法院法官萊恩駁回兩人2023年提出的人身保護令聲請，認為艾瑞克寫給表親的信件及前Menudo成員指控父親性侵等新證據，不太可能使陪審團作出不同判決。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Menendez brothers' latest bid for freedom denied",
+          "publisher": "KTVU FOX 2",
+          "url": "https://www.ktvu.com/news/menendez-brothers-no-new-trial",
+          "publishedAt": "2025-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "datePrecision": "month",
+      "title": "假釋聽證暫定提前至2027年3月",
+      "detail": "加州假釋委員會同意兄弟二人提前聽證的請求，將原定2028年8月的下次假釋聽證暫定提前至2027年3月。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Erik and Lyle Menendez eligible to face parole board again in spring 2027",
+          "publisher": "MyNorthwest (Associated Press)",
+          "url": "https://mynorthwest.com/national/erik-and-lyle-menendez-eligible-to-face-parole-board-again-in-spring-2027/4273682",
+          "publishedAt": "2026-09-08",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "NBC時間線稱1996年3月20日定罪並判刑；實際判刑日期另有報導為1996年7月，此處依NBC。2026年9月提前聽證的具體核准日（報導稱為某週五）未明確，故以月為精度。州長紐森的赦免申請據報仍屬有效但未見決定。TMZ與LA Magazine關於地檢署再提反對重審的資訊未能以主流來源核實，未納入。"
+}

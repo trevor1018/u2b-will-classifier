@@ -1,0 +1,137 @@
+{
+  "id": "1Twf1K19DMM",
+  "caseName": "濱名湖連續拋屍事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案為「濱名湖連續殺人事件」，川崎竜弥於2016年殺害兩名男性並將遺體棄置濱名湖周邊；一、二審均判死刑，2021年2月他撤回上訴，死刑定讞。影片發布後未見執行或再審等新進展。",
+  "events": [
+    {
+      "date": "2016-01",
+      "datePrecision": "month",
+      "title": "前同事於濱松市公寓遇害",
+      "detail": "川崎竜弥的前同事須藤敦司（62歲）於2016年1月在濱松市一處公寓遇害，提款卡等財物遭奪走，遺體遭損壞後棄置於濱名湖周邊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖遺棄、被告の死刑確定　上告取り下げ",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQODG154UQ0V10C21A2000000/",
+          "publishedAt": "2021-02-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-07",
+      "datePrecision": "month",
+      "title": "濱名湖發現遭肢解的男性遺體",
+      "detail": "7月，32歲男子出町優人遭肢解的遺體在濱名湖被發現；警方研判他約在7月5日於川崎竜弥在磐田市承租的公寓內遇害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖バラバラ事件は金銭絡み？被害者とのトラブル訴える証言も",
+          "publisher": "東京スポーツ",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/161786",
+          "publishedAt": "2016-09-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-08",
+      "datePrecision": "month",
+      "title": "濱名湖再發現另一名男性遺骸",
+      "detail": "8月底，須藤敦司的部分遺骸在濱名湖被發現。此前川崎竜弥已因從須藤帳戶盜轉現金被捕並起訴，警方認為他也涉及須藤之死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖バラバラ事件は金銭絡み？被害者とのトラブル訴える証言も",
+          "publisher": "東京スポーツ",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/161786",
+          "publishedAt": "2016-09-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-09-22",
+      "datePrecision": "day",
+      "title": "川崎竜弥以殺人罪嫌被捕",
+      "detail": "靜岡縣警細江署搜查本部以殺人及損壞、遺棄屍體罪嫌，逮捕住在濱松市的無業男子川崎竜弥（33歲），涉及出町優人命案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖バラバラ事件は金銭絡み？被害者とのトラブル訴える証言も",
+          "publisher": "東京スポーツ",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/161786",
+          "publishedAt": "2016-09-23",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-02-23",
+      "datePrecision": "day",
+      "title": "靜岡地院國民法官審判判處死刑",
+      "detail": "靜岡地方法院以強盜殺人、殺人、損壞及遺棄屍體、詐欺等罪名審理本案，依監視器畫面及熟人轉述其自白的證詞認定川崎竜弥為兇手，判處死刑；川崎在庭上始終保持緘默。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "平成28(わ)428 電子計算機使用詐欺，窃盗，殺人，死体損壊，死体遺棄，強盗殺人ほか被告事件 平成30年2月23日 静岡地方裁判所",
+          "publisher": "裁判所（裁判例情報）",
+          "url": "https://www.courts.go.jp/hanrei/88245/detail4/index.html",
+          "publishedAt": "2018-02-23",
+          "lang": "ja"
+        },
+        {
+          "title": "浜名湖遺棄、被告の死刑確定　上告取り下げ",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQODG154UQ0V10C21A2000000/",
+          "publishedAt": "2021-02-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-03",
+      "datePrecision": "month",
+      "title": "東京高院維持死刑判決",
+      "detail": "二審東京高等法院支持一審判決，駁回上訴，維持死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖遺棄、被告の死刑確定　上告取り下げ",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQODG154UQ0V10C21A2000000/",
+          "publishedAt": "2021-02-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-13",
+      "datePrecision": "day",
+      "title": "撤回上訴，死刑定讞",
+      "detail": "最高法院原定2月15日宣判前，川崎竜弥於2月13日提出撤回上訴書，死刑確定。同日，與須藤相識45年的友人收到川崎來信，信中表示接受死刑判決、認為應負起責任。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "浜名湖遺棄、被告の死刑確定　上告取り下げ",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQODG154UQ0V10C21A2000000/",
+          "publishedAt": "2021-02-15",
+          "lang": "ja"
+        },
+        {
+          "title": "「死刑判決に納得」被害者の友人に手紙　浜名湖連続殺人の被告が上告取り下げ",
+          "publisher": "静岡朝日テレビ",
+          "url": "https://look.satv.co.jp/content_news/incident/12115",
+          "publishedAt": "2021-02-15",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題「濱名湖連續拋屍」對應日本「浜名湖連続殺人事件」（2016年），非2024年濱名湖17歲中國籍少年命案。須藤年齡：日經（共同）作62歲，東京スポーツ作63歲。遺體發現的確切日期（Japan Times 2016-07-08 報導）因網站403無法開啟，故以月份精度記載。裁判所判決PDF無法解析，僅引用案件資訊頁（日期、罪名）；判決結果依日經報導。日刊ゲンダイ2024-11-08片岡健面會報導早於影片且大部分付費，未引用。2025年6月（白石隆浩）及2026年8月（高見素直）的死刑執行皆非本案；截至2026-12-06未見川崎竜弥遭執行或聲請再審的可靠報導。"
+}

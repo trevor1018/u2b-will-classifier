@@ -1,0 +1,114 @@
+{
+  "id": "piSEts5xyso",
+  "caseName": "錦新大樓火災事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "錦新大樓（前身時代大飯店）1984年與1996年兩場火災共奪21命；影片發布後大樓推動重建，2026年6月報導約7成住戶已簽重建意向書，但尚無具體時程。",
+  "events": [
+    {
+      "date": "1984",
+      "datePrecision": "year",
+      "title": "時代大飯店電線走火釀19死",
+      "detail": "大樓前身時代大飯店因電線短路起火，造成19人死亡、49人受傷，其中3人為逃避高溫濃煙跳樓。報導指飯店樓層互不相通、安全梯門遭鎖，傷亡慘重被視為人禍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【鬼是人搞出來的1】台北最猛鬼樓成跳樓熱點　宮廟做法事鎮壓",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20240916pol003",
+          "publishedAt": "2024-09-18",
+          "lang": "zh"
+        },
+        {
+          "title": "北市錦新大樓起火 前身是時代飯店26年前曾奪走19命",
+          "publisher": "ETtoday新聞雲",
+          "url": "https://www.ettoday.net/news/20161006/788708.htm",
+          "publishedAt": "2016-10-06",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "1996",
+      "datePrecision": "year",
+      "title": "六樓疑遭縱火再奪2命",
+      "detail": "大樓六樓發生疑似縱火的火災，造成2人死亡、61人受傷；兩場火災合計21人罹難。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【鬼是人搞出來的1】台北最猛鬼樓成跳樓熱點　宮廟做法事鎮壓",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20240916pol003",
+          "publishedAt": "2024-09-18",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2016-10-06",
+      "datePrecision": "day",
+      "title": "三樓再起火警，5人送醫",
+      "detail": "錦新大樓3樓套房起火，初步懷疑電線問題，消防局出動逾90人與雲梯車疏散60多名住戶，5人身體不適送醫，無人死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "北市錦新大樓起火 前身是時代飯店26年前曾奪走19命",
+          "publisher": "ETtoday新聞雲",
+          "url": "https://www.ettoday.net/news/20161006/788708.htm",
+          "publishedAt": "2016-10-06",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-27",
+      "datePrecision": "day",
+      "title": "管委會掛看板爭取840容積都更",
+      "detail": "錦新大樓管委會在外牆懸掛「我也要840容積」巨幅看板，要求比照京華城的容積；報導指該大樓都更基準容積為800%，市議員則指京華城並非都更案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "京華城爽拿高容積！北市大樓掛巨幅看板「我也要840容積」　畫面曝光",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1537833",
+          "publishedAt": "2024-09-27",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-18",
+      "datePrecision": "day",
+      "title": "報導揭產權分散，都更整合困難",
+      "detail": "報導指大樓共309戶、多為小坪數套房，約4成屋主自住；大地主包括前議員李婉鈺家族及海霸王集團相關公司，加上管委會經費有限與走道租金糾紛，都更共識難以形成。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「海霸王」竟是第一凶宅大地主！錦新大樓揹30條人命都更難",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1580749",
+          "publishedAt": "2024-12-18",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "datePrecision": "day",
+      "title": "設重建服務處，約7成住戶簽意向書",
+      "detail": "大樓1樓設立「錦新重建服務處」，由開發方人員與住戶溝通重建事宜，約7成住戶已簽署重建意向書；分配條件尚未公布，亦無具體時程。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "40年揹30命！7成住戶同意　台北最猛猛鬼大樓推重建有望",
+          "publisher": "三立新聞網",
+          "url": "https://www.setn.com/news/1854597",
+          "publishedAt": "2026-06-13",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV的crimeYear 1976應為建案推出年份，非火災年份。ETtoday 2016年報導標題寫「26年前」，但內文寫1984年火災，與其他報導一致，採1984年。1984年與1996年火災確切日期未能以可開啟的可靠來源核實，故僅標年份。NOWnews與天下雜誌相關報導無法開啟，未引用。2024年7月北市府加裝防墜網一事月份與影片發布同月，未列入。"
+}

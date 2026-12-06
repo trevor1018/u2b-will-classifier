@@ -1,0 +1,149 @@
+{
+  "id": "QO9GG5nfKAM",
+  "caseName": "東海市連續紅車襲擊事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2006年東海市學習誌女教師遇害案至今仍未破案；江原警察廳2026年10月表示案件在發現重要證據或嫌犯前列為「偵查中止」管理，並定期以現場DNA與在押嫌犯DNA比對。",
+  "events": [
+    {
+      "date": "2006-03-08",
+      "datePrecision": "day",
+      "title": "24歲學習誌女教師家訪後失蹤",
+      "detail": "江原道東海市一名24歲家訪學習誌女教師，在東海市釜谷洞結束家訪課程後失去聯絡，當晚約9點40分被報案失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라] ①우물 깊이 60㎝에서 숨진 여교사",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201603170715311",
+          "publishedAt": "2016-03-17",
+          "lang": "ko"
+        },
+        {
+          "title": "가정방문 마치고 실종…여교사는 우물 속 '시신'으로 발견됐다 [그해 오늘]",
+          "publisher": "이데일리",
+          "url": "https://v.daum.net/v/qIgupnGkay",
+          "publishedAt": "2024-10-31",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-03-14",
+      "datePrecision": "day",
+      "title": "遺體在藥泉村淺井中被發現",
+      "detail": "失蹤數日後，被害人赤裸的遺體在東海市深谷洞藥泉村一口深約60公分的水井中被發現，死因為頸部壓迫窒息。被害人的紅色Matiz小客車在東海體育館附近停車場尋獲，車內外疑遭擦拭，未留下有用跡證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라] ①우물 깊이 60㎝에서 숨진 여교사",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201603170715311",
+          "publishedAt": "2016-03-17",
+          "lang": "ko"
+        },
+        {
+          "title": "우물 속 알몸 시신… ‘동해 학습지 여교사 피살사건’ 원점 재검토",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0013882566",
+          "publishedAt": "2019-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-06-01",
+      "datePrecision": "day",
+      "title": "同一區域40多歲女性遭襲擊勒頸",
+      "detail": "同年6月1日晚，釜谷洞公寓附近一名40多歲女性準備上車時遭陌生男子強行闖入、毆打並勒頸，事後倖存。案發地點距首起案件現場不遠，警方懷疑為同一人所為。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라] ①우물 깊이 60㎝에서 숨진 여교사",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201603170715311",
+          "publishedAt": "2016-03-17",
+          "lang": "ko"
+        },
+        {
+          "title": "우물 속 알몸 시신… ‘동해 학습지 여교사 피살사건’ 원점 재검토",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0013882566",
+          "publishedAt": "2019-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2006-06-23",
+      "datePrecision": "day",
+      "title": "第三起襲擊，留下唯一毛髮跡證",
+      "detail": "6月23日另一名40多歲女性在釜谷洞另一處公寓下車時遭襲，因尖叫使歹徒逃逸。警方從其車輛後照鏡採得一根毛髮，DNA與家屬、熟人及當地性犯罪前科者比對均不符。國民日報報導，警方將兩起6月襲擊與首案連結，兩名倖存者皆駕駛紅色車輛，案發地點彼此相距約150公尺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[미제사건, 시그널을 찾아라] ①우물 깊이 60㎝에서 숨진 여교사",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201603170715311",
+          "publishedAt": "2016-03-17",
+          "lang": "ko"
+        },
+        {
+          "title": "우물 속 알몸 시신… ‘동해 학습지 여교사 피살사건’ 원점 재검토",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0013882566",
+          "publishedAt": "2019-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-10-31",
+      "datePrecision": "day",
+      "title": "警察市民審查委員會審議，案件從頭檢討",
+      "detail": "警方將本案提交案件審查市民委員會審議，為全國首件提交該委員會的長期未破殺人案。委員會建議包括兇手熟悉現場地理、當年可能已在嫌疑名單中等，警方表示將納入偵查參考。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "우물 속 알몸 시신… ‘동해 학습지 여교사 피살사건’ 원점 재검토",
+          "publisher": "국민일보",
+          "url": "https://www.kmib.co.kr/article/view.asp?arcid=0013882566",
+          "publishedAt": "2019-11-01",
+          "lang": "ko"
+        },
+        {
+          "title": "가정방문 마치고 실종…여교사는 우물 속 '시신'으로 발견됐다 [그해 오늘]",
+          "publisher": "이데일리",
+          "url": "https://v.daum.net/v/qIgupnGkay",
+          "publishedAt": "2024-10-31",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "datePrecision": "day",
+      "title": "江原警察廳：案件列為偵查中止，持續比對DNA",
+      "detail": "江原警察廳回覆地方媒體表示，將以追查到底的決心偵辦所有未破案件，但本案在發現重要證據或嫌犯前列為「偵查中止」管理；現場DNA由國立科學搜查研究院定期與在押嫌犯等DNA比對，至今仍未鎖定兇手，並公開徵求線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "20년 미제로 남은 동해 여교사 피살사건…경찰 \"증거·용의자 발견 때까지 수사중지\"",
+          "publisher": "강원신문",
+          "url": "https://www.gwnews.org/news/articleView.html?idxno=271850",
+          "publishedAt": "2026-10-12",
+          "lang": "ko"
+        },
+        {
+          "title": "20년 가까이 멈춰 선 수사…동해 망상동 여교사 피살사건, 사라진 진실을 찾아서",
+          "publisher": "강원신문",
+          "url": "https://www.gwnews.org/news/articleView.html?idxno=272381",
+          "publishedAt": "2026-11-04",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "紅色Matiz尋獲日期說法不一：경향신문(2016)稱3月9日尋獲，國民日報(2019)與Insight稱在發現遺體翌日尋獲，故併入遺體發現事件而不單列日期。경향신문未提及6月兩名被害人車輛顏色，『紅車』連結依據國民日報。被害人年齡多數報導為24歲，Insight 2018年報導稱26歲。강원신문稱2015年SBS《그것이 알고 싶다》提出驗屍人員DNA混入可能、該樣本已因可信度問題廢棄，未見其他主流媒體佐證，未列為事件。강원신문為地方媒體，但兩篇內容一致並引述警方書面回覆。2019年3月江原警察廳組約20人專案重查之說僅見於Insight，未獨立列出。"
+}

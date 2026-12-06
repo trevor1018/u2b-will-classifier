@@ -1,0 +1,176 @@
+{
+  "id": "VQ8SAEXAgjY",
+  "caseName": "俄羅斯棋盤殺手",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "亞歷山大·皮丘什金以48起謀殺、3起謀殺未遂被判終身監禁，在亞馬爾「北極貓頭鷹」監獄服刑；2025年4月表示願再承認11起命案，並提告要求移監至較近莫斯科的監獄，2025年6月一審敗訴。",
+  "events": [
+    {
+      "date": "1992",
+      "datePrecision": "year",
+      "title": "首起命案",
+      "detail": "偵查證實皮丘什金於1992年及2001至2006年間在莫斯科犯案，被害者多為男性，另有三名女性；他多以鐵鎚行兇，將屍體丟入比察公園的下水道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ФСИН: «битцевский маньяк» Александр Пичушкин готов признаться еще в 11 убийствах",
+          "publisher": "Meduza（引述塔斯社）",
+          "url": "https://meduza.io/news/2025/04/05/fsin-bittsevskiy-manyak-aleksandr-pichushkin-gotov-priznatsya-esche-v-11-ubiystvah",
+          "publishedAt": "2025-04-05",
+          "lang": "ru"
+        },
+        {
+          "title": "У \"битцевского маньяка\" Пичушкина не нашли болезней для перевода из Заполярья",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/u-bitczevskogo-manyaka-pichushkina-ne-nashli-boleznej-dlya-perevoda-iz-zapolyarya/",
+          "publishedAt": "2025-08-27",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2006",
+      "datePrecision": "year",
+      "title": "殺害同事後被捕",
+      "detail": "警方在他殺害一名商店女同事後鎖定並逮捕皮丘什金。他自稱殺害約60人，原計畫殺滿64人以對應西洋棋盤格數。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "У \"битцевского маньяка\" Пичушкина не нашли болезней для перевода из Заполярья",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/u-bitczevskogo-manyaka-pichushkina-ne-nashli-boleznej-dlya-perevoda-iz-zapolyarya/",
+          "publishedAt": "2025-08-27",
+          "lang": "ru"
+        },
+        {
+          "title": "ФСИН: «битцевский маньяк» Александр Пичушкин готов признаться еще в 11 убийствах",
+          "publisher": "Meduza（引述塔斯社）",
+          "url": "https://meduza.io/news/2025/04/05/fsin-bittsevskiy-manyak-aleksandr-pichushkin-gotov-priznatsya-esche-v-11-ubiystvah",
+          "publishedAt": "2025-04-05",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2007-10-24",
+      "datePrecision": "day",
+      "title": "陪審團一致裁定48起謀殺罪成",
+      "detail": "陪審團一致裁定皮丘什金犯下48起謀殺及3起謀殺未遂，且不值得寬宥；精神鑑定認定其具刑事責任能力。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В Харпе стало неуютно. «Битцевский маньяк» заявил, что готов признаться еще в 11 убийствах. Почему сейчас?",
+          "publisher": "Новая газета Европа",
+          "url": "https://novayagazeta.eu/articles/2025/04/20/v-kharpe-stalo-neuiutno",
+          "publishedAt": "2025-04-20",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2007-10-29",
+      "datePrecision": "day",
+      "title": "莫斯科市法院判處終身監禁",
+      "detail": "莫斯科市法院依陪審團裁決判處終身監禁，於特別制度監獄服刑並強制接受精神治療；他當時聲稱另有11名被害者未被計入。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "В Харпе стало неуютно. «Битцевский маньяк» заявил, что готов признаться еще в 11 убийствах. Почему сейчас?",
+          "publisher": "Новая газета Европа",
+          "url": "https://novayagazeta.eu/articles/2025/04/20/v-kharpe-stalo-neuiutno",
+          "publishedAt": "2025-04-20",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "移送「北極貓頭鷹」監獄",
+      "detail": "自2008年起關押於亞馬爾-涅涅茨自治區哈爾普村的第18號特別制度監獄「北極貓頭鷹」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ФСИН: «битцевский маньяк» Александр Пичушкин готов признаться еще в 11 убийствах",
+          "publisher": "Meduza（引述塔斯社）",
+          "url": "https://meduza.io/news/2025/04/05/fsin-bittsevskiy-manyak-aleksandr-pichushkin-gotov-priznatsya-esche-v-11-ubiystvah",
+          "publishedAt": "2025-04-05",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-05",
+      "datePrecision": "day",
+      "title": "表示願再承認11起命案",
+      "detail": "俄羅斯聯邦監獄管理局表示，皮丘什金願就莫斯科北布托沃區11起未破的男女命案作出認罪供述；曾辦案的檢方人員受訪認為此類認罪常見，難以找到新證據，他可能意在爭取移監。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ФСИН: «битцевский маньяк» Александр Пичушкин готов признаться еще в 11 убийствах",
+          "publisher": "Meduza（引述塔斯社）",
+          "url": "https://meduza.io/news/2025/04/05/fsin-bittsevskiy-manyak-aleksandr-pichushkin-gotov-priznatsya-esche-v-11-ubiystvah",
+          "publishedAt": "2025-04-05",
+          "lang": "ru"
+        },
+        {
+          "title": "В Харпе стало неуютно. «Битцевский маньяк» заявил, что готов признаться еще в 11 убийствах. Почему сейчас?",
+          "publisher": "Новая газета Европа",
+          "url": "https://novayagazeta.eu/articles/2025/04/20/v-kharpe-stalo-neuiutno",
+          "publishedAt": "2025-04-20",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-16",
+      "datePrecision": "day",
+      "title": "提告要求移監至莫斯科附近",
+      "detail": "在第二度被監獄管理局拒絕移監後，皮丘什金向莫斯科扎莫斯克沃列茨基區法院提起行政訴訟，要求移往莫爾多瓦的監獄以便親屬探視，並索賠10萬盧布。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "«Битцевский маньяк» проиграл суд о переводе с Ямала и компенсации за болезнь",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/bitczevskij-manyak-proigral-sud-o-perevode-s-yamala-i-kompensaczii-za-bolezn/",
+          "publishedAt": "2025-06-16",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-16",
+      "datePrecision": "day",
+      "title": "移監訴訟一審敗訴",
+      "detail": "法院在他要求下以不公開方式審理，他以視訊出庭稱北極氣候加重其循環系統疾病，法院駁回其全部請求。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "«Битцевский маньяк» проиграл суд о переводе с Ямала и компенсации за болезнь",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/bitczevskij-manyak-proigral-sud-o-perevode-s-yamala-i-kompensaczii-za-bolezn/",
+          "publishedAt": "2025-06-16",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-27",
+      "datePrecision": "day",
+      "title": "監獄醫務所稱無不宜在北極服刑的疾病",
+      "detail": "據報監獄醫務所證明顯示，他並無不適合在「北極貓頭鷹」服刑的醫學禁忌。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "У \"битцевского маньяка\" Пичушкина не нашли болезней для перевода из Заполярья",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/u-bitczevskogo-manyaka-pichushkina-ne-nashli-boleznej-dlya-perevoda-iz-zapolyarya/",
+          "publishedAt": "2025-08-27",
+          "lang": "ru"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "搜尋摘要另顯示：2025年9月他請求將刑期減為25年（Kommersant）、2025年12月11日莫斯科市法院駁回移監上訴（Kommersant、TASS、RBC）、2026年5月撤銷審法院駁回、2026年9月俄羅斯最高法院拒絕受理其移監申訴（RBC、Era Urala）。但本環境無法解析.ru網域（DNS失敗），未能開啟原文，故未列入事件，建議後續補查。罪數：判決為48起謀殺、3起未遂；RTVI稱48起謀殺、1起未遂，Fontanka摘要稱49起，來源不一。"
+}

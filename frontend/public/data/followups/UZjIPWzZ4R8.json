@@ -1,0 +1,107 @@
+{
+  "id": "UZjIPWzZ4R8",
+  "caseName": "小保方晴子學術造假事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "STAP論文已於2014年撤回，理研調查認定STAP細胞實為ES細胞混入、研究不正成立，小保方晴子已離職且早稻田大學博士學位於2015年遭撤銷；影片發布後未見與本案相關的新進展。",
+  "events": [
+    {
+      "date": "2014-01-30",
+      "datePrecision": "day",
+      "title": "STAP細胞論文登上《自然》",
+      "detail": "理化學研究所小保方晴子等人宣稱以刺激即可使體細胞獲得萬能性的STAP細胞論文刊登於英國《自然》期刊，發表後不久即遭質疑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "STAPは「ES細胞の混入」と調査結果発表",
+          "publisher": "サイエンスポータル（科学技術振興機構）",
+          "url": "https://scienceportal.jst.go.jp/newsflash/20141226_02/",
+          "publishedAt": "2014-12-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-04-01",
+      "datePrecision": "day",
+      "title": "理研調查委員會認定捏造與竄改",
+      "detail": "理研調查委員會最終報告就六項疑點中的兩項認定為捏造與竄改，由小保方負責，並建議撤回論文；小保方表示不服、主張是無惡意的錯誤並提出申訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "理化學研究所——「STAP論文存在捏造和竄改」",
+          "publisher": "nippon.com",
+          "url": "https://www.nippon.com/hk/behind/l00059/",
+          "publishedAt": "2014-04-11",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-02",
+      "datePrecision": "day",
+      "title": "STAP論文正式撤回",
+      "detail": "STAP細胞相關論文於7月2日自《自然》撤回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "STAPは「ES細胞の混入」と調査結果発表",
+          "publisher": "サイエンスポータル（科学技術振興機構）",
+          "url": "https://scienceportal.jst.go.jp/newsflash/20141226_02/",
+          "publishedAt": "2014-12-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-19",
+      "datePrecision": "day",
+      "title": "驗證實驗無法重現，小保方離職",
+      "detail": "理研宣布驗證實驗結束，包括小保方本人親自進行的實驗在內均無法重現STAP現象；小保方提出辭呈獲准並發表道歉聲明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "STAP作れず検証終了、小保方氏退職",
+          "publisher": "サイエンスポータル（科学技術振興機構）",
+          "url": "https://scienceportal.jst.go.jp/newsflash/20141219_03/",
+          "publishedAt": "2014-12-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-26",
+      "datePrecision": "day",
+      "title": "外部調查委員會：STAP細胞為ES細胞混入",
+      "detail": "外部專家組成的調查委員會經基因資料重新分析，幾乎斷定STAP細胞是混入了ES細胞，但無法判斷是故意或過失、由誰所為；另認定新增捏造，合計捏造3項、竄改1項。小保方否認混入ES細胞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "STAPは「ES細胞の混入」と調査結果発表",
+          "publisher": "サイエンスポータル（科学技術振興機構）",
+          "url": "https://scienceportal.jst.go.jp/newsflash/20141226_02/",
+          "publishedAt": "2014-12-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-11-02",
+      "datePrecision": "day",
+      "title": "早稻田大學撤銷博士學位",
+      "detail": "早稻田大學宣布，小保方在一年寬限期內提交的博士論文修訂稿未達審查標準，確定撤銷其博士學位。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "小保方晴子氏の博士号取り消し 早稲田大学公表",
+          "publisher": "サイエンスポータル（科学技術振興機構）",
+          "url": "https://scienceportal.jst.go.jp/newsflash/20151104_01/",
+          "publishedAt": "2015-11-04",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2025-01-22）後以日、中、英文搜尋，僅見八卦週刊式的個人近況報導（工作、婚姻等私生活）及2026年他校造假事件聯想報導，均非本案進展且涉及私生活，未納入。BioEdge搜尋結果標示2025年，實際為2014年舊文。"
+}

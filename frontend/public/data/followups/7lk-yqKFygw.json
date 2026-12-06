@@ -1,0 +1,112 @@
+{
+  "id": "7lk-yqKFygw",
+  "caseName": "南投黑寡婦林于如案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "林于如殺夫案死刑2013年定讞；2024年9月憲法法庭113年憲判字第8號判決指出她有精神障礙或心智缺陷，在修法完成前不得執行死刑，並可請求非常上訴，目前仍在監。",
+  "events": [
+    {
+      "date": "2008",
+      "datePrecision": "year",
+      "title": "母親墜樓身亡",
+      "detail": "林于如返回台南娘家期間將母親推下樓梯致死，並領取保險金；法院後來就此部分認定成立自首，判處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「驚世媳婦」林于如能逃死？毒殺3至親奪保險金　憲判這理由暫不得槍決",
+          "publisher": "風傳媒",
+          "url": "https://www.storm.mg/article/5241572",
+          "publishedAt": "2024-09-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "婆婆住院期間遭點滴下藥身亡",
+      "detail": "婆婆住院時，林于如將安眠藥注入點滴，婆婆死亡；此部分同樣因自首獲判無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「驚世媳婦」林于如能逃死？毒殺3至親奪保險金　憲判這理由暫不得槍決",
+          "publisher": "風傳媒",
+          "url": "https://www.storm.mg/article/5241572",
+          "publishedAt": "2024-09-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2009-07-19",
+      "datePrecision": "day",
+      "title": "丈夫在埔里基督教醫院遭甲醇毒殺",
+      "detail": "林于如6月25日兩度在丈夫點滴中注入毒液未遂（均遭護理師阻止），7月19日再以甲醇注入點滴，丈夫於翌日凌晨死亡，事後申請保險理賠；保險公司起疑報警後案情曝光。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高法院102年度台上字第2392號刑事判決",
+          "publisher": "維基文庫（最高法院判決全文）",
+          "url": "https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2102%E5%B9%B4%E5%BA%A6%E5%8F%B0%E4%B8%8A%E5%AD%97%E7%AC%AC2392%E8%99%9F%E5%88%91%E4%BA%8B%E5%88%A4%E6%B1%BA",
+          "publishedAt": "2013-06-13",
+          "lang": "zh"
+        },
+        {
+          "title": "「驚世媳婦」林于如能逃死？毒殺3至親奪保險金　憲判這理由暫不得槍決",
+          "publisher": "風傳媒",
+          "url": "https://www.storm.mg/article/5241572",
+          "publishedAt": "2024-09-20",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-13",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，殺夫死刑定讞",
+      "detail": "最高法院102年度台上字第2392號判決駁回上訴，維持台中高分院就殺夫既遂判處死刑、殺人未遂判處8年6月的判決，死刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "最高法院102年度台上字第2392號刑事判決",
+          "publisher": "維基文庫（最高法院判決全文）",
+          "url": "https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2102%E5%B9%B4%E5%BA%A6%E5%8F%B0%E4%B8%8A%E5%AD%97%E7%AC%AC2392%E8%99%9F%E5%88%91%E4%BA%8B%E5%88%A4%E6%B1%BA",
+          "publishedAt": "2013-06-13",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-20",
+      "datePrecision": "day",
+      "title": "憲法法庭判決：修法前不得對其執行死刑",
+      "detail": "憲法法庭113年憲判字第8號判決認定死刑有條件合憲。林于如是37名聲請死囚中唯一女性，判決指出她與另兩名死囚有不同程度的精神障礙或心智缺陷、審判時自我辯護能力不足，修法完成前不得執行死刑，並可請求檢察總長提起非常上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「驚世媳婦」林于如能逃死？毒殺3至親奪保險金　憲判這理由暫不得槍決",
+          "publisher": "風傳媒",
+          "url": "https://www.storm.mg/article/5241572",
+          "publishedAt": "2024-09-20",
+          "lang": "zh"
+        },
+        {
+          "title": "死刑釋憲案出爐：在更嚴謹的審查標準下，最嚴重犯罪類型處以死刑合憲",
+          "publisher": "報導者",
+          "url": "https://www.twreporter.org/a/constitutional-court-maintains-death-penalty-with-more-restrictions",
+          "publishedAt": "2024-09-19",
+          "lang": "zh"
+        },
+        {
+          "title": "死刑釋憲後，改變台灣死刑的未來【獨立特派員】",
+          "publisher": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/724333",
+          "publishedAt": "2024-11-15",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "報導者文章標示日期為2024-09-19，但內文報導9月20日宣判，可能為預先發布或時區差異。未查到檢察總長是否已就林于如個案提起非常上訴或其他個案後續（2025-2026年報導僅見其他死囚的非常上訴）。母親與婆婆兩案的判決細節（無期徒刑、自首）僅依風傳媒轉述。律師所稱智商57等為辯方主張，未列入事件。"
+}

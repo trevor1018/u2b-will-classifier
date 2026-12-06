@@ -1,0 +1,80 @@
+{
+  "id": "uU1Yb076qVo",
+  "caseName": "大阪連續肢解殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手鎌田安利因1985至1994年間在大阪殺害包括一名小學女童在內的5人，2005年死刑定讞，2016年3月25日於大阪拘置所執行死刑；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "大阪連續殺人案開始",
+      "detail": "1985年至1994年間，鎌田安利在大阪殺害4名女性及1名小學女童，共5人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "２人の死刑を執行",
+          "publisher": "テレ東BIZ",
+          "url": "https://txbiz.tv-tokyo.co.jp/mplus/news/post_108664",
+          "publishedAt": "2016-03-25",
+          "lang": "ja"
+        },
+        {
+          "title": "Japan executes two death row inmates by hanging",
+          "publisher": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/in-focus/30282487",
+          "publishedAt": "2016-03-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "死刑判決定讞",
+      "detail": "鎌田安利被判殺害5人罪名成立，死刑判決於2005年確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "JAPAN: Two hanged as chilling executions continue",
+          "publisher": "Amnesty International Japan",
+          "url": "https://www.amnesty.or.jp/en/news/2016/0325_5934.html",
+          "publishedAt": "2016-03-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-25",
+      "datePrecision": "day",
+      "title": "鎌田安利於大阪拘置所伏法",
+      "detail": "法務省宣布當天上午對鎌田安利（75歲）執行絞刑，地點為大阪拘置所，由法務大臣岩城光英簽署執行令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "２人の死刑を執行",
+          "publisher": "テレ東BIZ",
+          "url": "https://txbiz.tv-tokyo.co.jp/mplus/news/post_108664",
+          "publishedAt": "2016-03-25",
+          "lang": "ja"
+        },
+        {
+          "title": "JAPAN: Two hanged as chilling executions continue",
+          "publisher": "Amnesty International Japan",
+          "url": "https://www.amnesty.or.jp/en/news/2016/0325_5934.html",
+          "publishedAt": "2016-03-25",
+          "lang": "en"
+        },
+        {
+          "title": "Japan executes two death row inmates by hanging",
+          "publisher": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/in-focus/30282487",
+          "publishedAt": "2016-03-25",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件比對：影片簡介稱1985年大阪兇手肢解被害人、寄信挑釁警方、數年後再犯，與英文維基百科所述鎌田安利案（1985年9月以「怪人22面相」名義寄挑戰信，1995年因竊盜被捕後指紋與挑戰信相符）一致，但挑戰信、指紋比對、1995年逮捕及各被害人日期僅見於維基百科與部落格，未能以可靠來源開啟核實，故未列入事件。TSV將本案標為cold（未破）與事實不符，兇手已定罪伏法。死刑定讞日期維基百科記為2005年7月8日，未能以法院或新聞原文核實。影片發布（2024-08-24）後搜尋未見新進展。"
+}

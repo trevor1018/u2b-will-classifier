@@ -1,0 +1,201 @@
+{
+  "id": "52j5G1eQcfA",
+  "caseName": "加拿大肯和芭比殺手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "保羅·貝爾納多以終身監禁與危險罪犯身分服刑，2018、2021、2024年三度假釋遭拒；原訂2026年10月20日的第四次假釋聽證已延至2027年1月。",
+  "events": [
+    {
+      "date": "1990-12",
+      "datePrecision": "month",
+      "title": "卡拉·霍莫爾卡之妹塔米死亡",
+      "detail": "貝爾納多後來因1990年12月霍莫爾卡15歲妹妹塔米的死亡被判過失殺人罪；他另承認曾性侵14名女性，被稱為「士嘉堡強暴犯」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1991-06",
+      "datePrecision": "month",
+      "title": "14歲少女萊斯莉·馬哈菲遇害",
+      "detail": "貝爾納多與當時的妻子霍莫爾卡綁架、虐待並殺害14歲的萊斯莉·馬哈菲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1992-04",
+      "datePrecision": "month",
+      "title": "15歲少女克莉絲汀·佛蘭奇遇害",
+      "detail": "兩人於1992年4月在聖凱瑟琳斯附近綁架並殺害15歲的克莉絲汀·佛蘭奇。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1995",
+      "datePrecision": "year",
+      "title": "貝爾納多一級謀殺等罪成立",
+      "detail": "貝爾納多被判一級謀殺、綁架、加重性侵等罪成立，處終身監禁，25年內不得假釋，並被宣告為危險罪犯。霍莫爾卡則以認罪協商承認過失殺人，服刑12年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        },
+        {
+          "title": "Serial killer Paul Bernardo denied parole for 3rd time",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/10888441/paul-bernardo-parole-board-hearing",
+          "publishedAt": "2024-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "霍莫爾卡服刑期滿出獄",
+      "detail": "霍莫爾卡服完12年刑期後於2005年出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-10",
+      "datePrecision": "month",
+      "title": "首次假釋申請遭拒",
+      "detail": "貝爾納多服刑屆滿25年後首次申請假釋，於2018年10月遭駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-22",
+      "datePrecision": "day",
+      "title": "第二次假釋遭拒",
+      "detail": "加拿大假釋委員會審議約一小時後駁回，認為他未能證明再犯風險可在社區中管控。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convicted teen killer and serial rapist Paul Bernardo denied parole once again",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/7969895/paul-bernardo-parole-hearing-teen-killer-rapist",
+          "publishedAt": "2021-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023",
+      "datePrecision": "year",
+      "title": "移監魁北克中度戒護監獄引發爭議",
+      "detail": "貝爾納多從安大略省最高戒護監獄悄悄移往魁北克中度戒護的拉馬卡薩監獄，引發社會強烈反彈，時任公共安全部長隨後被撤換；懲教署事後認定移監決定合法妥當。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Paul Bernardo up for parole next month, but victims' families say he 'has to pay' for what he did",
+          "publisher": "CP24 / CTV News",
+          "url": "https://www.cp24.com/local/toronto/2026/09/16/paul-bernardo-up-for-parole-next-month-but-victims-families-say-he-has-to-pay-for-what-he-did/",
+          "publishedAt": "2026-09-16",
+          "lang": "en"
+        },
+        {
+          "title": "Serial killer Paul Bernardo denied parole for 3rd time",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/10888441/paul-bernardo-parole-board-hearing",
+          "publishedAt": "2024-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-26",
+      "datePrecision": "day",
+      "title": "第三次假釋遭拒",
+      "detail": "假釋委員會兩名委員以其性犯罪再犯風險與自戀人格為由駁回假釋，並拒絕其入住中途之家的日間假釋及護送外出參加性罪犯課程的申請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial killer Paul Bernardo denied parole for 3rd time",
+          "publisher": "Global News (The Canadian Press)",
+          "url": "https://globalnews.ca/news/10888441/paul-bernardo-parole-board-hearing",
+          "publishedAt": "2024-11-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "datePrecision": "day",
+      "title": "第四次假釋聽證排定，遺族主張改為七年一次",
+      "detail": "媒體報導貝爾納多的第四次假釋聽證訂於2026年10月20日舉行；遺族律師主張此類罪犯的假釋聽證應改為每七年一次，而非現行約兩年一次。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Paul Bernardo up for parole next month, but victims' families say he 'has to pay' for what he did",
+          "publisher": "CP24 / CTV News",
+          "url": "https://www.cp24.com/local/toronto/2026/09/16/paul-bernardo-up-for-parole-next-month-but-victims-families-say-he-has-to-pay-for-what-he-did/",
+          "publishedAt": "2026-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "datePrecision": "day",
+      "title": "第四次假釋聽證延至2027年1月",
+      "detail": "遺族律師證實原訂10月20日的聽證延期至2027年1月；假釋委員會表示只有受刑人本人可申請延期，但未說明本案原因。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Paul Bernardo's upcoming parole hearing delayed",
+          "publisher": "CP24 / CTV News",
+          "url": "https://www.cp24.com/local/toronto/2026/09/21/paul-bernardos-upcoming-parole-hearing-delayed/",
+          "publishedAt": "2026-09-21",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "1993年2月17日以DNA比對逮捕、1993年霍莫爾卡認罪協商等細節僅見於CBC（403無法開啟）與加拿大百科全書（被擋），未引用。CTV 2018年時間軸頁面正文無法載入。Global News 2024年稿件記載三位遺族現場陳述。"
+}

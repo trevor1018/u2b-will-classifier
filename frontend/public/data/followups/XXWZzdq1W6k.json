@@ -1,0 +1,89 @@
+{
+  "id": "XXWZzdq1W6k",
+  "caseName": "蒙馬特的怪物",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「蒙馬特怪物」Thierry Paulin於1987年12月被控18起謀殺，1989年4月在受審前因愛滋病死亡，從未受審；影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "1984-10",
+      "datePrecision": "month",
+      "title": "巴黎18區獨居老婦接連遇害",
+      "detail": "1984年10月起，巴黎（主要在18區蒙馬特一帶）陸續有獨居、生活儉樸的老婦人在家中被綑綁、虐待後悶死或勒斃，財物遭洗劫；兇手被稱為「老婦殺手」或「蒙馬特怪物」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thierry Paulin : l’histoire glaçante du « tueur de vieilles dames » qui a terrorisé le 18e arrondissement de Paris",
+          "publisher": "Paris ZigZag",
+          "url": "https://www.pariszigzag.fr/?p=201969",
+          "publishedAt": "2024-06-15",
+          "lang": "fr"
+        },
+        {
+          "title": "La folie meurtrière de Thierry Paulin, le « tueur de vieilles dames »",
+          "publisher": "Paris ZigZag",
+          "url": "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/la-folie-meurtriere-de-thierry-paulin-le-tueur-de-vieilles-dames/",
+          "publishedAt": "2020-01-04",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "共犯分手，Paulin其後獨自再犯",
+      "detail": "早期案件由Paulin與其情人兼共犯Jean-Thierry Mathurin共同犯下，兩人於1985年分手；經過一段平靜期後，Paulin獨自再殺害8名老婦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thierry Paulin : l’histoire glaçante du « tueur de vieilles dames » qui a terrorisé le 18e arrondissement de Paris",
+          "publisher": "Paris ZigZag",
+          "url": "https://www.pariszigzag.fr/?p=201969",
+          "publishedAt": "2024-06-15",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1987-12-04",
+      "datePrecision": "day",
+      "title": "Paulin被控18起謀殺，供認21起",
+      "detail": "警方依倖存被害人提供的模擬畫像鎖定Paulin，24歲的他於1987年12月4日被控18起謀殺，拘留期間供認21起命案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Thierry Paulin : l’histoire glaçante du « tueur de vieilles dames » qui a terrorisé le 18e arrondissement de Paris",
+          "publisher": "Paris ZigZag",
+          "url": "https://www.pariszigzag.fr/?p=201969",
+          "publishedAt": "2024-06-15",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "1989-04-16",
+      "datePrecision": "day",
+      "title": "受審前因愛滋病死亡",
+      "detail": "Paulin在巴黎比沙醫院住院約一年後，於1989年4月16日因愛滋病死亡，從未受審。法國電視三台翌日報導其被控1984至1987年間在巴黎殺害18名老婦，將永遠不會受審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Death of Thierry Paulin",
+          "publisher": "INA (France Régions 3)",
+          "url": "https://mediaclip.ina.fr/en/cac02031643-death-of-thierry-paulin.html",
+          "publishedAt": "1989-04-17",
+          "lang": "en"
+        },
+        {
+          "title": "Thierry Paulin : l’histoire glaçante du « tueur de vieilles dames » qui a terrorisé le 18e arrondissement de Paris",
+          "publisher": "Paris ZigZag",
+          "url": "https://www.pariszigzag.fr/?p=201969",
+          "publishedAt": "2024-06-15",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV年份1980與實際案發期間（1984年10月至1987年11月）不符。Paris ZigZag頁面僅顯示最後修改日期（2024-06-15、2020-01-04），以此填publishedAt。死亡地點有分歧：英文維基稱弗雷訥監獄，Paris ZigZag稱比沙醫院；西語網站稱1995年死亡，不可信。共犯Mathurin據維基鏡像與墓園網站於1991年12月20日被判無期徒刑（7起謀殺與1起未遂共同正犯、18年不得假釋），未能以可靠來源開啟核實，故未列入事件；其後獲釋的報導亦未採用。影片2024-09-13發布後以法文、英文搜尋未見新紀錄片或調查進展。"
+}

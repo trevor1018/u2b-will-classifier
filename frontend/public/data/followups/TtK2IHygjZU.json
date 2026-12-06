@@ -1,0 +1,91 @@
+{
+  "id": "TtK2IHygjZU",
+  "caseName": "船橋少女殺害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2015年4月船橋市18歲女性遭生埋殺害案，主嫌少女（被害者前同學）與兩名成年共犯已被判處無期徒刑定讞，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2015-04-19",
+      "datePrecision": "day",
+      "title": "18歲女性在千葉市遭熟人帶走監禁",
+      "detail": "船橋市18歲女性當晚與女性友人走在千葉市路上時被熟人找到，被帶上車監禁約2至3小時；背景疑涉及牛郎店賒帳與借款糾紛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "船橋18歳少女生き埋め殺人、なぜ彼女が狙われたのか",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/6004",
+          "publishedAt": "2015-05-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2015-04-24",
+      "datePrecision": "day",
+      "title": "芝山町農田挖出遺體，四人被捕",
+      "detail": "警方在千葉縣芝山町農田約1.5公尺深的坑中尋獲被害者遺體，頭部遭物品纏繞；兩名20歲男子（主嫌井出裕輝與中野翔太）、一名16歲少年及一名18歲少女遭逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "船橋18歳少女生き埋め殺人、なぜ彼女が狙われたのか",
+          "publisher": "週刊女性PRIME",
+          "url": "https://www.jprime.jp/articles/-/6004",
+          "publishedAt": "2015-05-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-30",
+      "datePrecision": "day",
+      "title": "中野翔太一審被判無期徒刑",
+      "detail": "千葉地方法院裁判員審判以強盜殺人、逮捕監禁等罪判處中野翔太無期徒刑，與求刑相同；審判長指出他親自覆土等執行主要部分，生埋求救被害者的犯行「只能說是殘虐」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "女性生き埋め　無期懲役　千葉地裁判決「犯行は残虐」",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGKKASDG30HCU_Q6A131C1CC1000/",
+          "publishedAt": "2016-12-01",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-01",
+      "datePrecision": "month",
+      "title": "檢方對前同學少女求處無期徒刑",
+      "detail": "千葉地檢在裁判員審判中以強盜殺人等罪對時年19歲、被害者前同學的少女求處無期徒刑，主張她是犯案的發起人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "少女に無期求刑　地検「事件を発案」　船橋女性生き埋め公判",
+          "publisher": "千葉日報",
+          "url": "https://www.chibanippo.co.jp/news/national/381929",
+          "publishedAt": "2017-01-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-27",
+      "datePrecision": "day",
+      "title": "媒體報導三人無期徒刑定讞，主嫌少女獄中書信",
+      "detail": "日刊現代報導主嫌少女與兩名男性共犯均已被判無期徒刑定讞，並刊出該名受刑人透過書信表述的心境，提及曾寫信給被害者妹妹但未被收下。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "船橋18歳少女生き埋め殺人事件 無期懲役囚になった加害少女が文通で明かした心情",
+          "publisher": "日刊ゲンダイDIGITAL",
+          "url": "https://www.nikkan-gendai.com/articles/view/news/361158",
+          "publishedAt": "2024-09-27",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "犯案時少女18歲、少年16歲屬未成年，正文僅以身分描述。少女一審判決（多份二手資料稱2017年2月3日千葉地院無期徒刑）、井出裕輝的判決與各人上訴/定讞日期，未能開啟主流媒體原文核實（Wikipedia與部落格所載控訴審日期互相矛盾：2018-03-01與2018-12-11）。日刊現代與文春報導多為付費內容僅見開頭。影片（2025-02-21）後以日文搜尋，僅見部落格與社群貼文，未見可靠新報導。"
+}

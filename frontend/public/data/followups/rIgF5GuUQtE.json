@@ -1,0 +1,112 @@
+{
+  "id": "rIgF5GuUQtE",
+  "caseName": "快樂黑寡婦南妮案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "南妮・多斯（Nannie Doss）1955年認罪並被判終身監禁，1965年因白血病死於奧克拉荷馬州立監獄，案件早已終結；影片發布後未見新的官方進展。",
+  "events": [
+    {
+      "date": "1945-09-15",
+      "datePrecision": "day",
+      "title": "第二任丈夫死亡",
+      "detail": "多斯的第二任丈夫法蘭克・哈瑞森於1945年9月15日死亡，日後被認為是她下毒殺害的第一位丈夫。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy \"Nannie Doss\" Hazle",
+          "publisher": "Encyclopedia of Alabama",
+          "url": "https://encyclopediaofalabama.org/article/nannie-doss/",
+          "publishedAt": "2014-07-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1953-06",
+      "datePrecision": "month",
+      "title": "在塔爾薩與第五任丈夫山謬・多斯結婚",
+      "detail": "1953年6月，她在奧克拉荷馬州塔爾薩與山謬・多斯結婚；此前第三任、第四任丈夫分別於1950年及1953年相繼死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy \"Nannie Doss\" Hazle",
+          "publisher": "Encyclopedia of Alabama",
+          "url": "https://encyclopediaofalabama.org/article/nannie-doss/",
+          "publishedAt": "2014-07-29",
+          "lang": "en"
+        },
+        {
+          "title": "Holy Cow! History: The ghastly tale of the Giggling Granny",
+          "publisher": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/opinion/opinion-holy-cow-history-the-ghastly-tale-of-the-giggling-granny/3010062",
+          "publishedAt": "2026-03-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1954-10",
+      "datePrecision": "month",
+      "title": "山謬・多斯出院後死亡，驗屍驗出砒霜",
+      "detail": "山謬・多斯因嚴重消化道症狀住院，10月5日出院後約一週死亡；主治醫師要求驗屍，發現體內有大量砒霜，多斯因此被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Holy Cow! History: The ghastly tale of the Giggling Granny",
+          "publisher": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/opinion/opinion-holy-cow-history-the-ghastly-tale-of-the-giggling-granny/3010062",
+          "publishedAt": "2026-03-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1955",
+      "datePrecision": "year",
+      "title": "認罪並被判終身監禁",
+      "detail": "多斯在偵訊中供出多起殺夫案，但僅以殺害山謬・多斯一案受審；她認罪後被判終身監禁，未被求處死刑。執法人員推估她可能殺害多達11至12人，包括四任丈夫及多名親屬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy \"Nannie Doss\" Hazle",
+          "publisher": "Encyclopedia of Alabama",
+          "url": "https://encyclopediaofalabama.org/article/nannie-doss/",
+          "publishedAt": "2014-07-29",
+          "lang": "en"
+        },
+        {
+          "title": "Holy Cow! History: The ghastly tale of the Giggling Granny",
+          "publisher": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/opinion/opinion-holy-cow-history-the-ghastly-tale-of-the-giggling-granny/3010062",
+          "publishedAt": "2026-03-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1965-06-02",
+      "datePrecision": "day",
+      "title": "於獄中因白血病死亡",
+      "detail": "多斯在服刑期間罹患白血病，1965年6月2日死於奧克拉荷馬州麥卡萊斯特的監獄醫院，葬於當地墓園。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy \"Nannie Doss\" Hazle",
+          "publisher": "Encyclopedia of Alabama",
+          "url": "https://encyclopediaofalabama.org/article/nannie-doss/",
+          "publishedAt": "2014-07-29",
+          "lang": "en"
+        },
+        {
+          "title": "Holy Cow! History: The ghastly tale of the Giggling Granny",
+          "publisher": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/opinion/opinion-holy-cow-history-the-ghastly-tale-of-the-giggling-granny/3010062",
+          "publishedAt": "2026-03-29",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "被捕年份來源不一：Encyclopedia of Alabama 寫1955年被捕、偵訊與判刑，Albuquerque Journal 專欄及多數資料則指1954年10月山謬死亡後即被捕、1955年認罪。Encyclopedia of Alabama 另稱法官認定其精神異常才免於死刑，專欄則稱州方因其為女性未求處死刑，說法不同。被害人數各來源從約10至12人不等。TSV 標註地點為德州，但主要案發與審判地點為奧克拉荷馬州塔爾薩。2026年3月 Albuquerque Journal 專欄屬回顧文章，非新進展；2025-2026 年搜尋未見新的官方或新聞進展。"
+}

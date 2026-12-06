@@ -1,0 +1,75 @@
+{
+  "id": "zq-AZVWUOLI",
+  "caseName": "海莉·安德森謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手奧蘭多·特塞羅逃回尼加拉瓜後在當地受審，2019年以殺害女性罪被判處最高刑期30年，2020年3月上訴遭駁回；美國紐約州布魯姆郡表示若他獲釋入境美國將再予逮捕起訴。影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2018-03-09",
+      "datePrecision": "day",
+      "title": "護理系學生遭勒斃，嫌犯逃往尼加拉瓜後被捕",
+      "detail": "22歲賓漢頓大學護理系學生海莉·安德森被室友發現陳屍於同學特塞羅的校外公寓床上，遭勒斃；特塞羅約16小時前已從甘迺迪機場搭機飛往尼加拉瓜。約四天後他因自傷被送往萊昂的醫院並遭逮捕；紐約州布魯姆郡以二級謀殺罪起訴，尼加拉瓜則以殺害女性罪起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder of N.Y. nursing student Haley Anderson leads to an international manhunt for her killer",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/haley-anderson-murder-international-manhunt/",
+          "publishedAt": "2021-01-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-01",
+      "datePrecision": "day",
+      "title": "尼加拉瓜法院判決有罪",
+      "detail": "因尼加拉瓜法律禁止引渡本國公民，審判於馬拿瓜進行，紐約證人以視訊作證；法官判決特塞羅殺害安德森罪名成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nicaragua Court Convicts Ex-Student in New York Killing",
+          "publisher": "NBC New York",
+          "url": "https://www.nbcnewyork.com/news/local/nicaragua-court-convicts-ex-student-in-new-york-killing-haley-anderson-orlando-tercero/2081922/",
+          "publishedAt": "2019-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-15",
+      "datePrecision": "day",
+      "title": "判處最高刑期30年",
+      "detail": "法官以殺害女性罪判處特塞羅30年徒刑，為尼加拉瓜法律的最高刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nicaraguan judge sentences man to 30 years in NY killing",
+          "publisher": "FOX 5 New York",
+          "url": "https://www.fox5ny.com/news/nicaraguan-judge-sentences-man-30-years-in-ny-killing",
+          "publishedAt": "2019-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-03-10",
+      "datePrecision": "day",
+      "title": "上訴遭駁回，原判決維持",
+      "detail": "上訴庭先於2月拒絕重新精神鑑定的請求，3月10日完全駁回上訴，定罪與30年刑期維持不變。布魯姆郡表示若他獲釋踏上美國領土，將逮捕並另行審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder of N.Y. nursing student Haley Anderson leads to an international manhunt for her killer",
+          "publisher": "CBS News (48 Hours)",
+          "url": "https://www.cbsnews.com/news/haley-anderson-murder-international-manhunt/",
+          "publishedAt": "2021-01-30",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "NBC New York僅稱「週五」判決，依發布日推為2019-11-01，其他報導亦記為11月1日。WICZ曾報導特塞羅請求將罪名改為殺人以減刑，但頁面回傳429未能開啟，結果不明。影片發布（2024-07-26）後搜尋未見新報導；部分網頁2025年的「更新」標記僅為編輯更新。TSV中status為unknown，實際已定罪。"
+}

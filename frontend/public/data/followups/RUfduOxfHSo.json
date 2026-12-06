@@ -1,0 +1,121 @@
+{
+  "id": "RUfduOxfHSo",
+  "caseName": "香港瑜伽球毒殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "終審法院2023年以原審指引有誤撤銷定罪、發還重審；2025年1月14日（影片發布翌日）重審陪審團再度一致裁定前中大醫學院副教授許金山兩項謀殺罪成，判處終身監禁，至今未見推翻定罪的可靠報導。",
+  "events": [
+    {
+      "date": "2015-05-22",
+      "datePrecision": "day",
+      "title": "妻女在車內一氧化碳中毒身亡",
+      "detail": "許金山的妻子（47歲）與16歲次女在西沙路一帶的車內昏迷，其後證實死於一氧化碳中毒；控方指許金山把注滿一氧化碳的瑜伽球放在車尾箱。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court upholds guilty verdict in 'Yoga Ball' murder case",
+          "publisher": "The Standard",
+          "url": "https://www.thestandard.com.hk/news/article/190938/Court-upholds-guilty-verdict-in-Yoga-Ball-murder-case",
+          "publishedAt": "2022-06-07",
+          "lang": "en"
+        },
+        {
+          "title": "許金山案・一片看清｜「完美」謀殺妻女　跨度十年　重審仍判罪成",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/1096229/許金山案-一片看清-完美-謀殺妻女-跨度十年-重審仍判罪成",
+          "publishedAt": "2025-01-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2017-09",
+      "datePrecision": "month",
+      "title": "警方正式拘捕並控以兩項謀殺罪",
+      "detail": "許金山案發後曾被捕但獲無條件釋放，2017年9月警方正式拘捕並控告他兩項謀殺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "許金山案・一片看清｜「完美」謀殺妻女　跨度十年　重審仍判罪成",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/1096229/許金山案-一片看清-完美-謀殺妻女-跨度十年-重審仍判罪成",
+          "publishedAt": "2025-01-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2018-09-19",
+      "datePrecision": "day",
+      "title": "首次審訊裁定兩項謀殺罪成",
+      "detail": "高等法院陪審團一致裁定許金山兩項謀殺罪成，判處終身監禁。辯方曾稱一氧化碳是作兔子實驗之用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "許金山案・一片看清｜「完美」謀殺妻女　跨度十年　重審仍判罪成",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/1096229/許金山案-一片看清-完美-謀殺妻女-跨度十年-重審仍判罪成",
+          "publishedAt": "2025-01-23",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2022-06-07",
+      "datePrecision": "day",
+      "title": "上訴庭駁回定罪上訴",
+      "detail": "上訴法庭駁回許金山的上訴，維持兩項謀殺罪定罪；辯方主要質疑原審法官引導陪審團的方式不公。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court upholds guilty verdict in 'Yoga Ball' murder case",
+          "publisher": "The Standard",
+          "url": "https://www.thestandard.com.hk/news/article/190938/Court-upholds-guilty-verdict-in-Yoga-Ball-murder-case",
+          "publishedAt": "2022-06-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-21",
+      "datePrecision": "day",
+      "title": "終審法院撤銷定罪、下令重審",
+      "detail": "終審法院五名法官一致裁定上訴得直，指原審法官就瑜伽球氣塞的指引可能使陪審團錯誤推理，並不當排除了次女自行使用一氧化碳的可能，令許金山未獲公平審訊，案件發還重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Convictions quashed for Khaw Kim Sun as Hong Kong's top court orders 'yoga-ball murder' retrial",
+          "publisher": "The Standard",
+          "url": "https://www.thestandard.com.hk/news/article/210585/Convictions-quashed-for-Khaw-Kim-Sun-as-Hong-Kongs-top-court-orders-yoga-ball-murder-retrial",
+          "publishedAt": "2023-11-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-14",
+      "datePrecision": "day",
+      "title": "重審再裁定兩項謀殺罪成，判終身監禁",
+      "detail": "2024年11月開審的重審歷時41天，許金山中途解僱律師自行辯護；七人陪審團一致裁定兩項謀殺罪成，法官判處終身監禁。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "【香港法庭】許金山涉殺妻女案重審　陪審團一致裁定兩項謀殺罪成",
+          "publisher": "自由亞洲電台",
+          "url": "https://rfa.org/cantonese/news/htm/hong-kong-court-hui-khaw-kim-sun-guilty-yoga-ball-murder-01142025085950.html",
+          "publishedAt": "2025-01-14",
+          "lang": "zh-Hant"
+        },
+        {
+          "title": "Ex-professor gets life sentence for yoga ball murder in retrial",
+          "publisher": "The Standard",
+          "url": "https://www.thestandard.com.hk/news/article/224968/Ex-professor-gets-life-sentence-for-yoga-ball-murder-in-retrial",
+          "publishedAt": "2025-01-14",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "TSV國家欄列「中國」，案發地為香港。香港01對拘捕時間有2017年4月與9月兩種說法，此處採9月正式拘捕控告。SCMP有標題為「Ex-professor convicted in Hong Kong yoga ball murder case files another appeal」（article 3298777，約2025年初）的報導，但網站回傳403未能開啟，故未列為事件；亦未找到上訴結果的可靠報導。"
+}

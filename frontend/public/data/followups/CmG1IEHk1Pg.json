@@ -1,0 +1,98 @@
+{
+  "id": "CmG1IEHk1Pg",
+  "caseName": "福岡OL事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2010年3至4月在福岡市海域陸續尋獲32歲女性上班族的遺體部位，博多署聯合搜查本部雖廣泛查訪人際關係，至今仍未破案；影片發布後未見新的偵查進展報導。",
+  "events": [
+    {
+      "date": "2010-03-05",
+      "datePrecision": "day",
+      "title": "女職員下班後失蹤",
+      "detail": "死者於3月5日晚間7時許從福岡縣筑紫野市的公司下班後下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鋭利な刃物で切断された女性のバラバラ遺体が…福岡OL死体遺棄事件はなぜ「未解決」のままなのか（2ページ目）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56601?page=2",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-13",
+      "datePrecision": "day",
+      "title": "雁之巢海岸外有人目擊漂浮遺體",
+      "detail": "福岡市東區雁之巢海岸外有人目擊海面漂浮疑似遺體的一部分，縣警搜索但未尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鋭利な刃物で切断された女性のバラバラ遺体が…福岡OL死体遺棄事件はなぜ「未解決」のままなのか",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56601",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-15",
+      "datePrecision": "day",
+      "title": "能古島海灘發現女性下腹部軀幹",
+      "detail": "福岡市能古島海灘發現女性下腹部至大腿根部的軀幹，切面顯示死後遭利刃與鋸子切斷；其後確認死者為市內醫藥批發公司32歲女職員。警方逐一清查其手機通聯對象的不在場證明，查訪同事、藥廠員工、醫師與藥師等多人。因死者住在博多區，博多署與西署在博多署設立聯合搜查本部。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "鋭利な刃物で切断された女性のバラバラ遺体が…福岡OL死体遺棄事件はなぜ「未解決」のままなのか",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56601",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        },
+        {
+          "title": "鋭利な刃物で切断された女性のバラバラ遺体が…福岡OL死体遺棄事件はなぜ「未解決」のままなのか（2ページ目）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56601?page=2",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-04",
+      "datePrecision": "month",
+      "title": "競輪場與須崎碼頭陸續尋獲其餘遺體",
+      "detail": "4月9日福岡競輪場防波牆內水域發現裝在黑色塑膠袋的雙臂，4月14日與15日在須崎碼頭分別尋獲軀幹與頭部。手背瘀傷疑為防衛傷，頭骨有多處裂痕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "〈福岡OL死体遺棄事件〉被害者宅で密かに発見されていた猟奇的な“あるもの”とは",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56602",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-08",
+      "datePrecision": "month",
+      "title": "案發12年仍未破案",
+      "detail": "博多署聯合搜查本部曾深入調查死者交友與糾紛，但至2022年文春報導時仍未破案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "〈福岡OL死体遺棄事件〉被害者宅で密かに発見されていた猟奇的な“あるもの”とは",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/56602",
+          "publishedAt": "2022-08-18",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "文春報導提及警方曾查訪與死者有車禍糾紛的一名男子，但未發現其涉案證據；此人未被起訴，依隱私規則不寫入正文。影片2024-09-27發布後以日文搜尋（含福岡縣警懸賞與資訊徵集頁面）未見新進展；縣警2026年懸賞資料為其他案件。"
+}
