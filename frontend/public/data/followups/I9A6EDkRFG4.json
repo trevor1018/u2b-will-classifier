@@ -1,0 +1,121 @@
+{
+  "id": "I9A6EDkRFG4",
+  "caseName": "廣島連續騙保事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "大山清隆的死刑已於2011年確定，至今仍以死刑確定者身分關押於廣島拘置所，未見執行報導；其子大山寬人持續公開講述加害者家屬的處境。",
+  "events": [
+    {
+      "date": "1998-10",
+      "datePrecision": "month",
+      "title": "大山清隆殺害養父並偽裝成車禍",
+      "detail": "大山清隆以鈍器毆打養父（66歲）致死，再偽裝成交通事故，詐領保險金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「僕は死刑囚の息子として生きてきた」大山寛人さんが語る壮絶半生【広島連続保険金殺人事件】",
+          "publisher": "FRIDAY DIGITAL（講談社）",
+          "url": "https://friday.kodansha.co.jp/article/333570",
+          "publishedAt": "2023-10-01",
+          "lang": "ja"
+        },
+        {
+          "title": "広島市で養父と妻殺害、死刑確定　最高裁、上告を棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0702Z_X00C11A6CC1000/",
+          "publishedAt": "2011-06-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2000-03",
+      "datePrecision": "month",
+      "title": "妻遭下藥溺斃，遺體被丟入海中偽裝成夜釣落海",
+      "detail": "大山清隆讓妻子博美（38歲）服下安眠藥後，將她溺死在浴缸中；當晚帶著家人到廣島港夜釣，把遺體丟入海中偽裝成落海意外，並詐領約300萬日圓保險金。當時12歲的兒子寬人也被帶去夜釣，事後證實父親利用了這趟行程。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「僕は死刑囚の息子として生きてきた」大山寛人さんが語る壮絶半生【広島連続保険金殺人事件】",
+          "publisher": "FRIDAY DIGITAL（講談社）",
+          "url": "https://friday.kodansha.co.jp/article/333570",
+          "publishedAt": "2023-10-01",
+          "lang": "ja"
+        },
+        {
+          "title": "残された息子(広島親族間殺人)が語る「母を殺した死刑囚の父へ」",
+          "publisher": "現代ビジネス（講談社、FRIDAY）",
+          "url": "https://gendai.media/articles/-/36698",
+          "publishedAt": "2013-08-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2002-01",
+      "datePrecision": "month",
+      "title": "大山清隆被捕",
+      "detail": "2002年1月，大山清隆在遊樂場外被捕，兒子寬人目擊了這一幕；母親之死至此才被認定為他殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "残された息子(広島親族間殺人)が語る「母を殺した死刑囚の父へ」",
+          "publisher": "現代ビジネス（講談社、FRIDAY）",
+          "url": "https://gendai.media/articles/-/36698",
+          "publishedAt": "2013-08-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-07",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑確定",
+      "detail": "最高法院第三小法庭駁回大山清隆的上訴，認定其犯行冷酷、刑責極重，不得不維持死刑，一、二審的死刑判決因此確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "広島市で養父と妻殺害、死刑確定　最高裁、上告を棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0702Z_X00C11A6CC1000/",
+          "publishedAt": "2011-06-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-31",
+      "datePrecision": "day",
+      "title": "法相被問及死囚之子要求提早執行",
+      "detail": "法務大臣閣議後記者會上，記者提到兒子表示大山清隆因恐懼執行而精神不穩，因此要求提早執行；法相以不評論個別要求回應，只表示會注意維持死刑確定者的心情安定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "令和6年5月31日（金）広島連続保険金殺人事件に関する質疑について 死刑制度に関する質疑について",
+          "publisher": "CrimeInfo（法務大臣記者会見記録）",
+          "url": "https://www.crimeinfo.jp/data/houmukaiken/koizumi_060531/",
+          "publishedAt": "2024-05-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "大山寬人與其他「死囚之子」共同展開活動",
+      "detail": "2026年7月，大山寬人與松本麗華等人一同在名古屋市的活動中登台，三人決定共同發聲，講述加害者家屬遭受的歧視。報導指出大山清隆死刑囚當時65歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "加害者家族は「笑うな」…差別とバッシングを浴びてきた「死刑囚の子」３人が一緒に活動　伝えたいことは",
+          "publisher": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/510353",
+          "publishedAt": "2026-08-24",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片2026-08-25發布。2026年8月21日日本執行一名死刑（大阪拘置所，高見素直），對象並非大山清隆。以日文搜尋「大山清隆」「大山寛人」「広島連続保険金殺人事件」及2026年死刑執行新聞，未找到影片發布後的可靠新報導。廣島地裁2005-04-27死刑判決、廣島高裁2007-10-16駁回上訴的日期僅見於維基百科與部落格（法院判決PDF無法解析文字），故未列為事件。養父案保險金金額各來源不一：現代ビジネス約7000萬日圓，FRIDAY約6000萬日圓，日經摘要讀取結果亦不明確，因此未寫入金額。CrimeInfo為民間團體網站，轉載法務大臣記者會紀錄；法務省官網原頁回傳403無法開啟。北海道新聞2025-05報導（付費牆）提及寬人曾要求執行，但可見內容有限，未引用。"
+}

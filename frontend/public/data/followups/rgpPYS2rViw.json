@@ -1,0 +1,128 @@
+{
+  "id": "rgpPYS2rViw",
+  "caseName": "托雷峰登頂懸案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "義大利登山家切薩雷・馬埃斯特里（Cesare Maestri）聲稱1959年與托尼・埃格（Toni Egger）首登托雷峰，但經多項研究普遍被認為不可信；馬埃斯特里已於2021年過世，此後未見推翻或證實其說法的新證據。",
+  "events": [
+    {
+      "date": "1959-01-31",
+      "datePrecision": "day",
+      "title": "馬埃斯特里聲稱與埃格登頂托雷峰",
+      "detail": "馬埃斯特里聲稱他與奧地利登山家托尼・埃格於1959年1月31日登上托雷峰頂，並稱埃格在下撤途中遭冰崩捲走，存有登頂照片的相機也隨之遺失。此說法如今普遍被認為不實。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cerro Torre, 1959: One of Mountaineering’s Most Disputed Ascents",
+          "publisher": "ExplorersWeb",
+          "url": "https://explorersweb.com/cerro-torre-1959-one-of-mountaineerings-most-disputed-ascents",
+          "publishedAt": "2025-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Remembering Cesare Maestri, 1929-2021",
+          "publisher": "Alpinist",
+          "url": "https://alpinist.com/newswire/remembering-cesare-maestri-1929-2021/",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1970",
+      "datePrecision": "year",
+      "title": "馬埃斯特里以壓縮機打栓開闢「壓縮機路線」",
+      "detail": "1970年馬埃斯特里重返托雷峰，以汽油動力空氣壓縮機在東南稜打入約300至360枚岩栓，止於峰頂冰蘑菇下方，未真正登頂；這條路線後被稱為「壓縮機路線」（Compressor Route），也加深了外界對其1959年說法的懷疑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cerro Torre, 1959: One of Mountaineering’s Most Disputed Ascents",
+          "publisher": "ExplorersWeb",
+          "url": "https://explorersweb.com/cerro-torre-1959-one-of-mountaineerings-most-disputed-ascents",
+          "publishedAt": "2025-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Remembering Cesare Maestri, 1929-2021",
+          "publisher": "Alpinist",
+          "url": "https://alpinist.com/newswire/remembering-cesare-maestri-1929-2021/",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1974",
+      "datePrecision": "year",
+      "title": "義大利隊經西壁完成無爭議首登；埃格遺骸被發現",
+      "detail": "1974年，義大利登山家Daniele Chiappa、Mario Conti、Casimiro Ferrari與Pino Negri經西壁登頂，被視為托雷峰無爭議的首登。同年，Jim Donini在冰川上發現了埃格的遺骸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cerro Torre, 1959: One of Mountaineering’s Most Disputed Ascents",
+          "publisher": "ExplorersWeb",
+          "url": "https://explorersweb.com/cerro-torre-1959-one-of-mountaineerings-most-disputed-ascents",
+          "publishedAt": "2025-01-31",
+          "lang": "en"
+        },
+        {
+          "title": "Remembering Cesare Maestri, 1929-2021",
+          "publisher": "Alpinist",
+          "url": "https://alpinist.com/newswire/remembering-cesare-maestri-1929-2021/",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "加里博蒂分析指1959年路線描述完全不可靠",
+      "detail": "登山家羅蘭多・加里博蒂（Rolando Garibotti）於2004年發表分析，認為馬埃斯特里與同行者法瓦（Cesarino Fava）對1959年路線的描述「完全不可靠」。2005年他與同伴首登托雷峰北壁，沿途未見任何前人痕跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cerro Torre, 1959: One of Mountaineering’s Most Disputed Ascents",
+          "publisher": "ExplorersWeb",
+          "url": "https://explorersweb.com/cerro-torre-1959-one-of-mountaineerings-most-disputed-ascents",
+          "publishedAt": "2025-01-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-02-02",
+      "datePrecision": "day",
+      "title": "〈Completing the Puzzle〉：照片其實攝於印第安人側影峰",
+      "detail": "加里博蒂在Kelly Cordes等人協助下發表研究，指出馬埃斯特里書中標示為埃格攀爬托雷峰下部岩板的照片，實際上攝於柯爾・斯坦哈特以北的小岩塔Perfil de Indio西壁，顯示兩人當時位於山群西側，與其聲稱的路線相反。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Completing the Puzzle: New Facts About the Claimed Ascent of Cerro Torre in 1959",
+          "publisher": "Alpinist",
+          "url": "https://www.alpinist.com/newswire/completing-the-puzzle-new-facts-about-the-claimed-ascent-of-cerro-torre-in-1959/",
+          "publishedAt": "2015-02-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-19",
+      "datePrecision": "day",
+      "title": "馬埃斯特里過世，至死堅稱曾登頂",
+      "detail": "切薩雷・馬埃斯特里於2021年1月19日過世，享年91歲，生前始終堅持1959年曾登頂托雷峰。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Remembering Cesare Maestri, 1929-2021",
+          "publisher": "Alpinist",
+          "url": "https://alpinist.com/newswire/remembering-cesare-maestri-1929-2021/",
+          "publishedAt": "2021-01-28",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片（2024-03-26）主題為托雷峰1959年馬埃斯特里／埃格首登爭議。以英文、義大利文、西班牙文搜尋2024–2026年的新進展，只找到ExplorersWeb於2025-01-31刊出的回顧文章，內容為既有史料整理、沒有新證據，因此不列為影片後事件。Planetmountain的訃聞頁面回傳403，無法開啟所以未採用。Egger遺骸發現年份（1974年、Jim Donini）出自Alpinist訃聞；Garibotti 2015年文章只說遺骸「後來被發現」。壓縮機路線的岩栓數量各來源說法不一（約300枚或360枚）。"
+}

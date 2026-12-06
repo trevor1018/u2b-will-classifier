@@ -1,0 +1,109 @@
+{
+  "id": "c4UPoEExir0",
+  "caseName": "波恩酒窖藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已於2013年破案：失蹤妻子的遺體在波恩近郊柯尼希斯溫特（伊滕巴赫）自宅地下室的混凝土中被找到，丈夫於2014年3月被波恩法院以故意殺人罪（Totschlag）判處8年有期徒刑；此後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2008-02-14",
+      "datePrecision": "day",
+      "title": "情人節爭吵後，母親「離家出走」",
+      "detail": "2008年情人節，丈夫與妻子在浴室發生爭執，他事後供稱將妻子掐死，再把遺體封進自家地下室的混凝土中，對家人和朋友則說妻子吵架後離家出走。他同年再婚，新任妻子搬進這棟房子，並不知情。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany: St Valentine's Day Wife-Killer Sentenced to Eight Years",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/germany-st-valentines-day-wife-killer-sentenced-eight-years-1440681",
+          "publishedAt": "2014-03-17",
+          "lang": "en"
+        },
+        {
+          "title": "Aufgeklärt – Spektakuläre Kriminalfälle: Spurlos verschwunden",
+          "publisher": "ZDF",
+          "url": "https://www.zdf.de/dokumentation/zdfinfo-doku/aufgeklaert-spektakulaere-kriminalfaelle-spurlos-verschwunden-100.html",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2012-12",
+      "datePrecision": "month",
+      "title": "女兒求助記者並報案，案件登上《Aktenzeichen XY》",
+      "detail": "女兒請一名記者協助尋找母親，記者發現母親失蹤四年間從未提款，也沒有使用健保卡就醫。女兒於2012年12月報案，案件隨後在德國電視節目《Aktenzeichen XY》中播出，警方因此展開調查，失蹤案轉為刑事案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany: Police Discover Missing Woman Sigrid Paul Set in Concrete in Family Home",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/germany-missing-woman-sigrid-paul-discovered-basement-518900",
+          "publishedAt": "2013-11-01",
+          "lang": "en"
+        },
+        {
+          "title": "Germany: St Valentine's Day Wife-Killer Sentenced to Eight Years",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/germany-st-valentines-day-wife-killer-sentenced-eight-years-1440681",
+          "publishedAt": "2014-03-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-10",
+      "datePrecision": "month",
+      "title": "警方搜索住宅，在地下室混凝土中尋獲遺體",
+      "detail": "警方接獲線報，得知丈夫在妻子失蹤後不久翻修過房子，遂前往搜索；丈夫帶警方到地下室，員警以電鑽破牆，找到封在混凝土中的遺體。丈夫隨即被捕，並坦承在爭吵後勒死妻子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany: Police Discover Missing Woman Sigrid Paul Set in Concrete in Family Home",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/germany-missing-woman-sigrid-paul-discovered-basement-518900",
+          "publishedAt": "2013-11-01",
+          "lang": "en"
+        },
+        {
+          "title": "Mann betoniert Frau in Weinregal ein - und verrät sich bei \"Aktenzeichen xy\" versehentlich",
+          "publisher": "inFranken.de",
+          "url": "https://www.infranken.de/deutschland/mann-betoniert-frau-in-weinregal-ein-und-verraet-sich-bei-aktenzeichen-xy-versehentlich-art-5722981",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-03-17",
+      "datePrecision": "day",
+      "title": "波恩法院以故意殺人罪判處丈夫8年徒刑",
+      "detail": "波恩法院以故意殺人罪（Totschlag，非謀殺）判處52歲的丈夫8年有期徒刑。他在庭上稱兩人在浴室扭打時妻子滑倒受傷，自己隨後失去理智掐住她的喉嚨。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Germany: St Valentine's Day Wife-Killer Sentenced to Eight Years",
+          "publisher": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/germany-st-valentines-day-wife-killer-sentenced-eight-years-1440681",
+          "publishedAt": "2014-03-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-12",
+      "datePrecision": "day",
+      "title": "ZDF《Aktenzeichen XY… gelöst》播出本案",
+      "detail": "ZDF真實犯罪節目《Aktenzeichen XY… gelöst》於2023年7月12日介紹本案，節目中當事人使用化名。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mann betoniert Frau in Weinregal ein - und verrät sich bei \"Aktenzeichen xy\" versehentlich",
+          "publisher": "inFranken.de",
+          "url": "https://www.infranken.de/deutschland/mann-betoniert-frau-in-weinregal-ein-und-verraet-sich-bei-aktenzeichen-xy-versehentlich-art-5722981",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "cases.json把本案標為missing/cold，但其實已在2013年破案、2014年判決。名字各來源不一：IBTimes 2013年報導寫Sigrid Paul／Gerd Paul，2014年報導寫Sigrid／Gerd Paulus；inFranken依ZDF節目使用化名（Susanne／Klaus Färber）。判決的確切日期沒有來源寫明，這裡以IBTimes報導日2014-03-17代表（報導說判決剛宣布）。藏屍處：IBTimes寫地下室牆後的混凝土，inFranken寫封了混凝土的酒架。遺體發現時間依IBTimes 2013-11-01報導（「幾天前」）與inFranken（2013年10月）記為2013-10。以德文搜尋2026年5月影片發布後的新聞（Königswinter、Ittenbach、einbetoniert），沒有找到任何新進展；丈夫是否已出獄也查不到可靠報導。"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "nzcuZycz-90",
+  "caseName": "安娜·凱普納郵輪身亡案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "16歲繼兄提摩西·哈德森以成人身分被控一級謀殺與加重性侵，已表示不認罪並於審前羈押；審判已三度延期，預計2027年1月開庭，認罪協商期限為2027年1月15日。",
+  "events": [
+    {
+      "date": "2025-11-07",
+      "datePrecision": "day",
+      "title": "18歲安娜·凱普納陳屍嘉年華號郵輪艙房",
+      "detail": "來自佛州提圖斯維爾的18歲高三生安娜·凱普納，在嘉年華「Horizon號」郵輪上死亡，遺體由房務員在她與繼兄弟姊妹共用的艙房床下發現；郵輪於次日返抵邁阿密。因事發於公海，由FBI負責調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family of Anna Kepner says stepbrother charged with homicide in her death on cruise ship, court document shows",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/anna-kepner-cruise-ship-death-florida/",
+          "publishedAt": "2026-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anna Kepner update: Stepbrother of teen found dead on Carnival cruise ship appears in federal court",
+          "publisher": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/anna-kepner-update-stepbrother-teen-found-dead-carnival-cruise-ship-appears-federal-court",
+          "publishedAt": "2026-02-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-03",
+      "datePrecision": "day",
+      "title": "16歲繼兄以少年身分遭聯邦起訴",
+      "detail": "據2月20日一份法院文件引述的資訊，凱普納16歲的繼兄於2026年2月3日遭控殺人；案件由聯邦法官Beth Bloom審理並列為不公開。2月6日，他從少年法庭步行前往邁阿密聯邦法院出庭。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family of Anna Kepner says stepbrother charged with homicide in her death on cruise ship, court document shows",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/anna-kepner-cruise-ship-death-florida/",
+          "publishedAt": "2026-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Anna Kepner update: Stepbrother of teen found dead on Carnival cruise ship appears in federal court",
+          "publisher": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/anna-kepner-update-stepbrother-teen-found-dead-carnival-cruise-ship-appears-federal-court",
+          "publishedAt": "2026-02-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-13",
+      "datePrecision": "day",
+      "title": "聯邦大陪審團以成人身分起訴謀殺與加重性侵",
+      "detail": "美國司法部宣布，聯邦大陪審團以成人身分起訴這名16歲繼兄，罪名為一級謀殺與加重性侵；官方認定死因為機械性窒息。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/stepbrother-charged-murder-sex-abuse-teen-girls-cruise/story?id=131998496",
+          "publishedAt": "2026-04-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-22",
+      "datePrecision": "day",
+      "title": "被告書面表示不認罪",
+      "detail": "被告（法院文件以T.H.稱之）放棄出席傳訊，由辯護律師於4月21日以書面提出不認罪答辯，法官在4月22日不到5分鐘的庭期中予以接受。邁阿密戴德郡法醫認定的死因為「機械性窒息」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Stepbrother pleads not guilty to killing Anna Kepner on a cruise ship",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/stepbrother-pleads-not-guilty-killing-anna-kepner-cruise-ship-rcna341188",
+          "publishedAt": "2026-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "datePrecision": "day",
+      "title": "審判由6月延至9月8日",
+      "detail": "聯邦法院紀錄顯示，原定6月開始的審判改至2026年9月8日在邁阿密舉行。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Trial date moved for stepbrother accused in Anna Kepner's cruise ship death",
+          "publisher": "WESH 2 News",
+          "url": "https://www.wesh.com/article/trial-stepbrother-killing-anna-kepner-cruise-moved/71297829",
+          "publishedAt": "2026-05-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "datePrecision": "day",
+      "title": "法官一度准許被告交由親屬看管候審",
+      "detail": "治安法官Edwin Torres考量哈德森的年齡與家人探視困難，裁定他繼續由叔叔或阿姨看管，並配戴電子監控候審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Judge declines to jail teenager accused of killing stepsister aboard cruise ship",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/judge-declines-jail-teenager-accused-killing-stepsister-cruise-ship-rcna346373",
+          "publishedAt": "2026-05-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-10",
+      "datePrecision": "day",
+      "title": "法官改判審前羈押",
+      "detail": "Torres法官在6月10日的命令中改變立場，同意檢方請求，裁定哈德森羈押至開庭，理由是被控行為本身就危險到必須羈押。他先被送往Citrus郡監獄接受精神評估，之後移往邁阿密戴德郡的少年羈押設施。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Florida teen charged in stepsister's cruise ship murder ordered detained until trial",
+          "publisher": "NBC 6 South Florida (AP)",
+          "url": "https://www.nbcmiami.com/news/local/florida-teen-charged-in-stepsisters-cruise-ship-murder-ordered-detained-until-trial/3821346/",
+          "publishedAt": "2026-06-15",
+          "lang": "en"
+        },
+        {
+          "title": "Anna Kepner Murder Case: Why Stepbrother Timothy Hudson Will Now Await His Trial from Prison",
+          "publisher": "Biography.com",
+          "url": "https://www.biography.com/crime/a71471095/who-is-timothy-hudson-anna-kepner-cruise-ship-murder",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "datePrecision": "day",
+      "title": "辯方以複雜家庭狀況為由，審判再延至11月2日",
+      "detail": "辯方於8月24日聲請延期，理由包括罪行嚴重、被告為少年，以及監護權爭議等複雜的家庭狀況；法官批准將審判延至11月2日，認罪協商期限定為10月23日。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Trial delayed again for Florida teen accused of killing stepsister on Carnival cruise",
+          "publisher": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/timothy-hudson-trial-pushed-back",
+          "publishedAt": "2026-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "Anna Kepner Cruise Ship Murder Trial Delayed to Accommodate Accused Stepbrother",
+          "publisher": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/anna-kepner-cruise-ship-murder-trial-delayed-to-accommodate-accused-stepbrother/",
+          "publishedAt": "2026-08-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10",
+      "datePrecision": "month",
+      "title": "審判第三度延期至2027年1月，認罪協商期限延至1月15日",
+      "detail": "辯方表示仍有一項未解決的問題，須先釐清才能建議被告認罪或受審，法官因此再度批准延期，審判預計2027年1月開始，認罪協商期限延至2027年1月15日；法院文件並未說明是什麼問題。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Plea deal could keep Anna Kepner's alleged killer out of prison for life",
+          "publisher": "FOX 35 Orlando",
+          "url": "https://www.fox13news.com/news/how-plea-deal-could-keep-anna-kepners-alleged-killer-out-prison-life",
+          "publishedAt": "2026-10-22",
+          "lang": "en"
+        },
+        {
+          "title": "Anna Kepner Case: Stepbrother Weighs Plea Deal as Cruise Ship Murder Trial Delayed Until January",
+          "publisher": "International Business Times Singapore",
+          "url": "https://www.ibtimes.sg/anna-kepner-case-stepbrother-weighs-plea-deal-cruise-ship-murder-trial-delayed-until-january-95417",
+          "publishedAt": "2026-10-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片2026-04-14發布。被告姓名：多數媒體稱Timothy Hudson，法院文件以T.H.稱之。死亡日期：多數來源為2025-11-07，部分搜尋摘要寫11-06。兩次羈押裁定看似矛盾：5月27日Torres拒絕羈押，6月10日的命令改為羈押（NBC News／NBC6／Biography.com），Biography.com並未說明改變原因。NBC News稱Torres為District Judge，NBC6則稱Magistrate Judge。審判延至2027-01-25（10月14日裁定）一事只見於搜尋摘要（LA Mag等），可開啟的FOX 35報導只證實認罪期限為2027-01-15，因此事件與currentStatus只寫「2027年1月開庭」。可能的認罪協商刑度（24至30年）屬評論者推測，未採用。截至2026-12-06未找到認罪或審判結果的報導。fox13news.com網址實際刊出的是FOX 35的報導。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "SfroxAyWXcc",
+  "caseName": "豐明市母子四人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案至今未破，愛知縣警愛知警察署特別搜查本部仍公開徵求線索；2026年9月案發滿22年時，警方與遺屬再度在現場附近呼籲民眾提供情報。",
+  "events": [
+    {
+      "date": "2004-09-09",
+      "datePrecision": "day",
+      "title": "豐明市民宅深夜起火，母子四人遇害",
+      "detail": "2004年9月9日凌晨，愛知縣豐明市沓掛町石畑一戶民宅起火，屋內全毀，焦屍中發現住在這裡的母親、長子、長女與次子共4人的遺體。警方認定是殺人後縱火，以殺人及對現住建築物縱火案偵辦；由於案發於深夜，沒有有力的目擊證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【2004年09月発生】豊明市沓掛町地内母子4名被害殺人・現住建造物等放火事件",
+          "publisher": "愛知県警察",
+          "url": "https://www.pref.aichi.jp/police/anzen/sousa/kobetsu/aichi/index-200409.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2006-09",
+      "datePrecision": "month",
+      "title": "案發房屋遭拆除",
+      "detail": "依愛知縣警的資料，案發房屋已於2006年9月拆除。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【2004年09月発生】豊明市沓掛町地内母子4名被害殺人・現住建造物等放火事件",
+          "publisher": "愛知県警察",
+          "url": "https://www.pref.aichi.jp/police/anzen/sousa/kobetsu/aichi/index-200409.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "datePrecision": "day",
+      "title": "案發滿22年，警方與遺屬在現場呼籲提供線索",
+      "detail": "案發滿22年當天，縣警搜查員與遺屬在現場附近呼籲民眾提供情報，並在獻花台獻花。被害人加藤利代的姊姊天海とし提到名古屋市西區主婦命案嫌犯落網時說「打從心底覺得下一個就輪到我們了」，表示不會放棄；西區命案遺屬高羽悟也到場聲援。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "愛知、母子4人殺害から22年 遺族「解決、次は自分」",
+          "publisher": "熊本日日新聞（共同通信）",
+          "url": "https://kumanichi.com/articles/2034192",
+          "publishedAt": "2026-09-09",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "警方頁面沒有標示更新日期，2026-12-06開啟時仍在線上。被害人姓名（加藤利代）只採用共同通信報導中出現的部分；子女姓名、年齡出自週刊女性PRIME（jprime），屬八卦週刊，不採用。網路上懷疑丈夫的說法（影片也提到）沒有警方或主流媒體證實，不列入。以日文搜尋影片發布（2026-02-03）後的消息，只找到2026年9月22週年報導，沒有嫌犯或新證據的報導。"
+}

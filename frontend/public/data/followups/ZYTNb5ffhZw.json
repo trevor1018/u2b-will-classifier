@@ -1,0 +1,59 @@
+{
+  "id": "ZYTNb5ffhZw",
+  "caseName": "麗貝卡分手赴約事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手約書亞·戴維斯（Joshua Davies）2011年被判謀殺罪成立，須「依女王陛下意願」無限期羈押、至少服刑14年才可申請假釋；影片發布後未找到其假釋或獲釋的可靠報導。",
+  "events": [
+    {
+      "date": "2010-10",
+      "datePrecision": "month",
+      "title": "15歲少女麗貝卡在樹林中遇害",
+      "detail": "2010年10月一個週六，15歲的麗貝卡·艾爾沃德（Rebecca Aylward）被前男友約書亞·戴維斯以約會為藉口騙到南威爾斯布里真德附近阿伯肯菲格（Aberkenfig）一處偏僻樹林，遭他以石頭擊打致死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Girl murdered over free breakfast bet",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-20162427.html",
+          "publishedAt": "2011-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-07-28",
+      "datePrecision": "day",
+      "title": "陪審團以10比2裁定謀殺罪成立",
+      "detail": "斯旺西刑事法院陪審團以10比2多數裁定戴維斯謀殺罪成立。法庭聽取的證據顯示，朋友曾承諾若他真的殺害麗貝卡就請他吃一頓全套早餐。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Girl murdered over free breakfast bet",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-20162427.html",
+          "publishedAt": "2011-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-09",
+      "datePrecision": "month",
+      "title": "判處無限期羈押，最低服刑14年",
+      "detail": "法官判處戴維斯「依女王陛下意願」無限期羈押，至少服刑14年後才可申請假釋。麗貝卡的母親表示她會歡迎恢復死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Death penalty call as ‘free breakfast’ teen killer jailed",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-20166394.html",
+          "publishedAt": "2011-09-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布於2025-10-03。宣判日期：Irish Examiner 2011-09-03報導說戴維斯「被判」，未寫明日，故以月份標示。以英文搜尋Parole Board、WalesOnline等2025–2026年關於戴維斯假釋、獲釋或新進展的報導，均無結果。2018年10月Western Mail／Daily Mirror報導戴維斯在獄中向獄警認罪（據其母親說法），但PressReader頁面無法開啟，未收錄。共同被提及的另一名少年（朋友）未被定罪謀殺，依隱私規則未寫名字。"
+}

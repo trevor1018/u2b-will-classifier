@@ -1,0 +1,128 @@
+{
+  "id": "JCXSknQdKks",
+  "caseName": "釜山無屍謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告孫某歷經五次審判，2013年6月由大法院確定無期徒刑，是韓國靠間接證據判決殺人罪的代表案例；確定後未見再審、假釋等後續報導。",
+  "events": [
+    {
+      "date": "2010-03",
+      "datePrecision": "month",
+      "title": "被告密集投保高額壽險",
+      "detail": "因離婚與事業失敗陷入經濟困境的孫某，自2010年3月起密集投保多份壽險；各報導記載的總額不一（約24億至33億韓元）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 '시신 없는 살인' 다시 유죄",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201303272256035",
+          "publishedAt": "2013-03-27",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 '시신 없는 살인 사건' 5번 재판끝에 피고인 무기징역 확정",
+          "publisher": "뉴스토마토",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=377176",
+          "publishedAt": "2013-06-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2010-06-17",
+      "datePrecision": "day",
+      "title": "26歲女遊民死於被告車內，遺體被冒充成被告本人火化",
+      "detail": "孫某在大邱一處女性遊民收容所，以介紹保姆工作為由接近26歲的金某，把她帶到釜山；金某於6月17日凌晨死在孫某車內。孫某讓醫院把死者登記為她本人、取得死亡證明，隨即火化遺體並將骨灰撒入大海，再假裝自己已死去申請保險金。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대법 '시신없는 보험살인 더 심리하라' 파기환송",
+          "publisher": "경향신문（연합뉴스）",
+          "url": "https://www.khan.co.kr/article/20120930095932A/",
+          "publishedAt": "2012-09-30",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 '시신 없는 살인' 다시 유죄",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201303272256035",
+          "publishedAt": "2013-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2012-09-30",
+      "datePrecision": "day",
+      "title": "一審無期、二審殺人無罪，大法院撤銷發回",
+      "detail": "一審以殺人罪判處孫某無期徒刑；二審認為無法排除猝死或自殺的可能，殺人部分改判無罪，只以遺棄屍體、詐欺等罪判刑5年。大法院第一部認為二審僅憑猝死或自殺的可能性就判無罪，審理並不充分，撤銷原判並發回釜山高等法院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대법 '시신없는 보험살인 더 심리하라' 파기환송",
+          "publisher": "경향신문（연합뉴스）",
+          "url": "https://www.khan.co.kr/article/20120930095932A/",
+          "publishedAt": "2012-09-30",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-03-27",
+      "datePrecision": "day",
+      "title": "釜山高院更審再判無期徒刑",
+      "detail": "釜山高等法院刑事2部於更審中再判孫某無期徒刑，認定被害人是因懷有殺意的被告行為而死，已排除合理懷疑。報導指出，孫某實際只領到600萬韓元保險金，另企圖再領取2億5000萬韓元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "부산 '시신 없는 살인' 다시 유죄",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/201303272256035",
+          "publishedAt": "2013-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-28",
+      "datePrecision": "day",
+      "title": "大法院駁回再上訴，無期徒刑確定",
+      "detail": "大法院第二部（審判長金昭英）駁回再上訴，確定無期徒刑。理由包括：被告有計畫地接近被害人、投保大量壽險，而且她在網路上搜尋的毒物資訊與殺人方法，和被害人死亡時的症狀相符。全案歷經五次審判才定讞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'시신 없는 살인사건' 피고인 무기징역",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20130629000016",
+          "publishedAt": "2013-06-29",
+          "lang": "ko"
+        },
+        {
+          "title": "부산 '시신 없는 살인 사건' 5번 재판끝에 피고인 무기징역 확정",
+          "publisher": "뉴스토마토",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=377176",
+          "publishedAt": "2013-06-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-27",
+      "datePrecision": "day",
+      "title": "SBS《꼬꼬무》節目重新回顧本案",
+      "detail": "SBS節目《꼬리에 꼬리를 무는 그날 이야기》以「어느 날 내가 사라졌다」為題重新回顧本案；報導並指出，被告的母親也因參與詐保被判詐欺罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[꼬꼬무 찐리뷰] 죽은 사람이 사망보험금 달라 요구? '시신 없는 살인사건'의 진실",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007286888",
+          "publishedAt": "2023-07-28",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片2026-02-13發布。依片名「現實版《嫌疑人X的獻身》、靠間接證據定罪、釜山、2010」比對，即為2010年釜山女遊民詐保殺人案（「시신 없는 살인사건」）。以韓文搜尋「부산 시신 없는 살인사건」「노숙인 보험금 살인」與2026年相關報導，未找到影片發布後的新進展（再審、假釋等）。投保總額各報導不一：뉴스토마토與SBS寫約24億，경향신문寫約33億，아주경제寫約30億。SBS節目回顧中的姓名（손수정、이유리）可能是節目用的化名，因此不採用。一審（釜山地方法院）與二審的確切日期未在可開啟的來源中找到，因此併入2012-09-30事件中敘述。"
+}
