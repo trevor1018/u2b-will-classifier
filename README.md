@@ -122,7 +122,8 @@ u2b-will-classifier/
 │   ├── apply_overrides.py         離線套用到 cases.json（--check 檢查是否已同步）
 │   ├── generate_mock_data.py      34 筆假資料（無 API key 時 fallback）
 │   ├── build_followup_index.mjs   產生 followups/index.json（npm dev/build 自動執行）
-│   └── requirements.txt
+│   ├── requirements.txt
+│   └── requirements-ci.txt        weekly-refresh CI 用的鎖版本 + hash 依賴
 ├── .env.example
 ├── .gitignore
 ├── DEPLOY.md
@@ -165,7 +166,7 @@ LLM 從標題（已含【標籤】+ 案件正式名稱）+ 描述 抽出來。Ha
 
 ## 🕰 後續追蹤資料 (`followups/<videoId>.json`)
 
-每個案件的後續追蹤是獨立檔案 `frontend/public/data/followups/<videoId>.json`（不放進 `cases.json`，因為每週的 refresh 會重寫它）。欄位見 `frontend/src/lib/followups.ts`：`currentStatus`、`statusAsOf`、依日期排序的 `events[]`（`date` + `datePrecision`、`title`、`detail`、`afterVideo`、至少一個 `sources[]` 出處），以及 `noFollowupFound`（影片發布後找不到可靠後續報導時為 `true`）。`notes` 是研究備註，前端不會顯示。
+每個案件的後續追蹤是獨立檔案 `frontend/public/data/followups/<videoId>.json`（不放進 `cases.json`，因為每週的 refresh 會重寫它）。欄位見 `frontend/src/lib/followups.ts`：`currentStatus`、`statusAsOf`、依日期排序的 `events[]`（`date` + `datePrecision`、`title`、`detail`、`afterVideo`、至少一個 `sources[]` 出處），以及 `noFollowupFound`（影片發布後找不到可靠後續報導時為 `true`）。`notes` 是研究備註，前端不會顯示，`npm run build` 也會把它從部署的檔案中移除（repo 內的原始檔保留）。
 
 - 沒有檔案 = 尚未整理，抽屜顯示「後續追蹤整理中」
 - 抽屜打開時才 lazy 載入該案的檔案

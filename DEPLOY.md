@@ -102,36 +102,7 @@ Exit code：`0` 成功、`2` 缺 YouTube key（未寫檔）、`3` LLM 致命錯�
 
 ## 排程：每週自動 refresh（選做）
 
-可以加一個 GitHub Actions cron job，每週日凌晨自動跑 `refresh.py` 然後 commit 新資料。
-範例：建立 `.github/workflows/weekly-refresh.yml`：
-
-```yaml
-name: Weekly refresh
-on:
-  schedule:
-    - cron: "0 18 * * 6"   # 每週六 18:00 UTC = 週日凌晨 02:00 (UTC+8)
-  workflow_dispatch:
-
-jobs:
-  refresh:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r scripts/requirements.txt
-      - run: python scripts/refresh.py
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Commit if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add frontend/public/data/cases.json
-          git diff --staged --quiet || git commit -m "data: weekly refresh"
-          git push
-```
+已內建於 [`.github/workflows/weekly-refresh.yml`](.github/workflows/weekly-refresh.yml)：每週日凌晨 02:00 (UTC+8) 自動跑 `refresh.py`，有變動就 commit 新資料（也可在 Actions 頁手動觸發）。依賴、action 版本與步驟以該檔為準。
 
 API keys 設在 GitHub repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**。
 

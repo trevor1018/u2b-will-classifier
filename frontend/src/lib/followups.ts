@@ -36,7 +36,8 @@ export interface Followup {
   events: FollowupEvent[];
   noFollowupFound: boolean;
   // `notes` exists in the files but is internal research commentary; it is
-  // deliberately not part of this type so the UI can never render it.
+  // deliberately not part of this type so the UI can never render it, and
+  // the build strips it from the deployed copies (see vite.config.ts).
 }
 
 /** Per-case summary from index.json. */
