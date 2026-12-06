@@ -1,0 +1,183 @@
+{
+  "id": "ojiTEP-vvB4",
+  "caseName": "金泰完案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手始終未被追究，公訴時效已於2015年7月大法院駁回再抗告後確定屆滿，成為永久懸案；本案促成同月通過廢除殺人罪公訴時效的「泰完法」，但不溯及本案。2026年11月韓國電視節目再度檢視本案。",
+  "events": [
+    {
+      "date": "1999-05-20",
+      "datePrecision": "day",
+      "title": "6歲男童在大邱巷弄遭潑硫酸",
+      "detail": "大邱東區孝睦洞，6歲的金泰完在前往補習班途中，於巷弄被一名身分不明的男子潑硫酸，全身三度灼傷、雙眼失明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 재정신청 기각",
+          "publisher": "경북일보",
+          "url": "https://kbmaeil.com/article/201502040121498",
+          "publishedAt": "2015-02-04",
+          "lang": "ko"
+        },
+        {
+          "title": "대구 어린이 황산테러 사건 대법원 재정신청 기각 '공소시효 만료'...'영구미제' 분통",
+          "publisher": "전자신문",
+          "url": "https://m.etnews.com/20150710000358",
+          "publishedAt": "2015-07-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1999-07",
+      "datePrecision": "month",
+      "title": "金泰完在受襲49天後死亡",
+      "detail": "金泰完經過治療仍於受襲後第49天死亡。他生前曾向家人描述犯案經過，但警方未採信其說法與同行友人的證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 재정신청 기각",
+          "publisher": "경북일보",
+          "url": "https://kbmaeil.com/article/201502040121498",
+          "publishedAt": "2015-02-04",
+          "lang": "ko"
+        },
+        {
+          "title": "7세 얼굴에 황산 테러…두 눈 실명에 식도 화상으로 사망, 경찰은 진술 외면 ('히든아이')",
+          "publisher": "텐아시아",
+          "url": "https://www.tenasia.co.kr/article/2026111680944",
+          "publishedAt": "2026-11-16",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "警方解散專案小組",
+      "detail": "警方始終找不到兇手，於2005年解散專案搜查本部。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 사건 대법원 재정신청 기각 '공소시효 만료'...'영구미제' 분통",
+          "publisher": "전자신문",
+          "url": "https://m.etnews.com/20150710000358",
+          "publishedAt": "2015-07-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2013-11",
+      "datePrecision": "month",
+      "title": "父母與市民團體要求重新偵查",
+      "detail": "2013年11月，金泰完的父母與大邱參與連帶要求重新偵查，經請願後警方展開再偵查，但仍找不到能證明嫌疑的客觀證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 재정신청 기각",
+          "publisher": "경북일보",
+          "url": "https://kbmaeil.com/article/201502040121498",
+          "publishedAt": "2015-02-04",
+          "lang": "ko"
+        },
+        {
+          "title": "대구 어린이 황산테러 사건 대법원 재정신청 기각 '공소시효 만료'...'영구미제' 분통",
+          "publisher": "전자신문",
+          "url": "https://m.etnews.com/20150710000358",
+          "publishedAt": "2015-07-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-04",
+      "datePrecision": "day",
+      "title": "時效屆滿前三天提告並聲請交付審判",
+      "detail": "父母在公訴時效屆滿前三天對被指為嫌疑人的鄰居提告，遭檢方不起訴後聲請交付審判（裁定起訴）。案件本身的公訴時效於2014年7月7日午夜屆滿，對該名嫌疑人的時效則在聲請審理期間暫停。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 재정신청 기각",
+          "publisher": "경북일보",
+          "url": "https://kbmaeil.com/article/201502040121498",
+          "publishedAt": "2015-02-04",
+          "lang": "ko"
+        },
+        {
+          "title": "대구 어린이 황산테러 사건 대법원 재정신청 기각 '공소시효 만료'...'영구미제' 분통",
+          "publisher": "전자신문",
+          "url": "https://m.etnews.com/20150710000358",
+          "publishedAt": "2015-07-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-02-03",
+      "datePrecision": "day",
+      "title": "大邱高院駁回交付審判聲請",
+      "detail": "大邱高等法院第3刑事部以難以將被指認者認定為加害人、資料不足以認定不起訴處分不當為由，駁回聲請。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 재정신청 기각",
+          "publisher": "경북일보",
+          "url": "https://kbmaeil.com/article/201502040121498",
+          "publishedAt": "2015-02-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-07-10",
+      "datePrecision": "day",
+      "title": "大法院駁回再抗告，公訴時效屆滿",
+      "detail": "大法院第2部駁回父母的再抗告，本案公訴時效確定屆滿，成為永久懸案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "대구 어린이 황산테러 사건 대법원 재정신청 기각 '공소시효 만료'...'영구미제' 분통",
+          "publisher": "전자신문",
+          "url": "https://m.etnews.com/20150710000358",
+          "publishedAt": "2015-07-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-07-24",
+      "datePrecision": "day",
+      "title": "國會通過廢除殺人罪公訴時效的「泰完法」",
+      "detail": "國會全體會議以199票贊成、4票棄權、0票反對通過刑事訴訟法修正案，廢除殺人罪25年的公訴時效，並適用於時效尚未屆滿的案件；因本案時效已過，不受此法適用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "살인죄 공소시효 폐지 '태완이법' 반대표 0표…국회 본회의 통과",
+          "publisher": "아주경제",
+          "url": "https://www.ajunews.com/view/20150724173529574",
+          "publishedAt": "2015-07-24",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "datePrecision": "day",
+      "title": "MBC every1《Hidden Eye》重新檢視本案",
+      "detail": "韓國MBC every1節目《Hidden Eye》播出本案特輯，檢視當年警方未採信金泰完臨終前證詞等偵查疏失。節目屬回顧性質，未見新的司法進展。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "7세 얼굴에 황산 테러…두 눈 실명에 식도 화상으로 사망, 경찰은 진술 외면 ('히든아이')",
+          "publisher": "텐아시아",
+          "url": "https://www.tenasia.co.kr/article/2026111680944",
+          "publishedAt": "2026-11-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布日2026-09-04。死亡月份依「受襲後49天」推算（1999-05-20加49天為1999-07-08），來源未寫確切日期，故以月份精度記錄。依隱私規則，不寫出被家屬指認但未被起訴之鄰居的任何身分資訊；《Hidden Eye》預告稱將公開金泰完指認的人物，本檔同樣不予提及。泰完法的適用起算日，各報導說法不一，本檔僅寫「適用於時效尚未屆滿的案件」。除《Hidden Eye》外，未找到2026年的司法或偵查新進展。"
+}

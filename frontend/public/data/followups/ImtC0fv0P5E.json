@@ -1,0 +1,153 @@
+{
+  "id": "ImtC0fv0P5E",
+  "caseName": "葡萄牙聖孔巴當少女連環失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "前國民共和衛隊（GNR）下士António Costa因殺害三名少女被判25年徒刑，2021年起獲准短期出獄；2026年8月底葡萄牙媒體引述SIC節目報導，他可能於2027年4月獲釋。",
+  "events": [
+    {
+      "date": "2005-05-24",
+      "datePrecision": "day",
+      "title": "17歲少女Isabel Isidoro失蹤",
+      "detail": "Isabel Cristina Isidoro搭上António Costa的車後失蹤。檢方指她在揚言舉報遭強暴後被殺，遺體被運到菲蓋拉達福什拋入海中，數日後被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cabo Costa, o assassino em série de Santa Comba Dão, será libertado em abril de 2027",
+          "publisher": "Diário de Viseu",
+          "url": "https://www.diarioviseu.pt/2026/08/31/cabo-costa-o-assassino-em-serie-de-santa-comba-dao-sera-libertado-em-abril-de-2027/",
+          "publishedAt": "2026-08-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2005-10",
+      "datePrecision": "month",
+      "title": "18歲少女Mariana Lourenço失蹤",
+      "detail": "據檢方說法，Mariana Lourenço拒絕被親吻後遭勒斃，遺體數月後在佩納科瓦的Coiço水壩被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cabo Costa, o assassino em série de Santa Comba Dão, será libertado em abril de 2027",
+          "publisher": "Diário de Viseu",
+          "url": "https://www.diarioviseu.pt/2026/08/31/cabo-costa-o-assassino-em-serie-de-santa-comba-dao-sera-libertado-em-abril-de-2027/",
+          "publishedAt": "2026-08-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2006-05",
+      "datePrecision": "month",
+      "title": "17歲少女Joana Oliveira失蹤",
+      "detail": "Joana Oliveira拒絕Costa的性要求後遭勒斃，遺體被拋入水中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cabo Costa, o assassino em série de Santa Comba Dão, será libertado em abril de 2027",
+          "publisher": "Diário de Viseu",
+          "url": "https://www.diarioviseu.pt/2026/08/31/cabo-costa-o-assassino-em-serie-de-santa-comba-dao-sera-libertado-em-abril-de-2027/",
+          "publishedAt": "2026-08-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2006-06",
+      "datePrecision": "month",
+      "title": "Costa認罪並指認拋屍地點",
+      "detail": "司法警察搜查Costa住處、菲蓋拉達福什的公寓與車輛，在車上發現Joana的血跡，將三宗失蹤案連在一起。Costa於2006年6月承認殺害三人並帶警方找到遺體，之後翻供聲稱清白。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cabo Costa, o assassino em série de Santa Comba Dão, será libertado em abril de 2027",
+          "publisher": "Diário de Viseu",
+          "url": "https://www.diarioviseu.pt/2026/08/31/cabo-costa-o-assassino-em-serie-de-santa-comba-dao-sera-libertado-em-abril-de-2027/",
+          "publishedAt": "2026-08-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "菲蓋拉達福什法院判處25年徒刑",
+      "detail": "菲蓋拉達福什法院以三項殺人（其中兩項為加重殺人）、兩項性脅迫、藏匿與褻瀆屍體及誣告等罪，合併判處葡萄牙法定最高刑期25年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-GNR de Santa Comba Dão condenado",
+          "publisher": "RTP Notícias / Lusa",
+          "url": "https://www.rtp.pt/noticias/pais/ex-gnr-de-santa-comba-dao-condenado_n48242",
+          "publishedAt": "2007",
+          "lang": "pt"
+        },
+        {
+          "title": "Serial killer de Santa Comba Dão tem primeira precária após 15 anos",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/20210531-2232-11-serial-killer-de-santa-comba-dao-tem-primeira-precaria-apos-15-anos",
+          "publishedAt": "2021-06-01",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2021-05-31",
+      "datePrecision": "day",
+      "title": "服刑約15年後首次短期出獄",
+      "detail": "刑罰執行法院准許Costa首次「saída precária」（短期離監），他從埃武拉監獄獲准外出約三天，期間住在當地宗教機構，並被禁止前往妻子仍居住的聖孔巴當；6月3日按時返監。被害人家屬對此表示震驚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Serial killer de Santa Comba Dão tem primeira precária após 15 anos",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/20210531-2232-11-serial-killer-de-santa-comba-dao-tem-primeira-precaria-apos-15-anos",
+          "publishedAt": "2021-06-01",
+          "lang": "pt"
+        },
+        {
+          "title": "Cabo Costa regressa à prisão de Évora após cumprir primeira saída precária",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/20210603-0910-25-cabo-costa-regressa-a-prisao-de-evora-apos-cumprir-primeira-saida-precaria",
+          "publishedAt": "2021-06-03",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "datePrecision": "day",
+      "title": "SIC紀錄節目《Portugal Criminal》以本案作結",
+      "detail": "葡萄牙SIC電視台紀錄影集《Portugal Criminal》的最後一集於8月30日播出，回顧本案的偵查與判決經過。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Portugal Criminal termina com caso do Cabo Costa, o serial killer de Santa Comba Dão",
+          "publisher": "Infocul",
+          "url": "https://infocul.pt/portugal-criminal-termina-com-caso-do-cabo-costa-o-serial-killer-de-santa-comba-dao/",
+          "publishedAt": "2026-08-26",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "datePrecision": "day",
+      "title": "媒體報導Costa可能於2027年4月獲釋",
+      "detail": "《Diário de Viseu》引述SIC報導，指已服刑多年的Costa可能在2027年4月獲釋，未服滿25年刑期。報導未說明是透過假釋或其他機制。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Cabo Costa, o assassino em série de Santa Comba Dão, será libertado em abril de 2027",
+          "publisher": "Diário de Viseu",
+          "url": "https://www.diarioviseu.pt/2026/08/31/cabo-costa-o-assassino-em-serie-de-santa-comba-dao-sera-libertado-em-abril-de-2027/",
+          "publishedAt": "2026-08-31",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布日2026-08-28。判決確切日期維基百科記為2007-07-31，但未能以新聞來源確認，故以年份精度記錄；RTP頁面未標示日期，只見2007年Lusa署名。RTP報導列被害人名為「Mariana Oliveira」，其他報導為Mariana Lourenço，採後者。維基百科稱2020-06-18曾被拒假釋，未找到可開啟的可靠來源，未列入。2027年4月獲釋的說法只來自SIC節目轉述（maria.pt頁面無法開啟），尚屬預期，未見官方確認。CM 2021報導提到假釋須服刑滿20年10個月後才可能。"
+}

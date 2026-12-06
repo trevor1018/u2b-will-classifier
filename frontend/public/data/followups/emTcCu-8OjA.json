@@ -1,0 +1,133 @@
+{
+  "id": "emTcCu-8OjA",
+  "caseName": "三春町肇事逃逸殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被告一審被判死刑，二審改判無期徒刑，2024年5月最高法院駁回檢方上訴，無期徒刑確定；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2020-05-31",
+      "datePrecision": "day",
+      "title": "出獄兩天後駕偷來的卡車撞死兩名清掃志工",
+      "detail": "剛於兩天前從福島刑務所服刑期滿出獄的男子，偷來一輛卡車無照駕駛，在福島縣三春町國道旁以時速約60至70公里撞向正在參加地區清掃志工活動的兩名男女（55歲與52歲），兩人死亡，他未救護即逃逸。約4小時後警方在須賀川市路肩找到卡車並將他逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福島ひき逃げ2人殺害、二審は無期懲役 仙台高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF163810W3A210C2000000/",
+          "publishedAt": "2023-02-16",
+          "lang": "ja"
+        },
+        {
+          "title": "「2人殺害ひき逃げ」男の“死刑回避”は正しかったのか？ 本人が明かす「当てて逃げようと思っただけ」「思ってた以上に結果が悪くなっちゃって」",
+          "publisher": "デイリー新潮",
+          "url": "https://www.dailyshincho.jp/article/2024/07150900/?all=1",
+          "publishedAt": "2024-07-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-30",
+      "datePrecision": "day",
+      "title": "改以殺人罪起訴",
+      "detail": "男子最初以無照過失駕駛致死及肇事逃逸被捕，6月19日又因偷竊卡車再被捕；6月30日檢方認定他有殺意，改以殺人等罪起訴。據報他供稱「想回到監獄」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「刑務所に戻りたい」出所直後に2人ひき逃げ、男性を「殺人」で起訴　有罪なら量刑は？",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_1009/n_11434/",
+          "publishedAt": "2020-07-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-06",
+      "datePrecision": "month",
+      "title": "一審裁判員審判判處死刑",
+      "detail": "福島地方法院郡山支部的裁判員審判依檢方求刑判處死刑，認定殺意明確。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福島ひき逃げ2人殺害、二審は無期懲役 仙台高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF163810W3A210C2000000/",
+          "publishedAt": "2023-02-16",
+          "lang": "ja"
+        },
+        {
+          "title": "「福島2人ひき逃げ殺人事件」",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/haki/fukushima/",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-02-16",
+      "datePrecision": "day",
+      "title": "仙台高院撤銷死刑改判無期徒刑",
+      "detail": "仙台高等法院同樣認定有殺意，但認為犯行出於對出獄後生活的不安與想回監獄的衝動、缺乏計畫，輕視人命的程度未達「顯著」，與過去判死刑的案例不相當，因此撤銷死刑改判無期徒刑。這是東北地區首例裁判員審判的死刑判決在二審被推翻。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福島ひき逃げ2人殺害、二審は無期懲役 仙台高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF163810W3A210C2000000/",
+          "publishedAt": "2023-02-16",
+          "lang": "ja"
+        },
+        {
+          "title": "福島・三春ひき逃げ殺人 二審は無期懲役 仙台高裁、一審裁判員裁判の死刑判決破棄",
+          "publisher": "河北新報",
+          "url": "https://kahoku.news/articles/20230216khn000012.html",
+          "publishedAt": "2023-02-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-27",
+      "datePrecision": "day",
+      "title": "最高法院駁回檢方上訴，無期徒刑確定",
+      "detail": "最高法院第一小法庭駁回求處死刑的檢方上訴，五名法官一致認為難說選擇死刑是不得已，無期徒刑確定。這是裁判員制度實施以來第8件一審死刑經上級審改為無期徒刑並確定的案例。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「福島2人ひき逃げ殺人事件」",
+          "publisher": "CrimeInfo",
+          "url": "https://www.crimeinfo.jp/data/haki/fukushima/",
+          "lang": "ja"
+        },
+        {
+          "title": "「2人殺害ひき逃げ」男の“死刑回避”は正しかったのか？ 本人が明かす「当てて逃げようと思っただけ」「思ってた以上に結果が悪くなっちゃって」",
+          "publisher": "デイリー新潮",
+          "url": "https://www.dailyshincho.jp/article/2024/07150900/?all=1",
+          "publishedAt": "2024-07-15",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-07-15",
+      "datePrecision": "day",
+      "title": "被告受訪稱「只想撞了就跑」",
+      "detail": "被告在看守所接受週刊採訪，稱當時「只是想撞了就逃」、沒有殺意，結果比想像中嚴重得多，並表示後悔。被害人家屬則在供述中表示，無期徒刑正合被告想回監獄的心願，希望判處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「2人殺害ひき逃げ」男の“死刑回避”は正しかったのか？ 本人が明かす「当てて逃げようと思っただけ」「思ってた以上に結果が悪くなっちゃって」",
+          "publisher": "デイリー新潮",
+          "url": "https://www.dailyshincho.jp/article/2024/07150900/?all=1",
+          "publishedAt": "2024-07-15",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布日2026-09-11。一審判決日期有分歧：河北新報網址與報導顯示2021-06-24，CrimeInfo與維基百科記為2021-06-29（河北新報原文已404無法開啟），故以月份精度記錄。最高法院決定日2024-05-27來自CrimeInfo，新潮報導寫「5月下旬」；維基百科稱正式確定日為6月1日。福島電視台、時事通信等報導頁面已失效無法開啟。已以日文搜尋2026年相關新聞，未找到影片發布後的新進展。"
+}

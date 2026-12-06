@@ -1,0 +1,144 @@
+{
+  "id": "WTg7YI_YuiA",
+  "caseName": "澳洲道森殺妻案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Chris Dawson謀殺妻子Lynette罪名已於2025年6月經高等法院拒絕受理上訴而確定，正在新南威爾斯州服24年刑期；Lynette遺體至今未尋獲。2026年6月有報導指他申請移監昆士蘭，遭Lynette家屬反對，當局尚未決定。",
+  "events": [
+    {
+      "date": "1982-01",
+      "datePrecision": "month",
+      "title": "Lynette Dawson失蹤",
+      "detail": "Lynette Dawson於1982年1月失蹤，遺體至今從未尋獲。丈夫Chris Dawson一直聲稱她是離家出走、加入宗教團體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chris Dawson sentenced to 24 years in prison for murdering his wife Lynette",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/479973/chris-dawson-sentenced-to-24-years-in-prison-for-murdering-his-wife-lynette",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        },
+        {
+          "title": "Chris Dawson moved to a new jail amid ongoing threats",
+          "publisher": "Starts at 60",
+          "url": "https://startsat60.com/media/news/crime/chris-dawson-moved-to-a-new-jail-amid-ongoing-threats",
+          "publishedAt": "2022-10-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-12",
+      "datePrecision": "month",
+      "title": "Podcast重燃關注後Chris Dawson被捕",
+      "detail": "記者Hedley Thomas主持的Podcast《The Teacher's Pet》於2018年讓本案重獲關注，數月後的2018年12月，Chris Dawson被捕並遭起訴謀殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ex-teacher Chris Dawson jailed for wife's murder on evidence unearthed by \"The Teacher's Pet\" podcast",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/chris-dawson-sentence-murder-babysitter-affair-teachers-pet-true-crime-podcast/",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08",
+      "datePrecision": "month",
+      "title": "法官獨任審判認定謀殺罪成立",
+      "detail": "新南威爾斯州最高法院法官Ian Harrison在無陪審團的審判中，認定Chris Dawson謀殺妻子Lynette罪名成立。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dawson's final murder appeal rejected by High Court",
+          "publisher": "Sunshine Coast News (AAP)",
+          "url": "https://crime.sunshinecoastnews.com.au/newsdesk/stories/dawsons-final-murder-appeal-rejected-by-high-court",
+          "publishedAt": "2025-06-13",
+          "lang": "en"
+        },
+        {
+          "title": "Chris Dawson sentenced to 24 years in prison for murdering his wife Lynette",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/479973/chris-dawson-sentenced-to-24-years-in-prison-for-murdering-his-wife-lynette",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-02",
+      "datePrecision": "day",
+      "title": "判處最高24年徒刑",
+      "detail": "Chris Dawson被判處最高24年徒刑、不得假釋期18年；法官將遺體未尋獲列為加重因素，並指他很可能死於獄中。他仍堅稱清白。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chris Dawson sentenced to 24 years in prison for murdering his wife Lynette",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/479973/chris-dawson-sentenced-to-24-years-in-prison-for-murdering-his-wife-lynette",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        },
+        {
+          "title": "Ex-teacher Chris Dawson jailed for wife's murder on evidence unearthed by \"The Teacher's Pet\" podcast",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/chris-dawson-sentence-murder-babysitter-affair-teachers-pet-true-crime-podcast/",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-13",
+      "datePrecision": "day",
+      "title": "新州刑事上訴法院駁回謀殺定罪上訴",
+      "detail": "新南威爾斯州刑事上訴法院駁回Dawson對謀殺定罪的上訴，其律師主張有罪判決不合理未獲採納。他另因任教時與未成年女學生發生性關係的歷史罪名被定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chris Dawson to remain in jail for wife's murder after failed appeal",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/chris-dawson-to-remain-in-jail-for-wifes-murder-after-failed-appeal/2jn5jry5t",
+          "publishedAt": "2024-06-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-06",
+      "datePrecision": "month",
+      "title": "高等法院拒絕受理最後上訴",
+      "detail": "澳洲高等法院拒絕延長上訴期限，認為沒有理由懷疑刑事上訴法院的判決，Dawson的謀殺定罪就此確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dawson's final murder appeal rejected by High Court",
+          "publisher": "Sunshine Coast News (AAP)",
+          "url": "https://crime.sunshinecoastnews.com.au/newsdesk/stories/dawsons-final-murder-appeal-rejected-by-high-court",
+          "publishedAt": "2025-06-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "報導指Dawson申請移監昆士蘭，家屬反對",
+      "detail": "據2026年6月報導，77歲、被指患有失智症的Dawson申請移監至昆士蘭以接近仍有聯繫的親屬，矯正部門尚未作出決定；Lynette的姊妹與兄長等家屬表示他不應獲得優待，應留在犯案的新南威爾斯州服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'He shouldn't be rewarded' - Teacher's Pet killer Chris Dawson may finally confess in a shock prison move",
+          "publisher": "Woman's Day / Now to Love",
+          "url": "https://www.nowtolove.com.au/news/local-news/chris-dawson-transfer/",
+          "publishedAt": "2026-06-07",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2026-05-08。移監申請僅找到Woman's Day（Are Media）一篇報導（文中引用The Australian對Lynette姊妹Pat Jenkins的訪問），The Australian原文未能開啟；未見移監結果的後續報導。假釋最早日期來源不一：RNZ（2022）稱2040年8月，SBS（2024）稱2041年8月，AAP（2025）稱不得假釋期因性侵定罪延長一年、2040年屆滿。高等法院裁定為2025年6月某週四（推測6月12日），故採月精度。2025年6月刑事上訴法院亦駁回其性侵罪上訴（The New Daily頁面403無法開啟，未列為事件）。謀殺定罪日一般記為2022-08-30，但已開啟來源只確認到月份。"
+}

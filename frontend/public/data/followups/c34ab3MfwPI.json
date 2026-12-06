@@ -1,0 +1,86 @@
+{
+  "id": "c34ab3MfwPI",
+  "caseName": "香港八鄉弒父傷母案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主謀霍立賢經陪審團一致裁定謀殺罪成，判處終身監禁，上訴至終審法院全被駁回；同案陳明天認罪。2026年7月影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2013-03-16",
+      "datePrecision": "day",
+      "title": "18歲兒子夥友人持刀襲擊熟睡父母",
+      "detail": "2013年3月16日凌晨約3時，元朗八鄉橫台山（粉錦公路）一間村屋內，18歲的霍立賢與19歲舊同學陳明天持刀襲擊熟睡中的父母，50歲的父親（退休華籍英兵）身中近百刀死亡，40歲母親身中多刀生還。鄰居聽到打鬥聲報警，警員趕到時霍佯裝求救，訛稱見到兩個黑影斬殺父母，但重傷的母親當場指證兒子及其同夥，兩人隨即被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "八鄉弒父傷母案│18歲逆子偕友殺害父母 自以為「天選」之人",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567530/%E5%85%AB%E9%84%89%E5%BC%92%E7%88%B6%E5%82%B7%E6%AF%8D%E6%A1%8818%E6%AD%B2%E9%80%86%E5%AD%90%E5%81%95%E5%8F%8B%E6%AE%BA%E5%AE%B3%E7%88%B6%E6%AF%8D-%E8%87%AA%E4%BB%A5%E7%82%BA%E5%A4%A9%E9%81%B8%E4%B9%8B%E4%BA%BA",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "香港重案解密｜八鄉村屋百刀弒父傷母案解密 18歲子操控友人弒父 母重傷指證親兒",
+          "publisher": "巴士的報",
+          "url": "https://www.bastillepost.com/hongkong/article/15992957-%e9%a6%99%e6%b8%af%e9%87%8d%e6%a1%88%e8%a7%a3%e5%af%86%ef%bd%9c%e5%85%ab%e9%84%89%e6%9d%91%e5%b1%8b%e7%99%be%e5%88%80%e5%bc%92%e7%88%b6%e5%82%b7%e6%af%8d%e6%a1%88%e8%a7%a3%e5%af%86-18%e6%ad%b2",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-11"
+        }
+      ]
+    },
+    {
+      "date": "2014-08",
+      "datePrecision": "month",
+      "title": "高院開審：同夥認罪，主謀以人格分裂抗辯失敗",
+      "detail": "案件於2014年8月在高等法院開審。陳明天認罪且未上訴；霍立賢不認罪，以短暫精神失常、人格分裂抗辯，但控方精神科醫生指他計劃多時、並無人格分裂。陪審團一致裁定霍謀殺罪成，判處終身監禁；他其後一直上訴至終審法院，全部被駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "八鄉弒父傷母案│18歲逆子偕友殺害父母 自以為「天選」之人",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567530/%E5%85%AB%E9%84%89%E5%BC%92%E7%88%B6%E5%82%B7%E6%AF%8D%E6%A1%8818%E6%AD%B2%E9%80%86%E5%AD%90%E5%81%95%E5%8F%8B%E6%AE%BA%E5%AE%B3%E7%88%B6%E6%AF%8D-%E8%87%AA%E4%BB%A5%E7%82%BA%E5%A4%A9%E9%81%B8%E4%B9%8B%E4%BA%BA",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "香港重案解密｜八鄉村屋百刀弒父傷母案解密 18歲子操控友人弒父 母重傷指證親兒",
+          "publisher": "巴士的報",
+          "url": "https://www.bastillepost.com/hongkong/article/15992957-%e9%a6%99%e6%b8%af%e9%87%8d%e6%a1%88%e8%a7%a3%e5%af%86%ef%bd%9c%e5%85%ab%e9%84%89%e6%9d%91%e5%b1%8b%e7%99%be%e5%88%80%e5%bc%92%e7%88%b6%e5%82%b7%e6%af%8d%e6%a1%88%e8%a7%a3%e5%af%86-18%e6%ad%b2",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "datePrecision": "month",
+      "title": "警務處《香港重案解密》公開偵查過程",
+      "detail": "香港警務處於2026年5月出版《香港重案解密》，由當年元朗警區重案組探員講述本案偵查及母親出庭指證兒子的經過，《星島頭條》、巴士的報同月據此重新報道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "香港重案解密",
+          "publisher": "香港警務處",
+          "url": "https://www.police.gov.hk/offbeat_ebook/1303_hkmc/HKCASE/index.html",
+          "lang": "zh-HK"
+        },
+        {
+          "title": "八鄉弒父傷母案│18歲逆子偕友殺害父母 自以為「天選」之人",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3567530/%E5%85%AB%E9%84%89%E5%BC%92%E7%88%B6%E5%82%B7%E6%AF%8D%E6%A1%8818%E6%AD%B2%E9%80%86%E5%AD%90%E5%81%95%E5%8F%8B%E6%AE%BA%E5%AE%B3%E7%88%B6%E6%AF%8D-%E8%87%AA%E4%BB%A5%E7%82%BA%E5%A4%A9%E9%81%B8%E4%B9%8B%E4%BA%BA",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "香港重案解密｜八鄉村屋百刀弒父傷母案解密 18歲子操控友人弒父 母重傷指證親兒",
+          "publisher": "巴士的報",
+          "url": "https://www.bastillepost.com/hongkong/article/15992957-%e9%a6%99%e6%b8%af%e9%87%8d%e6%a1%88%e8%a7%a3%e5%af%86%ef%bd%9c%e5%85%ab%e9%84%89%e6%9d%91%e5%b1%8b%e7%99%be%e5%88%80%e5%bc%92%e7%88%b6%e5%82%b7%e6%af%8d%e6%a1%88%e8%a7%a3%e5%af%86-18%e6%ad%b2",
+          "lang": "zh-HK",
+          "publishedAt": "2026-05-11"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題的「自編劫匪案」對應星島報道中霍立賢向警員訛稱「見到兩個黑影斬殺父母」；巴士的報則未提及此細節。裁決、判刑及各級上訴的確切日期均未找到可開啟的來源（SCMP 2013、2014年報道回應403），所以只寫到2014年8月開審，並在同一事件中說明最終裁決；陳明天的刑期未見於已開啟來源。地點有寫橫台山，也有寫粉錦公路，均屬八鄉。警務處電子書頁面只確認2026年5月出版，案情細節以星島、巴士的報為準。2026-07-30影片發布後未找到新報導。"
+}

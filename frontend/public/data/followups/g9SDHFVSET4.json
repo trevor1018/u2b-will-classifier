@@ -1,0 +1,127 @@
+{
+  "id": "g9SDHFVSET4",
+  "caseName": "危秋潔失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "危秋潔遺體已於2017年8月在釧路市桂戀海岸被發現並經DNA確認，警方解剖認定溺死；但究竟是自殺、意外或他殺，當時報導仍有疑點，之後未見官方進一步結論或影片發布後的新報導。",
+  "events": [
+    {
+      "date": "2017-07-18",
+      "datePrecision": "day",
+      "title": "福建女教師獨自赴北海道旅行",
+      "detail": "福建27歲小學教師危秋潔7月18日獨自抵達函館，20日入住札幌一家民宿，原定25日回國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese police confirm body of missing Chinese teacher found",
+          "publisher": "China Daily",
+          "url": "https://global.chinadaily.com.cn/a/201708/30/WS59bb6fefa310d4d9ab7e7b80.html",
+          "publishedAt": "2017-08-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-23",
+      "datePrecision": "day",
+      "title": "在阿寒湖溫泉退房後失去行蹤",
+      "detail": "她7月22日離開札幌住處後與家人失聯，前往阿寒湖；23日早上7時半從阿寒湖溫泉旅館退房，約上午10時在當地知名麵包店附近被目擊後下落不明。北海道警方隨後擴大至全道搜尋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "閩26歲女教師獨遊日本失聯9天 日警稱最後現身地為阿寒湖麵包店",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/中國/108796/閩26歲女教師獨遊日本失聯9天-日警稱最後現身地為阿寒湖麵包店",
+          "lang": "zh-HK"
+        },
+        {
+          "title": "Japanese police confirm body of missing Chinese teacher found",
+          "publisher": "China Daily",
+          "url": "https://global.chinadaily.com.cn/a/201708/30/WS59bb6fefa310d4d9ab7e7b80.html",
+          "publishedAt": "2017-08-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-07-31",
+      "datePrecision": "day",
+      "title": "阿寒湖北側林道出現疑似目擊",
+      "detail": "一對富山縣夫婦稱7月31日下午約1時半在阿寒湖北側林道看見一名疑似危秋潔的白衣女子，警方8月1日起派出18名警員及2隻搜救犬在林道一帶搜索，未有發現。中國駐札幌總領事亦前往阿寒湖並要求日方加強搜尋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福建女教師危秋潔遊日失蹤11日　目擊者稱曾現身阿寒湖北側林道",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/中國/109196/福建女教師危秋潔遊日失蹤11日-目擊者稱曾現身阿寒湖北側林道",
+          "publishedAt": "2017-08-02",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2017-08-27",
+      "datePrecision": "day",
+      "title": "釧路市桂戀海岸發現女性遺體",
+      "detail": "當地漁民在釧路市桂戀海岸發現一具部分已白骨化的女性遺體。札幌住處行李中留有一封向家人道別的手寫信，日本媒體據此推測輕生，但也有人質疑她失蹤前還買麵包、遺體無明顯外傷等疑點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "危秋洁家人抵达日本：父亲没敢看女儿遗体，期待真相大白",
+          "publisher": "澎湃新聞",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1781045",
+          "publishedAt": "2017-09-01",
+          "lang": "zh"
+        },
+        {
+          "title": "Japanese police confirm body of missing Chinese teacher found",
+          "publisher": "China Daily",
+          "url": "https://global.chinadaily.com.cn/a/201708/30/WS59bb6fefa310d4d9ab7e7b80.html",
+          "publishedAt": "2017-08-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-08-30",
+      "datePrecision": "day",
+      "title": "DNA鑑定確認遺體為危秋潔，死因溺死",
+      "detail": "中國駐札幌總領事館宣布DNA鑑定確認遺體為危秋潔；當地警方表示解剖結果為溺死，但是否為自殺仍未釐清。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese police confirm body of missing Chinese teacher found",
+          "publisher": "China Daily",
+          "url": "https://global.chinadaily.com.cn/a/201708/30/WS59bb6fefa310d4d9ab7e7b80.html",
+          "publishedAt": "2017-08-30",
+          "lang": "en"
+        },
+        {
+          "title": "危秋洁家人抵达日本：父亲没敢看女儿遗体，期待真相大白",
+          "publisher": "澎湃新聞",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1781045",
+          "publishedAt": "2017-09-01",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2017-09-01",
+      "datePrecision": "day",
+      "title": "家屬赴釧路認屍後火化",
+      "detail": "家屬8月31日抵達釧路警察署認屍，遺體9月1日在釧路火化，家屬9月2日返國；中國總領事要求日方持續協助處理本案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "中国女教师危秋洁遗体在北海道火化，中领馆协助家属善后",
+          "publisher": "澎湃新聞（中新社）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_1783978",
+          "publishedAt": "2017-09-04",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片標題稱「失蹤」、狀態列為cold，但2017年8月已尋獲遺體並確認身分，死因溺死，自殺或他殺未有官方公開結論。年齡報導不一（26或27歲）。以中、日文搜尋2025-2026年新進展，只找到B站等娛樂解說影片，未見可靠新聞或官方通報。香港01第一篇（108796）頁面未顯示發布日期，故未填publishedAt（內容為失聯9天時，約2017年7月31日）。"
+}

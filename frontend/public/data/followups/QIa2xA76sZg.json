@@ -1,0 +1,96 @@
+{
+  "id": "QIa2xA76sZg",
+  "caseName": "法國奧爾沃特一家四口失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Troadec一家四口遇害案已於2021年判決確定：Hubert Caouissin被判30年徒刑並服刑中，雙方均未就刑事判決上訴。",
+  "events": [
+    {
+      "date": "2017-02-16",
+      "datePrecision": "day",
+      "title": "Troadec一家四口在奧爾沃特住家失聯",
+      "detail": "Pascal Troadec、妻子Brigitte與兩名子女Sébastien、Charlotte於2017年2月16日後再無音訊。2月23日Brigitte的姊妹報案，警方隨後在其奧爾沃特住處發現血跡，2月27日以殺人、綁架等罪名立案偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Troadec à Nantes : ouverture du procès d'Hubert Caouissin et Lydie Troadec ce mardi 22 juin, le rappel des faits",
+          "publisher": "France 3 Pays de la Loire",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/affaire-troadec-a-nantes-ouverture-du-proces-d-hubert-caouissin-et-lydie-troadec-ce-mardi-22-juin-le-rappel-des-faits-2144659.html",
+          "publishedAt": "2021-06-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2017-03-05",
+      "datePrecision": "day",
+      "title": "姊夫Hubert Caouissin被捕並認罪",
+      "detail": "Pascal的姊夫Hubert Caouissin與伴侶Lydie Troadec在布雷斯特再度被拘留，現場與車內驗出Caouissin的DNA。他承認在2月16日至17日夜間以鐵撬殺害四人並分屍棄置，次日遭起訴羈押，Lydie Troadec亦被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Troadec à Nantes : ouverture du procès d'Hubert Caouissin et Lydie Troadec ce mardi 22 juin, le rappel des faits",
+          "publisher": "France 3 Pays de la Loire",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/affaire-troadec-a-nantes-ouverture-du-proces-d-hubert-caouissin-et-lydie-troadec-ce-mardi-22-juin-le-rappel-des-faits-2144659.html",
+          "publishedAt": "2021-06-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2017-03-08",
+      "datePrecision": "day",
+      "title": "在Caouissin農場尋獲遺骸",
+      "detail": "調查人員在Caouissin位於菲尼斯泰爾省Pont-de-Buis-lès-Quimerch的住處找到首批遺骸及死者財物，3月21日DNA鑑定確認屬於一家四口。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Troadec à Nantes : ouverture du procès d'Hubert Caouissin et Lydie Troadec ce mardi 22 juin, le rappel des faits",
+          "publisher": "France 3 Pays de la Loire",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/affaire-troadec-a-nantes-ouverture-du-proces-d-hubert-caouissin-et-lydie-troadec-ce-mardi-22-juin-le-rappel-des-faits-2144659.html",
+          "publishedAt": "2021-06-21",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-07",
+      "datePrecision": "day",
+      "title": "重罪法院判Caouissin 30年徒刑",
+      "detail": "大西洋盧瓦爾省重罪法院認定Caouissin犯下四起殺人罪，因採納其辨識能力減損而未判處檢方求處的無期徒刑，改判30年；Lydie Troadec因變造犯罪現場、藏匿屍體被判3年（其中1年緩刑）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "French man sentenced for murdering family members in hunt for gold",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2021/07/08/french-man-sentenced-for-murdering-family-members-in-hunt-for-gold",
+          "publishedAt": "2021-07-08",
+          "lang": "en"
+        },
+        {
+          "title": "Affaire Troadec",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-d-une-famille-a-orvault/",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-08",
+      "datePrecision": "day",
+      "title": "Caouissin不就刑事判決上訴",
+      "detail": "franceinfo報導Caouissin不對30年徒刑的判決提出上訴，刑事部分因此確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Affaire Troadec",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-d-une-famille-a-orvault/",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布後的進展：搜尋結果顯示Le Télégramme於2026-05-03披露、Ouest-France證實，Caouissin在Pont-de-Buis的農場主屋遭火災焚毀並已立案調查（另有非可靠來源稱火災發生於2026年1月10-11日夜間，早於影片）。Ouest-France兩篇報導以WebFetch開啟均回傳403，Le Télégramme不允許抓取，故未能開啟可靠來源，未列為事件；因此noFollowupFound設為false但無afterVideo事件，待可開啟來源後補上。Faites entrer l'accusé有一集「Obsession sur les Troadec」，但播出日期無法以可靠來源確認。Wikipedia稱Caouissin僅就45萬歐元民事賠償上訴，結果未查到。franceinfo專題頁所引用者為頁面上的標題清單（2021年7月7-8日）。"
+}

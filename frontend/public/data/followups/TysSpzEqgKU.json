@@ -1,0 +1,89 @@
+{
+  "id": "TysSpzEqgKU",
+  "caseName": "新潟小學生大桃珠生被害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手小林遼於2023年12月經最高法院駁回上訴，無期徒刑定讞；影片發布後未見本案新的可靠進展報導。",
+  "events": [
+    {
+      "date": "2018-05-07",
+      "datePrecision": "day",
+      "title": "小二女童放學途中遇害",
+      "detail": "2018年5月7日，新潟市西區小針小學二年級的大桃珠生（7歲）在放學回家途中遭擄走勒斃，遺體被棄置於住家附近的JR越後線鐵軌上。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "新潟小２女児殺害 小林容疑者殺害認める ２人に面識なし",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2018/05/16/0011259823.shtml",
+          "publishedAt": "2018-05-16",
+          "lang": "ja"
+        },
+        {
+          "title": "新潟の小2女児殺害、男の無期確定へ 最高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE21AH20R21C23A2000000/",
+          "publishedAt": "2023-12-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-05-14",
+      "datePrecision": "day",
+      "title": "鄰近男子小林遼被捕",
+      "detail": "5月14日晚間，警方以棄屍、毀損屍體罪嫌逮捕住在附近的23歲上班族小林遼，他承認殺害女童，兩人並不相識。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "新潟小２女児殺害 小林容疑者殺害認める ２人に面識なし",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2018/05/16/0011259823.shtml",
+          "publishedAt": "2018-05-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-04",
+      "datePrecision": "day",
+      "title": "新潟地方法院判處無期徒刑",
+      "detail": "新潟地方法院裁判員審判認定小林遼有殺意，但以犯行缺乏計畫性為由，未採納檢方求處的死刑，判處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「児童ポルノが引き金に」「今でも“子”という字を見るとギクッとする」有罪判決を受けた当事者と考える、小児性愛障害と性犯罪予防",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/7033553",
+          "publishedAt": "2019-12-18",
+          "lang": "ja"
+        },
+        {
+          "title": "新潟の小2女児殺害、男の無期確定へ 最高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE21AH20R21C23A2000000/",
+          "publishedAt": "2023-12-21",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-12-20",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，無期徒刑定讞",
+      "detail": "東京高等法院此前駁回檢辯雙方上訴、維持無期徒刑；東京高檢未再上訴，僅被告方上訴。最高法院第一小法庭於2023年12月20日裁定駁回，無期徒刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "新潟の小2女児殺害、男の無期確定へ 最高裁",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE21AH20R21C23A2000000/",
+          "publishedAt": "2023-12-21",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "cases.json 中本案類型為 missing、狀態為 cold，但實際上兇手已判刑定讞（影片以女童失蹤開場）。東京高裁二審判決（搜尋結果指為2022年3月17日）的BSN、NST原文頁面均已失效（404/轉址），故未單列事件，僅依日經報導併入最高法院事件。ABEMA TIMES 文章僅寫「4日」，由發布日2019-12-18推定為2019年12月4日。以日文搜尋2025-2026年報導（含事件8週年），未找到影片發布（2026-04-10）後的新進展。"
+}

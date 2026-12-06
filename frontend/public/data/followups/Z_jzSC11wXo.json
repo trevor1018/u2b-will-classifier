@@ -1,0 +1,43 @@
+{
+  "id": "Z_jzSC11wXo",
+  "caseName": "瑪嘉莉案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "瑪嘉莉·帕爾（Magalie Part）命案至今未破，2019年由法國懸案專責單位重啟調查，兇手仍未查明；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2001-03-28",
+      "datePrecision": "day",
+      "title": "19歲新婚妻子遺體在上薩瓦省沃爾邦被發現",
+      "detail": "住在安省（Ain）奧爾內（Ornex）、在百貨公司當店員的19歲瑪嘉莉·帕爾，遺體被散步民眾在約30公里外上薩瓦省沃爾邦（Vulbens）的樹林中發現，遺體部分遭焚燒，驗屍發現約十處骨折。當年警方訊問多名證人，但所有線索都沒有結果。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Cold Case\" dans l'Ain : 18 ans après la mort de Magalie Part, l'enquête est relancée",
+          "publisher": "France 3 Auvergne-Rhône-Alpes",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ain/bourg-bresse/cold-case-ain-18-ans-apres-mort-magalie-part-enquete-est-relancee-1671827.html",
+          "publishedAt": "2019-05-19",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2019-05",
+      "datePrecision": "month",
+      "title": "案發18年後懸案專責單位重啟調查",
+      "detail": "本案重新開啟調查，由專辦懸案的中央打擊侵害人身暴力辦公室（OCRVP）與尚貝里（Chambéry）刑事調查科共同負責，但兇手仍未查明。被害人父親向France 3表示會「追查兇手直到我死」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Cold Case\" dans l'Ain : 18 ans après la mort de Magalie Part, l'enquête est relancée",
+          "publisher": "France 3 Auvergne-Rhône-Alpes",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ain/bourg-bresse/cold-case-ain-18-ans-apres-mort-magalie-part-enquete-est-relancee-1671827.html",
+          "publishedAt": "2019-05-19",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片中的「瑪嘉莉」即 Magalie Part（娘家姓 Bertrand）。可靠來源只找到 France 3（2019-05-19刊出，2020-06-11更新）；英文維基「List of major crimes in France」只作為指引，寫她2001-03-26遭擄走、截至2025年仍未破案。遺體發現日：France 3 寫2001-03-28，thetvdb 的 Karl Zéro 節目簡介寫3月27日（非可靠來源，未引用）。France 3 另提到當年曾有親屬被訊問後獲釋，無人被起訴；依隱私規則不寫入任何欄位。重啟調查的確切日期報導未寫明，以報導月份記錄。未找到國家懸案中心（Nanterre PCSNE）接手的報導。以法文搜尋影片發布（2026-06-04）後的新聞，無結果。"
+}

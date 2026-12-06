@@ -1,0 +1,149 @@
+{
+  "id": "fyMeNvvh4xw",
+  "caseName": "金嬉老事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "金嬉老（韓國名權禧老）於1975年無期徒刑定讞，1999年假釋並返回韓國，2010年3月26日在釜山病逝；本案早已終結，影片發布後未見新的可靠進展。",
+  "events": [
+    {
+      "date": "1968-02-20",
+      "datePrecision": "day",
+      "title": "清水市槍殺兩名黑道成員",
+      "detail": "1968年2月20日晚間，39歲的在日朝鮮人第二代金嬉老因金錢糾紛，在靜岡縣清水市（今靜岡市）一家俱樂部以步槍射殺兩名暴力團成員，據報對方曾以歧視朝鮮人的言語辱罵他。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ご存知ですか？　2月20日は金嬉老事件が起こった日です",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/6272",
+          "publishedAt": "2018-02-20",
+          "lang": "ja"
+        },
+        {
+          "title": "막내린 ‘김의 전쟁’… 차별없는 하늘나라로",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2010/03/27/20100327025025",
+          "publishedAt": "2010-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1968-02-21",
+      "datePrecision": "day",
+      "title": "寸又峽溫泉旅館挾持人質、展開88小時對峙",
+      "detail": "金嬉老驅車逃往大井川上游的寸又峽，攜步槍、子彈與炸藥佔據旅館「ふじみ屋」，挾持老闆與住客。他主動致電清水警署告知所在，並透過媒體記者會與電視節目控訴所受的民族歧視，要求曾發表歧視言論的刑警道歉。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ご存知ですか？　2月20日は金嬉老事件が起こった日です",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/6272",
+          "publishedAt": "2018-02-20",
+          "lang": "ja"
+        },
+        {
+          "title": "「夫に殺される」不倫相手の夫宅を放火して韓国でも逮捕⋯【金嬉老事件】「差別と戦った男」の転落人生（昭和43年の事件）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/87244",
+          "publishedAt": "2026-03-26",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1968-02-24",
+      "datePrecision": "day",
+      "title": "釋放人質時遭混入記者群的刑警逮捕",
+      "detail": "2月24日，金嬉老走出旅館準備釋放其餘住客時，被混在記者群中的刑警制伏逮捕，對峙歷時約88小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ご存知ですか？　2月20日は金嬉老事件が起こった日です",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/6272",
+          "publishedAt": "2018-02-20",
+          "lang": "ja"
+        },
+        {
+          "title": "권희로의 고달팠던 삶…끝나지 않은 '김의 전쟁'",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/20100326100623A/",
+          "publishedAt": "2010-03-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1975",
+      "datePrecision": "year",
+      "title": "最高法院駁回上訴，無期徒刑定讞",
+      "detail": "金嬉老被以殺人、監禁及違反爆炸物取締罰則等罪起訴，一、二審均判處無期徒刑，1975年最高法院駁回上訴後定讞，其後移送熊本監獄服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ご存知ですか？　2月20日は金嬉老事件が起こった日です",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/6272",
+          "publishedAt": "2018-02-20",
+          "lang": "ja"
+        },
+        {
+          "title": "권희로의 고달팠던 삶…끝나지 않은 '김의 전쟁'",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/20100326100623A/",
+          "publishedAt": "2010-03-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "1999-09",
+      "datePrecision": "month",
+      "title": "服刑逾31年後假釋，返回韓國定居釜山",
+      "detail": "在佛教僧侶朴三中等人推動的釋放運動下，金嬉老於1999年獲假釋，條件是不得再入境日本，同年9月返回韓國並定居釜山。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "김희로씨 31년 옥살이 마감…새달 조국서 새 인생",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/1999/08/26/19990826023002",
+          "publishedAt": "1999-08-26",
+          "lang": "ko"
+        },
+        {
+          "title": "막내린 ‘김의 전쟁’… 차별없는 하늘나라로",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2010/03/27/20100327025025",
+          "publishedAt": "2010-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2010-03-26",
+      "datePrecision": "day",
+      "title": "金嬉老於釜山病逝",
+      "detail": "2010年3月26日清晨，因前列腺癌住院的金嬉老（權禧老）在釜山東萊區的醫院辭世。其生平曾被改編為1992年韓國電影《金的戰爭》。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "막내린 ‘김의 전쟁’… 차별없는 하늘나라로",
+          "publisher": "서울신문",
+          "url": "https://m.seoul.co.kr/news/2010/03/27/20100327025025",
+          "publishedAt": "2010-03-27",
+          "lang": "ko"
+        },
+        {
+          "title": "권희로의 고달팠던 삶…끝나지 않은 '김의 전쟁'",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/20100326100623A/",
+          "publishedAt": "2010-03-26",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "cases.json 將本案標為1972年、長野縣，但事件實際發生於1968年靜岡縣（清水市、寸又峽溫泉）；1972年應為靜岡地裁一審判決年份，惟未找到可開啟的可靠來源確認一審判決日期，故未單列。享年報導有81歲（文春）與82歲（京鄉新聞）之別；服刑年數各報導寫31年6個月或31年8個月。文春オンライン於2026-03-23、03-26（與影片同日，非嚴格晚於影片）刊出書摘回顧本案，未計為後續事件；其中涉及其回韓後私生活與他人的內容未採用。以日文、韓文搜尋2026年報導，未找到影片發布後的新進展。"
+}

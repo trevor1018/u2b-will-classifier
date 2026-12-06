@@ -1,0 +1,157 @@
+{
+  "id": "xlVODcgTk_g",
+  "caseName": "朱比拉謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "賽德里克・朱比拉（Cédric Jubillar）一審被判30年後上訴，2026年7月認罪並帶警方尋獲妻子遺骸；上訴審已延期，預定2027年4月30日至5月14日在上加龍省重罪法院開庭。",
+  "events": [
+    {
+      "date": "2020-12-16",
+      "datePrecision": "day",
+      "title": "護理師戴爾菲娜深夜自家中失蹤",
+      "detail": "33歲護理師戴爾菲娜・朱比拉（娘家姓 Aussaguel）於2020年12月15日深夜至16日凌晨在塔恩省卡尼亞勒米納（Cagnac-les-Mines）家中失蹤，丈夫賽德里克於16日清晨報案。此後多年遺體一直未被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Le verdict est tombé pour Cédric Jubillar : il est reconnu coupable du meurtre de son épouse Delphine et condamné à 30 ans de réclusion criminelle",
+          "publisher": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/actualites/societe/2025/10/17/le-verdict-est-tombe-pour-cedric-jubilar-il-est-condamne-a-30-ans-de-reclusion-LMTFVAD6AZA33G76NMQ25GYWE4/",
+          "lang": "fr",
+          "publishedAt": "2025-10-17"
+        },
+        {
+          "title": "Cédric Jubillar avoue avoir étranglé sa femme et livre sa version des faits",
+          "publisher": "Paris Match Belgique（AFP）",
+          "url": "https://www.parismatch.be/actualites/monde/2026/07/22/cedric-jubillar-avoue-avoir-etrangle-sa-femme-et-livre-sa-version-des-faits-LXYCQ2H3E5BVHGMQ3X5U4JRRVU/",
+          "lang": "fr",
+          "publishedAt": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-17",
+      "datePrecision": "day",
+      "title": "塔恩省重罪法院以謀殺罪判處30年",
+      "detail": "經約四週審理（9月22日至10月17日），位於阿爾比的塔恩省重罪法院於2025年10月17日裁定賽德里克謀殺妻子罪成，判處30年徒刑。他自2021年起被羈押，宣判前仍堅稱「完全沒有對戴爾菲娜做任何事」，其後提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Le verdict est tombé pour Cédric Jubillar : il est reconnu coupable du meurtre de son épouse Delphine et condamné à 30 ans de réclusion criminelle",
+          "publisher": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/actualites/societe/2025/10/17/le-verdict-est-tombe-pour-cedric-jubilar-il-est-condamne-a-30-ans-de-reclusion-LMTFVAD6AZA33G76NMQ25GYWE4/",
+          "lang": "fr",
+          "publishedAt": "2025-10-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-06",
+      "datePrecision": "day",
+      "title": "朱比拉致函律師承認殺妻",
+      "detail": "2026年7月6日，朱比拉在寫給律師的信中承認殺害妻子，結束五年多的否認，並表示願意說出遺體所在位置。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cédric Jubillar passe aux aveux et admet le meurtre de son épouse Delphine en 2020",
+          "publisher": "Euronews",
+          "url": "https://fr.euronews.com/2026/07/06/cedric-jubillar-passe-aux-aveux-et-admet-le-meurtre-de-son-epouse-delphine-en-2020",
+          "lang": "fr",
+          "publishedAt": "2026-07-06"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "datePrecision": "day",
+      "title": "供述勒斃經過，帶警方尋獲遺骸",
+      "detail": "7月15日他向法官供稱於爭吵中勒死妻子，並將遺體埋在一處工地土堆；7月16日依其指示在距住家約10公里的馬約克（Mailhoc）一處田野挖出骸骨。其後經法國憲兵刑事研究所（IRCGN）DNA比對，土魯斯檢察總長證實骸骨屬於戴爾菲娜。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cédric Jubillar avoue avoir étranglé sa femme et livre sa version des faits",
+          "publisher": "Paris Match Belgique（AFP）",
+          "url": "https://www.parismatch.be/actualites/monde/2026/07/22/cedric-jubillar-avoue-avoir-etrangle-sa-femme-et-livre-sa-version-des-faits-LXYCQ2H3E5BVHGMQ3X5U4JRRVU/",
+          "lang": "fr",
+          "publishedAt": "2026-07-22"
+        },
+        {
+          "title": "Pourquoi les données géographiques du téléphone de Cédric Jubillar relancent la piste d'une possible préméditation du meurtre de son épouse",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-delphine-jubillar/pourquoi-les-donnees-geographiques-du-telephone-de-cedric-jubillar-relancent-la-piste-d-une-possible-premeditation-du-meurtre-de-son-epouse_8116580.html",
+          "lang": "fr",
+          "publishedAt": "2026-07-26"
+        },
+        {
+          "title": "Les ossements retrouvés dans le Tarn sont bien ceux de Delphine Jubillar",
+          "publisher": "Brut（AFP）",
+          "url": "https://www.brut.media/fr/articles/france/justice-faits-divers/les-ossements-retrouves-dans-le-tarn-sont-bien-ceux-de-delphine-jubillar",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "datePrecision": "day",
+      "title": "上訴審延期至2027年上半年",
+      "detail": "原定2026年9月在上加龍省重罪法院開庭的上訴審，於7月21日由審判長裁定延期至2027年上半年，理由是認罪後的補充偵查仍在進行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "France: le procès de Cédric Jubillar prévu en septembre renvoyé au premier semestre 2027",
+          "publisher": "Paris Match Belgique（Belga）",
+          "url": "https://www.parismatch.be/actualites/monde/2026/07/21/france-le-proces-de-cedric-jubillar-prevu-en-septembre-renvoye-au-premier-semestre-2027-BCNYJMGRMFCG5C2KR4BZPAV6SQ/",
+          "lang": "fr",
+          "publishedAt": "2026-07-21"
+        },
+        {
+          "title": "Pourquoi les données géographiques du téléphone de Cédric Jubillar relancent la piste d'une possible préméditation du meurtre de son épouse",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-delphine-jubillar/pourquoi-les-donnees-geographiques-du-telephone-de-cedric-jubillar-relancent-la-piste-d-une-possible-premeditation-du-meurtre-de-son-epouse_8116580.html",
+          "lang": "fr",
+          "publishedAt": "2026-07-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-26",
+      "datePrecision": "day",
+      "title": "手機定位資料引發「預謀」爭議",
+      "detail": "franceinfo 報道，偵查卷宗中的 Google 定位資料顯示，朱比拉的手機在妻子失蹤前約十天的2020年12月5日出現在馬約克田野附近；被害人親屬律師認為這可證明預謀，辯方則堅稱是當晚臨時起意。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Pourquoi les données géographiques du téléphone de Cédric Jubillar relancent la piste d'une possible préméditation du meurtre de son épouse",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-delphine-jubillar/pourquoi-les-donnees-geographiques-du-telephone-de-cedric-jubillar-relancent-la-piste-d-une-possible-premeditation-du-meurtre-de-son-epouse_8116580.html",
+          "lang": "fr",
+          "publishedAt": "2026-07-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "datePrecision": "day",
+      "title": "認罪後重新進行犯案現場模擬",
+      "detail": "2026年10月2日，司法單位在卡尼亞勒米納住處及馬約克田野進行本案第二次現場模擬，歷時約三小時；多位民事當事人律師表示其說法難以採信。上訴審已定於2027年4月30日至5月14日在土魯斯的上加龍省重罪法院審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Malgré ses aveux, le récit de Jubillar ne convainc pas les parties civiles lors de la reconstitution",
+          "publisher": "La DH（AFP）",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/10/02/apres-ses-aveux-cedric-jubillar-a-lepreuve-de-la-reconstitution-du-meurtre-TS6ARDV63VHN5EO7XV5VO7JAQQ/",
+          "lang": "fr",
+          "publishedAt": "2026-10-02"
+        },
+        {
+          "title": "Malgré ses aveux, le récit de Jubillar ne convainc pas les parties civiles lors de la reconstitution",
+          "publisher": "Brut",
+          "url": "https://www.brut.media/fr/articles/france/justice-faits-divers/malgre-ses-aveux-le-recit-de-jubillar-ne-convainc-pas-les-parties-civiles-lors-de-la-reconstitution",
+          "lang": "fr",
+          "publishedAt": "2026-10-05"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "Brut 的 DNA 證實報道頁面顯示發布日期為2026-07-27，但內文稱「週日」宣布，又提到辯方對9月開庭有疑慮（應早於7月21日延期），因此實際宣布日可能是7月19日；為免誤植，DNA 證實併入7月16日事件，未另列日期，也未在來源寫入發布日期。發現骸骨的日期有16日與17日兩種說法，採用 Paris Match（AFP）與 franceinfo 的7月16日。延期決定與影片發布同一天（2026-07-21），依規則不算影片後的事件。羈押延長（期限2026-10-20）是否已裁定，未找到可開啟的報導。"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ssau9i66bqU",
+  "caseName": "香港長洲廢棄焚化爐藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "本案已偵破：港大女研究員柯丹1999年在長洲遇害，三名被告2001年被裁定謀殺罪成、均判終身監禁；影片發布後未見任何新的可靠報導。",
+  "events": [
+    {
+      "date": "1999-10-21",
+      "datePrecision": "day",
+      "title": "港大女研究員柯丹在長洲度假屋遇害",
+      "detail": "任職香港大學醫學院社會醫學系研究員的柯丹，以網友聚會為由被誘至長洲東堤小築一單位，遭楊嘉儀、梁綺華以浸有哥羅芳與天拿水的布襲擊並捆綁，鄭文杰灌她服含安眠成分的中藥，最後被枕頭悶死。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：致命ICQ情緣　網上交友招殺身禍",
+          "publisher": "東網 on.cc",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20171015/bkn-20171015060031669-1015_00822_001.html",
+          "publishedAt": "2017-10-15",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "1999-10-23",
+      "datePrecision": "day",
+      "title": "兇手棄屍廢棄焚化爐並向家屬勒索",
+      "detail": "三人先將遺體裝袋拋入海中，但屍體被沖回岸邊，遂移至長洲東灣石灘旁一個廢棄焚化爐的坑洞內，並冒用柯丹的信用卡購物。10月23日至27日，鄭文杰十多次致電柯丹母親勒索8萬港元，家屬報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：致命ICQ情緣　網上交友招殺身禍",
+          "publisher": "東網 on.cc",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20171015/bkn-20171015060031669-1015_00822_001.html",
+          "publishedAt": "2017-10-15",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "1999-10-28",
+      "datePrecision": "day",
+      "title": "警方追蹤電話至長洲部署，約兩日後兇手回現場移屍被捕",
+      "detail": "警方追查勒索電話來源至長洲，10月28日派大批警員到島上；約兩日後，鄭文杰擔心潮漲令屍體曝光，與楊嘉儀返回焚化爐以床褥包裹遺體時，被埋伏的警員當場拘捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：致命ICQ情緣　網上交友招殺身禍",
+          "publisher": "東網 on.cc",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20171015/bkn-20171015060031669-1015_00822_001.html",
+          "publishedAt": "2017-10-15",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2001-03-10",
+      "datePrecision": "day",
+      "title": "三被告謀殺罪成，均判終身監禁",
+      "detail": "四男三女陪審團經約11小時商議，一致裁定楊嘉儀、鄭文杰、梁綺華謀殺罪成，三人均被判處法定的終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：致命ICQ情緣　網上交友招殺身禍",
+          "publisher": "東網 on.cc",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20171015/bkn-20171015060031669-1015_00822_001.html",
+          "publishedAt": "2017-10-15",
+          "lang": "zh-HK"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "cases.json把本案標為missing／cold，但從B站同名影片簡介（1999年、35歲大學女研究員、長洲）比對，即為已偵破的柯丹案（英文報導作Connie O Tan）。SCMP Post Magazine短文（article 3154391）提到三人2001年在長洲Bela Vista Villa謀殺罪成判終身監禁、遺體10月29日尋獲，但頁面403未能開啟，未引用；故事件日期採用東網所載警方10月28日赴長洲的日期，被捕約在兩日後。網易、知乎、網誌等轉述未採用。所有事件只有東網2017年回顧一個來源。以中英文搜尋上訴、刑期覆核、出獄及2026年新聞，均無結果。"
+}

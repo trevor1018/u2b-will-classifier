@@ -1,0 +1,206 @@
+{
+  "id": "pgXDxiuIjCc",
+  "caseName": "名張毒葡萄酒事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "奧西勝已於2015年在獄中病逝，妹妹岡美代子於2026年1月提出第11次再審請求，名古屋高裁同年10月決定對葡萄酒瓶封緘紙上的膠水進行鑑定，審理仍在進行。",
+  "events": [
+    {
+      "date": "1961",
+      "datePrecision": "year",
+      "title": "名張市懇親會毒葡萄酒致5名女性死亡",
+      "detail": "1961年三重縣名張市的社區懇親會上，與會者飲用摻有農藥的葡萄酒，5名女性死亡（包括奧西勝的妻子與情婦），另有十多人出現中毒症狀。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan court says no retrial for poisoner",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/japan-court-says-no-retrial-for-poisoner/1bw929juq",
+          "publishedAt": "2013-10-17",
+          "lang": "en"
+        },
+        {
+          "title": "名張毒ぶどう酒事件再審認めず　兵庫の支援者、抗議の街頭活動",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202203/0015106714.shtml",
+          "publishedAt": "2022-03-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1964",
+      "datePrecision": "year",
+      "title": "一審津地裁判決奧西勝無罪",
+      "detail": "奧西勝被捕後一度自白，起訴前即翻供並主張遭警方逼供，1964年一審津地方法院判他無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan court says no retrial for poisoner",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/japan-court-says-no-retrial-for-poisoner/1bw929juq",
+          "publishedAt": "2013-10-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1969",
+      "datePrecision": "year",
+      "title": "名古屋高裁逆轉改判死刑",
+      "detail": "二審名古屋高等法院推翻無罪判決，改判奧西勝死刑；其後最高法院駁回上訴，死刑定讞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan court says no retrial for poisoner",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/japan-court-says-no-retrial-for-poisoner/1bw929juq",
+          "publishedAt": "2013-10-17",
+          "lang": "en"
+        },
+        {
+          "title": "名張毒ぶどう酒事件再審認めず　兵庫の支援者、抗議の街頭活動",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202203/0015106714.shtml",
+          "publishedAt": "2022-03-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "名古屋高裁一度裁定開始再審",
+      "detail": "名古屋高裁在第7次再審請求中裁定開始再審，但2006年由另一位審判長主持的異議審撤銷該裁定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "名張毒ぶどう酒事件再審認めず　兵庫の支援者、抗議の街頭活動",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202203/0015106714.shtml",
+          "publishedAt": "2022-03-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2013-10",
+      "datePrecision": "month",
+      "title": "最高裁駁回第7次再審請求",
+      "detail": "最高法院以辯方提出的農藥種類證據不足以推翻原判為由，駁回第7次再審請求。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan court says no retrial for poisoner",
+          "publisher": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/japan-court-says-no-retrial-for-poisoner/1bw929juq",
+          "publishedAt": "2013-10-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "奧西勝在醫療監獄病逝",
+      "detail": "奧西勝在等待再審期間於醫療監獄病逝，妹妹岡美代子繼承其遺志繼續聲請再審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "江川紹子が斬る【名張毒ぶどう酒事件再審棄却】人権より「法的安定性」を優先させる司法",
+          "publisher": "Business Journal",
+          "url": "https://biz-journal.jp/2022/03/post_283033.html",
+          "publishedAt": "2022-03-08",
+          "lang": "ja"
+        },
+        {
+          "title": "“重い扉”は開くか…65年前の名張毒ぶどう酒事件 奥西元死刑囚の弁護団が11回目の再審請求申し立て 新証拠など提出",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260122_44415",
+          "publishedAt": "2026-01-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-03",
+      "datePrecision": "day",
+      "title": "名古屋高裁駁回第10次再審請求異議",
+      "detail": "名古屋高裁駁回岡美代子的第10次再審請求異議；辯方主要新證據是封緘紙上驗出家用膠水成分的鑑定，但未被採信。其後最高法院亦駁回，該次請求確定不予再審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "江川紹子が斬る【名張毒ぶどう酒事件再審棄却】人権より「法的安定性」を優先させる司法",
+          "publisher": "Business Journal",
+          "url": "https://biz-journal.jp/2022/03/post_283033.html",
+          "publishedAt": "2022-03-08",
+          "lang": "ja"
+        },
+        {
+          "title": "名張毒ぶどう酒、１１次再審請求　「農薬混入機会、他にも」―名古屋高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026012200834&g=soc",
+          "publishedAt": "2026-01-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-22",
+      "datePrecision": "day",
+      "title": "提出第11次再審請求",
+      "detail": "96歲的岡美代子等人向名古屋高裁提出第11次再審請求，主張農藥可能在別處被摻入後重新封瓶，並提出封緘紙膠水為市售膠水的重現實驗等新證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "名張毒ぶどう酒、１１次再審請求　「農薬混入機会、他にも」―名古屋高裁",
+          "publisher": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026012200834&g=soc",
+          "publishedAt": "2026-01-22",
+          "lang": "ja"
+        },
+        {
+          "title": "“重い扉”は開くか…65年前の名張毒ぶどう酒事件 奥西元死刑囚の弁護団が11回目の再審請求申し立て 新証拠など提出",
+          "publisher": "東海テレビ",
+          "url": "https://www.tokai-tv.com/tokainews/feature/article_20260122_44415",
+          "publishedAt": "2026-01-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-27",
+      "datePrecision": "day",
+      "title": "最高裁命文件公開訴訟發回重審",
+      "detail": "奧西勝的律師曾起訴要求國家公開死刑執行相關文件，最高法院以下級審未充分審理即駁回為由，命令重新審理。此訴訟與再審請求是不同的程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "名張毒ぶどう酒事件 文書開示訴訟 最高裁 審理やり直し命じる",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/na-k10015036971000",
+          "publishedAt": "2026-01-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10",
+      "datePrecision": "month",
+      "title": "名古屋高裁決定鑑定封緘紙膠水",
+      "detail": "辯護團宣布，名古屋高裁在第11次再審請求中決定對葡萄酒瓶封緘紙上附著的膠水成分進行鑑定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "名張毒ぶどう酒再審請求 名古屋高裁が「封かん紙」鑑定へ",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261028de67422",
+          "publishedAt": "2026-10-29",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "cases.json的crimeYear為1972，應是死刑定讞年份（事件發生於1961年3月28日）；1972年定讞、事件確切日期與2015年10月4日病逝的日期在搜尋結果中常見，但所開啟的來源只寫到年份，故以年份精度呈現。第10次請求的最高裁駁回日期據報導為2024年1月，但Japan Times等報導無法開啟，故只在2022年事件中概括提及（時事通信稱最高裁已駁回）。NHK的文件公開訴訟報導未寫明原告律師所代理的人名，只稱是主張無罪、89歲病逝的前死刑犯，與奧西勝相符。NHK 2026年10月報導未寫明法院作出鑑定決定的確切日期。"
+}

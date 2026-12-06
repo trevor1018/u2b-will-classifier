@@ -1,0 +1,105 @@
+{
+  "id": "kbaH1XaCgwU",
+  "caseName": "秘魯布蘭卡謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "網戀對象胡安·帕布羅·比亞富爾特（Juan Pablo Villafuerte Pinto）2023年9月被秘魯瓦烏拉法院以殺害女性罪判處35年徒刑，他始終否認犯案；影片發布後未見上訴或其他新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2022-07-28",
+      "datePrecision": "day",
+      "title": "51歲墨西哥女子布蘭卡赴秘魯會網戀對象",
+      "detail": "墨西哥籍女子布蘭卡·阿雷亞諾（Blanca Arellano Gutiérrez，51歲）飛往秘魯，與透過網路遊戲平台結識、自稱醫學生的37歲男子比亞富爾特見面，之後兩人在利馬北方的瓦喬（Huacho）同住。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Blanca Arellano: identifican los restos de la mexicana desaparecida en Perú",
+          "publisher": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/mundo/2022/11/23/caso-blanca-arellano-identifican-los-restos-de-la-mexicana-desaparecida-en-peru/",
+          "publishedAt": "2022-11-23",
+          "lang": "es"
+        },
+        {
+          "title": "Caso Blanca Arellano: PJ condenó a 35 años de cárcel a Juan Villafuerte por feminicidio de ciudadana mexicana",
+          "publisher": "Exitosa Noticias",
+          "url": "https://www.exitosanoticias.pe/judiciales/caso-blanca-arellano-pj-condeno-35-anos-carcel-juan-villafuerte-feminicidio-ciudadana-mexicana-n108450",
+          "publishedAt": "2023-09-12",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-11",
+      "datePrecision": "month",
+      "title": "布蘭卡失聯，瓦喬海灘發現遭肢解遺體",
+      "detail": "布蘭卡於11月6日起斷絕所有社群聯繫，家屬於11月7日通報失蹤。11月9日至10日間，漁民在瓦喬喬里略斯（Chorrillos）海灘陸續發現人頭、缺少器官的軀幹及戴著特殊戒指的手臂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Blanca Arellano: PJ condenó a 35 años de cárcel a Juan Villafuerte por feminicidio de ciudadana mexicana",
+          "publisher": "Exitosa Noticias",
+          "url": "https://www.exitosanoticias.pe/judiciales/caso-blanca-arellano-pj-condeno-35-anos-carcel-juan-villafuerte-feminicidio-ciudadana-mexicana-n108450",
+          "publishedAt": "2023-09-12",
+          "lang": "es"
+        },
+        {
+          "title": "Caso Blanca Arellano: identifican los restos de la mexicana desaparecida en Perú",
+          "publisher": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/mundo/2022/11/23/caso-blanca-arellano-identifican-los-restos-de-la-mexicana-desaparecida-en-peru/",
+          "publishedAt": "2022-11-23",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-17",
+      "datePrecision": "day",
+      "title": "比亞富爾特在利馬被捕",
+      "detail": "檢方先在比亞富爾特於瓦喬的房間查到血跡、頭髮、女性衣物與墨西哥國旗，秘魯警方隨後在利馬聖胡安德盧里甘喬區將他逮捕，次日移送瓦烏拉（Huaura）司法機關，以涉嫌殺害女性、人口販運及器官販運進行調查。辯方主張他無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Huacho: sospechoso de desaparición de turista mexicana es puesto a disposición del Poder Judicial en Huaura",
+          "publisher": "RPP Noticias",
+          "url": "https://rpp.pe/peru/actualidad/huacho-sospechoso-de-desaparicion-de-turista-mexicana-es-puesto-a-disposicion-del-poder-judicial-en-huaura-noticia-1447672",
+          "publishedAt": "2022-11-18",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-22",
+      "datePrecision": "day",
+      "title": "遺骸確認為布蘭卡，嫌犯被裁定羈押9個月",
+      "detail": "檢察官在聽證會上表示，法醫人類學報告確認海灘遺骸屬於布蘭卡。瓦烏拉法院以殺害女性罪嫌裁定對比亞富爾特預防性羈押9個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Blanca Arellano: identifican los restos de la mexicana desaparecida en Perú",
+          "publisher": "El Financiero",
+          "url": "https://www.elfinanciero.com.mx/mundo/2022/11/23/caso-blanca-arellano-identifican-los-restos-de-la-mexicana-desaparecida-en-peru/",
+          "publishedAt": "2022-11-23",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2023-09-12",
+      "datePrecision": "day",
+      "title": "一審以殺害女性罪判處35年徒刑",
+      "detail": "瓦烏拉高等法院跨省合議刑事庭宣判比亞富爾特殺害女性罪成立，判處35年徒刑，並須賠償被害人繼承人5萬索爾。比亞富爾特仍否認殺害布蘭卡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Caso Blanca Arellano: PJ condenó a 35 años de cárcel a Juan Villafuerte por feminicidio de ciudadana mexicana",
+          "publisher": "Exitosa Noticias",
+          "url": "https://www.exitosanoticias.pe/judiciales/caso-blanca-arellano-pj-condeno-35-anos-carcel-juan-villafuerte-feminicidio-ciudadana-mexicana-n108450",
+          "publishedAt": "2023-09-12",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "被害人全名有 Blanca Arellano Gutiérrez 與 Blanca Olivia Arellano Gutiérrez 兩種寫法。遺體發現日：Exitosa 稱9日發現頭部、10日發現軀幹與手臂；El Financiero 只寫10日。最初調查的人口販運、器官販運罪嫌，未見判決結果報導；判決只涉殺害女性罪。以西班牙文、英文搜尋2025-2026年的上訴、二審或其他新聞（影片發布2026-07-03後），均無結果。"
+}

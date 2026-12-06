@@ -1,0 +1,103 @@
+{
+  "id": "sic7u-CX5Ow",
+  "caseName": "太宰府女帝事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主犯山本美幸（懲役22年）與岸颯（懲役15年）的傷害致死等罪判決已於2021年12月確定；佐賀縣警鳥栖署事前未受理家屬報案的處置仍受批評，但未見新的司法進展。",
+  "events": [
+    {
+      "date": "2019-10-20",
+      "datePrecision": "day",
+      "title": "佐賀縣基山町主婦在太宰府遭虐待致死",
+      "detail": "來自佐賀縣基山町的36歲主婦高畑瑠美在10月中旬遭木棍等反覆毆打，未獲適當治療，因外傷性休克死亡；10月20日遺體在太宰府市一處設施停車場的車內被發現，相關人等以遺棄屍體等罪名被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "＜太宰府暴行死事件＞鳥栖署、家族が複数回相談も事件化せず",
+          "publisher": "佐賀新聞",
+          "url": "https://www.saga-s.co.jp/articles/-/591108",
+          "publishedAt": "2020-10-24",
+          "lang": "ja"
+        },
+        {
+          "title": "《左ひざの皿くだいた》”普通の主婦”が苛烈な暴行で絶命した「太宰府女帝事件」最後の5日間",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/45781",
+          "publishedAt": "2021-05-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-24",
+      "datePrecision": "day",
+      "title": "揭露家屬事前多次向鳥栖署求助未果",
+      "detail": "佐賀新聞報導，被害人在基山町的家屬案發前曾多次向佐賀縣警鳥栖署求助，但警方未受理報案也未立案；縣警其後說明調查結果，稱當時判斷「不會危及人身」，引發遺屬強烈批評。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "＜太宰府暴行死事件＞鳥栖署、家族が複数回相談も事件化せず",
+          "publisher": "佐賀新聞",
+          "url": "https://www.saga-s.co.jp/articles/-/591108",
+          "publishedAt": "2020-10-24",
+          "lang": "ja"
+        },
+        {
+          "title": "太宰府女性暴行死事件",
+          "publisher": "佐賀新聞",
+          "url": "https://www.saga-s.co.jp/subcategory/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A5%B3%E6%80%A7%E6%9A%B4%E8%A1%8C%E6%AD%BB%E4%BA%8B%E4%BB%B6",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-03",
+      "datePrecision": "month",
+      "title": "福岡地裁判處山本美幸22年、岸颯15年",
+      "detail": "福岡地方法院以傷害致死、監禁、恐嚇等罪，判處被稱為「女帝」的山本美幸懲役22年、岸颯懲役15年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "《左ひざの皿くだいた》”普通の主婦”が苛烈な暴行で絶命した「太宰府女帝事件」最後の5日間",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/45781",
+          "publishedAt": "2021-05-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-21",
+      "datePrecision": "day",
+      "title": "佐賀縣警檢討諮詢處理方式",
+      "detail": "受本案影響，佐賀縣警首度公布諮詢紀錄的運用狀況，並著手檢討民眾求助的處理方式。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "太宰府女性暴行死事件",
+          "publisher": "佐賀新聞",
+          "url": "https://www.saga-s.co.jp/subcategory/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A5%B3%E6%80%A7%E6%9A%B4%E8%A1%8C%E6%AD%BB%E4%BA%8B%E4%BB%B6",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-03",
+      "datePrecision": "day",
+      "title": "福岡高裁維持原判，12月18日確定",
+      "detail": "福岡高等法院駁回雙方被告及檢方的上訴，維持一審刑期；兩人未再上訴最高法院，判決於2021年12月18日確定（岸颯另一宗恐嚇罪的6個月徒刑也一併確定）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【ついに判決確定】《太宰府事件 法廷ルポ》「この人殺し！！」 赤いウィンドブレーカーの“女帝”に浴びせられた悲痛な叫び「ヤクザでもやらない。あの人は楽しんでた」",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/50956",
+          "publishedAt": "2021-12-21",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "Wikipedia稱山本美幸於2022年8月在麓刑務所因新冠群聚感染死亡（2022-11-10由TNC、朝日報導），但TNC網址無法解析、朝日無法抓取，未找到其他可開啟的可靠來源，故未列為事件；如屬實，currentStatus中的「確定」仍正確，但山本已不在服刑。另一名男性共犯僅以恐嚇未遂判緩刑、遺棄屍體罪無罪，依隱私規則不具名。佐賀新聞2020年報導稱以遺棄屍體罪被捕者為4人，Wikipedia則寫3人。一審判決日期Wikipedia內文寫3月10日，法院判例PDF標題為3月2日，故以月份精度呈現。未找到遺屬對佐賀縣提起國賠訴訟的可靠報導。影片（2026-01-23）發布後以日文搜尋，未找到新的可靠報導。"
+}

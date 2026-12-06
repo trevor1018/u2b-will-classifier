@@ -1,0 +1,128 @@
+{
+  "id": "iZi4IvN3PZw",
+  "caseName": "米蘭孕婦謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手英帕尼亞提耶洛（Alessandro Impagnatiello）維持無期徒刑；2026年10月26日米蘭重審上訴法院依最高法院發回意旨，重新認定「預謀」加重情節，判決理由預計於45天內公布。",
+  "events": [
+    {
+      "date": "2023-05-27",
+      "datePrecision": "day",
+      "title": "懷孕7個月的女友在塞納戈住處遭殺害",
+      "detail": "2023年5月27日，懷孕7個月的茱莉亞・特拉蒙塔諾（Giulia Tramontano）在米蘭省塞納戈（Senago）住處遭同居男友英帕尼亞提耶洛刺殺37刀。他事後多次試圖焚屍，將遺體藏在地下室與車庫，再棄置於離家數百公尺的草叢，並於5月28日報案謊稱女友失蹤。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "È stata riconosciuta l'aggravante della premeditazione per Alessandro Impagnatiello, per il femminicidio di Giulia Tramontano",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/10/26/alessandro-impagnatiello-femminicidio-giulia-tramontano-premeditazione/",
+          "lang": "it",
+          "publishedAt": "2026-10-26"
+        },
+        {
+          "title": "Femminicidio Tramontano, Impagnatiello condannato all’ergastolo. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2024/11/25/processo-alessandro-impagnatiello-giulia-tramontano-femminicidio",
+          "lang": "it",
+          "publishedAt": "2024-11-25"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-01",
+      "datePrecision": "day",
+      "title": "男友認罪並帶警方尋獲遺體",
+      "detail": "2023年6月1日，英帕尼亞提耶洛向調查人員認罪，並指出藏屍地點。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Femminicidio Tramontano, Impagnatiello condannato all’ergastolo. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2024/11/25/processo-alessandro-impagnatiello-giulia-tramontano-femminicidio",
+          "lang": "it",
+          "publishedAt": "2024-11-25"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-25",
+      "datePrecision": "day",
+      "title": "米蘭重罪法院一審判處無期徒刑",
+      "detail": "米蘭重罪法院（Corte d'Assise）2024年11月25日以多重加重謀殺判處無期徒刑並日間單獨監禁3個月，認定預謀、殘忍及同居關係三項加重情節（排除卑劣動機），另就隱匿屍體及非自願終止妊娠部分判處7年；並裁定先行賠償死者家屬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Femminicidio Tramontano, Impagnatiello condannato all’ergastolo. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2024/11/25/processo-alessandro-impagnatiello-giulia-tramontano-femminicidio",
+          "lang": "it",
+          "publishedAt": "2024-11-25"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-25",
+      "datePrecision": "day",
+      "title": "二審維持無期徒刑，但排除「預謀」",
+      "detail": "米蘭重罪上訴法院2025年6月25日維持無期徒刑，保留殘忍與情感關係加重情節，但排除預謀加重情節；檢方主張他至少計畫半年，二審則認為他下毒是為了讓女友流產，而非殺人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alessandro Impagnatiello è stato condannato all’ergastolo anche in appello per il femminicidio di Giulia Tramontano",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2025/06/25/alessandro-impagnatiello-condannato-ergastolo-appello-giulia-tramontano/",
+          "lang": "it",
+          "publishedAt": "2025-06-25"
+        },
+        {
+          "title": "Omicidio Giulia Tramontano, Alessandro Impagnatiello in Cassazione: il nodo è la premeditazione",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/milano/cronaca/omicidio-giulia-tramontano-impagnatiello--cassazione-qqvaqc5p",
+          "lang": "it",
+          "publishedAt": "2026-02-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-08",
+      "datePrecision": "day",
+      "title": "最高法院就「預謀」發回重審",
+      "detail": "義大利最高法院（Cassazione）第一刑事庭2026年4月8日接受米蘭檢察總長的上訴，就預謀加重情節發回上訴法院重審（appello bis），並駁回辯方對殘忍加重情節的上訴；最高法院要求重新評估他自2022年12月起購買老鼠藥及上網搜尋致命物質等證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Femminicidio Giulia Tramontano, Cassazione: appello bis per Impagnatiello",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2026/04/08/femminicidio-giulia-tramontano-alessandro-impagnatiello-news",
+          "lang": "it",
+          "publishedAt": "2026-04-08"
+        },
+        {
+          "title": "È stata riconosciuta l'aggravante della premeditazione per Alessandro Impagnatiello, per il femminicidio di Giulia Tramontano",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/10/26/alessandro-impagnatiello-femminicidio-giulia-tramontano-premeditazione/",
+          "lang": "it",
+          "publishedAt": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "datePrecision": "day",
+      "title": "重審上訴法院重新認定「預謀」加重情節",
+      "detail": "米蘭重罪上訴法院於2026年10月26日的重審判決中，認定本案具備預謀加重情節，無期徒刑不變，判決理由將於45天內公布。辯方仍主張老鼠藥是為了讓她流產，而非殺人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "È stata riconosciuta l'aggravante della premeditazione per Alessandro Impagnatiello, per il femminicidio di Giulia Tramontano",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/10/26/alessandro-impagnatiello-femminicidio-giulia-tramontano-premeditazione/",
+          "lang": "it",
+          "publishedAt": "2026-10-26"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題的「狂砍37刀」與「長達半年的下毒計劃」對應老鼠藥下毒爭議。最高法院判決日期：Sky TG24 為2026年4月8日，另有搜尋摘要提到4月9日，採用 Sky TG24。最高法院判決理由於2026年6月23日公布（Open 報道），但 open.online 無法連線，故未列為事件。2026年10月重審判決是否再被上訴至最高法院，至2026-12-06未找到報導；AGI 10月26日報道回應403，未引用。"
+}
