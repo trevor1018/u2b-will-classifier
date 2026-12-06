@@ -1,0 +1,135 @@
+{
+  "id": "FDCMnBx2Kok",
+  "caseName": "蔡京京弒母案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "蔡京京與共犯曾智忠於2016年5月經最高法院判處無期徒刑定讞；曾智忠2022年4月在花蓮監獄服刑期間病逝，蔡京京仍在服刑。影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2012-05-01",
+      "datePrecision": "day",
+      "title": "與男友在北投住處殺害母親",
+      "detail": "蔡京京與男友曾智忠因交往遭母親陳誼反對並被斷絕金援，2012年5月1日攜電擊棒進入蔡家位於台北北投的住處，以電擊棒攻擊後用鐵線勒斃蔡母，隔日將遺體載往花蓮棄置。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【全文】齒模師戴罪立功　助警偵破奪命鴛鴦弒母案",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20190715soc006",
+          "publishedAt": "2019-07-18",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "蔡京京弒母案 二審維持判無期",
+          "publisher": "中央社（yam蕃薯藤新聞轉載）",
+          "url": "https://n.yam.com/Article/20150129842345",
+          "publishedAt": "2015-01-29",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2012-05-04",
+      "datePrecision": "day",
+      "title": "花蓮豐濱海岸發現遺體，憑假牙查出身分",
+      "detail": "5月4日釣客在花蓮豐濱鄉貓公溪出海口一帶發現遺體，因無身分證件，警方循死者假牙追查到製作假牙的齒模師，進而確認死者身分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【全文】齒模師戴罪立功　助警偵破奪命鴛鴦弒母案",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20190715soc006",
+          "publishedAt": "2019-07-18",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "蔡京京認弒母 男友否認求處死刑",
+          "publisher": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/229979",
+          "publishedAt": "2013-01-03",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2012-09-07",
+      "datePrecision": "day",
+      "title": "兩人在台北網咖落網",
+      "detail": "警方於2012年9月7日在台北一家網咖逮捕蔡京京與曾智忠。蔡京京起初否認犯案，同年底坦承殺母；曾智忠則始終否認，檢方對其求處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【全文】齒模師戴罪立功　助警偵破奪命鴛鴦弒母案",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20190715soc006",
+          "publishedAt": "2019-07-18",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "蔡京京認弒母 男友否認求處死刑",
+          "publisher": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/229979",
+          "publishedAt": "2013-01-03",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2015-01-29",
+      "datePrecision": "day",
+      "title": "二審維持蔡京京無期徒刑、曾智忠死刑",
+      "detail": "花蓮高分院二審維持一審判決，蔡京京處無期徒刑，曾智忠處死刑，均褫奪公權終身。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "蔡京京弒母案 二審維持判無期",
+          "publisher": "中央社（yam蕃薯藤新聞轉載）",
+          "url": "https://n.yam.com/Article/20150129842345",
+          "publishedAt": "2015-01-29",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2016-05-04",
+      "datePrecision": "day",
+      "title": "最高法院判兩人無期徒刑定讞",
+      "detail": "最高法院判處蔡京京、曾智忠均為無期徒刑，全案三審定讞，曾智忠逃過死刑；判決並指蔡京京具反社會人格，建議獄中給予適當治療。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【全文】齒模師戴罪立功　助警偵破奪命鴛鴦弒母案",
+          "publisher": "鏡週刊",
+          "url": "https://www.mirrormedia.mg/story/20190715soc006",
+          "publishedAt": "2019-07-18",
+          "lang": "zh-TW"
+        },
+        {
+          "title": "蔡京京逆倫弒母！共犯男友曾智忠入監10年　全身疼痛猝逝獄中",
+          "publisher": "ETtoday新聞雲",
+          "url": "https://www.ettoday.net/news/20220426/2238002.htm",
+          "publishedAt": "2022-04-26",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-20",
+      "datePrecision": "day",
+      "title": "共犯曾智忠於獄中病逝",
+      "detail": "在花蓮監獄服刑的曾智忠4月19日突感全身劇痛，送醫後於20日不治，死因待解剖釐清。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "蔡京京逆倫弒母！共犯男友曾智忠入監10年　全身疼痛猝逝獄中",
+          "publisher": "ETtoday新聞雲",
+          "url": "https://www.ettoday.net/news/20220426/2238002.htm",
+          "publishedAt": "2022-04-26",
+          "lang": "zh-TW"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "cases.json 將地點標為花蓮縣，實際行兇地點為台北北投，花蓮為棄屍地。一審判決日期未在可開啟來源中找到，故未單列（中央社二審報導記載一審判決內容）。兩人曾於看守所登記結婚。以中文搜尋2025-2026年報導，未找到影片發布（2026-03-20）後的新進展。"
+}

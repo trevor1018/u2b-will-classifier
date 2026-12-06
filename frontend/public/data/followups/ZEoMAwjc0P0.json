@@ -1,0 +1,142 @@
+{
+  "id": "ZEoMAwjc0P0",
+  "caseName": "韓國江華郡姐弟事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "殺害親姐並棄屍江華郡石毛島農用水渠的弟弟，2022年3月經大法院確定判處有期徒刑30年；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2020-12-19",
+      "datePrecision": "day",
+      "title": "弟弟在仁川公寓殺害親姐",
+      "detail": "時年27歲的男子在仁川南洞區公寓與30多歲的姐姐爭吵後，持刀多次刺殺姐姐；起因是姐姐指責他晚歸、信用卡欠款與過度消費。他把遺體裝進行李箱，放在公寓頂樓倉庫約10天，之後租車運到江華郡石毛島，棄置在農用水渠。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "친누나 살해 후 농수로 유기 20대, 2심도 징역 30년",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/1056948",
+          "publishedAt": "2021-11-26",
+          "lang": "ko"
+        },
+        {
+          "title": "30-year prison term confirmed for man who killed sister, abandoned her body",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20220310/30-year-prison-term-confirmed-for-man-who-killed-sister-abandoned-her-body",
+          "publishedAt": "2022-03-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-21",
+      "datePrecision": "day",
+      "title": "農用水渠發現行李箱與遺體",
+      "detail": "遺體在江華郡三山面的農用水渠被發現。案發後約四個月間，男子用姐姐的KakaoTalk帳號傳訊給自己與父母，假裝姐姐還活著，讓母親撤回了離家出走協尋申報；他也從姐姐帳戶轉帳花用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "잔소리 한 누나 살해 석모도에 버린 동생, 징역 30년 선고",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20210812_0001546625",
+          "publishedAt": "2021-08-12",
+          "lang": "ko"
+        },
+        {
+          "title": "친누나 살해 후 농수로 유기 20대, 2심도 징역 30년",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/1056948",
+          "publishedAt": "2021-11-26",
+          "lang": "ko"
+        },
+        {
+          "title": "30-year prison term confirmed for man who killed sister, abandoned her body",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20220310/30-year-prison-term-confirmed-for-man-who-killed-sister-abandoned-her-body",
+          "publishedAt": "2022-03-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-29",
+      "datePrecision": "day",
+      "title": "弟弟在安東被捕",
+      "detail": "警方於4月29日在慶尚北道安東逮捕男子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "잔소리 한 누나 살해 석모도에 버린 동생, 징역 30년 선고",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20210812_0001546625",
+          "publishedAt": "2021-08-12",
+          "lang": "ko"
+        },
+        {
+          "title": "친누나 살해 후 농수로 유기 20대, 2심도 징역 30년",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/1056948",
+          "publishedAt": "2021-11-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-08-12",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑30年",
+      "detail": "仁川地方法院第12刑事部以殺人等罪判處男子有期徒刑30年；檢方求處無期徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "잔소리 한 누나 살해 석모도에 버린 동생, 징역 30년 선고",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20210812_0001546625",
+          "publishedAt": "2021-08-12",
+          "lang": "ko"
+        },
+        {
+          "title": "친누나 살해 후 농수로 유기 20대, 2심도 징역 30년",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/1056948",
+          "publishedAt": "2021-11-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-25",
+      "datePrecision": "day",
+      "title": "二審維持30年",
+      "detail": "首爾高等法院第5刑事部維持一審的有期徒刑30年，認為一審量刑既不過重也不過輕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "친누나 살해 후 농수로 유기 20대, 2심도 징역 30년",
+          "publisher": "데일리안",
+          "url": "https://m.dailian.co.kr/news/view/1056948",
+          "publishedAt": "2021-11-26",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-03-10",
+      "datePrecision": "day",
+      "title": "大法院確定判刑30年",
+      "detail": "大法院駁回上訴，確定30年有期徒刑，指出考量犯罪動機、手段、結果與犯後情狀，30年刑期並無明顯不當。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "30-year prison term confirmed for man who killed sister, abandoned her body",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20220310/30-year-prison-term-confirmed-for-man-who-killed-sister-abandoned-her-body",
+          "publishedAt": "2022-03-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布日2026-09-17。遺體放在頂樓倉庫的天數，韓國時報寫9天，데일리안等寫10天；刺殺次數有「數十次」與「約30次」兩種說法，本檔採概括寫法。已以韓文搜尋2026年相關新聞，未找到影片發布後的新進展。"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "4FrCP6BdMyw",
+  "caseName": "銅鑼灣巨鑽劫殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "余偉發1999年被裁定謀殺等罪名成立、判終身監禁，2001年上訴被駁回；他一直聲稱遭逼供，但至今未獲重審或覆核，另一名劫匪始終未落網。",
+  "events": [
+    {
+      "date": "1998-03-20",
+      "datePrecision": "day",
+      "title": "百德新街大廈升降機內劫殺，余偉發被捕",
+      "detail": "1998年3月20日下午約4時，兩名男子尾隨一對姊妹進入銅鑼灣百德新街一幢住宅大廈的升降機行劫，姊姊周台娟心臟中刀身亡，戒指上的鑽石被搶走，兩姊妹的母親亦受傷。港島總區重案組其後憑死者妹妹從相簿中指認等線索拘捕余偉發，死者妹妹曾在警方刊物撰文感謝警員迅速破案；另一名劫匪始終未被拘捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "HKSAR v Yue Wai-fat (CACC 299/1999)",
+          "publisher": "香港司法機構 法律參考資料系統",
+          "url": "https://legalref.judiciary.hk/doc/judg/word/vetted/other/en/1999/CACC000299_1999.doc",
+          "publishedAt": "2001-07-07",
+          "lang": "en"
+        },
+        {
+          "title": "Thanks to Hong Kong Island Officers",
+          "publisher": "香港警務處 OffBeat",
+          "url": "https://www.police.gov.hk/offbeat/659/072_e.htm",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1999-05-14",
+      "datePrecision": "day",
+      "title": "高等法院陪審團裁定謀殺罪成",
+      "detail": "余偉發在高等法院被陪審團裁定謀殺、搶劫及傷人等五項罪名成立，判處終身監禁。控方證據主要是死者妹妹的相片指認、死者母親的認人手續及錄影認罪口供。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "HKSAR v Yue Wai-fat (CACC 299/1999)",
+          "publisher": "香港司法機構 法律參考資料系統",
+          "url": "https://legalref.judiciary.hk/doc/judg/word/vetted/other/en/1999/CACC000299_1999.doc",
+          "publishedAt": "2001-07-07",
+          "lang": "en"
+        },
+        {
+          "title": "銅鑼灣巨鑽劫殺案丨翁靜晶竟是死者親戚！深信兇手余偉發無辜 揭梁振英出盡力幫忙",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/realtime-entertainment/3285657/%E9%8A%85%E9%91%BC%E7%81%A3%E5%B7%A8%E9%91%BD%E5%8A%AB%E6%AE%BA%E6%A1%88%E4%B8%A8%E7%BF%81%E9%9D%9C%E6%99%B6%E7%AB%9F%E6%98%AF%E6%AD%BB%E8%80%85%E8%A6%AA%E6%88%9A%E6%B7%B1%E4%BF%A1%E5%85%87%E6%89%8B%E4%BD%99%E5%81%89%E7%99%BC%E7%84%A1%E8%BE%9C-%E6%8F%AD%E6%A2%81%E6%8C%AF%E8%8B%B1%E5%87%BA%E7%9B%A1%E5%8A%9B%E5%B9%AB%E5%BF%99",
+          "publishedAt": "2023-10-26",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2001-07-07",
+      "datePrecision": "day",
+      "title": "上訴庭駁回上訴許可申請",
+      "detail": "辯方指口供是遭毆打後被教導作出、指認不可靠，但上訴庭駁回全部七項上訴理由，維持定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "HKSAR v Yue Wai-fat (CACC 299/1999)",
+          "publisher": "香港司法機構 法律參考資料系統",
+          "url": "https://legalref.judiciary.hk/doc/judg/word/vetted/other/en/1999/CACC000299_1999.doc",
+          "publishedAt": "2001-07-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-26",
+      "datePrecision": "day",
+      "title": "翁靜晶公開質疑定罪",
+      "detail": "律師翁靜晶在網上節目表示死者是她的親戚，但她相信余偉發無辜，指現場未驗出他的DNA、鑽石從未尋回；她又稱曾向保安局提出覆核申請但被拒。這些說法未經法院認定，案件至今未獲重審。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "銅鑼灣巨鑽劫殺案丨翁靜晶竟是死者親戚！深信兇手余偉發無辜 揭梁振英出盡力幫忙",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/realtime-entertainment/3285657/%E9%8A%85%E9%91%BC%E7%81%A3%E5%B7%A8%E9%91%BD%E5%8A%AB%E6%AE%BA%E6%A1%88%E4%B8%A8%E7%BF%81%E9%9D%9C%E6%99%B6%E7%AB%9F%E6%98%AF%E6%AD%BB%E8%80%85%E8%A6%AA%E6%88%9A%E6%B7%B1%E4%BF%A1%E5%85%87%E6%89%8B%E4%BD%99%E5%81%89%E7%99%BC%E7%84%A1%E8%BE%9C-%E6%8F%AD%E6%A2%81%E6%8C%AF%E8%8B%B1%E5%87%BA%E7%9B%A1%E5%8A%9B%E5%B9%AB%E5%BF%99",
+          "publishedAt": "2023-10-26",
+          "lang": "zh-HK"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "拘捕日期據Wikipedia為1998年3月22日，但所開啟的警方信件未寫日期，故以月份精度呈現。OffBeat信件未標示刊出日期（Wikipedia稱為1999年7月14日）。Wikipedia另稱余偉發2004年曾致函法院及特首要求重審被拒，引用的太陽報2004年報導需經web.archive.org才能開啟，無法存取，故未列為事件。以中英文搜尋影片（2026-01-29）發布後的消息，未找到重審、覆核、釋放等可靠報導。"
+}

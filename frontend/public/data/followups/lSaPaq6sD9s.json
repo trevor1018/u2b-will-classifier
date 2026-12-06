@@ -1,0 +1,153 @@
+{
+  "id": "lSaPaq6sD9s",
+  "caseName": "益山市計程車司機事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "蒙冤的崔姓男子已於2016年再審獲判無罪，真凶金姓男子2018年經大法院確定判處有期徒刑15年；2021年法院判國家賠償約16億韓元，國家未上訴。影片發布後未見本案新的可靠進展報導。",
+  "events": [
+    {
+      "date": "2000-08-10",
+      "datePrecision": "day",
+      "title": "益山藥村五岔路口計程車司機遇害",
+      "detail": "2000年8月10日凌晨約2時，全北益山市永登洞藥村五岔路口附近，一名42歲計程車司機在駕駛座上被人持刀多次刺傷，送醫後於凌晨3時20分左右死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "강압수사·진범 논란 끝 담당 형사 스스로 목숨 끊은 '약촌오거리 살인사건'",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/society/2016/09/28/20160928500101",
+          "publishedAt": "2016-09-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2001",
+      "datePrecision": "year",
+      "title": "16歲目擊者崔姓少年被判刑10年",
+      "detail": "案發後警方將最早的目擊者、當時16歲的崔姓少年以殺人罪嫌移送起訴，但其衣物與鞋子並未驗出血跡。2001年一審判處15年，二審減為10年，崔撤回上訴後服完刑期，2010年出獄。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "강압수사·진범 논란 끝 담당 형사 스스로 목숨 끊은 '약촌오거리 살인사건'",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/society/2016/09/28/20160928500101",
+          "publishedAt": "2016-09-28",
+          "lang": "ko"
+        },
+        {
+          "title": "익산 약촌오거리 살인사건 진범 징역 15년 확정…뒤늦은 정의",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2018032713460330882",
+          "publishedAt": "2018-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2003-03",
+      "datePrecision": "month",
+      "title": "真凶浮現卻未被起訴",
+      "detail": "2003年3月，群山警察署在偵辦其他案件時掌握金姓男子（當時19歲）涉案，金一度供認強盜殺人，但檢方駁回逮捕令申請，金其後翻供，檢方最終作出不起訴處分，冤案因此延續。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "익산 약촌오거리 살인사건 진범 징역 15년 확정…뒤늦은 정의",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2018032713460330882",
+          "publishedAt": "2018-03-27",
+          "lang": "ko"
+        },
+        {
+          "title": "강압수사·진범 논란 끝 담당 형사 스스로 목숨 끊은 '약촌오거리 살인사건'",
+          "publisher": "서울신문",
+          "url": "https://seoul.co.kr/news/society/2016/09/28/20160928500101",
+          "publishedAt": "2016-09-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-11",
+      "datePrecision": "month",
+      "title": "光州高等法院再審判決崔姓男子無罪",
+      "detail": "崔姓男子出獄後於2013年聲請再審，法院以非法拘禁、暴力等不當偵查及新證據為由准予再審。2016年11月光州高等法院宣告其無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "익산 약촌오거리 살인사건 진범 징역 15년 확정…뒤늦은 정의",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2018032713460330882",
+          "publishedAt": "2018-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2018-03-27",
+      "datePrecision": "day",
+      "title": "大法院確定真凶有期徒刑15年",
+      "detail": "崔姓男子獲判無罪後，檢方起訴金姓男子強盜殺人，一審於2017年5月判處15年，二審同年12月維持。2018年3月27日大法院第三部確定刑期，案件在發生18年後落幕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "익산 약촌오거리 살인사건 진범 징역 15년 확정…뒤늦은 정의",
+          "publisher": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2018032713460330882",
+          "publishedAt": "2018-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-13",
+      "datePrecision": "day",
+      "title": "法院判國家賠償冤案當事人及家屬約16億韓元",
+      "detail": "首爾中央地方法院判國家賠償崔姓男子約13億韓元、其母親與妹妹共3億韓元，並命當年的警員與作出不起訴處分的檢察官各負擔其中20%。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'약촌오거리 살인 누명' 피해자·가족에 16억 국가배상",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20210113_0001304151",
+          "publishedAt": "2021-01-13",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-05",
+      "datePrecision": "day",
+      "title": "法務部放棄上訴，國家賠償責任確定",
+      "detail": "法務部表示國家責任明確，為加速當事人與家屬恢復而決定不就國家賠償判決上訴；當年的警員與檢察官則個人提起上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "법무부, '약촌오거리 사건' 국가배상소송 항소 포기",
+          "publisher": "전북일보",
+          "url": "https://www.jjan.kr/articleAmp/20210207726159",
+          "publishedAt": "2021-02-07",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2021-12-15",
+      "datePrecision": "day",
+      "title": "當年檢察官道歉，當事人撤回對其訴訟",
+      "detail": "2006年對真凶作出不起訴處分的檢察官於2021年8月親赴全州向崔姓男子道歉並獲諒解，崔於同年12月15日撤回對該檢察官的損害賠償訴訟。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "검사의 사과와 사회의 품격",
+          "publisher": "전북일보",
+          "url": "https://www.jjan.kr/article/20211220746537",
+          "publishedAt": "2021-12-20",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案發日期、判刑經過以서울신문、매일신문為準。再審無罪判決的確切日期（一般報導為2016年11月17日）因lawtimes頁面無法開啟（403），僅以月份精度記錄。崔姓男子年齡各報導寫15或16歲。以韓文搜尋2026年新聞，僅見朝鮮日報2026-07-27關於律師朴俊英獲萬海大賞的報導提及本案（頁面文字亂碼、非本案進展），未採用；未找到影片發布（2026-04-17）後本案的新進展。2017年電影《再審》以本案為題材。"
+}

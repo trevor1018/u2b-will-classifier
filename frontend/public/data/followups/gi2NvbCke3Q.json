@@ -1,0 +1,137 @@
+{
+  "id": "gi2NvbCke3Q",
+  "caseName": "筧千佐子黑寡婦案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "筧千佐子2021年死刑定讞，2024年12月26日在大阪拘置所病逝（未執行死刑），其再審請求已因本人死亡於2025年2月終結；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2013-12",
+      "datePrecision": "month",
+      "title": "丈夫筧勇夫婚後不到兩個月死亡",
+      "detail": "筧千佐子的丈夫筧勇夫（當時75歲）在結婚不到兩個月後的2013年12月死亡，其胃部與血液中驗出氰化物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "夫の毒殺容疑で67歳女を逮捕、容疑否認 京都",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35056933.html",
+          "publishedAt": "2014-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2014-11-19",
+      "datePrecision": "day",
+      "title": "京都府警以毒殺丈夫罪嫌逮捕筧千佐子",
+      "detail": "京都府警以用氰化物殺害丈夫的罪嫌逮捕筧千佐子（當時67歲），她否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "夫の毒殺容疑で67歳女を逮捕、容疑否認 京都",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35056933.html",
+          "publishedAt": "2014-11-22",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2017-11",
+      "datePrecision": "month",
+      "title": "京都地方法院裁判員審判判處死刑",
+      "detail": "京都地方法院的裁判員審判依間接證據認定她殺害丈夫、內緣關係男性等3人並企圖殺害另1人，判處死刑，並認定她犯案時有完全責任能力、具受審能力。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "青酸連続殺人、筧被告の死刑確定へ 最高裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE296E70Z20C21A6000000/",
+          "publishedAt": "2021-06-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2019-05",
+      "datePrecision": "month",
+      "title": "大阪高等法院維持死刑判決",
+      "detail": "大阪高等法院維持一審死刑判決，駁回被告上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "青酸連続殺人、筧被告の死刑確定へ 最高裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE296E70Z20C21A6000000/",
+          "publishedAt": "2021-06-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-29",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，死刑定讞",
+      "detail": "最高法院第三小法庭駁回上訴，死刑確定。辯方主張她因失智症無受審能力，但未被採納；法院指出犯行有計畫且冷酷，即使考量高齡，死刑也屬不得已。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "青酸連続殺人、筧被告の死刑確定へ 最高裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUE296E70Z20C21A6000000/",
+          "publishedAt": "2021-06-29",
+          "lang": "ja"
+        },
+        {
+          "title": "連続殺人事件の筧被告、最高裁で死刑確定",
+          "publisher": "CNN.co.jp",
+          "url": "https://www.cnn.co.jp/world/35173194.html",
+          "publishedAt": "2021-06-30",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-26",
+      "datePrecision": "day",
+      "title": "筧千佐子在大阪拘置所病逝",
+      "detail": "筧千佐子（78歲）在大阪拘置所收押期間被救護車送醫後死亡，解剖結果為急性主動脈剝離導致心包填塞，屬病死。死亡時她針對日置稔命案提出的再審請求仍在大阪高等法院審理中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "青酸連続殺人、筧千佐子元死刑囚の再審請求が終了　昨年末に病死、遺骨は遺族に",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1418708",
+          "publishedAt": "2025-02-07",
+          "lang": "ja"
+        },
+        {
+          "title": "〈死亡〉「私は死刑は覚悟してる。やっぱり…」11人の死亡で数億円の遺産、筧千佐子死刑囚（78）が獄中で明かした言葉",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/76014",
+          "publishedAt": "2024-12-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-05",
+      "datePrecision": "day",
+      "title": "再審請求因本人死亡而終結",
+      "detail": "大阪高等法院以本人死亡為由終結再審請求程序；該請求於2022年9月提出、2024年3月遭京都地方法院駁回後抗告中。遺骨已交給家屬。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "青酸連続殺人、筧千佐子元死刑囚の再審請求が終了　昨年末に病死、遺骨は遺族に",
+          "publisher": "京都新聞",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1418708",
+          "publishedAt": "2025-02-07",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片於2026-05-25發布，主要司法發展（2024年死亡、2025年再審終結）都在影片之前。以日文搜尋2026年相關新聞、戲劇、紀錄片，只找到文春2026年4月重刊的書籍摘錄（非新事實），故判定無影片後新進展。時事通信、nippon.com的死亡報導頁面已404，未引用。"
+}

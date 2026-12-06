@@ -1,0 +1,153 @@
+{
+  "id": "69Hlmaiqu14",
+  "caseName": "韓國順天馬格利米酒毒殺事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "被判刑的父女已於2025年10月再審獲判無罪並確定；全南警察廳懸案組自2025年11月重新調查真凶，至2026年8月報導仍陷膠著、呼籲民眾提供線索。",
+  "events": [
+    {
+      "date": "2009-07-06",
+      "datePrecision": "day",
+      "title": "順天村莊發生氰化物馬格利酒毒殺案",
+      "detail": "2009年7月6日，全南順天市黃田面一處村莊有居民飲用摻入氰化鉀的馬格利米酒，造成兩人死亡、兩人重傷，死者包括一名59歲婦人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'청산염 살인' 부녀, 재심서 누명 벗어…무죄 확정 시 진범은?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251028_0003380389",
+          "publishedAt": "2025-10-28",
+          "lang": "ko"
+        },
+        {
+          "title": "검찰, 청산가리 막걸리 살인 재심 상고 포기… 16년 만에 무죄 확정",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20251104513131",
+          "publishedAt": "2025-11-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2012-03",
+      "datePrecision": "month",
+      "title": "大法院確定死者丈夫無期徒刑、女兒20年",
+      "detail": "檢方以「不當家庭關係」為動機起訴死者的丈夫與女兒。一審於2010年2月判無罪，二審於2011年11月改判父親無期徒刑、女兒有期徒刑20年，大法院於2012年3月維持原判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "검찰, 청산가리 막걸리 살인 재심 상고 포기… 16년 만에 무죄 확정",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20251104513131",
+          "publishedAt": "2025-11-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-01-04",
+      "datePrecision": "day",
+      "title": "光州高等法院准予再審並停止執行刑罰",
+      "detail": "父女於2022年聲請再審。光州高等法院認定檢方訊問時有濫權妨礙行使權利之情事，且新發現警方初期蒐集的卡車監視器畫面屬明顯的無罪證據，裁定開始再審，並停止執行刑罰，兩人當晚獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'부녀 청산가리 막걸리 살인' 11년 만에 재심 결정 이유는?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20240104_0002581484",
+          "publishedAt": "2024-01-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-28",
+      "datePrecision": "day",
+      "title": "再審宣判父女無罪",
+      "detail": "光州高等法院刑事二部撤銷原判、宣告父女無罪，認定關鍵自白是檢方強制訊問下的虛偽陳述，且無客觀證據證明所指的犯罪動機及取得酒與氰化物的經過；法院並指出父親幾乎不識字、女兒為邊緣智能。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'청산염 살인' 부녀, 재심서 누명 벗어…무죄 확정 시 진범은?",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251028_0003380389",
+          "publishedAt": "2025-10-28",
+          "lang": "ko"
+        },
+        {
+          "title": "14년 만에 판결 뒤집혀...'청산가리 막걸리 살인 사건' 재심 무죄",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0115_202510282031006084",
+          "publishedAt": "2025-10-28",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11",
+      "datePrecision": "month",
+      "title": "警方重啟調查追查真凶",
+      "detail": "無罪確定後，警方於2025年11月宣布全面重新調查，由全南警察廳懸案調查組負責。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'꼬꼬무' 16년 만 뒤집힌 '청산가리 막걸리 사건' 진실",
+          "publisher": "MBC연예（Daum 뉴스）",
+          "url": "https://v.daum.net/v/20260327073925097",
+          "publishedAt": "2026-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-04",
+      "datePrecision": "day",
+      "title": "檢方放棄上訴並道歉，無罪確定",
+      "detail": "大檢察廳宣布不上訴，無罪判決確定；檢方承認未能保障被告權利並正式道歉，承諾加速補償與名譽回復程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "검찰, 청산가리 막걸리 살인 재심 상고 포기… 16년 만에 무죄 확정",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/newsView/20251104513131",
+          "publishedAt": "2025-11-04",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-26",
+      "datePrecision": "day",
+      "title": "SBS《꼬꼬무》專題播出，揭露檢方未提交的有利證據",
+      "detail": "SBS節目《꼬리에 꼬리를 무는 그날 이야기》播出本案專題，介紹訊問錄影中調查人員誘導供述的畫面，以及再審中發現檢方未提交的70餘項有利被告資料。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'꼬꼬무' 16년 만 뒤집힌 '청산가리 막걸리 사건' 진실",
+          "publisher": "MBC연예（Daum 뉴스）",
+          "url": "https://v.daum.net/v/20260327073925097",
+          "publishedAt": "2026-03-27",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-02",
+      "datePrecision": "day",
+      "title": "重新調查逾8個月仍無突破",
+      "detail": "報導指警方重新調查已逾8個月仍陷膠著，關鍵在於查明是誰、為何在酒中下毒；因案發已久難以取得新證據，警方呼籲提供目擊等線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "'순천 청산가리 막걸리 살인' 진범 찾기 난항…\"제보 절실\"",
+          "publisher": "뉴스1",
+          "url": "https://www.news1.kr/amp/local/gwangju-jeonnam/6245284",
+          "publishedAt": "2026-08-02",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案發時間：세계일보、뉴시스寫2009年7月6日，MBC연예寫2009年9月，採用前者。准予再審日期：뉴시스2024-01-04報導為當日裁定，但뉴시스2025-10-28稿寫「2023年9月」，採用當日報導。被判無罪的父女依規定不寫姓名。節目中提及當年警方曾注意的另一名人物從未被起訴，依隱私規定不提及。報導指涉嫌強制訊問的檢方人員已過追訴時效。未找到刑事補償或國家賠償訴訟的可靠報導。News1 2026-08-02 頁面僅取得標題與副標，內容依標題與副標撰寫。"
+}

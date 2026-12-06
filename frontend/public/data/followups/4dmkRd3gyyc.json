@@ -1,0 +1,112 @@
+{
+  "id": "4dmkRd3gyyc",
+  "caseName": "雙魚座三號潛艇救援事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1973年9月1日兩名乘員獲救生還，至今仍是史上最深的潛艇救援；乘員之一Roger Chapman已於2020年去世，影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "1973-08-29",
+      "datePrecision": "day",
+      "title": "雙魚座三號沉入480米深海底",
+      "detail": "英國Vickers Oceanics的小型潛艇雙魚座三號（Pisces III）在愛爾蘭科克外海約150英里處替英國郵政鋪設跨大西洋電話電纜，8月29日結束作業準備回收時後艙進水，載著Roger Mallinson與Roger Chapman沉到約480米（1,575英尺）深的海底。愛爾蘭RTÉ當年報導，母船Vickers Voyager自科克港載著兩艘救援小潛艇緊急出發，兩人仍與水面保持無線電聯絡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Recalling The Deepest-Ever Submarine Rescue After The Loss Of The Titan",
+          "publisher": "The War Zone (TWZ)",
+          "url": "https://www.twz.com/recalling-the-deepest-ever-submarine-rescue-after-after-the-loss-of-the-titan",
+          "publishedAt": "2023-06-22",
+          "lang": "en"
+        },
+        {
+          "title": "Submarine Rescue Off Cork Coast",
+          "publisher": "RTÉ Archives",
+          "url": "https://www.rte.ie/archives/2018/0820/986337-submarine-rescue-off-cork-coast",
+          "publishedAt": "2018-08-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1973-09-01",
+      "datePrecision": "day",
+      "title": "受困約84小時後成功獲救",
+      "detail": "救援艇Pisces II與Pisces V及美國海軍無人遙控載具CURV III先後在潛艇上掛上纜繩，再由加拿大海岸防衛隊船John Cabot將其吊起。雙魚座三號於9月1日下午1時17分浮出水面，兩人在水下共約84.5小時，開艙時氧氣只剩約12分鐘。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Recalling The Deepest-Ever Submarine Rescue After The Loss Of The Titan",
+          "publisher": "The War Zone (TWZ)",
+          "url": "https://www.twz.com/recalling-the-deepest-ever-submarine-rescue-after-after-the-loss-of-the-titan",
+          "publishedAt": "2023-06-22",
+          "lang": "en"
+        },
+        {
+          "title": "Sub survivor recalls record-breaking Atlantic rescue mission 50 years later",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9784477/sub-rescue-mission-survivor-titanicsearch",
+          "publishedAt": "2023-06-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "datePrecision": "year",
+      "title": "乘員Roger Chapman去世",
+      "detail": "前英國皇家海軍軍官Roger Chapman於2020年去世；Mallinson表示失去了這位朋友，並在其葬禮上彈奏管風琴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man saved in deepest rescue off Irish coast 'frightened' for Titanic sub crew",
+          "publisher": "RTÉ News",
+          "url": "https://www.rte.ie/news/2023/0621/1390458-man-saved-off-cork-coast-frightened-for-titan-crew",
+          "publishedAt": "2023-06-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-06",
+      "datePrecision": "month",
+      "title": "專書《The Dive》出版並將改編電影",
+      "detail": "記者Stephen McGinty記述此次救援的專書《The Dive》於2021年6月在英美出版，Mark Gordon Pictures取得改編電影版權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Submarine rescue off Irish coast 50 years ago to be made into action movie",
+          "publisher": "IrishCentral",
+          "url": "https://www.irishcentral.com/culture/entertainment/submarine-rescue-irish-coast-action-movie",
+          "publishedAt": "2021-06-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-21",
+      "datePrecision": "day",
+      "title": "泰坦號事件期間生還者Mallinson受訪",
+      "detail": "2023年泰坦號觀光潛艇失聯期間，Mallinson接受媒體訪問，回憶當年在冰冷艙內穿多層衣物保暖、與Chapman幾乎不說話以節省氧氣的經歷，並表示非常擔心泰坦號乘員的處境。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man saved in deepest rescue off Irish coast 'frightened' for Titanic sub crew",
+          "publisher": "RTÉ News",
+          "url": "https://www.rte.ie/news/2023/0621/1390458-man-saved-off-cork-coast-frightened-for-titan-crew",
+          "publishedAt": "2023-06-21",
+          "lang": "en"
+        },
+        {
+          "title": "Sub survivor recalls record-breaking Atlantic rescue mission 50 years later",
+          "publisher": "Global News",
+          "url": "https://globalnews.ca/news/9784477/sub-rescue-mission-survivor-titanicsearch",
+          "publishedAt": "2023-06-22",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布日2026-09-29。依名稱、地點、年份確認為1973年Pisces III救援。各來源細節略有出入：受困時數有76小時（救援行動時長）與84小時（受困時長）兩種說法，地點有100英里與150英里兩種（RTÉ 1973年報導為約100英里）。Chapman去世日期維基百科記為2020-01-24，但未能開啟Telegraph等訃聞原文，故只寫年份。NPR 2023年報導無法開啟，未引用。電影改編計畫2021年後未見可靠的進度報導。已以英文搜尋2026年相關新聞（含53週年），未找到影片發布後的可靠進展。"
+}

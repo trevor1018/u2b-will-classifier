@@ -1,0 +1,153 @@
+{
+  "id": "yBIvPbOyY1A",
+  "caseName": "福岡大牟田4人殺害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "北村家四人於2011年10月全數死刑定讞，尚未執行；父親北村實雄已於2025年3月獄中死亡，次男孝紘仍在福岡拘置所，並對國家提起國賠訴訟。2026年8至9月文春線上刊出長篇連載回顧本案。",
+  "events": [
+    {
+      "date": "2004-09-16",
+      "datePrecision": "day",
+      "title": "竊取保險箱並殺害15歲少年",
+      "detail": "據法院認定，北村家次男孝紘與長男孝於2004年9月16日從熟人家中竊取裝有珠寶等財物的保險箱，次男並殺害該家15歲的么子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福岡・大牟田4人殺害、2人死刑確定へ 最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0302D_T01C11A0CC1000/",
+          "publishedAt": "2011-10-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-09-18",
+      "datePrecision": "day",
+      "title": "一家四人共謀再殺三人並將車沉入河中",
+      "detail": "9月18日，北村家父母與兩子共謀殺害58歲婦人、其18歲長子及長子17歲的朋友，將遺體放入車內後連車棄置於河中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大牟田4人殺害で死刑判決　一家4人が極刑に",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1703D_X11C11A0CC1000/",
+          "publishedAt": "2011-10-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-09-21",
+      "datePrecision": "day",
+      "title": "諏訪川發現遺體，北村家四人陸續被捕",
+      "detail": "9月21日諏訪川發現15歲少年遺體，23日在同一條河的沉車中發現其餘三人。母親北村真美22日以棄屍罪嫌被捕，次男23日、長男10月1日、父親10月7日相繼被捕，四人其後均以強盜殺人等罪被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「首と足首にコンクリートで固定して川底に…」暴力団の“姐”が計画→息子2人と一家総出で4人殺害した〈大牟田事件〉の凄惨な発端",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91459",
+          "publishedAt": "2026-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-03",
+      "datePrecision": "day",
+      "title": "最高法院駁回母親與次男上訴，死刑定讞",
+      "detail": "最高法院第二小法庭駁回北村真美與次男孝紘的上訴，指其為奪取現金與湮滅罪證殺害四人，手段冷酷殘忍，兩人死刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "福岡・大牟田4人殺害、2人死刑確定へ 最高裁が上告棄却",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG0302D_T01C11A0CC1000/",
+          "publishedAt": "2011-10-03",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-17",
+      "datePrecision": "day",
+      "title": "父親與長男死刑定讞，一家四人全數判死",
+      "detail": "最高法院第一小法庭駁回前暴力團幹部北村實雄與長男孝的上訴，維持一、二審死刑判決，一家四人全數死刑確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "大牟田4人殺害で死刑判決　一家4人が極刑に",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXNASDG1703D_X11C11A0CC1000/",
+          "publishedAt": "2011-10-17",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2020-07-27",
+      "datePrecision": "day",
+      "title": "次男向福岡地院提起國賠訴訟",
+      "detail": "死刑定讞後收押於福岡拘置所的孝紘，主張拘置所限制他與養子緣組親屬通信違法，向福岡地方法院對國家提起國家賠償等訴訟，福岡縣律師公會相關委員會予以支援。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「タダじゃおかんぞ、こんクソが」大牟田連続4人殺人の死刑囚が明かした\"想像もしなかった殺害動機\"",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/60277",
+          "publishedAt": "2023-01-25",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03",
+      "datePrecision": "month",
+      "title": "父親北村實雄獄中死亡",
+      "detail": "據文春線上報導，父親北村實雄於2025年3月在獄中死亡，享年81歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「首と足首にコンクリートで固定して川底に…」暴力団の“姐”が計画→息子2人と一家総出で4人殺害した〈大牟田事件〉の凄惨な発端",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91459",
+          "publishedAt": "2026-08-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "datePrecision": "day",
+      "title": "文春線上刊出非虛構作家長篇連載",
+      "detail": "長期追蹤本案、曾與次男孝紘會面的非虛構作家小野一光，自2026年8月27日起在文春線上連載本案始末，9月20日一篇聚焦孝紘對國家提起的訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "「首と足首にコンクリートで固定して川底に…」暴力団の“姐”が計画→息子2人と一家総出で4人殺害した〈大牟田事件〉の凄惨な発端",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91459",
+          "publishedAt": "2026-08-27",
+          "lang": "ja"
+        },
+        {
+          "title": "「俺が捕まっとう思うて舐めとったらタダじゃおかんぞ、こんクソが…」大牟田連続4人殺人犯・北村孝紘との“異様な初対面”",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91502",
+          "publishedAt": "2026-08-29",
+          "lang": "ja"
+        },
+        {
+          "title": "《死刑囚の法廷闘争》一家総出で4人殺害した大牟田連続殺人事件・北村孝紘は、なぜ「国」を訴えたのか？",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/91631",
+          "publishedAt": "2026-09-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "唯一的影片後事件是文春線上的回顧連載（媒體報導，非司法進展），依「紀錄片／報導」類比列入；若需嚴格只計司法進展，可視為無後續。父親死亡（2025年3月）僅見於文春線上報導，未找到通訊社或主流報紙的訃聞；一部英文資料稱為2025年3月6日，未能以可靠來源確認，故用月份精度。父親名字讀音在各摘要中不一，採用日經漢字「實雄（実雄）」。孝紘的國賠訴訟結果未找到可靠報導。次男經養子緣組改姓一事見於日經報導，此處不另寫新姓。被害人姓名雖見於日經報導，仍以身分描述。"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "YoSwJLXWhXI",
+  "caseName": "灣仔酒店情殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手鄺國樑2001年被判謀殺罪成、終身監禁，2002年5月上訴開庭當日清晨在獄中自縊身亡，案件已終結，影片發布後未見新報導。",
+  "events": [
+    {
+      "date": "2000-02-19",
+      "datePrecision": "day",
+      "title": "灣仔駱克道時鐘酒店浴缸內發現男屍",
+      "detail": "2000年2月19日傍晚約6時，灣仔駱克道一間時鐘酒店職員發現一名三十多歲男子赤裸倒臥在房間注滿水的浴缸內，當場證實死亡，背部及頭部有多處傷痕。警方查悉兩名男子下午約3時租房，其中一人約6時離開，案件交由港島總區重案組調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "灣仔一名男子被殺",
+          "publisher": "香港特別行政區政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/200002/19/0219206.htm",
+          "publishedAt": "2000-02-19",
+          "lang": "zh-HK"
+        },
+        {
+          "title": "東網光影：為追債愛變恨　男同志遭刺斃伏屍浴缸",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180211/bkn-20180211060030522-0211_00822_001.html",
+          "publishedAt": "2018-02-11",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2000-02-22",
+      "datePrecision": "day",
+      "title": "警方拘捕31歲男子",
+      "detail": "警方在灣仔希慎道一間餐廳拘捕一名31歲男子，指案件涉及金錢及感情糾紛。據其後報導，被捕者鄺國樑與死者為同性情侶，死者多年前向他借款約8.6萬元未還，他是在約父親到酒樓見面時被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested for murder in Wan Chai",
+          "publisher": "Hong Kong SAR Government press release",
+          "url": "https://www.info.gov.hk/gia/general/200002/22/0222144.htm",
+          "publishedAt": "2000-02-22",
+          "lang": "en"
+        },
+        {
+          "title": "幕幕驚心：同志殺同志熱水灼屍",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/archive/20051210/new/new_a40cnt.html",
+          "publishedAt": "2005-12-10",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2001-06",
+      "datePrecision": "month",
+      "title": "高等法院裁定謀殺罪成，判終身監禁",
+      "detail": "鄺國樑承認殺死對方，2001年6月在高等法院被裁定謀殺罪名成立，判處終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：為追債愛變恨　男同志遭刺斃伏屍浴缸",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180211/bkn-20180211060030522-0211_00822_001.html",
+          "publishedAt": "2018-02-11",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "2002-05-14",
+      "datePrecision": "day",
+      "title": "上訴開庭當日在獄中自縊身亡",
+      "detail": "鄺國樑提出上訴，原定2002年5月14日開庭；當日清晨6時許，懲教人員發現他以撕開的床單在窗框上吊，送院搶救後不治，上訴因而未能進行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "東網光影：為追債愛變恨　男同志遭刺斃伏屍浴缸",
+          "publisher": "on.cc東網",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20180211/bkn-20180211060030522-0211_00822_001.html",
+          "publishedAt": "2018-02-11",
+          "lang": "zh-HK"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依caseName/年份/地點比對，判定為2000年2月19日灣仔駱克道比華利酒店（時鐘酒店）同性情殺案；zh.wikipedia〈2000年代香港命案列表〉中2000年灣仔唯一的酒店命案即此案（同年6月金國大廈情殺案發生在住宅單位，非酒店），但影片內容未能直接核對，屬高可信度推定。拘捕日期：警方新聞公報為2000年2月22日（星期二），東方日報2005年回顧文及on.cc 2018年文章寫2月21日，採官方日期。死者姓名：on.cc作梁耀志，東方日報2005年圖說作梁達志，故正文不寫死者姓名。刺傷刀數各報導不一（30多刀／50多刀），正文未寫。2001年判刑確切日期（維基寫6月29日）未能以可開啟的新聞來源核實，故以月份精度記錄。東方日報archive頁面以curl直接開啟（Big5編碼）。影片發布（2026-01-15）後以中英文搜尋，未見任何新報導；兇手已於2002年身故，案件終結。"
+}

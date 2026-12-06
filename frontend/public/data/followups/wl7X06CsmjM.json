@@ -1,0 +1,128 @@
+{
+  "id": "wl7X06CsmjM",
+  "caseName": "佐世保小學生殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "加害女童2004年經少年審判送入兒童自立支援設施，之後已回歸社會；案件無新的司法發展。影片發布後，大久保小學於2026年6月1日舉行事件22週年追悼集會，新潮社並於2026年10月出版以被害者哥哥為主角的紀實漫畫。",
+  "events": [
+    {
+      "date": "2004-06-01",
+      "datePrecision": "day",
+      "title": "小六女童在校內遭同班同學殺害",
+      "detail": "長崎縣佐世保市立大久保小學營養午餐準備時間，6年級的御手洗怜美（12歲）遭11歲同班女同學以美工刀割傷頸部等處，失血身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【独自】長崎小６女児殺害の記録も廃棄　「特別保存」機能せず、少年Ａ全記録廃棄問題　バスジャックは保存",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202210/0015738698.shtml",
+          "publishedAt": "2022-10-20",
+          "lang": "ja"
+        },
+        {
+          "title": "小６女児同級生殺害事件から２２年…佐世保・大久保小で集会、命の大切さ心に刻む",
+          "publisher": "長崎新聞",
+          "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=72803ea49d254323a3c825c608ea388b",
+          "publishedAt": "2026-06-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2004-09",
+      "datePrecision": "month",
+      "title": "家庭法院裁定送入兒童自立支援設施",
+      "detail": "長崎家庭法院佐世保支部認定女童「有計畫地」殺人，因當時少年法規定送少年院須滿14歲，裁定將她送往兒童自立支援設施；她之後已回歸社會。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【独自】長崎小６女児殺害の記録も廃棄　「特別保存」機能せず、少年Ａ全記録廃棄問題　バスジャックは保存",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202210/0015738698.shtml",
+          "publishedAt": "2022-10-20",
+          "lang": "ja"
+        },
+        {
+          "title": "小６女児同級生殺害事件から２２年…佐世保・大久保小で集会、命の大切さ心に刻む",
+          "publisher": "長崎新聞",
+          "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=72803ea49d254323a3c825c608ea388b",
+          "publishedAt": "2026-06-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007",
+      "datePrecision": "year",
+      "title": "修正少年法施行，送少年院年齡下限降至約12歲",
+      "detail": "事件3年後，修正少年法施行，將送少年院的年齡下限降為「大約12歲」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【独自】長崎小６女児殺害の記録も廃棄　「特別保存」機能せず、少年Ａ全記録廃棄問題　バスジャックは保存",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202210/0015738698.shtml",
+          "publishedAt": "2022-10-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-20",
+      "datePrecision": "day",
+      "title": "報導揭露本案少年審判紀錄已全數銷毀",
+      "detail": "神戶新聞報導，長崎家庭法院佐世保支部等確認本案少年事件紀錄已全部廢棄，「特別保存」制度未發揮作用。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【独自】長崎小６女児殺害の記録も廃棄　「特別保存」機能せず、少年Ａ全記録廃棄問題　バスジャックは保存",
+          "publisher": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/sougou/202210/0015738698.shtml",
+          "publishedAt": "2022-10-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "datePrecision": "day",
+      "title": "事件22週年，大久保小學舉行「凝視生命集會」",
+      "detail": "約105名學童出席追悼御手洗怜美，校長未提及事件細節與加害者，呼籲學生珍惜唯一的生命，並在御手洗生前喜愛的向日葵裝飾的事發現場「休憩廣場」獻花。佐世保市教委將每年6月訂為「生命閃耀強調月」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "小６女児同級生殺害事件から２２年…佐世保・大久保小で集会、命の大切さ心に刻む",
+          "publisher": "長崎新聞",
+          "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=72803ea49d254323a3c825c608ea388b",
+          "publishedAt": "2026-06-02",
+          "lang": "ja"
+        },
+        {
+          "title": "「命の重み」見つめ直し　長崎・佐世保小6同級生殺害から22年　大久保小、決意と追悼",
+          "publisher": "西日本新聞",
+          "url": "https://www.nishinippon.co.jp/item/1499005/",
+          "publishedAt": "2026-06-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "datePrecision": "day",
+      "title": "新潮社出版被害者哥哥視角的紀實漫畫",
+      "detail": "新潮社出版漫畫《ひみつ─佐世保事件で妹を喪ったぼくの話─》上下冊，原作為事發時任每日新聞佐世保支局記者的川名壯志、作畫棚園正一，以被害者二哥為主角，描寫家人在事件後的走出傷痛，不描寫加害者背景。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ひみつ─佐世保事件で妹を喪ったぼくの話─（上）",
+          "publisher": "新潮社",
+          "url": "https://www.shinchosha.co.jp/book/772987/",
+          "publishedAt": "2026-10-08",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片發布於2026-04-29。家庭法院裁定日一般記為2004年9月15日，但已開啟來源只確認到月份。西日本新聞文章後半付費未能完整閱讀。KTN報導已下架（30天掲載期），未引用。依隱私原則未提及加害者姓名或近況。"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "igZHm5wQlHg",
+  "caseName": "波斯公主木乃伊之謎",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "「波斯公主」木乃伊已被證實是用現代女性遺體偽造的贗品，死者身分與死因至今未查明，無人以謀殺罪被起訴。",
+  "events": [
+    {
+      "date": "2000-10",
+      "datePrecision": "month",
+      "title": "巴基斯坦警方查獲「波斯公主」木乃伊",
+      "detail": "2000年10月，巴基斯坦警方接獲有人兜售木乃伊的線報，在俾路支省奎達一名部落領袖家中查獲。金牌銘文稱其為波斯國王薛西斯之女，要價6億盧比（約1100萬美元），木乃伊隨後移至喀拉蚩國家博物館。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Special Report: Saga of the Persian Princess",
+          "publisher": "Archaeology (Archaeological Institute of America)",
+          "url": "https://archive.archaeology.org/0101/etc/persia.html",
+          "publishedAt": "2001-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-11",
+      "datePrecision": "month",
+      "title": "伊朗、巴基斯坦與塔利班爭奪所有權",
+      "detail": "伊朗文化遺產組織主張木乃伊屬於波斯王室，並透過UNESCO與國際刑警組織要求歸還；巴基斯坦則稱發現地在其境內的哈蘭（Kharan），阿富汗塔利班也表示有意主張。相關兩名男子依巴基斯坦《古物法》被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mummiya",
+          "publisher": "Dawn",
+          "url": "https://www.dawn.com/news/1072381",
+          "publishedAt": "2001-01-14",
+          "lang": "en"
+        },
+        {
+          "title": "Special Report: Saga of the Persian Princess",
+          "publisher": "Archaeology (Archaeological Institute of America)",
+          "url": "https://archive.archaeology.org/0101/etc/persia.html",
+          "publishedAt": "2001-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2001-04",
+      "datePrecision": "month",
+      "title": "鑑定證實為現代偽造品，警方展開謀殺調查",
+      "detail": "經數月檢驗，巴基斯坦專家判定木乃伊是現代遺體，死者為約21歲的年輕女性；放射性碳定年顯示她約於1996年死亡，驗屍認為可能死因是頸部斷裂，警方因此展開謀殺調查，但始終無人以謀殺或偽造罪被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mummy Not So Dearest",
+          "publisher": "TIME",
+          "url": "https://time.com/archive/6672869/mummy-not-so-dearest/",
+          "publishedAt": "2001-04-23",
+          "lang": "en"
+        },
+        {
+          "title": "Persian Mummy",
+          "publisher": "Trafficking Culture (University of Glasgow)",
+          "url": "https://traffickingculture.org/encyclopedia/case-studies/persian-mummy/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-05-11",
+      "datePrecision": "day",
+      "title": "Edhi基金會要求決定遺體去留",
+      "detail": "遺體在Edhi基金會停屍間的密封棺中存放兩年多，基金會正式要求國家博物館領回或允許其儘速安葬，並表示先前的催促都沒有回音。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "KARACHI: Edhi wants fate of 'princess' decided",
+          "publisher": "Dawn",
+          "url": "https://www.dawn.com/news/101519/karachi-edhi-wants-fate-of",
+          "publishedAt": "2003-05-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-11-17",
+      "datePrecision": "day",
+      "title": "喀拉蚩國家博物館展出假木乃伊",
+      "detail": "國家博物館舉辦為期一個月的「波斯木乃伊的遺產」特展。報導指出，製作與販賣遺體的幕後人士仍未查明，案件仍懸而未決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "KARACHI: Fake mummy on display at museum",
+          "publisher": "Dawn",
+          "url": "https://www.dawn.com/news/374498",
+          "publishedAt": "2004-11-18",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件實際發生在巴基斯坦（2000年），cases.json的「伊朗／德黑蘭／1996」應是指伊朗主張所有權以及死者約1996年死亡。死者年齡說法不一：Archaeology、TIME、Dawn 2003稱約20-21歲，Wikipedia稱21-25歲，Dawn 2004引用的新聞稿則稱約65歲。Trafficking Culture表示至2008年謀殺調查毫無進展，並引用2008年BBC報導指遺體仍未安葬；BBC無法開啟，故未列為事件。2021年有TikTok影片讓本案再度引起關注（Business Insider），不屬於影片後的進展。影片（2026-02-09）發布後，未找到可靠的新報導（如身分查明、安葬、司法進展）。"
+}

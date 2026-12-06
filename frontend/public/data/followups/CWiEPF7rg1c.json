@@ -1,0 +1,121 @@
+{
+  "id": "CWiEPF7rg1c",
+  "caseName": "瓜魯柳斯雙生惡魔",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "雙胞胎姊妹Ana Paula與Roberta Veloso Fernandes及友人Michelle Paiva da Silva已被聖保羅法院裁定交付陪審團審判，三人仍在羈押中；辯方已提出上訴，審判日期未定。",
+  "events": [
+    {
+      "date": "2025-01",
+      "datePrecision": "month",
+      "title": "第一名死者：姊妹租住房屋的屋主",
+      "detail": "2025年1月，雙胞胎姊妹所住房屋的屋主Marcelo Hari Fonseca在瓜魯柳斯遭下毒身亡。警方指Ana Paula在其食物中下藥與毒，Roberta協助，動機是取得其財產；Ana Paula事後自稱「發現」遺體並報警。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Como polícia desvendou caso das \"gêmeas do veneno\"; entenda história",
+          "publisher": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/como-policia-desvendou-caso-das-gemeas-do-veneno-entenda-historia/",
+          "publishedAt": "2025-10-23",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-04",
+      "datePrecision": "month",
+      "title": "4月再有兩人遭毒殺",
+      "detail": "4月11日一名女性在與姊妹共餐後死亡，起初被認定為自然死亡；4月26日Michelle Paiva da Silva的父親在里約州杜克德卡希亞斯吃下有毒的燉豆飯（feijoada）身亡，檢警指Michelle出錢委託Ana Paula下手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Como polícia desvendou caso das \"gêmeas do veneno\"; entenda história",
+          "publisher": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/como-policia-desvendou-caso-das-gemeas-do-veneno-entenda-historia/",
+          "publishedAt": "2025-10-23",
+          "lang": "pt"
+        },
+        {
+          "title": "Irmãs \"serial killers\" e amiga irão a júri popular por mortes com chumbinho",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/irmas-serial-killers-e-amiga-irao-a-juri-popular-por-mortes-com-chumbinho",
+          "publishedAt": "2026-11-09",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-23",
+      "datePrecision": "day",
+      "title": "第四名死者：交友軟體認識的突尼西亞男子",
+      "detail": "Ana Paula透過交友軟體認識的突尼西亞籍男子在聖保羅布拉斯區遭毒殺；警方指他拒絕與她結婚，她為錢下毒。四起命案都使用俗稱chumbinho的毒藥混入飲食。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Irmãs \"serial killers\" e amiga irão a júri popular por mortes com chumbinho",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/irmas-serial-killers-e-amiga-irao-a-juri-popular-por-mortes-com-chumbinho",
+          "publishedAt": "2026-11-09",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "datePrecision": "day",
+      "title": "Ana Paula遭預防性羈押",
+      "detail": "警方從瓜魯柳斯大學教室出現疑似有毒蛋糕與恐嚇訊息等事件追查，鎖定Ana Paula並將她羈押；Roberta隨後也被捕，Michelle則於2025年10月7日被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Irmãs \"serial killers\" e amiga irão a júri popular por mortes com chumbinho",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/irmas-serial-killers-e-amiga-irao-a-juri-popular-por-mortes-com-chumbinho",
+          "publishedAt": "2026-11-09",
+          "lang": "pt"
+        },
+        {
+          "title": "Como polícia desvendou caso das \"gêmeas do veneno\"; entenda história",
+          "publisher": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/como-policia-desvendou-caso-das-gemeas-do-veneno-entenda-historia/",
+          "publishedAt": "2025-10-23",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "datePrecision": "month",
+      "title": "法院裁定三人交付陪審團審判",
+      "detail": "聖保羅法院作出起訴確認裁定（pronúncia），將雙胞胎姊妹與Michelle交付陪審團審判，並拒絕讓她們在外候審。Roberta被控四項加重殺人罪，Michelle被控教唆殺害父親。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Irmãs \"serial killers\" e amiga irão a júri popular por mortes com chumbinho",
+          "publisher": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/irmas-serial-killers-e-amiga-irao-a-juri-popular-por-mortes-com-chumbinho",
+          "publishedAt": "2026-11-09",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "datePrecision": "day",
+      "title": "辯方上訴中，陪審審判日期未定",
+      "detail": "報導指辯方已就交付審判裁定提出上訴，須待上訴審查後維持原裁定才會在瓜魯柳斯刑事法院開庭；三人仍羈押於聖保羅州特雷門貝（Tremembé），審判日期尚未排定。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Gêmeas acusadas de matar quatro pessoas com veneno vão a júri popular; dois crimes ocorreram em Guarulhos",
+          "publisher": "Guarulhos Hoje",
+          "url": "https://www.guarulhoshoje.com.br/2026/11/09/gemeas-acusadas-de-matar-quatro-pessoas-com-veneno-vao-a-juri-popular-dois-crimes-ocorreram-em-guarulhos/",
+          "publishedAt": "2026-11-09",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "cases.json的crimeYear為1973，與本案（2025年）不符；以「瓜魯柳斯」「雙生」「連環殺人」及影片發布時間（2026-02-06）比對，搜尋不到1973年瓜魯柳斯的雙胞胎連環殺手案，判斷影片內容為2025年的「gêmeas do veneno」案，crimeYear應是分類錯誤。若影片實為其他案件，此檔需重新檢視。被告為已正式起訴且廣泛報導者，故列名；第二名女性死者、受恐嚇的女子與被嫁禍的軍警等私人以角色描述。Metrópoles稱交付審判裁定作於2026年7月，未寫確切日期；另有網站稱裁定於11月6日「確認」，非可靠來源，未採用。"
+}

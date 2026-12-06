@@ -1,0 +1,112 @@
+{
+  "id": "T-Bmtg4OAtA",
+  "caseName": "瑞士名模碎屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "巴塞爾鄉村州刑事法院於2026年5月13日以謀殺及擾亂死者安寧罪判處丈夫終身監禁，報導指判決尚未確定、被告方預料將上訴。",
+  "events": [
+    {
+      "date": "2024-02-13",
+      "datePrecision": "day",
+      "title": "前瑞士小姐決賽佳麗在賓寧根家中遇害",
+      "detail": "38歲、育有兩女的前瑞士小姐決賽佳麗Kristina Joksimovic於2024年2月13日在巴塞爾附近賓寧根的自宅遇害，遺體遭肢解。法醫鑑定認定她是被勒斃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killing in Binningen BL: Man allegedly chopped up corpse",
+          "publisher": "blue News",
+          "url": "https://www.bluewin.ch/en/news/switzerland/killing-in-binningen-bl-man-allegedly-chopped-up-corpse-li.2362241",
+          "publishedAt": "2024-09-11",
+          "lang": "en"
+        },
+        {
+          "title": "Former Miss Switzerland finalist’s husband charged with murder after gruesome blender killing",
+          "publisher": "AOL",
+          "url": "https://www.aol.com/articles/former-miss-switzerland-finalist-husband-161216055.html",
+          "publishedAt": "2025-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-11",
+      "datePrecision": "day",
+      "title": "聯邦最高法院駁回丈夫釋放請求，鑑定推翻正當防衛說",
+      "detail": "丈夫向檢方承認殺妻但主張妻子持刀攻擊、屬正當防衛，此前則稱發現妻子已死而在慌亂中分屍。法醫報告與其說法相矛盾；他聲請釋放遭州法院及聯邦最高法院駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killing in Binningen BL: Man allegedly chopped up corpse",
+          "publisher": "blue News",
+          "url": "https://www.bluewin.ch/en/news/switzerland/killing-in-binningen-bl-man-allegedly-chopped-up-corpse-li.2362241",
+          "publishedAt": "2024-09-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "datePrecision": "month",
+      "title": "檢方以謀殺罪起訴丈夫",
+      "detail": "巴塞爾鄉村州檢方宣布以謀殺及擾亂死者安寧罪起訴時年43歲的丈夫，被告仍在羈押中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former Miss Switzerland finalist’s husband charged with murder after gruesome blender killing",
+          "publisher": "AOL",
+          "url": "https://www.aol.com/articles/former-miss-switzerland-finalist-husband-161216055.html",
+          "publishedAt": "2025-12-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "datePrecision": "day",
+      "title": "穆滕茨刑事法院開庭，檢方求處終身監禁",
+      "detail": "審判在穆滕茨的巴塞爾鄉村州刑事法院展開。檢方指被告在談及分居條件後勒死妻子再分屍，求處終身監禁；辯方主張妻子持刀攻擊、屬正當防衛，要求謀殺罪無罪，僅承認擾亂死者安寧罪。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Verteidigung fordert Freispruch, Staatsanwaltschaft lebenslang",
+          "publisher": "Bajour",
+          "url": "https://bajour.ch/a/femizid-binningen-verteidigung-fordert-freispruch-staatsanwaltschaft-lebenslang",
+          "publishedAt": "2026-05-05",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "datePrecision": "day",
+      "title": "一審判處丈夫終身監禁",
+      "detail": "法院駁回正當防衛說，認定被告完全具責任能力，以謀殺及擾亂死者安寧罪判處終身監禁，並須賠償兩名女兒及被害人父母、妹妹共約50萬瑞士法郎撫慰金。判決尚未確定，雙方有10天可提起上訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Binningen BL - Lebenslange Freiheitsstrafe für Baselbieter Frauenmörder",
+          "publisher": "SRF",
+          "url": "https://www.srf.ch/news/schweiz/binningen-bl-lebenslange-freiheitsstrafe-fuer-baselbieter-frauenmoerder",
+          "publishedAt": "2026-05-13",
+          "lang": "de"
+        },
+        {
+          "title": "Urteil im Femizid Binningen: Lebenslänglich wegen Mordes",
+          "publisher": "Bajour",
+          "url": "https://bajour.ch/a/urteil-im-femizid-binningen-lebenslaenglich-wegen-mordes-und-stoerung-des-totenfriedens",
+          "publishedAt": "2026-05-13",
+          "lang": "de"
+        },
+        {
+          "title": "Miss-Schweiz-Kandidatin: Ehemann erhält lebenslange Haft",
+          "publisher": "20 Minuten",
+          "url": "https://www.20min.ch/story/mord-muttenz-ex-miss-schweiz-prozess-live-103556760",
+          "publishedAt": "2026-05-13",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "各報導對丈夫的化名/簡稱不一致，故一律以「丈夫」稱之；年齡43或44歲亦有出入。搜尋結果中 Der Bund/BaZ 有題為「Femizid in Binningen: Verurteilter Ehemann akzeptiert lebenslange Haftstrafe nicht」（被告上訴至州高等法院）的文章，但頁面重新導向失敗無法開啟，故未列為事件，currentStatus 只寫「預料將上訴」。截至2026-12-06未找到州高等法院（Kantonsgericht）二審的開庭或判決報導。起訴的確切日期約為2025-12-10（AOL稱「週三」宣布），以月份精度記錄；巴塞爾鄉村州檢方新聞稿頁面回傳403未能引用。"
+}
