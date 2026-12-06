@@ -2,7 +2,7 @@
   "OUmFmt9X9rc": {
     "lat": 21.87,
     "lon": -78.49,
-    "city": "加勒比海 (郵輪墜海合集)",
+    "city": "加勒比海",
     "country": "海上",
     "points": [
       {
@@ -24,7 +24,7 @@
         "label": "紐奧良 → 科蘇梅爾 中點"
       }
     ],
-    "_why": "compilation of 3 cruise overboard stories; anchor at route 1 (Miami → Jamaica) midpoint; points kept so moving lat/lon stays consistent with the multi-pin list",
+    "_why": "compilation of 3 cruise overboard stories; anchor at route 1 (Miami → Jamaica) midpoint; points kept so moving lat/lon stays consistent with the multi-pin list | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "manual_pins.py (user-provided)"
   },
   "tDOeZnQkg3E": {
@@ -38,9 +38,9 @@
   "cTVWfoHGT7M": {
     "lat": 41.4137,
     "lon": -73.3037,
-    "city": "紐敦 (Newtown, CT)",
+    "city": "康乃狄克州紐敦",
     "country": "美國",
-    "_why": "Helle Crafts (Pan Am) 1986 woodchipper murder; refine 康乃狄克州 → Newtown, CT",
+    "_why": "Helle Crafts (Pan Am) 1986 woodchipper murder; refine 康乃狄克州 → Newtown, CT | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "manual_pins.py"
   },
   "QPWmMHorrcc": {
@@ -54,25 +54,25 @@
   "0as9lkl6cHw": {
     "lat": 42.66,
     "lon": -123.93,
-    "city": "奧勒岡州 (Bear Camp Road, 羅格河峽谷)",
+    "city": "奧勒岡州羅格河峽谷",
     "country": "美國",
-    "_why": "James Kim family 2006 stranded off Bear Camp Road, Rogue River Canyon, SW Oregon — not California",
+    "_why": "James Kim family 2006 stranded off Bear Camp Road, Rogue River Canyon, SW Oregon — not California | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "manual_pins.py"
   },
   "gi2NvbCke3Q": {
     "lat": 34.9486,
     "lon": 135.6996,
-    "city": "京都府向日市 (Muko)",
+    "city": "京都府向日市",
     "country": "日本",
-    "_why": "Chisako Kakehi: 4th husband died, arrest and trial in Muko, Kyoto",
+    "_why": "Chisako Kakehi: 4th husband died, arrest and trial in Muko, Kyoto | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "manual_pins.py"
   },
   "f6dY8aq2ra0": {
     "lat": 22.311,
     "lon": 114.17,
-    "city": "香港油麻地 (華德大廈)",
+    "city": "香港油麻地華德大廈",
     "country": "香港",
-    "_why": "彭楚盈白骨案 remains found at 華德大廈, Yau Ma Tei; country 香港 per dataset convention (manual_pins.py had 中國)",
+    "_why": "彭楚盈白骨案 remains found at 華德大廈, Yau Ma Tei; country 香港 per dataset convention (manual_pins.py had 中國) | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "manual_pins.py"
   },
   "E8R85Gtwwj0": {
@@ -85,11 +85,11 @@
     "_src": "manual_pins.py"
   },
   "G7vfmJzdpKE": {
-    "city": "費耶特維爾 (西維吉尼亞州)",
+    "city": "西維吉尼亞州費耶特維爾",
     "lat": 38.05,
     "lon": -81.1,
     "crimeYear": 1945,
-    "_why": "city 索德 is the family surname, Nominatim geocoded it to Yamanashi JP; fire was Christmas Eve 1945 in Fayetteville, WV",
+    "_why": "city 索德 is the family surname, Nominatim geocoded it to Yamanashi JP; fire was Christmas Eve 1945 in Fayetteville, WV | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Sodder_children_disappearance"
   },
   "1OUSrs_hJLw": {
@@ -156,10 +156,10 @@
   },
   "1T4wXm-ysqU": {
     "country": "印尼",
-    "city": "東加里曼丹省布桑 (Busang)",
+    "city": "東加里曼丹省布桑",
     "lat": 1.0,
     "lon": 116.0,
-    "_why": "country 印度 was wrong; Bre-X Busang deposit is in East Kalimantan, Indonesia (approximate site)",
+    "_why": "country 印度 was wrong; Bre-X Busang deposit is in East Kalimantan, Indonesia (approximate site) | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Bre-X"
   },
   "W5vgC846t8o": {
@@ -180,19 +180,19 @@
     "_src": "audit D1"
   },
   "ULW4xp5nPIk": {
-    "city": "巴金加拉 (西澳)",
+    "city": "西澳巴金加拉",
     "lat": -30.39,
     "lon": 115.5,
     "crimeYear": 1999,
-    "_why": "Hayley Dodd vanished 1999 near Badgingarra, WA — not Sydney",
+    "_why": "Hayley Dodd vanished 1999 near Badgingarra, WA — not Sydney | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Murder_of_Hayley_Dodd"
   },
   "ivi4_THZbmk": {
-    "city": "布里傑-蒂頓國家森林 (懷俄明州)",
+    "city": "懷俄明州布里傑蒂頓國家森林",
     "lat": 43.78,
     "lon": -110.52,
     "caseType": "murder",
-    "_why": "remains found at Spread Creek, Bridger-Teton NF, WY; ruled homicide",
+    "_why": "remains found at Spread Creek, Bridger-Teton NF, WY; ruled homicide | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Killing_of_Gabby_Petito"
   },
   "n1BSu5QaPOw": {
@@ -212,10 +212,10 @@
     "_src": "https://en.wikipedia.org/wiki/Kazuko_Fukuda"
   },
   "x7rF3AWgAi4": {
-    "city": "拉克羅斯 (威斯康辛州)",
+    "city": "威斯康辛州拉克羅斯",
     "lat": 43.8,
     "lon": -91.24,
-    "_why": "city 不詳 geocoded to Arlington, VA; pin at La Crosse, WI, the center of the Midwest river-drowning theory",
+    "_why": "city 不詳 geocoded to Arlington, VA; pin at La Crosse, WI, the center of the Midwest river-drowning theory | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Smiley_face_murder_theory"
   },
   "k3DZRI1EnOY": {
@@ -234,10 +234,10 @@
     "_src": "audit D1"
   },
   "z0mPG9wLBts": {
-    "city": "貝蘭格魯州立森林 (新南威爾斯州)",
+    "city": "新南威爾斯州貝蘭格魯州立森林",
     "lat": -34.53,
     "lon": 150.25,
-    "_why": "pin was a WA desert centroid; Ivan Milat's victims were found in Belanglo State Forest, NSW",
+    "_why": "pin was a WA desert centroid; Ivan Milat's victims were found in Belanglo State Forest, NSW | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Backpacker_murders"
   },
   "T-Bmtg4OAtA": {
@@ -254,10 +254,10 @@
     "_src": "https://en.wikipedia.org/wiki/Sinking_of_MV_Sewol"
   },
   "Z-v4_q3eZDg": {
-    "city": "西人群島赫馬島 (Heimaey)",
+    "city": "西人群島赫馬島",
     "lat": 63.44,
     "lon": -20.27,
-    "_why": "Iceland centroid; Guðlaugur Friðþórsson swam ashore to Heimaey (1984)",
+    "_why": "Iceland centroid; Guðlaugur Friðþórsson swam ashore to Heimaey (1984) | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "https://en.wikipedia.org/wiki/Gu%C3%B0laugur_Fri%C3%B0%C3%BE%C3%B3rsson"
   },
   "fyMeNvvh4xw": {
@@ -272,12 +272,14 @@
   },
   "RUfduOxfHSo": {
     "country": "香港",
-    "_why": "dataset convention: Hong Kong cases use country 香港",
+    "city": null,
+    "_why": "dataset convention: Hong Kong cases use country 香港 | D2: generic city (same as country / unknown) cleared (was '香港')",
     "_src": "audit D1"
   },
   "IbYyME59eBU": {
     "country": "香港",
-    "_why": "dataset convention: Hong Kong cases use country 香港",
+    "city": null,
+    "_why": "dataset convention: Hong Kong cases use country 香港 | D2: generic city (same as country / unknown) cleared (was '香港')",
     "_src": "audit D1"
   },
   "TPoPKhQZW0M": {
@@ -299,7 +301,8 @@
   "kULbR_a_h1U": {
     "country": "澳門",
     "crimeYear": 1985,
-    "_why": "Macau is its own country bucket; Eight Immortals Restaurant murders were in 1985",
+    "city": null,
+    "_why": "Macau is its own country bucket; Eight Immortals Restaurant murders were in 1985 | D2: generic city (same as country / unknown) cleared (was '澳門')",
     "_src": "https://en.wikipedia.org/wiki/Eight_Immortals_Restaurant_murders"
   },
   "stu-8LBsHDw": {
@@ -317,10 +320,10 @@
     "_src": "audit D1"
   },
   "pFx-t-47kUM": {
-    "city": "香港大學 (薄扶林)",
+    "city": "香港薄扶林香港大學",
     "lat": 22.283,
     "lon": 114.1371,
-    "_why": "de-stack from HK centroid to the University of Hong Kong",
+    "_why": "de-stack from HK centroid to the University of Hong Kong | D2: clean location label (drop English / brackets / arrows / notes)",
     "_src": "audit D1"
   },
   "PMN35ipl0hw": {
@@ -352,5 +355,538 @@
     "status": "cold",
     "_why": "1988 Nagoya pregnant-woman murder; statute expired 2003, never solved",
     "_src": "https://ja.wikipedia.org/wiki/名古屋妊婦切り裂き殺人事件"
+  },
+  "BKASZyNPR3Y": {
+    "city": "圖森",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "OS9cHigBUzM": {
+    "city": "曼哈頓西城",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "TFB3CRW_gYQ": {
+    "caseName": "姬路監禁殺人事件",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "6O5dsgeTj_w": {
+    "city": "鶴壁市",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "Db_qo8Oh63I": {
+    "city": "大阪市北區天神橋",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "BiGo3mkLESw": {
+    "city": "東京豐島區長崎",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "x4f3e7bxD1c": {
+    "caseName": "水原肢解殺人事件",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "WDbgodJeToU": {
+    "city": "格雷頓",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "Wec8zkwEuTA": {
+    "city": "斯泰倫博斯",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "itv-cQVRyok": {
+    "city": "東京港區芝公園",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "oAdoKmthQpU": {
+    "city": "不列顛哥倫比亞省",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "CcECLooSFdA": {
+    "city": "倫敦",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "osdjWD5v_jQ": {
+    "city": "倫敦",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "ODtoSj1KAM8": {
+    "caseName": "貝西謀殺案",
+    "city": "蒙特維斯塔",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "sETyeHyzDWM": {
+    "caseName": "安娜亞·布蘭查德案",
+    "city": "洛杉磯",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "I-2cnrD5YXs": {
+    "city": "馬尼托沃克",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "o2rVDotudpo": {
+    "caseName": "神秘的1046房間",
+    "city": "堪薩斯城",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "vn5HUBShI7M": {
+    "city": "釜山市水營區廣安洞",
+    "_why": "simplified → traditional characters (OpenCC s2tw, hand-reviewed)",
+    "_src": "audit D2"
+  },
+  "ZMAYC0wSqD0": {
+    "city": "東京、愛知縣瀨戶市",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "4dmkRd3gyyc": {
+    "city": "凱爾特海",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "LPJR2cmsYPA": {
+    "city": "關東地區",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "nIAJjUZdK5I": {
+    "city": "洛杉磯小東京",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "ZYTNb5ffhZw": {
+    "city": "威爾斯阿伯肯菲格",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "YsDHxzjPogE": {
+    "city": "悉尼北艾坪",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "JweVa9pQPYE": {
+    "city": "俄亥俄州巴柏頓",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "VtlfLYC9JtA": {
+    "city": "瓜德羅普瑪麗加朗特島",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "SNG2c7WhpRE": {
+    "city": "帕維亞省加爾拉斯科",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "TPvofkktQQ4": {
+    "city": "喬治亞州比福德",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "ePmfZkS9Gqc": {
+    "city": "東京淺草",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "OpTQ9IZqCCQ": {
+    "city": "東京足立區",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "Tfdr2z9XzCA": {
+    "city": "印度阿格拉、美國密西根州桑德萊克",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "Lip0h5l0fG4": {
+    "city": "悉尼市中心",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "c7f7k4mWR-Q": {
+    "city": "佛羅里達州坦帕",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "UbwzRzS5BEI": {
+    "city": "奧斯陸、烏托亞島",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "BO_BdlKC7QM": {
+    "city": "路易斯安那州斯洛特",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "8pMu5I_vTrw": {
+    "city": "東京文京區",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "C05WlsZlwWo": {
+    "city": "新加坡濱海南",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "EljhU5LUw_s": {
+    "city": "新加坡勿拉士峇沙培英街",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "TYlprrAT2n4": {
+    "city": "愛荷華州厄爾利",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "k8OTVGiXx_A": {
+    "city": "德比郡峰區國家公園",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "pgDhEYzwLgE": {
+    "city": "加州莫德斯托",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "SgYFFWK5Fbc": {
+    "city": "康沃爾",
+    "crimeYear": null,
+    "_why": "clean location label (drop English / brackets / arrows / notes); folk legend (early-18th-century miners' tale), not a dated event; 1700 stretched the year slider",
+    "_src": "audit D2"
+  },
+  "ffSGKjYrFM4": {
+    "city": "新罕布什爾州羅金厄姆縣",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "1X2FoCGn6Fk": {
+    "city": "哈特爾浦西頓卡魯",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "Z0fkRyVTca4": {
+    "city": "格洛斯特郡雷德馬利",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "NPekXbifzCk": {
+    "city": "德州布朗蒂",
+    "crimeYear": 2013,
+    "_why": "clean location label (drop English / brackets / arrows / notes); Brandon Lawson vanished 9 Aug 2013 after a 911 call on US-277 near Bronte, TX; 2023 was after the 2021 upload",
+    "_src": "https://www.oxygen.com/crime-news/brandon-lawson-who-vanished-in-2013-after-911-call-found"
+  },
+  "xCGDDg9-w60": {
+    "city": "昆士蘭州黃金海岸",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "ImHrPd_XXm0": {
+    "city": "佛羅里達州塔拉哈西",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "3N1YDT32cj0": {
+    "city": "紐約州羅徹斯特",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "TNjqP6PxoJg": {
+    "city": "佛羅里達州塔拉哈西",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "ukrcqZbnXhw": {
+    "city": "科羅拉多州格里利",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "j1kCvmfm2e4": {
+    "city": "德州中洛錫安",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "0gSVGmIvPWI": {
+    "city": "北萊茵威斯特法倫州維爾恩斯多夫",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "icjbo5i9m-U": {
+    "city": "千葉市",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "f5de5eqg7JM": {
+    "city": "北卡羅萊納州夏洛特",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "gsEOnCFMyvs": {
+    "city": "布里斯托",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "EcYX7DtGFLk": {
+    "city": "白金漢郡萊德本",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "k3F_4oIydsE": {
+    "city": "倫敦貝爾格雷維亞",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "jRt9QkzMpk4": {
+    "city": "瓦爾納",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "wzjztQaaG4Q": {
+    "city": "拉戈斯盧斯村",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "kv2yKRPIydg": {
+    "city": "拉戈斯盧斯村",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "wXJKyskcUvc": {
+    "city": "代芬特爾",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "lxPiAvm4VIA": {
+    "city": "達尼丁",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "PIFRbp-m5YA": {
+    "city": "達尼丁",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "WeGW1jW_kU0": {
+    "city": "賓州伊利",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "5mheKuU9Jmw": {
+    "city": "賓州伊利",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "1zL_mG5JIdw": {
+    "city": "洛杉磯布倫特伍德",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "-TdC-4vE-zE": {
+    "city": "洛杉磯市中心",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "aZgAMIzS_ZM": {
+    "city": "大阪市西淀川區",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "NB59KAxD4CI": {
+    "city": "東京都府中市",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "z4GGp9znDwM": {
+    "city": "俄勒岡州波特蘭",
+    "_why": "clean location label (drop English / brackets / arrows / notes)",
+    "_src": "audit D2"
+  },
+  "DD9xcc3yEX0": {
+    "city": "康瑟爾布拉夫斯、克林頓港、瓦爾多斯塔",
+    "points": [
+      {
+        "lat": 41.2588,
+        "lon": -95.8519,
+        "city": "愛荷華州康瑟爾布拉夫斯",
+        "label": "故事 1：愛荷華州 康瑟爾布拉夫斯"
+      },
+      {
+        "lat": 41.512,
+        "lon": -82.9377,
+        "city": "俄亥俄州克林頓港",
+        "label": "故事 2：俄亥俄州 克林頓港"
+      },
+      {
+        "lat": 30.8327,
+        "lon": -83.2785,
+        "city": "喬治亞州瓦爾多斯塔",
+        "label": "故事 3：喬治亞州 瓦爾多斯塔"
+      }
+    ],
+    "_why": "clean location label (drop English / brackets / arrows / notes); point cities translated",
+    "_src": "audit D2"
+  },
+  "d3C4yi8YB_g": {
+    "city": "蘇里高南省希納圖安",
+    "lat": 8.373,
+    "lon": 126.337,
+    "_why": "Hinatuan Enchanted River is in Surigao del Sur, Mindanao — not Cebu (city was 宿霧州（推測）)",
+    "_src": "https://en.wikipedia.org/wiki/Hinatuan_Enchanted_River"
+  },
+  "myGQJcFWJjY": {
+    "city": "亞速群島以東大西洋",
+    "country": "海上",
+    "lat": 38.33,
+    "lon": -17.25,
+    "_why": "Mary Celeste was found adrift east of the Azores at 38°20′N 17°15′W; old pin/label 'Cumberland → London 中點' sat in Derbyshire",
+    "_src": "https://en.wikipedia.org/wiki/Mary_Celeste"
+  },
+  "kGm1Q3ktj9c": {
+    "city": "巴伐利亞州貝希特斯加登",
+    "lat": 47.698,
+    "lon": 12.985,
+    "_why": "Riesending-Schachthöhle (2014 Westhauser rescue) is in the Untersberg near Berchtesgaden, Bavaria — not NRW",
+    "_src": "https://en.wikipedia.org/wiki/Riesending_cave_rescue"
+  },
+  "krgJcd8Ktps": {
+    "city": "北領地巴羅溪",
+    "lat": -21.53,
+    "lon": 133.89,
+    "crimeYear": 2001,
+    "resolveYear": 2005,
+    "_why": "Falconio vanished 14 Jul 2001 on the Stuart Hwy near Barrow Creek, NT; Murdoch convicted Dec 2005 (label was a route midpoint)",
+    "_src": "https://en.wikipedia.org/wiki/Murder_of_Peter_Falconio"
+  },
+  "PKZg0HPV9Cc": {
+    "city": "奇里基省博克特",
+    "lat": 8.78,
+    "lon": -82.44,
+    "_why": "Kremers and Froon went missing on the Pianista trail near Boquete, Chiriquí — city was the country name",
+    "_src": "https://en.wikipedia.org/wiki/Disappearance_of_Kris_Kremers_and_Lisanne_Froon"
+  },
+  "B_sPNXMmGzg": {
+    "city": "香港牛頭角淘大花園",
+    "_why": "city was the country name; 淘大花園 (Amoy Gardens) is in Ngau Tau Kok",
+    "_src": "audit D2"
+  },
+  "15w9G9Vhufo": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '不明')",
+    "_src": "audit D2"
+  },
+  "_NkSt_YBs3c": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '不明')",
+    "_src": "audit D2"
+  },
+  "kfa4shjFGTg": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '南極')",
+    "_src": "audit D2"
+  },
+  "2_25umHPFVg": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "wVyYd4BX3wo": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "SCA37IqxCA0": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "tVqbQAIa8yk": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "iG70zLNsGFw": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "Mh7TyawDJ5I": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "56r_JzUcBik": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '澳門')",
+    "_src": "audit D2"
+  },
+  "ACBO-pgNN4w": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '台灣')",
+    "_src": "audit D2"
+  },
+  "2fT74G-NEYs": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "dS6YtYybLaA": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "5DfGe6cJpYw": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "I9rLzq5gHuM": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "VmS8xaGr2xE": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "ESabGuOMxiw": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '澳門')",
+    "_src": "audit D2"
+  },
+  "irkZy6dM7HI": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
+  },
+  "g2_quq9KyFU": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '不詳')",
+    "_src": "audit D2"
+  },
+  "UobMICrrlAs": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '英國')",
+    "_src": "audit D2"
+  },
+  "lMbKL-qJahc": {
+    "city": null,
+    "_why": "generic city (same as country / unknown) cleared (was '香港')",
+    "_src": "audit D2"
   }
 }

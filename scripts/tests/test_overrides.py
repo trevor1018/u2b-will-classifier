@@ -53,6 +53,11 @@ class ApplyOverridesTest(unittest.TestCase):
         self.apply(cases, {"a": {"resolveYear": None}})
         self.assertIsNone(cases[0]["resolveYear"])
 
+    def test_null_city_is_applied(self):
+        cases = [case("a", city="不詳")]
+        self.apply(cases, {"a": {"city": None}})
+        self.assertIsNone(cases[0]["city"])
+
     def test_unknown_id_warns_and_continues(self):
         cases = [case("a")]
         self.assertEqual(self.apply(cases, {"zzz": {"country": "香港"}, "a": {"country": "香港"}}), 1)
@@ -82,6 +87,8 @@ class ApplyOverridesTest(unittest.TestCase):
             {"a": {"status": "closed"}},
             {"a": {"crimeYear": "1990"}},
             {"a": {"country": ""}},
+            {"a": {"country": None}},                 # only city may be cleared
+            {"a": {"city": "  "}},
             {"a": {"points": []}},
             {"a": {"_why": "notes only"}},
         ]
