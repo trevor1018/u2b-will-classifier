@@ -369,7 +369,7 @@ export function MapView() {
                   ${CASE_TYPE_LABEL[c.caseType]} · ${STATUS_LABEL[c.status]}${memberBadge}
                 </div>
                 <div style="font-size:12px;font-weight:700;color:#f3f4f6;">${escapeHtml(c.caseName)}</div>
-                <div style="font-size:11px;color:#9ca3af;">${escapeHtml(tooltipCity)} · ${c.crimeYear ?? "?"}</div>${episodeBadge}${followupBadge}`,
+                <div style="font-size:11px;color:#9ca3af;">${escapeHtml(tooltipCity)} · ${escapeHtml(String(c.crimeYear ?? "?"))}</div>${episodeBadge}${followupBadge}`,
             { direction: "top", offset: [0, -2], opacity: 0.95, sticky: true },
           );
           m.on("click", () => focusRef.current(c.id));

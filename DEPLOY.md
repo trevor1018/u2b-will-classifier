@@ -115,7 +115,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r scripts/requirements.txt
+      - run: pip install --require-hashes -r scripts/requirements-ci.txt  # pinned + hashed
       - run: python scripts/refresh.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}

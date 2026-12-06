@@ -79,10 +79,45 @@ MAX_COORDS_LOST = 10
 # YouTube Data API v3 client
 # --------------------------------------------------------------------------
 
+class YouTubeAPIError(RuntimeError):
+    """A YouTube Data API failure whose message never contains the API key."""
+
+    def __init__(self, message: str, status_code: int | None = None) -> None:
+        super().__init__(message)
+        self.status_code = status_code
+
+
+def redact_key(text: str) -> str:
+    """Scrub the YouTube API key from text bound for logs or exceptions."""
+    return text.replace(YT_API_KEY, "[REDACTED]") if YT_API_KEY else text
+
+
 def yt_get(client: httpx.Client, path: str, params: dict[str, Any]) -> dict[str, Any]:
-    params = {**params, "key": YT_API_KEY}
-    r = client.get(f"https://www.googleapis.com/youtube/v3/{path}", params=params, timeout=30)
-    r.raise_for_status()
+    # The key travels in a header, not the query string, so it never appears
+    # in request URLs (which httpx copies into its exception messages).
+    try:
+        r = client.get(
+            f"https://www.googleapis.com/youtube/v3/{path}",
+            params=params,
+            headers={"X-Goog-Api-Key": YT_API_KEY},
+            timeout=30,
+        )
+        r.raise_for_status()
+    except httpx.HTTPStatusError as e:
+        reason = ""
+        try:
+            reason = str(e.response.json().get("error", {}).get("message", ""))[:200]
+        except Exception:
+            pass
+        # `from None` drops the httpx exception (and its URL) from the traceback.
+        raise YouTubeAPIError(
+            redact_key(f"YouTube API {path} failed: HTTP {e.response.status_code} {reason}".strip()),
+            status_code=e.response.status_code,
+        ) from None
+    except httpx.HTTPError as e:
+        raise YouTubeAPIError(
+            redact_key(f"YouTube API {path} failed: {type(e).__name__}: {e}")
+        ) from None
     return r.json()
 
 
@@ -107,8 +142,8 @@ def fetch_playlist_video_ids(client: httpx.Client, playlist_id: str) -> list[str
             params["pageToken"] = page_token
         try:
             data = yt_get(client, "playlistItems", params)
-        except httpx.HTTPStatusError as e:
-            if e.response.status_code == 404:
+        except YouTubeAPIError as e:
+            if e.status_code == 404:
                 # Playlist doesn't exist (e.g. channel has no members-only
                 # content) — return whatever we got so far.
                 return ids
@@ -184,6 +219,69 @@ Schema:
   "tags": [str]              // 標題【】內的標籤
 }
 """
+
+
+# --------------------------------------------------------------------------
+# Classification validation
+# --------------------------------------------------------------------------
+# The classifier reply is untrusted LLM output that ends up in cases.json and
+# the map UI, so coerce every field to its schema type and drop anything that
+# does not fit instead of caching it verbatim.
+
+def _clean_year(v: Any) -> int | None:
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, float) and v.is_integer():
+        v = int(v)
+    elif isinstance(v, str) and v.strip().isdigit():
+        v = int(v.strip())
+    if isinstance(v, int) and 1000 <= v <= 2100:
+        return v
+    return None
+
+
+def _clean_coord(v: Any, limit: float) -> float | None:
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    f = float(v)
+    if f != f or not -limit <= f <= limit:  # NaN or out of range
+        return None
+    return f
+
+
+def _clean_str(v: Any) -> str | None:
+    return v if isinstance(v, str) else None
+
+
+def sanitize_classification(raw: Any) -> dict[str, Any]:
+    """Validate one classification dict against CLASSIFIER_SYSTEM's schema.
+
+    Invalid values are dropped (absent/None), never raised, so one malformed
+    LLM reply cannot crash a refresh. A non-dict reply yields {}. The optional
+    `points` multi-pin list is passed through when it is a list of dicts.
+    """
+    if not isinstance(raw, dict):
+        return {}
+    out: dict[str, Any] = {}
+    for key in ("caseName", "country", "city", "caseType", "status"):
+        val = _clean_str(raw.get(key))
+        if val is not None:
+            out[key] = val
+    lat = _clean_coord(raw.get("lat"), 90)
+    lon = _clean_coord(raw.get("lon"), 180)
+    if lat is not None and lon is not None:
+        out["lat"], out["lon"] = lat, lon
+    for key in ("crimeYear", "resolveYear"):
+        year = _clean_year(raw.get(key))
+        if year is not None:
+            out[key] = year
+    tags = raw.get("tags")
+    if isinstance(tags, list):
+        out["tags"] = [t for t in tags if isinstance(t, str)]
+    points = raw.get("points")
+    if isinstance(points, list) and points and all(isinstance(p, dict) for p in points):
+        out["points"] = points
+    return out
 
 
 UNKNOWN_CITY = {
@@ -797,7 +895,9 @@ def classify_with_anthropic(
                 text = text.strip("`")
                 if text.startswith("json"):
                     text = text[4:].strip()
-            parsed = json.loads(text)
+            parsed = sanitize_classification(json.loads(text))
+            if not parsed:
+                raise ValueError(f"classifier reply is not a JSON object: {text[:200]!r}")
             cache[vid] = parsed
             if idx % 5 == 0 or idx == len(todo):
                 print(f"  [{idx}/{len(todo)}] {title[:50]}…")
@@ -1068,7 +1168,9 @@ def build_payload(videos: list[dict[str, Any]], classifications: dict[str, dict[
         vid = v["id"]
         sn = v.get("snippet", {})
         st = v.get("statistics", {})
-        cl = classifications.get(vid, {})
+        # Re-validate here too: the cache can also come from the local
+        # classifications.json or the geo passes, not only the classifier.
+        cl = sanitize_classification(classifications.get(vid, {}))
         thumbs = sn.get("thumbnails", {})
         thumb_url = (
             thumbs.get("maxres", {}).get("url")
