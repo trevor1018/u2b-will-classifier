@@ -110,8 +110,14 @@ function buildDisplayCoords(
   return out;
 }
 
+/** The single (non-wrapping) Mercator world the map is confined to. */
+const WORLD_BOUNDS = L.latLngBounds([-85.05, -180], [85.05, 180]);
+
 /** Lowest zoom at which the Mercator world (256·2^z px tall) is at least as
- *  tall as the map, so no empty band ever shows above or below it. */
+ *  tall as the map, so no empty band ever shows above or below it. A map
+ *  wider than the world at that zoom shows the whole world centred instead.
+ *  (Kept to whole levels: leaflet.markercluster drops unclustered markers
+ *  when the map's minZoom is fractional.) */
 function fillZoom(map: L.Map): number {
   const h = map.getSize().y;
   return h > 0 ? Math.max(1, Math.ceil(Math.log2(h / 256))) : 1;
@@ -221,11 +227,9 @@ export function MapView() {
     if (!containerRef.current || mapRef.current) return;
     const map = L.map(containerRef.current, {
       minZoom: 1,
-      // Pan freely east–west across the date line (Asia → Americas on a
-      // phone); markers live in one world copy and the view jumps to it.
-      // Latitude is clamped to the Mercator edge so no void shows.
-      worldCopyJump: true,
-      maxBounds: L.latLngBounds([-85.05, -540], [85.05, 540]),
+      // One world, no repeated copies: panning stops hard at the date line
+      // east and west and at the Mercator edge north and south.
+      maxBounds: WORLD_BOUNDS,
       maxBoundsViscosity: 1.0,
       preferCanvas: true,
       // A wider hit area than the default 0 so small dots are tappable.
@@ -244,6 +248,8 @@ export function MapView() {
           'Tiles &copy; <a href="https://www.esri.com/">Esri</a> — Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
         maxNativeZoom: 16, // Esri Dark Gray tops out at z16; upscale beyond
         maxZoom: 18,
+        noWrap: true,
+        bounds: WORLD_BOUNDS,
       },
     ).addTo(map);
 

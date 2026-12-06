@@ -203,7 +203,8 @@ function FilterContent() {
         <Section label="FOLLOW-UP" title="後續追蹤">
           <Chip
             label="有後續進展"
-            icon={<Sparkles className="h-3 w-3" />}
+            icon={<Sparkles className="h-3 w-3 shrink-0" />}
+            wide
             count={facets.followups}
             active={onlyFollowups}
             onClick={toggleOnlyFollowups}
@@ -237,7 +238,7 @@ function FilterContent() {
         ))}
       </Section>
 
-      <Section label="YEAR" title="案發年份">
+      <Section label="YEAR" title="案發年份" layout="row">
         <YearRangeInputs
           range={yearRange}
           minYear={stats.minYear}
@@ -274,7 +275,7 @@ function FilterContent() {
           <button
             onClick={() => setShowAllCountries((v) => !v)}
             aria-expanded={showAllCountries}
-            className="flex items-center gap-0.5 rounded-md px-2 py-1 text-xs text-accent-neon hover:bg-ink-700"
+            className="flex items-center justify-center gap-0.5 rounded-md px-1.5 py-1 text-xs text-accent-neon hover:bg-ink-700"
           >
             {showAllCountries ? (
               <>
@@ -405,14 +406,36 @@ function YearRangeInputs({
   );
 }
 
-function Section({ label, title, children }: { label: string; title: string; children: React.ReactNode }) {
+/** Option chips sit in equal-width columns (the same track width in every
+ *  section, so columns line up down the whole panel: 3 across in the
+ *  desktop sidebar and on a phone, more on wider sheets). "row" is for
+ *  free-form controls such as the year boxes. */
+function Section({
+  label,
+  title,
+  layout = "grid",
+  children,
+}: {
+  label: string;
+  title: string;
+  layout?: "grid" | "row";
+  children: React.ReactNode;
+}) {
   return (
     <section>
       <h3 className="mb-1.5 flex items-baseline gap-2">
         <span className="evidence-tag">{label}</span>
         <span className="text-xs text-gray-400">{title}</span>
       </h3>
-      <div className="flex flex-wrap items-center gap-1.5">{children}</div>
+      <div
+        className={
+          layout === "grid"
+            ? "grid grid-cols-[repeat(auto-fill,minmax(5.5rem,1fr))] gap-1.5"
+            : "flex flex-wrap items-center gap-1.5"
+        }
+      >
+        {children}
+      </div>
     </section>
   );
 }
@@ -423,10 +446,13 @@ function Chip({
   color,
   count,
   active,
+  wide,
   onClick,
 }: {
   label: string;
   icon?: React.ReactNode;
+  /** Span two grid columns, for a longer label that would otherwise truncate. */
+  wide?: boolean;
   /** Category colour; omitted for neutral (country) chips. */
   color?: string;
   count: number;
@@ -445,14 +471,15 @@ function Chip({
     <button
       onClick={onClick}
       aria-pressed={active}
+      title={label}
       style={style}
-      className={`flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium transition hover:brightness-125 ${
+      className={`flex min-w-0 items-center gap-1 rounded-md border px-1.5 py-1 text-xs font-medium transition hover:brightness-125 ${wide ? "col-span-2" : ""} ${
         color ? "" : neutral
       } ${count === 0 && !active ? "opacity-60" : ""}`}
     >
       {icon}
-      {label}
-      <span className="font-mono text-[10px] opacity-70">{count}</span>
+      <span className="min-w-0 flex-1 truncate text-left">{label}</span>
+      <span className="shrink-0 font-mono text-[10px] opacity-70">{count}</span>
     </button>
   );
 }
