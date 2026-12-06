@@ -1,0 +1,130 @@
+{
+  "id": "84Xwvagyxi8",
+  "caseName": "柴郡入室盜竊縱火案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩名兇手Steven Hayes與Joshua Komisarjevsky原判死刑，2015年康乃狄克州最高法院宣告死刑違憲後改為終身監禁；Komisarjevsky的上訴於2021年遭州最高法院及美國最高法院駁回，影片發布後未見新的司法進展。",
+  "events": [
+    {
+      "date": "2007-07-23",
+      "datePrecision": "day",
+      "title": "柴郡住宅遭入室搶劫縱火，母女三人喪生",
+      "detail": "兩名男子於凌晨闖入康乃狄克州柴郡一戶住宅，毆打男主人並綑綁全家，挾持女主人到銀行提款，離開時縱火；母親與兩名女兒死亡，男主人William Petit重傷逃出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Update on Cheshire Homicide",
+          "publisher": "Connecticut Department of Emergency Services and Public Protection",
+          "url": "https://portal.ct.gov/despp/press-releases/2007/update-on-cheshire-homicide",
+          "publishedAt": "2007-07-24",
+          "lang": "en"
+        },
+        {
+          "title": "Connecticut town finds hope, healing 10 years after gruesome Petit family murders",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/connecticut-town-finds-hope-healing-10-years-gruesome/story?id=48708022",
+          "publishedAt": "2017-07-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-07-24",
+      "datePrecision": "day",
+      "title": "兩名嫌犯被捕並遭多項重罪起訴",
+      "detail": "州警公布兩名嫌犯Joshua Komisarjevsky與Steven Hayes，被控綁架、加重性侵、入室竊盜、縱火、搶劫等罪，各以1,500萬美元交保並移送梅里登高等法院提訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Update on Cheshire Homicide",
+          "publisher": "Connecticut Department of Emergency Services and Public Protection",
+          "url": "https://portal.ct.gov/despp/press-releases/2007/update-on-cheshire-homicide",
+          "publishedAt": "2007-07-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-11-08",
+      "datePrecision": "day",
+      "title": "Hayes被判死刑",
+      "detail": "Steven Hayes於2010年10月被陪審團判定謀殺等罪成立，陪審團一致建議死刑，11月8日在紐哈芬正式宣判死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Steven Hayes Smiles When Sentenced to Death for the Deadly Home Invasion",
+          "publisher": "ABC News (Good Morning America)",
+          "url": "https://www.goodmorningamerica.com/news/story/steven-hayes-sentenced-death-role-connecticut-home-invasion-12087221",
+          "publishedAt": "2010-11-08",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "Komisarjevsky亦被判死刑",
+      "detail": "另一名兇手Joshua Komisarjevsky在紐哈芬受審後被判謀殺、性侵等罪成立，於2012年被判處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court Decision Spares Life Of Petit Family Killers In Connecticut",
+          "publisher": "BuzzFeed News",
+          "url": "https://www.buzzfeednews.com/article/maryanngeorgantopoulos/connecticuts-death-sentence-repeal-spares-life-of-petit-fami",
+          "publishedAt": "2015-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-08-13",
+      "datePrecision": "day",
+      "title": "州最高法院宣告死刑違憲，兩人免於處決",
+      "detail": "康乃狄克州最高法院裁定死刑違憲，連同Hayes與Komisarjevsky在內的11名死囚免於處決，改服終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court Decision Spares Life Of Petit Family Killers In Connecticut",
+          "publisher": "BuzzFeed News",
+          "url": "https://www.buzzfeednews.com/article/maryanngeorgantopoulos/connecticuts-death-sentence-repeal-spares-life-of-petit-fami",
+          "publishedAt": "2015-08-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-04-12",
+      "datePrecision": "day",
+      "title": "州最高法院7比0維持Komisarjevsky定罪",
+      "detail": "Komisarjevsky以審判未移出紐哈芬、受審前媒體報導影響公正等理由上訴，康乃狄克州最高法院以7比0駁回，維持定罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Court rejects appeal of killer of 3 in home invasion",
+          "publisher": "FOX61 (Associated Press)",
+          "url": "https://www.fox61.com/article/news/local/court-rejects-appeal-of-killer-of-3-in-home-invasion/520-fee81126-a8a7-4318-b052-3a913b76934b",
+          "publishedAt": "2021-04-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-12",
+      "datePrecision": "month",
+      "title": "美國最高法院拒絕受理上訴",
+      "detail": "美國最高法院拒絕受理Komisarjevsky的上訴，兩名兇手繼續服終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Supreme Court declines to hear home invasion killing appeal",
+          "publisher": "Connecticut Public (Associated Press)",
+          "url": "https://ctpublic.org/2021-12-08/supreme-court-declines-to-hear-home-invasion-killing-appeal",
+          "publishedAt": "2021-12-08",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片2024-10-26發布後以英文搜尋Hayes、Komisarjevsky上訴、人身保護令等關鍵字，未找到可靠的新進展報導。部分搜尋結果頁首顯示2025年字樣，但內容為2016年重新量刑舊聞。Komisarjevsky 2012年判決月份未能以已開啟來源確認，僅標年份。"
+}

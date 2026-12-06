@@ -1,0 +1,96 @@
+{
+  "id": "XuS_7DCPZZ0",
+  "caseName": "加拿大辛迪謎案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1990年死因研訊陪審團裁定辛迪·詹姆斯死於「不明事件」；警方認為是偽裝成他殺的精心自殺並視為結案，家屬則相信她遭謀殺；影片發布後未見新的調查進展。",
+  "events": [
+    {
+      "date": "1982",
+      "datePrecision": "year",
+      "title": "與丈夫分居後開始遭神祕人騷擾",
+      "detail": "護理師辛迪·詹姆斯與丈夫分居約四個月後接到第一通恐嚇電話，此後約七年間共報案近100起騷擾事件，其中包括5次暴力攻擊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cindy James",
+          "publisher": "Unsolved Mysteries (official site)",
+          "url": "https://unsolved.com/gallery/cindy-james/",
+          "publishedAt": "2017-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-05-25",
+      "datePrecision": "day",
+      "title": "辛迪·詹姆斯失蹤",
+      "detail": "她當天失蹤，座車在附近停車場被發現，車內有日用品與包好的禮物，駕駛座車門上留有血跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cindy James",
+          "publisher": "Unsolved Mysteries (official site)",
+          "url": "https://unsolved.com/gallery/cindy-james/",
+          "publishedAt": "2017-05",
+          "lang": "en"
+        },
+        {
+          "title": "The Bizarre Case of Cindy James",
+          "publisher": "Eve Lazarus（前溫哥華太陽報記者Neal Hall撰文）",
+          "url": "https://evelazarus.com/the-bizarre-case-of-cindy-james/",
+          "publishedAt": "2024-06-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1989-06-08",
+      "datePrecision": "day",
+      "title": "遺體在列治文廢棄房屋旁尋獲",
+      "detail": "遺體在卑詩省列治文一棟廢棄房屋的院子被發現，雙手雙腳被反綁，頸部綁著黑色尼龍絲襪；解剖發現體內有過量嗎啡等藥物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cindy James",
+          "publisher": "Unsolved Mysteries (official site)",
+          "url": "https://unsolved.com/gallery/cindy-james/",
+          "publishedAt": "2017-05",
+          "lang": "en"
+        },
+        {
+          "title": "The Bizarre Case of Cindy James",
+          "publisher": "Eve Lazarus（前溫哥華太陽報記者Neal Hall撰文）",
+          "url": "https://evelazarus.com/the-bizarre-case-of-cindy-james/",
+          "publishedAt": "2024-06-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1990",
+      "datePrecision": "year",
+      "title": "死因研訊裁定「不明事件」",
+      "detail": "歷時40天的死因研訊後，陪審團未能就死因作出明確結論，裁定為「不明事件」。警方認為這是偽裝成謀殺的精心自殺，並視為結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "The Bizarre Case of Cindy James",
+          "publisher": "Eve Lazarus（前溫哥華太陽報記者Neal Hall撰文）",
+          "url": "https://evelazarus.com/the-bizarre-case-of-cindy-james/",
+          "publishedAt": "2024-06-07",
+          "lang": "en"
+        },
+        {
+          "title": "Cindy James",
+          "publisher": "Unsolved Mysteries (official site)",
+          "url": "https://unsolved.com/gallery/cindy-james/",
+          "publishedAt": "2017-05",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "主流媒體（溫哥華太陽報、The Province）舊報導多在newspapers.com或封鎖抓取，無法開啟；Vancouver Is Awesome（Courier舊文）與Men's Journal 2026年「37週年」回顧文回傳403未能核實，後者看似僅為週年回顧。現有來源為Unsolved Mysteries官方網站與前溫哥華太陽報犯罪記者Neal Hall於作家Eve Lazarus網站的客座文章，可靠度次於新聞機構。1982年為依Unsolved Mysteries所述「分居四個月後首通電話、失蹤前約六年七個月」推算。前夫等親屬未被列為嫌疑人，不予點名。"
+}

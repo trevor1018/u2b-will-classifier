@@ -1,0 +1,59 @@
+{
+  "id": "e5GWUc884gw",
+  "caseName": "香港土瓜灣水箱藏屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1980年清明節遇害的男子遺骸於1985年1月在土瓜灣大廈天台水箱被發現，被捕的鄰居承認殺人但稱出於自衛，經審訊獲判無罪；案件已審結，影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1980-04",
+      "datePrecision": "month",
+      "title": "男子與鄰居衝突中被殺，遺體藏於天台水箱",
+      "detail": "1980年清明節，一名33歲有黑社會背景的失業男子因被指騷擾鄰居懷孕妻子，與該名任廚師的鄰居打鬥後死亡；鄰居稱對方先拔刀。事後遺體被肢解，藏入大廈天台水箱並以混凝土封住。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【舊片重溫】全港首宗石棺藏屍：為嬌妻殺人無罪　埋屍大廈水箱五年冇人知｜區區有奇案",
+          "publisher": "Yahoo新聞香港",
+          "url": "https://hk.news.yahoo.com/%E8%88%8A%E7%89%87%E9%87%8D%E6%BA%AB-%E5%85%A8%E6%B8%AF%E9%A6%96%E5%AE%97%E7%9F%B3%E6%A3%BA%E8%97%8F%E5%B1%8D-%E7%82%BA%E5%AC%8C%E5%A6%BB%E6%AE%BA%E4%BA%BA%E7%84%A1%E7%BD%AA-%E5%9F%8B%E5%B1%8D%E5%A4%A7%E5%BB%88%E6%B0%B4%E7%AE%B1%E4%BA%94%E5%B9%B4%E5%86%87%E4%BA%BA%E7%9F%A5-%E5%8D%80%E5%8D%80%E6%9C%89%E5%A5%87%E6%A1%88-051140060.html",
+          "publishedAt": "2023-03-16",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "1985-01",
+      "datePrecision": "month",
+      "title": "維修工人在水箱發現骸骨",
+      "detail": "1985年1月中旬，維修天台水箱的工人發現骨骼碎片報警，警方在英軍協助下起出大量遺骸；法醫判斷遺體曾遭肢解，死亡約四至五年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【舊片重溫】全港首宗石棺藏屍：為嬌妻殺人無罪　埋屍大廈水箱五年冇人知｜區區有奇案",
+          "publisher": "Yahoo新聞香港",
+          "url": "https://hk.news.yahoo.com/%E8%88%8A%E7%89%87%E9%87%8D%E6%BA%AB-%E5%85%A8%E6%B8%AF%E9%A6%96%E5%AE%97%E7%9F%B3%E6%A3%BA%E8%97%8F%E5%B1%8D-%E7%82%BA%E5%AC%8C%E5%A6%BB%E6%AE%BA%E4%BA%BA%E7%84%A1%E7%BD%AA-%E5%9F%8B%E5%B1%8D%E5%A4%A7%E5%BB%88%E6%B0%B4%E7%AE%B1%E4%BA%94%E5%B9%B4%E5%86%87%E4%BA%BA%E7%9F%A5-%E5%8D%80%E5%8D%80%E6%9C%89%E5%A5%87%E6%A1%88-051140060.html",
+          "publishedAt": "2023-03-16",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "1985",
+      "datePrecision": "year",
+      "title": "警方追查前住客拘捕鄰居，陪審團裁定無罪",
+      "detail": "警方追查大廈前住客，發現死者失蹤多年，隨後拘捕該名鄰居，他承認殺人。陪審團接納其自衛說法，法官判其無罪釋放。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【舊片重溫】全港首宗石棺藏屍：為嬌妻殺人無罪　埋屍大廈水箱五年冇人知｜區區有奇案",
+          "publisher": "Yahoo新聞香港",
+          "url": "https://hk.news.yahoo.com/%E8%88%8A%E7%89%87%E9%87%8D%E6%BA%AB-%E5%85%A8%E6%B8%AF%E9%A6%96%E5%AE%97%E7%9F%B3%E6%A3%BA%E8%97%8F%E5%B1%8D-%E7%82%BA%E5%AC%8C%E5%A6%BB%E6%AE%BA%E4%BA%BA%E7%84%A1%E7%BD%AA-%E5%9F%8B%E5%B1%8D%E5%A4%A7%E5%BB%88%E6%B0%B4%E7%AE%B1%E4%BA%94%E5%B9%B4%E5%86%87%E4%BA%BA%E7%9F%A5-%E5%8D%80%E5%8D%80%E6%9C%89%E5%A5%87%E6%A1%88-051140060.html",
+          "publishedAt": "2023-03-16",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "可靠來源有限，主要依據Yahoo新聞香港原創節目《區區有奇案》（2023）。地點有分歧：Yahoo稱益豐大廈，Mill Milk（2024-08-15）引述導賞員稱實為土瓜灣道一幢唐樓天台，非益豐大廈，故正文只寫「土瓜灣大廈」。網上部落格與內容農場稱1985年7月4日高等法院陪審團經三小時商議一致裁定謀殺罪不成立，未能以可靠來源核實。被告獲判無罪，依隱私規則不寫其姓名，死者亦以身分描述。影片2024-10-12發布後以中文搜尋未見新報導。"
+}

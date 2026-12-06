@@ -1,0 +1,82 @@
+{
+  "id": "iG70zLNsGFw",
+  "caseName": "香港鳳姐連環劫殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手納迪姆·拉扎克（Nadeem Razaq）2009年被裁定三項謀殺罪成判處終身監禁，2016年11月在石壁監獄上吊身亡，案件已終結；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2008-03",
+      "datePrecision": "month",
+      "title": "元朗、大埔三名「一樓一鳳」性工作者接連遇害",
+      "detail": "2008年3月14日至16日三天內，三名分別35歲、30歲、35歲的性工作者先後被發現死於元朗及大埔的一人單位內，事件令本港性產業人心惶惶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer of three Hong Kong prostitutes found hanged in his cell",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-crime/article/2042690/killer-three-hong-kong-prostitutes-found-hanged-his-cell",
+          "publishedAt": "2016-11-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-03-18",
+      "datePrecision": "day",
+      "title": "疑兇在港澳碼頭被捕",
+      "detail": "疑兇3月17日在澳門被其兄長協助警方設局截獲，翌日移交香港；香港警方公布於上環港澳碼頭拘捕一名24歲男子，涉及多名性工作者死亡案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man arrested in connection with sex worker deaths",
+          "publisher": "香港特區政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/200803/18/P200803180134_print.htm",
+          "publishedAt": "2008-03-18",
+          "lang": "en"
+        },
+        {
+          "title": "Killer of three Hong Kong prostitutes found hanged in his cell",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-crime/article/2042690/killer-three-hong-kong-prostitutes-found-hanged-his-cell",
+          "publishedAt": "2016-11-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "陪審團裁定三項謀殺罪成，判終身監禁",
+      "detail": "拉扎克否認控罪，辯稱受持械追債者脅迫須殺害八名女子；但現場留有掌印、血跡、使用過的保險套及飲管等鑑識證據，原訟庭陪審團裁定三項謀殺罪成，法官Clare-Marie Beeson判處終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer of three Hong Kong prostitutes found hanged in his cell",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-crime/article/2042690/killer-three-hong-kong-prostitutes-found-hanged-his-cell",
+          "publishedAt": "2016-11-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-03",
+      "datePrecision": "day",
+      "title": "兇手在石壁監獄上吊身亡",
+      "detail": "31歲的拉扎克清晨被發現以毛衣綁在單人囚室鐵欄上吊，送北大嶼山醫院後證實死亡；初步調查無可疑，懲教署表示將由死因裁判法庭研訊。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Killer of three Hong Kong prostitutes found hanged in his cell",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-crime/article/2042690/killer-three-hong-kong-prostitutes-found-hanged-his-cell",
+          "publishedAt": "2016-11-03",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件識別：依2008年、香港、連環殺害獨居性工作者（「鳳姐」）判斷為拉扎克案；另有2008年11月及2009年1月其他性工作者命案（Taipei Times/AP 2009-03-09報導），若影片內容涉及後者需另行確認。2008年報導曾稱四名性工作者遇害，但拉扎克只被控及裁定三宗。遇害日期：SCMP 2016報導稱3月14日至16日，Wikipedia稱15至17日；被捕日亦有3月17日（澳門截獲）與18日（移交/政府公布）之別。判決月份（2009年7月）僅見於Wikipedia與無法開啟的The Age報導，故標為年份精度。影片（2025-02-14）後以中英文搜尋未見新報導。"
+}

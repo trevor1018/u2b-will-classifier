@@ -1,0 +1,162 @@
+{
+  "id": "fR8fRRXuntk",
+  "caseName": "岡山兵庫小學生殺害事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "勝田州彦已因2004年岡山縣津山市小三女童命案被判無期徒刑服刑中；2025年3月19日神戶地檢再以2007年兵庫縣加古川市小二女童命案（殺人罪）及2006年龍野市小四女童刺傷案（殺人未遂罪）起訴，截至查證日未見開庭或判決報導。",
+  "events": [
+    {
+      "date": "2004-09",
+      "datePrecision": "month",
+      "title": "岡山縣津山市小三女童遇害",
+      "detail": "岡山縣津山市一名9歲小學三年級女童遭刃物殺害，現場未尋獲凶器，也沒有DNA或指紋等物證，案件懸宕約14年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17年前の小3女児殺害、被告に無期懲役　岡山地裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF067GA0W2A100C2000000/",
+          "publishedAt": "2022-01-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2006-09-28",
+      "datePrecision": "day",
+      "title": "兵庫縣龍野市小四女童遭刺傷",
+      "detail": "兵庫縣龍野市新宮町一名9歲小學四年級女童放學返家途中在路上被刺，受傷需療養約兩個月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "加古川女児刺殺、勝田容疑者を殺人罪で起訴　たつの女児刺傷でも殺人未遂罪で起訴　神戸地検",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202503/0018770020.shtml",
+          "publishedAt": "2025-03-19",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2007-10-16",
+      "datePrecision": "day",
+      "title": "兵庫縣加古川市小二女童在家門前遇刺身亡",
+      "detail": "傍晚約6點，加古川市一名7歲小學二年級女童從約500公尺外的公園騎車回家後，在自家門口遭刃物刺中胸腹部，失血死亡，案件長年未破。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2007年の加古川女児刺殺事件　兵庫県警、殺人容疑で勝田容疑者を逮捕　17年を経て重大局面",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202411/0018385645.shtml",
+          "publishedAt": "2024-11-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-05",
+      "datePrecision": "month",
+      "title": "津山案嫌犯勝田州彦被捕",
+      "detail": "津山案發生約14年後，岡山縣警逮捕勝田州彦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17年前の小3女児殺害、被告に無期懲役　岡山地裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF067GA0W2A100C2000000/",
+          "publishedAt": "2022-01-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-01-06",
+      "datePrecision": "day",
+      "title": "岡山地院判處津山案無期徒刑",
+      "detail": "岡山地方法院裁判員審判認定其偵查階段自白與遺體傷勢、女童放學路線及住家格局相符而可信，判處無期徒刑；被告翻供主張無罪並當日上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "17年前の小3女児殺害、被告に無期懲役　岡山地裁判決",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF067GA0W2A100C2000000/",
+          "publishedAt": "2022-01-06",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-07",
+      "datePrecision": "day",
+      "title": "服刑中以龍野案殺人未遂嫌疑被捕",
+      "detail": "兵庫縣警在任意偵訊中獲其供述後，以龍野市小四女童刺傷案的殺人未遂嫌疑逮捕服刑中的勝田州彦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2007年の加古川女児刺殺事件　兵庫県警、殺人容疑で勝田容疑者を逮捕　17年を経て重大局面",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202411/0018385645.shtml",
+          "publishedAt": "2024-11-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-27",
+      "datePrecision": "day",
+      "title": "以加古川案殺人嫌疑再逮捕",
+      "detail": "兵庫縣警以殺人嫌疑再逮捕勝田州彦。據報他在任意偵訊時承認刺殺女童，被捕後改為保持緘默；警方表示本案客觀證據極少，正查證其供述。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "2007年の加古川女児刺殺事件　兵庫県警、殺人容疑で勝田容疑者を逮捕　17年を経て重大局面",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202411/0018385645.shtml",
+          "publishedAt": "2024-11-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-14",
+      "datePrecision": "day",
+      "title": "鑑定留置結束，地檢決定起訴",
+      "detail": "約三個月的精神鑑定留置結束，神戶地檢研判可追究刑事責任，決定近日起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "加古川とたつのの女児殺傷、容疑者の男を近く起訴へ　神戸地検　鑑定留置が終了",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202503/0018752259.shtml",
+          "publishedAt": "2025-03-14",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-19",
+      "datePrecision": "day",
+      "title": "神戶地檢以殺人與殺人未遂罪起訴",
+      "detail": "神戶地檢以加古川案殺人罪、龍野案殺人未遂罪起訴勝田州彦，未公開其認罪與否；遺族表示「終於進入審判的下一階段」。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "加古川女児刺殺、勝田容疑者を殺人罪で起訴　たつの女児刺傷でも殺人未遂罪で起訴　神戸地検",
+          "publisher": "神戸新聞NEXT",
+          "url": "https://www.kobe-np.co.jp/news/society/202503/0018770020.shtml",
+          "publishedAt": "2025-03-19",
+          "lang": "ja"
+        },
+        {
+          "title": "加古川女児刺殺事件 勝田容疑者を殺人などの罪で起訴",
+          "publisher": "サンテレビ",
+          "url": "https://www.sun-tv.co.jp/suntvnews/news/2025/03/19/85827/",
+          "publishedAt": "2025-03-19",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件識別：標題「岡山兵庫小學生殺害事件」對應勝田州彦涉及的岡山津山（2004）與兵庫加古川（2007）、龍野（2006）案；TSV的crimeYear 1997與此不符，可能為分類錯誤，請人工確認影片內容。2025-03-14鑑定留置結束報導與影片同日（神戶新聞21:40 JST晚於影片發布時間），依日期精度標為非影片後。津山案2022年9月廣島高院岡山支部駁回上訴、2023年最高法院確定判決僅見於搜尋摘要，未能開啟原文，故未列入。Japan Times、關西電視台報導無法開啟。截至2026-12-06搜尋未見加古川案開庭或判決報導。"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "PT3dIMTUt3U",
+  "caseName": "梅茲監獄越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "1983年38名愛爾蘭共和軍囚犯越獄，約半數當時即被捕回；越獄領導者布倫丹·麥克法蘭於2025年2月去世，2026年紀錄片《Prison Break: Escape from the Maze》在北愛戲院上映，預計2027年初於BBC播出。",
+  "events": [
+    {
+      "date": "1983-09-25",
+      "datePrecision": "day",
+      "title": "38名IRA囚犯從梅茲監獄H7區越獄",
+      "detail": "38名愛爾蘭共和軍囚犯從北愛爾蘭梅茲監獄集體越獄，獄警詹姆斯·費里斯胸部遭刺三刀後死亡，另有多名職員被刺傷、槍傷或毆打。被稱為英國史上規模最大的越獄事件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Report of Inquiry into the Security Arrangements at HM Prison, Maze (Hennessy Report)",
+          "publisher": "HMSO / CAIN, Ulster University",
+          "url": "https://cain.ulster.ac.uk/hmso/hennessy/hennessy84.htm",
+          "publishedAt": "1984-01-26",
+          "lang": "en"
+        },
+        {
+          "title": "Maze Prison Escape",
+          "publisher": "RTÉ Archives",
+          "url": "https://www.rte.ie/archives/2018/0920/994978-maze-prison-escape",
+          "publishedAt": "2018-09-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1984-01-12",
+      "datePrecision": "day",
+      "title": "亨尼西調查報告出爐",
+      "detail": "英格蘭監獄總督察亨尼西爵士的調查報告指出，越獄成功源於設施弱點、保安程序不良與職員鬆懈，典獄長須為重大保安失誤負責；報告撰寫時19人被捕回、19人仍在逃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Report of Inquiry into the Security Arrangements at HM Prison, Maze (Hennessy Report)",
+          "publisher": "HMSO / CAIN, Ulster University",
+          "url": "https://cain.ulster.ac.uk/hmso/hennessy/hennessy84.htm",
+          "publishedAt": "1984-01-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1986",
+      "datePrecision": "year",
+      "title": "越獄領導者麥克法蘭在阿姆斯特丹落網",
+      "detail": "越獄領導者布倫丹·「比克」·麥克法蘭與另一越獄者傑瑞·凱利在阿姆斯特丹被捕，引渡回北愛爾蘭再度入獄，11年後獲假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Brendan ‘Bik’ McFarlane obituary: IRA figure linked to kidnapping, killings and prisoner escape",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/obituaries/2025/03/01/brendan-bik-mcfarlane-obituary-ira-figure-linked-to-kidnapping-killings-and-prisoner-escape/",
+          "publishedAt": "2025-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-21",
+      "datePrecision": "day",
+      "title": "越獄領導者麥克法蘭去世",
+      "detail": "帶領1983年越獄的布倫丹·麥克法蘭去世，享年73歲。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Brendan ‘Bik’ McFarlane obituary: IRA figure linked to kidnapping, killings and prisoner escape",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/obituaries/2025/03/01/brendan-bik-mcfarlane-obituary-ira-figure-linked-to-kidnapping-killings-and-prisoner-escape/",
+          "publishedAt": "2025-03-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12",
+      "datePrecision": "month",
+      "title": "紀錄片《Prison Break: Escape from the Maze》上映",
+      "detail": "導演Sian McIlwaine的紀錄片由北愛爾蘭影視局資助，訪問越獄者、獄警及追緝越獄者的FBI探員，探討越獄的人性代價與獄警費里斯之死；已在部分Omniplex戲院上映，預計明年初於BBC播出。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "‘Who really got to leave the Maze behind?’: Filmmaker uncovers the human cost of 1983 escape",
+          "publisher": "The Irish News",
+          "url": "https://www.irishnews.com/entertainment/who-really-got-to-leave-the-maze-behind-filmmaker-uncovers-the-human-cost-of-1983-escape-KV4Y3CEWCBE53BVMQZ77FEAL5Y/",
+          "publishedAt": "2026-12-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "越獄人數：亨尼西報告前言稱38人，但第2.28段稱35人突破外圍，有出入；RTÉ檔案當日報導稱約10-15人被捕回，報告稱19人。紀錄片確切戲院上映日期未載明，以報導月份標示。"
+}

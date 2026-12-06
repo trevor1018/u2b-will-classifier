@@ -1,0 +1,98 @@
+{
+  "id": "IbYyME59eBU",
+  "caseName": "香港王嘉梅碎屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手丁啟泰2009年謀殺罪成被判終身監禁，案件已審結；死者大部分遺體始終未尋回，影片發布後未見新的司法或偵查進展。",
+  "events": [
+    {
+      "date": "2008-04-27",
+      "datePrecision": "day",
+      "title": "16歲少女王嘉梅失聯",
+      "detail": "2005年由湖南移居香港的16歲少女王嘉梅，因受騙背債而從事援交，4月27日與家人失去聯絡，家人兩日後報案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "売春をやめなかったせいで「顔の皮をはがされる」事態に…芸能事務所にダマサれて借金100万円→「援助交際で返済する16歳少女」を襲った“人生最悪の出会い”（海外の事件／平成20年）",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/79544",
+          "publishedAt": "2025-06-09",
+          "lang": "ja"
+        },
+        {
+          "title": "【駭人回顧】女PR人頭藏Hello Kitty　周凱亮誘參觀新居肢解父母",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/53220/駭人回顧-女pr人頭藏hello-kitty-周凱亮誘參觀新居肢解父母",
+          "publishedAt": "2016-11-09",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2008-05",
+      "datePrecision": "month",
+      "title": "警方循通話紀錄拘捕丁啟泰",
+      "detail": "警方從死者生前最後聯絡的電話追查到24歲男子丁啟泰並將其拘捕。他承認在深水埗住所殺人後肢解屍體，把部分遺體沖入馬桶、頭顱拋入九龍城碼頭附近海中，其餘混入石硤尾街市豬骨堆；渠務人員在其住所後巷污水渠找回20多塊疑似人體組織，經DNA證實屬死者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【駭人回顧】女PR人頭藏Hello Kitty　周凱亮誘參觀新居肢解父母",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/53220/駭人回顧-女pr人頭藏hello-kitty-周凱亮誘參觀新居肢解父母",
+          "publishedAt": "2016-11-09",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "謀殺罪成，判終身監禁",
+      "detail": "丁啟泰被裁定謀殺罪成，依香港法例被判處強制終身監禁。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【駭人回顧】女PR人頭藏Hello Kitty　周凱亮誘參觀新居肢解父母",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/53220/駭人回顧-女pr人頭藏hello-kitty-周凱亮誘參觀新居肢解父母",
+          "publishedAt": "2016-11-09",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2012-10",
+      "datePrecision": "month",
+      "title": "獄中涉與他人毆打囚友受審",
+      "detail": "服刑中的丁啟泰與另外三人被控在赤柱監獄襲擊一名新入獄囚犯，於東區裁判法院受審，四人均否認控罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "法庭：碎屍犯涉毒打姦女獸父",
+          "publisher": "東方日報",
+          "url": "https://orientaldaily.on.cc/cnt/news/20121011/00176_082.html",
+          "publishedAt": "2012-10-11",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2015",
+      "datePrecision": "year",
+      "title": "改編電影《踏血尋梅》上映",
+      "detail": "以本案為藍本的電影《踏血尋梅》於2015年上映。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "【駭人回顧】女PR人頭藏Hello Kitty　周凱亮誘參觀新居肢解父母",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/53220/駭人回顧-女pr人頭藏hello-kitty-周凱亮誘參觀新居肢解父母",
+          "publishedAt": "2016-11-09",
+          "lang": "zh"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "維基百科（僅作指引）載2009年7月27日陪審團一致裁定罪成、法官司徒冕同時判阻止合法埋葬屍體罪4年，並載上訴庭於2012年12月4日駁回上訴；但SCMP與中國日報原文無法開啟（403/404），HKLII判詞亦未找到，故判決僅以年份列出、上訴未列為事件。2012年獄中襲擊案的判決結果未查到。死者年齡各來源多為16歲。文春2025年6月文章為書摘回顧，無新進展。"
+}

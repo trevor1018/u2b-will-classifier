@@ -1,0 +1,96 @@
+{
+  "id": "QbNLmL6GCSE",
+  "caseName": "屯門鹽醃碎屍案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2000年3月同居女友經陪審團裁定謀殺罪不成立、誤殺罪成，被判監10年，案件早已審結；影片發布後未見新的進展。",
+  "events": [
+    {
+      "date": "1999-02-11",
+      "datePrecision": "day",
+      "title": "22歲男子在屯門大興邨單位遇害",
+      "detail": "控方指，1999年2月11日前後，一名19歲女子在屯門大興邨與22歲同居男友因懷疑她不忠發生爭執後將他殺害，把一隻手臂和一條腿用超市膠袋包好丟棄，其餘遺體藏在睡房的鐵箱內並以鹽覆蓋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body kept in box of salt, court told",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/309036/body-kept-box-salt-court-told",
+          "publishedAt": "2000-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "【石棺藏屍】重溫驚天兇殺案：雨夜屠夫　溶屍奇案",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/14222/石棺藏屍-重溫驚天兇殺案-雨夜屠夫-溶屍奇案",
+          "publishedAt": "2016-03-30",
+          "lang": "zh-HK"
+        }
+      ]
+    },
+    {
+      "date": "1999-02-14",
+      "datePrecision": "day",
+      "title": "鐵箱內發現鹽醃殘缺遺體",
+      "detail": "死者的17歲弟弟與朋友多日聯絡不上他而報警，警方在單位內發現埋在鹽中、塞進鐵箱的殘缺遺體；死者的同居女友與3歲女兒當時下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "When a chopped-up body was found in a trunk of salt in Hong Kong, and the victim’s live-in lover was arrested",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/magazines/post-magazine/short-reads/article/3210160/when-chopped-body-was-found-trunk-salt-hong-kong-and-victims-live-lover-was-arrested",
+          "publishedAt": "2023-02-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-02-23",
+      "datePrecision": "day",
+      "title": "高等法院原訟庭開審，被告否認謀殺",
+      "detail": "女子在旺角上海街一單位與女兒一同被捕，被控謀殺；她在原訟法庭否認謀殺，並作供指兩人關係始於死者在她讀書時強姦她，且死者經常無故毆打她。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body kept in box of salt, court told",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/article/309036/body-kept-box-salt-court-told",
+          "publishedAt": "2000-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "When a chopped-up body was found in a trunk of salt in Hong Kong, and the victim’s live-in lover was arrested",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/magazines/post-magazine/short-reads/article/3210160/when-chopped-body-was-found-trunk-salt-hong-kong-and-victims-live-lover-was-arrested",
+          "publishedAt": "2023-02-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2000-03-22",
+      "datePrecision": "day",
+      "title": "誤殺罪成，判監10年",
+      "detail": "陪審團以缺乏殺人意圖裁定被告謀殺罪不成立、誤殺罪成，法官判處監禁10年，並指遺體受到極不尊重的對待，必然令死者家人非常痛苦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "When a chopped-up body was found in a trunk of salt in Hong Kong, and the victim’s live-in lover was arrested",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/magazines/post-magazine/short-reads/article/3210160/when-chopped-body-was-found-trunk-salt-hong-kong-and-victims-live-lover-was-arrested",
+          "publishedAt": "2023-02-15",
+          "lang": "en"
+        },
+        {
+          "title": "【石棺藏屍】重溫驚天兇殺案：雨夜屠夫　溶屍奇案",
+          "publisher": "香港01",
+          "url": "https://www.hk01.com/社會新聞/14222/石棺藏屍-重溫驚天兇殺案-雨夜屠夫-溶屍奇案",
+          "publishedAt": "2016-03-30",
+          "lang": "zh-HK"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "被告已服刑期滿可能已獲釋，依隱私原則各欄位不列其姓名，死者亦以身分描述。SCMP 回顧文寫被捕消息見於2000年2月23日報道，但實際被捕日期不明，故不列獨立事件。香港01稱被告19歲時犯案、以生果刀刺傷再以摺椅及錘擊打，並倒入12包鹽，與SCMP細節（棄置一臂一腿）大致相符；香港01寫2000年判誤殺監10年。香港01該文2025-02-11更新，僅屬回顧整理，另提及被告女兒2015年涉毒，與本案無關且涉私人，未採用。影片發布後未找到新的可靠報導。"
+}

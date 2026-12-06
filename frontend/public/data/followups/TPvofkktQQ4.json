@@ -1,0 +1,98 @@
+{
+  "id": "TPvofkktQQ4",
+  "caseName": "牙醫的祕密",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "牙醫巴頓・科賓（Barton Corbin）2006年認罪謀殺妻子珍妮佛與前女友桃樂絲・赫恩，判處兩個同時執行的無期徒刑；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "1990-06",
+      "datePrecision": "month",
+      "title": "牙醫系女友赫恩中槍身亡",
+      "detail": "就讀喬治亞醫學院牙醫系、時年27歲的桃樂絲・「多莉」・赫恩在奧古斯塔住處被室友發現中槍身亡，大腿上有一把.38口徑手槍；最初被視為自殺，但警方未能定論，案件一直未結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ga. Dentist Indicted for Ex-Girlfriend's Death",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/ga-dentist-indicted-for-ex-girlfriends-death",
+          "publishedAt": "2004-12-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-12-04",
+      "datePrecision": "day",
+      "title": "妻子珍妮佛在比福德家中中槍身亡",
+      "detail": "幼兒園老師珍妮佛・科賓被7歲兒子發現頭部中槍死於比福德家中，最初被認為是自殺；五天前丈夫巴頓・科賓才提出離婚並爭取兒子監護權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ga. Dentist Indicted in Wife's Shooting Death",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/ga-dentist-indicted-in-wifes-shooting-death",
+          "publishedAt": "2005-01-06",
+          "lang": "en"
+        },
+        {
+          "title": "Dentist admits to murders of wife, girlfriend",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna14855137",
+          "publishedAt": "2006-09-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-12-22",
+      "datePrecision": "day",
+      "title": "科賓因1990年赫恩命案被捕並起訴",
+      "detail": "里奇蒙郡大陪審團以謀殺罪起訴科賓，指控他在1990年槍殺當時的女友赫恩；他在格威內特郡被捕後移送奧古斯塔，律師稱他否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ga. Dentist Indicted for Ex-Girlfriend's Death",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/ga-dentist-indicted-for-ex-girlfriends-death",
+          "publishedAt": "2004-12-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005-01",
+      "datePrecision": "month",
+      "title": "再因妻子命案遭起訴",
+      "detail": "大陪審團以重罪謀殺、謀殺及槍械罪起訴科賓，指控他殺害妻子珍妮佛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Ga. Dentist Indicted in Wife's Shooting Death",
+          "publisher": "Fox News (Associated Press)",
+          "url": "https://www.foxnews.com/story/ga-dentist-indicted-in-wifes-shooting-death",
+          "publishedAt": "2005-01-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-09-15",
+      "datePrecision": "day",
+      "title": "科賓認罪兩起謀殺，判兩個無期徒刑",
+      "detail": "審判選任陪審員第四天，科賓承認兩項蓄意謀殺罪，被判處兩個同時執行的無期徒刑，具假釋資格。調查人員追查到凶槍來自他的一名好友，該友人稱案發約一週前將槍交給科賓。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dentist admits to murders of wife, girlfriend",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna14855137",
+          "publishedAt": "2006-09-15",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV的crimeYear為2010，但比福德牙醫、妻子命案被偽裝成自殺的案件經查為2004年的Corbin案，判斷影片指此案（年份應為TSV誤植）。搜尋2024-2026年科賓假釋或其他新聞（含喬治亞州假釋委員會網站）均無結果。AP報導僅稱其具假釋資格，未載明時間。 赫恩案起訴/逮捕日依AP 2004-12-22報導「週三被捕」推定為當日（2004-12-22為週三）。"
+}

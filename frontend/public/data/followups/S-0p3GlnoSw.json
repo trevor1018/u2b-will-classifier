@@ -1,0 +1,112 @@
+{
+  "id": "S-0p3GlnoSw",
+  "caseName": "帕耶特直升機越獄事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Pascal Payet曾三度涉及直升機越獄（2001年自身脫逃、2003年協助獄友脫逃、2007年再度脫逃），2007年在西班牙巴塞隆納附近落網後回監服刑；影片發布後未見可靠的新進展報導。",
+  "events": [
+    {
+      "date": "2001-10",
+      "datePrecision": "month",
+      "title": "首次乘直升機從呂伊訥監獄脫逃",
+      "detail": "因運鈔車搶案中警衛遇害而服30年徒刑的Pascal Payet，於2001年10月乘直升機從法國南部呂伊訥（Luynes）監獄脫逃。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest warrant issued in helicopter prison break",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna12370492",
+          "publishedAt": "2007-07-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "策劃直升機協助三名獄友越獄",
+      "detail": "2003年，Payet策劃以直升機將三名獄友從同一所呂伊訥監獄救出。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest warrant issued in helicopter prison break",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna12370492",
+          "publishedAt": "2007-07-17",
+          "lang": "en"
+        },
+        {
+          "title": "Pascal Payet, the Crafty Frenchman",
+          "publisher": "TIME",
+          "url": "https://content.time.com/time/specials/packages/article/0,28804,2067565_2067566_2067569,00.html",
+          "publishedAt": "2011-04-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2005",
+      "datePrecision": "year",
+      "title": "謀殺罪被判30年徒刑",
+      "detail": "Payet於2005年因謀殺罪被判處30年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Redoine Faid and six more of Europe's most-audacious prison breaks",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2018/07/02/redoine-faid-and-six-more-of-europe-s-most-audacious-prison-breaks",
+          "publishedAt": "2018-07-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-07-14",
+      "datePrecision": "day",
+      "title": "國慶日乘劫持直升機從格拉斯監獄脫逃，數月後在西班牙落網",
+      "detail": "四名蒙面武裝男子在坎城劫持直升機，逼飛行員降落在格拉斯（Grasse）監獄屋頂救出Payet，直升機後在布里尼奧勒附近降落，眾人逃逸，飛行員未受傷；當局隨即發出歐洲逮捕令。經大規模追捕，Payet於數月後在西班牙巴塞隆納附近被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Arrest warrant issued in helicopter prison break",
+          "publisher": "NBC News (Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna12370492",
+          "publishedAt": "2007-07-17",
+          "lang": "en"
+        },
+        {
+          "title": "Redoine Faid and six more of Europe's most-audacious prison breaks",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2018/07/02/redoine-faid-and-six-more-of-europe-s-most-audacious-prison-breaks",
+          "publishedAt": "2018-07-02",
+          "lang": "en"
+        },
+        {
+          "title": "Pascal Payet, the Crafty Frenchman",
+          "publisher": "TIME",
+          "url": "https://content.time.com/time/specials/packages/article/0,28804,2067565_2067566_2067569,00.html",
+          "publishedAt": "2011-04-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2007-09-13",
+      "datePrecision": "day",
+      "title": "司法部與直升機業者簽署防越獄協議",
+      "detail": "格拉斯監獄越獄案後，法國司法部長達蒂主持國家與直升機業者簽署協議，加強訂位、身分查驗與資訊交流以防劫機越獄；司法部指出1981年以來已發生15起直升機越獄與7起未遂。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[Archives] Signature du protocole anti-évasion",
+          "publisher": "Ministère de la Justice",
+          "url": "https://www.justice.gouv.fr/actualites/espace-presse/archives-signature-du-protocole-anti-evasion",
+          "publishedAt": "2007-09-13",
+          "lang": "fr"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "TSV的城市（巴黎）與年份（1986）與Payet案不符：其謀殺案發生於1997年，越獄地點為法國南部呂伊訥與格拉斯；1986年或指影片提及的其他巴黎直升機越獄案，依影片標題「法國直升機越獄之王」判定為Payet。落網日期：維基百科與prabook稱2007-09-21於馬塔羅（Mataró），TIME稱約三個月後，均未以可靠原始報導核實具體日期，故只標年份。英文維基稱其2019年4月起假釋，未找到可靠來源，未採用。歐洲人權法院2011-01-20 Payet c. France（19606/08）判決涉及其安全輪調監禁措施，未能開啟原文，未引用。影片發布後以法文、英文搜尋未見新聞。"
+}

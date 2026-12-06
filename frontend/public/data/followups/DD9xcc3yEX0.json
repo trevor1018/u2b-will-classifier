@@ -1,0 +1,183 @@
+{
+  "id": "DD9xcc3yEX0",
+  "caseName": "三則離奇意外（合集）",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "三案均被官方認定為意外：愛荷華州超市員工卡在冷藏櫃後方、俄亥俄州少年卡在煙囪內兩案已結案；喬治亞州肯德里克・強森案家屬持續興訟，2025年上訴法院要求重審其訴訟，但聯邦地院於2026年3月再度駁回。",
+  "events": [
+    {
+      "date": "2009-11",
+      "datePrecision": "month",
+      "title": "康瑟爾布拉夫斯超市員工失蹤",
+      "detail": "愛荷華州康瑟爾布拉夫斯25歲男子拉里・穆里略－蒙卡達（Larry Ely Murillo-Moncada）於2009年11月被報失蹤，調查人員相信他在當月下旬即已死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body found behind cooler in abandoned grocery store is man who went missing nine years ago",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/body-found-behind-cooler-abandoned-grocery-store-man-who-went-n1032671",
+          "publishedAt": "2019-07-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-01-11",
+      "datePrecision": "day",
+      "title": "瓦爾多斯塔高中生被發現死於捲起的體操墊內",
+      "detail": "喬治亞州瓦爾多斯塔17歲學生肯德里克・強森（Kendrick Johnson）被發現死在朗茲高中體育館一張直立捲起的摔角墊內；監視器顯示他前一天下午走向墊子存放區。州調查局初步驗屍認定為體位性窒息、意外死亡，但家屬自行委託的驗屍指頸部有鈍器傷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Investigation into Georgia teen found dead in gym mat is closed without charges",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/investigation-georgia-teen-found-dead-gym-mat-closed-charges-rcna13868",
+          "publishedAt": "2022-01-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016",
+      "datePrecision": "year",
+      "title": "聯邦調查以證據不足結案",
+      "detail": "美國司法部歷經約三年調查後，於2016年宣布證據不足以證明強森之死涉及聯邦犯罪；軍方法醫的死亡方式判定同年改為「無法確定」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Investigation into Georgia teen found dead in gym mat is closed without charges",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/investigation-georgia-teen-found-dead-gym-mat-closed-charges-rcna13868",
+          "publishedAt": "2022-01-27",
+          "lang": "en"
+        },
+        {
+          "title": "Parents of Kendrick Johnson dealt another legal blow",
+          "publisher": "The Atlanta Journal-Constitution",
+          "url": "https://www.ajc.com/news/crime--law/parents-kendrick-johnson-dealt-another-legal-blow/iwfMDQNSHgYk1OvPt1dK1L",
+          "publishedAt": "2018-03-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-01",
+      "datePrecision": "month",
+      "title": "停業超市冷藏櫃後方發現遺體",
+      "detail": "工人在拆除已停業的 No Frills 超市貨架與冷藏櫃時，於冷藏櫃與牆壁間約18吋的縫隙中發現遺骸；2019年7月經州犯罪實驗室確認為穆里略－蒙卡達。警方研判他爬上冷藏櫃後跌落縫隙受困，驗屍未見外傷，以意外死亡結案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Body found behind cooler in abandoned grocery store is man who went missing nine years ago",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/body-found-behind-cooler-abandoned-grocery-store-man-who-went-n1032671",
+          "publishedAt": "2019-07-22",
+          "lang": "en"
+        },
+        {
+          "title": "Grocery store employee missing for 10 years found behind store's cooler",
+          "publisher": "ABC7 New York",
+          "url": "https://abc7ny.com/post/grocery-store-employee-missing-for-10-years-found-behind-stores-cooler/5413322/",
+          "publishedAt": "2019-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-12-20",
+      "datePrecision": "day",
+      "title": "克林頓港14歲少年上學途中失蹤",
+      "detail": "俄亥俄州克林頓港14歲少年哈利・迪利（Harley Dilly）最後被看見步行上學，之後失蹤，社區展開數週搜尋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Port Clinton Boy's Body Found In Chimney Of Vacant Home",
+          "publisher": "Ideastream Public Media",
+          "url": "https://ideastream.org/news/missing-port-clinton-boys-body-found-in-chimney-of-vacant-home",
+          "publishedAt": "2020-01-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-01-14",
+      "datePrecision": "day",
+      "title": "少年遺體在住家附近空屋煙囪內被發現",
+      "detail": "警方宣布迪利被發現卡在住家附近一棟無人居住房屋的煙囪內，研判他爬上天線塔進入煙囪；驗屍死因為壓迫性窒息，警方認為屬意外、無他殺嫌疑。數日後有民眾在其家門外抗議，指警方隱瞞調查細節。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missing Port Clinton Boy's Body Found In Chimney Of Vacant Home",
+          "publisher": "Ideastream Public Media",
+          "url": "https://ideastream.org/news/missing-port-clinton-boys-body-found-in-chimney-of-vacant-home",
+          "publishedAt": "2020-01-14",
+          "lang": "en"
+        },
+        {
+          "title": "'It appears to be accidental': Police say Harley Dilly was found in chimney of unoccupied home",
+          "publisher": "News 5 Cleveland",
+          "url": "https://www.news5cleveland.com/news/continuing-coverage/harley-dilly/it-appears-to-be-accidental-police-say-harley-dilly-was-found-in-chimney-of-unoccupied-home",
+          "publishedAt": "2020-01-14",
+          "lang": "en"
+        },
+        {
+          "title": "Protests held in Port Clinton claiming police cover-up in death of Harley Dilly",
+          "publisher": "Cleveland 19 News",
+          "url": "https://www.cleveland19.com/2020/01/20/protests-held-port-clinton-claiming-police-cover-up-death-harley-dilly/",
+          "publishedAt": "2020-01-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-01",
+      "datePrecision": "month",
+      "title": "郡警長重啟調查後再以意外結案",
+      "detail": "朗茲郡警長辦公室2021年重啟強森案調查，2022年1月發布16頁報告，稱證據無法證明任何人的犯罪行為導致其死亡，不起訴任何人；家屬仍堅信兒子遭殺害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Investigation into Georgia teen found dead in gym mat is closed without charges",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/investigation-georgia-teen-found-dead-gym-mat-closed-charges-rcna13868",
+          "publishedAt": "2022-01-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02",
+      "datePrecision": "month",
+      "title": "聯邦上訴法院要求重新審理家屬訴訟",
+      "detail": "強森父母2023年對警長辦公室、犯罪實驗室、州調查局與教育委員會等提起10億美元訴訟遭地院駁回；第十一巡迴上訴法院裁定原審法官無須迴避，但被告名稱錯誤可以補正，將案件發回北喬治亞聯邦地院重新審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Kendrick Johnson: Court denies lawsuit's dismissal in teen's gym mat death",
+          "publisher": "FOX 5 Atlanta",
+          "url": "https://www.fox5atlanta.com/news/kendrick-johnson-court-denies-dismissal-lawsuit-teen-gym-mat-death-investigation",
+          "publishedAt": "2025-02-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "地院再度駁回訴訟，家屬另提100億美元告訴",
+      "detail": "聯邦地院法官莎拉・吉拉蒂再度駁回強森父母的訴訟，雖表示對官方報告的不一致之處有疑慮，但認定訴求無法成立；家屬不到24小時即對該聯邦地院及兩名法官提起求償100億美元的民權訴訟。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Georgia student found dead in rolled up gym mat; family seeking $10 billion",
+          "publisher": "WSB-TV Atlanta（Yahoo News 轉載）",
+          "url": "https://www.yahoo.com/news/articles/kendrick-johnson-lawsuit-dismissed-family-225530557.html",
+          "publishedAt": "2026-03-06",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片三案依地名比對辨識為：Council Bluffs IA＝Larry Ely Murillo-Moncada（No Frills 超市冷藏櫃後方）、Port Clinton OH＝Harley Dilly（空屋煙囪）、Valdosta GA＝Kendrick Johnson（體操墊）；三案皆為美國主流媒體廣泛報導的「離奇意外死亡」，辨識可信度高，但未能觀看影片逐一核對。Dilly 案 News 5 頁面未顯示日期，publishedAt 依 Ideastream 同日報導填寫；俄州 BCI 最終報告的 WFIN 報導回傳403未引用。強森案：搜尋摘要顯示2026年5月第十一巡迴法院駁回家屬再上訴、家屬向美國最高法院遞交調卷令申請（No. 26-5998），但最高法院 PDF 為掃描影像無法讀取，WSB-TV 原站在本環境被地區封鎖，故未列入。曾有民事訴訟指控特定同學涉案，但未經法院認定，依隱私規則未提及。穆里略－蒙卡達與迪利兩案於影片發布後未見新進展。"
+}
