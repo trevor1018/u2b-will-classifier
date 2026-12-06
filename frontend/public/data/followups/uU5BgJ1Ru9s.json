@@ -1,0 +1,104 @@
+{
+  "id": "uU5BgJ1Ru9s",
+  "caseName": "奧秩父山難二則",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩起山難均屬已結束的歷史事件：1916年東京帝大學生登山隊遭難4死；2010年秩父市大瀧山區救援一名墜瀑女性登山者時，縣防災直升機墜毀5死，一週後兩名前往現場採訪的電視台人員也遇難。影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1916-07",
+      "datePrecision": "month",
+      "title": "【1916年】東京帝大學生登山隊在破風山一帶遭難",
+      "detail": "1916年（大正5年）7月下旬，一支以東京帝國大學學生為主的五人登山隊，原計畫從雁坂峠縱走至金峰山，途中改往甲武信岳；他們把破風山誤認為木賊山而迷路，又遭暴風雨侵襲，最終4人死亡、1人生還。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "奥秩父主脈縦走路と避難小屋",
+          "publisher": "環境省 関東地方環境事務所（アクティブ・レンジャー日記）",
+          "url": "https://kanto.env.go.jp/blog/page_00204.html",
+          "publishedAt": "2025-12-09",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-24",
+      "datePrecision": "day",
+      "title": "【2010年】溯溪隊一名女性跌落瀑布潭",
+      "detail": "2010年7月，一支登山隊在秩父市山區溯溪時，一名55歲女性跌落瀑布下的深潭，事後不治。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese journalists die on mountain assignment",
+          "publisher": "Northwest Asian Weekly（AP）",
+          "url": "https://nwasianweekly.com/2010/08/japanese-journalists-die-on-mountain-assignment",
+          "publishedAt": "2010-08-02",
+          "lang": "en"
+        },
+        {
+          "title": "山岳遭難、安易な救助要請も ヘリ救助は「当たり前」なのか",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2010/07/27072035.html?p=all",
+          "publishedAt": "2010-07-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-07-25",
+      "datePrecision": "day",
+      "title": "【2010年】埼玉縣防災直升機救援途中墜毀，5人罹難",
+      "detail": "埼玉縣防災直升機前往救援墜潭女性時在秩父市山中墜毀，機上7人中有5人死亡，包括兩名飛行員、消防與救難隊員。此事也引發日本社會對山難動輒呼叫直升機救援的討論。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese journalists die on mountain assignment",
+          "publisher": "Northwest Asian Weekly（AP）",
+          "url": "https://nwasianweekly.com/2010/08/japanese-journalists-die-on-mountain-assignment",
+          "publishedAt": "2010-08-02",
+          "lang": "en"
+        },
+        {
+          "title": "山岳遭難、安易な救助要請も ヘリ救助は「当たり前」なのか",
+          "publisher": "J-CAST ニュース",
+          "url": "https://www.j-cast.com/2010/07/27072035.html?p=all",
+          "publishedAt": "2010-07-27",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2010-08-01",
+      "datePrecision": "day",
+      "title": "【2010年】前往墜機現場採訪的兩名日本電視台人員遇難",
+      "detail": "日本電視台一名記者與一名攝影師前往墜機現場採訪時失聯，8月1日在離墜機處約2公里、登山步道下方約300公尺的溪谷中被尋獲，半身浸在水中，送醫後宣告死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese journalists die on mountain assignment",
+          "publisher": "Northwest Asian Weekly（AP）",
+          "url": "https://nwasianweekly.com/2010/08/japanese-journalists-die-on-mountain-assignment",
+          "publishedAt": "2010-08-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "【2010年事故後】埼玉縣強化防災航空安全並補充機隊",
+      "detail": "埼玉縣在「あらかわ1」號墜毀後強化安全管理體制，並於2012年由縣購置「あらかわ3」號、消防廳無償借出「あらかわ4」號，與「あらかわ2」號組成三機體制。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "概要説明",
+          "publisher": "埼玉県（防災航空センター）",
+          "url": "https://www.pref.saitama.lg.jp/b0402/gaiyousetumei31.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片未在標題寫明第二起事故，依影片簡介（1916年夏登山隊；近百年後又一群人來到這片山林，一場意外後接踵而來的變故）比對，判斷第二則為2010年秩父市大瀧滝川一帶的連鎖事故（溯溪者墜潭→救援直升機墜毀→採訪人員遇難）；另一候選是2016年8月豆燒澤的虎頭蜂襲擊事件（文春オンライン報導），但「接踵而來的變故」較符合2010年事故，此判斷未經影片內容核實。1916年事故僅找到環境省遊客中心部落格一個可開啟的可靠來源；其他資料（ヤマレコ日記、Mountain-Times）對原定路線說法不一，且非可靠來源，未採用。墜潭女性的落水日期依AP「墜機前一天」推得為7月24日。運輸安全委員會報告（AA2012-2-2）與消防廳災情報PDF已下載但無法解析文字，未引用。影片2026-11-27發布後至2026-12-06，未找到任何新報導。"
+}

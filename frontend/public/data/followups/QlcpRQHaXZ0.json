@@ -1,0 +1,199 @@
+{
+  "id": "QlcpRQHaXZ0",
+  "caseName": "朴汪烈事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "審理中：朴汪烈（박왕열）因2016年在菲律賓殺害三名韓國人被判52至60年徒刑，2026年3月25日被暫時引渡回韓國，4月以毒品走私與販賣等罪被羈押起訴，一審仍在水原地方法院審理，尚未宣判。",
+  "events": [
+    {
+      "date": "2016-10-11",
+      "datePrecision": "day",
+      "title": "三名韓國人陳屍邦板牙省甘蔗田",
+      "detail": "三名韓國人被發現陳屍於菲律賓邦板牙省 Bacolor 鎮的甘蔗田，頭部中槍。韓媒指被害人曾涉韓國國內的投資詐騙後逃往菲律賓，朴汪烈涉嫌與同夥將三人殺害。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Korean nabbed for 3 murders",
+          "publisher": "Philstar.com",
+          "url": "https://www.philstar.com/nation/2016/11/20/1643848/korean-nabbed-3-murders",
+          "publishedAt": "2016-11-20",
+          "lang": "en"
+        },
+        {
+          "title": "사탕수수밭 살해·감옥서도 마약 유통…9년 만에 압송된 '마약왕' 박왕열",
+          "publisher": "뉴시스（Newsis）",
+          "url": "https://www.newsis.com/view/NISX20260325_0003563082",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2016-11",
+      "datePrecision": "month",
+      "title": "朴汪烈在馬尼拉帕拉尼亞克被捕",
+      "detail": "應韓國大使館請求，菲律賓移民局人員在帕拉尼亞克市一處公寓逮捕朴汪烈；他當時已遭國際刑警組織紅色通緝。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Korean nabbed for 3 murders",
+          "publisher": "Philstar.com",
+          "url": "https://www.philstar.com/nation/2016/11/20/1643848/korean-nabbed-3-murders",
+          "publishedAt": "2016-11-20",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-03",
+      "datePrecision": "month",
+      "title": "第一次越獄，三個月後再度落網",
+      "detail": "朴汪烈2017年3月首次越獄，同年6月攜帶大量毒品時再度被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "사탕수수밭 살해·감옥서도 마약 유통…9년 만에 압송된 '마약왕' 박왕열",
+          "publisher": "뉴시스（Newsis）",
+          "url": "https://www.newsis.com/view/NISX20260325_0003563082",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2019-10",
+      "datePrecision": "month",
+      "title": "押解途中第二次越獄",
+      "detail": "朴汪烈在出庭後押回邦板牙省監獄途中，從餐廳廁所的通風窗脫逃，邦板牙省長懸賞緝捕。韓媒指他逃亡約一年間以Telegram帳號「전세계」向韓國販毒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Korean murder suspect escapes from prison in Philippines",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20191018/korean-murder-suspect-escapes-from-prison-in-philippines",
+          "publishedAt": "2019-10-18",
+          "lang": "en"
+        },
+        {
+          "title": "사탕수수밭 살해·감옥서도 마약 유통…9년 만에 압송된 '마약왕' 박왕열",
+          "publisher": "뉴시스（Newsis）",
+          "url": "https://www.newsis.com/view/NISX20260325_0003563082",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2020-10",
+      "datePrecision": "month",
+      "title": "在內湖省再度被捕",
+      "detail": "朴汪烈在菲律賓內湖省（Laguna）第三度被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "사탕수수밭 살해·감옥서도 마약 유통…9년 만에 압송된 '마약왕' 박왕열",
+          "publisher": "뉴시스（Newsis）",
+          "url": "https://www.newsis.com/view/NISX20260325_0003563082",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-04",
+      "datePrecision": "month",
+      "title": "菲律賓法院判處52至60年徒刑",
+      "detail": "菲律賓法院以殺害三名韓國人判處朴汪烈最低52年、最高60年徒刑。他在獄中涉嫌持手機經Telegram指揮對韓國的毒品走私與販賣。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "사탕수수밭 살해·감옥서도 마약 유통…9년 만에 압송된 '마약왕' 박왕열",
+          "publisher": "뉴시스（Newsis）",
+          "url": "https://www.newsis.com/view/NISX20260325_0003563082",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        },
+        {
+          "title": "9년 만에 국내 송환된 '마약왕' 박왕열…사법 처리 어떻게 되나",
+          "publisher": "데일리안（Dailian）",
+          "url": "https://www.dailian.co.kr/news/view/1625485/9%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B5%AD%EB%82%B4-%EC%86%A1%ED%99%98%EB%90%9C-%EB%A7%88%EC%95%BD%EC%99%95-%EB%B0%95%EC%99%95%EC%97%B4-2026",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-25",
+      "datePrecision": "day",
+      "title": "經總統出面請求，暫時引渡回韓國",
+      "detail": "韓國總統李在明3月初在韓菲高峰會上直接向馬可仕總統提出請求後，菲方同意以「暫時引渡」方式移交，朴汪烈當天抵達仁川機場；菲方2017年曾拒絕韓方的引渡請求。法務部表示將追查其販毒組織並追徵犯罪所得。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Justice ministry vows to recoup criminal proceeds from notorious 'drug kingpin' extradited from Philippines",
+          "publisher": "The Korea Times (Yonhap)",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20260325/justice-ministry-vows-to-recoup-criminal-proceeds-from-notorious-drug-kingpin-extradited-from-philippines",
+          "publishedAt": "2026-03-25",
+          "lang": "en"
+        },
+        {
+          "title": "9년 만에 국내 송환된 '마약왕' 박왕열…사법 처리 어떻게 되나",
+          "publisher": "데일리안（Dailian）",
+          "url": "https://www.dailian.co.kr/news/view/1625485/9%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B5%AD%EB%82%B4-%EC%86%A1%ED%99%98%EB%90%9C-%EB%A7%88%EC%95%BD%EC%99%95-%EB%B0%95%EC%99%95%EC%97%B4-2026",
+          "publishedAt": "2026-03-25",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-22",
+      "datePrecision": "day",
+      "title": "以毒品罪名被羈押起訴",
+      "detail": "水原地檢毒品犯罪聯合偵查本部以違反毒品管理法等罪名羈押起訴朴汪烈，指他2019至2024年間經Telegram走私販毒，規模約131億韓元；另有冰毒4.1公斤走私等案，須經菲方同意後追加起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'마약 총책' 박왕열 구속 기소...\"필로폰 4.1kg 밀수\" 추가 범행",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202604221057325100",
+          "publishedAt": "2026-04-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-14",
+      "datePrecision": "day",
+      "title": "首次公判：否認走私、承認販賣",
+      "detail": "水原地方法院刑事13部首次開庭，朴汪烈否認將毒品走私入境，但承認販賣、藏匿已入境的毒品，辯方表示將配合避免審理拖延。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'마약왕' 박왕열 첫 재판…밀수 부인·유통만 인정",
+          "publisher": "국제신문（Daum 뉴스）",
+          "url": "https://v.daum.net/v/VTNKejEoyA",
+          "publishedAt": "2026-05-14",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "title": "一審仍在審理，警方追查海外供貨源",
+      "detail": "報導指朴汪烈的一審仍在水原地方法院進行；警方正追查其加密貨幣與銀行帳戶，並向海外供貨者擴大偵查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"전국 좌표는 내가 최초\" 경찰 마주한 '마약 총책' 박왕열의 첫마디",
+          "publisher": "아시아경제（Asia Economy）",
+          "url": "https://view.asiae.co.kr/article/2026120400481717635",
+          "publishedAt": "2026-12-04",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "案件資料國家為菲律賓、城市邦板牙省，與殺人案地點一致；韓媒（Dailian、亞洲經濟）把地點寫成「바콜로드」，應為 Bacolor 的誤譯，以 Philstar 為準。越獄時間來源不一：Korea Times 2019年報導稱他曾於「2016年3月」脫逃、三個月後落網，與他2016年11月才被捕矛盾；Newsis 寫2017年3月脫逃、6月再被捕，採 Newsis。亞洲經濟稱他2020年被捕後被判60年，Newsis 寫2022年4月判52至60年，採後者。2026年10月14日一名共犯（只以「40多歲男子」報導）一審被判2年，發生在影片之前且未具名，未單列；起訴書所稱同案的親屬共犯僅受調查，依規定不具名。影片發布（2026-10-23）後至研究日未見朴汪烈本人的求刑或宣判報導。"
+}

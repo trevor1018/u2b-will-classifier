@@ -1,0 +1,96 @@
+{
+  "id": "DyA_e2bPtyg",
+  "caseName": "新奧爾良颶風之戀",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：此即2006年新奧爾良札克·鮑文（Zackery Bowen）殺害女友艾迪·霍爾（Addie Hall）後跳樓自殺案，兇手已死亡，無司法程序；影片發布後未見新的可靠報導。",
+  "events": [
+    {
+      "date": "2005-09",
+      "datePrecision": "month",
+      "title": "卡崔娜颶風後，兩人被媒體塑造成「留守法國區」情侶",
+      "detail": "卡崔娜颶風過後，鮑文與霍爾不顧撤離令、在停水停電下留守新奧爾良法國區，以酒換取乾淨飲水，被多家媒體當作堅守城市的居民報導。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A day in the end of a life",
+          "publisher": "NBC News (The Associated Press)",
+          "url": "https://www.nbcnews.com/id/wbna15338473",
+          "publishedAt": "2006-10-19",
+          "lang": "en"
+        },
+        {
+          "title": "Woman's Head Found In Pot, Limbs In Oven",
+          "publisher": "CBS News (The Associated Press)",
+          "url": "https://www.cbsnews.com/news/womans-head-found-in-pot-limbs-in-oven",
+          "publishedAt": "2006-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-10-05",
+      "datePrecision": "day",
+      "title": "遺書自述：爭吵後勒死女友並分屍",
+      "detail": "根據警方公布的遺書內容，鮑文在10月5日與女友爭吵後將她勒斃，並以手鋸和刀分屍。房東表示當天最後一次見到霍爾，並稱鮑文曾因被女友趕出住處而生氣；警方指動機疑為房租糾紛。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Woman's Head Found In Pot, Limbs In Oven",
+          "publisher": "CBS News (The Associated Press)",
+          "url": "https://www.cbsnews.com/news/womans-head-found-in-pot-limbs-in-oven",
+          "publishedAt": "2006-10-18",
+          "lang": "en"
+        },
+        {
+          "title": "Suicide note leads to dismembered body",
+          "publisher": "NBC News (The Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna15321553",
+          "publishedAt": "2006-10-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2006-10-17",
+      "datePrecision": "day",
+      "title": "鮑文自飯店跳樓身亡，口袋遺書帶警方找到遺體",
+      "detail": "28歲的鮑文從法國區一家豪華飯店高處跳下身亡，警方在他口袋中發現遺書，隨即前往兩人位於巫毒商店樓上的公寓，發現已遭肢解的女性遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Suicide note leads to dismembered body",
+          "publisher": "NBC News (The Associated Press)",
+          "url": "https://www.nbcnews.com/news/amp/wbna15321553",
+          "publishedAt": "2006-10-18",
+          "lang": "en"
+        },
+        {
+          "title": "A day in the end of a life",
+          "publisher": "NBC News (The Associated Press)",
+          "url": "https://www.nbcnews.com/id/wbna15338473",
+          "publishedAt": "2006-10-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "記者伊森·布朗出版專書《Shake the Devil Off》",
+      "detail": "Henry Holt出版伊森·布朗（Ethan Brown）的紀實作品，描寫曾在科索沃與伊拉克服役的鮑文退伍後的創傷後壓力症惡化，並將其與卡崔娜後新奧爾良的衰敗相對照。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Shake the Devil Off: A True Story of the Murder That Rocked New Orleans",
+          "publisher": "Publishers Weekly",
+          "url": "https://www.publishersweekly.com/9780805088939",
+          "publishedAt": "2009-06-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（媒體封神的風暴戀人、一張紙條牽出真相、新奧爾良、2006年）比對，即Zackery Bowen／Addie Hall案。美聯社2006年10月18日報導時警方尚未正式確認死者身分，後續報導與書評均確認死者為Addie Hall（Adriane Hall）。跳樓樓層各報導不一（七樓或屋頂），故內文只寫「高處」。遺書所寫行兇日期（10月5日）與房東說法有出入，已在內文標註為遺書自述。另有2006年後的紀錄片《Zack and Addie》（WGNO報導日期不明），未能確認年份，未收錄。影片發布（2026-07-28）後搜尋未見任何新報導。"
+}

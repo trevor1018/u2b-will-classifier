@@ -1,0 +1,105 @@
+{
+  "id": "U8f84K_q7lE",
+  "caseName": "10歲女孩上學失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：此即奧地利娜塔莎·坎普什（Natascha Kampusch）綁架案，綁匪普里克洛皮爾於她2006年逃脫當天自殺；2013年專家委員會認定其極可能單獨犯案。2026年3月家屬公開她近況欠佳，ORF紀錄片因人格權爭議臨時停播。",
+  "events": [
+    {
+      "date": "1998-03-02",
+      "datePrecision": "day",
+      "title": "10歲的娜塔莎在上學途中被擄走",
+      "detail": "1998年3月2日早上，10歲的娜塔莎·坎普什在維也納近郊上學途中失蹤，調查人員指她被拉上一輛白色廂型車。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kidnapper kills himself as girl he held for eight years flees",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/kidnapper-kills-himself-as-girl-he-held-for-eight-years-flees-1.1042558",
+          "publishedAt": "2006-08-25",
+          "lang": "en"
+        },
+        {
+          "title": "\"Dramatische Wende\": ORF zeigt neue Doku über Natascha Kampusch",
+          "publisher": "Abendzeitung München",
+          "url": "https://www.abendzeitung-muenchen.de/tv/dramatische-wende-orf-zeigt-neue-doku-ueber-natascha-kampusch-art-1118443",
+          "publishedAt": "2026-03-13",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2006-08-23",
+      "datePrecision": "day",
+      "title": "被囚禁逾8年後趁隙逃脫，綁匪當晚臥軌自殺",
+      "detail": "她被關在施特拉斯霍夫一處車庫下的密室超過8年。2006年8月23日，18歲的她趁綁匪沃夫岡·普里克洛皮爾講電話時逃出並向鄰居求救；普里克洛皮爾當晚跳向列車自殺，從未接受訊問。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Natascha Kampusch: Heute vor 20 Jahren gelang ihr die Flucht",
+          "publisher": "5 Minuten (5min.at)",
+          "url": "https://www.5min.at/niederoesterreich/5202608230959/natascha-kampusch-heute-vor-20-jahren-gelang-ihr-die-flucht/",
+          "publishedAt": "2026-08-23",
+          "lang": "de"
+        },
+        {
+          "title": "Kidnapper kills himself as girl he held for eight years flees",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/kidnapper-kills-himself-as-girl-he-held-for-eight-years-flees-1.1042558",
+          "publishedAt": "2006-08-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-04-15",
+      "datePrecision": "day",
+      "title": "專家委員會報告：綁匪極可能單獨犯案",
+      "detail": "由德國聯邦刑事局（BKA）與美國FBI專家參與的評估委員會公布報告，認定普里克洛皮爾極可能獨自犯案，沒有共犯證據，但指出早期調查有疏失與誤判；委員會不會提出新的刑事告發。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Kampusch-Bericht sieht keine Mittäter",
+          "publisher": "ORF Wien",
+          "url": "https://wien.orf.at/v2/news/stories/2579943/",
+          "publishedAt": "2013-04-15",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "datePrecision": "day",
+      "title": "家屬公開她近況欠佳，ORF預告新紀錄片",
+      "detail": "ORF宣布將於3月16日在ORF 2播出紀錄片《Natascha Kampusch – Gefangen in Freiheit》；她的姊姊受訪表示，坎普什近來身心狀況嚴重崩潰、與外界隔絕，家屬感到無助。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "\"Dramatische Wende\": ORF zeigt neue Doku über Natascha Kampusch",
+          "publisher": "Abendzeitung München",
+          "url": "https://www.abendzeitung-muenchen.de/tv/dramatische-wende-orf-zeigt-neue-doku-ueber-natascha-kampusch-art-1118443",
+          "publishedAt": "2026-03-13",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-14",
+      "datePrecision": "day",
+      "title": "ORF因人格權爭議臨時撤下紀錄片",
+      "detail": "犯罪被害人援助組織「白環」（Weißer Ring）警告報導可能造成二次創傷並啟動法律行動後，ORF於播出前宣布「暫時」取消該特別節目，理由是對保護坎普什人格權的看法分歧。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "ORF zieht Notbremse: Doku über Natascha Kampusch \"vorerst\" abgesetzt",
+          "publisher": "Salzburg24",
+          "url": "https://www.salzburg24.at/news/oesterreich/orf-zieht-notbremse-doku-ueber-natascha-kampusch-vorerst-abgesetzt-art-319689",
+          "publishedAt": "2026-03-15",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（10歲女孩上學失蹤、被困8年後逃脫、奧地利）比對，即Natascha Kampusch案。Salzburg24稱ORF於「週六晚上」宣布停播，即2026-03-14，報導日期為3月15日。家屬所述健康狀況僅依報導概述，未寫入細節。2026年8月23日逃脫20週年有回顧報導（5min.at），但未見新的事實進展，故未列為獨立事件。截至2026-12-06未見紀錄片確定重新播出或案件重啟的可靠報導。Irish Times 2006年報導內文時間描述略有矛盾（標題稱數小時後自殺），以5min.at所述同日晚間為準。"
+}

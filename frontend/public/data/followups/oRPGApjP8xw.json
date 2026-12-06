@@ -1,0 +1,123 @@
+{
+  "id": "oRPGApjP8xw",
+  "caseName": "巴西罪案節目主持人製造案件事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "主角華勒斯・蘇薩（Wallace Souza）於2010年候審期間病逝，未經審判；其子拉斐爾因2007年一宗殺人案於2012年被判刑9年，其餘部分指控後來被法院駁回。",
+  "events": [
+    {
+      "date": "2009-08-12",
+      "datePrecision": "day",
+      "title": "警方指控州議員兼節目主持人策劃謀殺以衝收視",
+      "detail": "美聯社報導，亞馬遜州警方懷疑州議員、罪案節目《Canal Livre》主持人華勒斯・蘇薩下令至少5宗謀殺，以提高收視率並打擊敵對毒販；他被以販毒、組織犯罪集團及持有武器起訴，但因議員豁免權暫未被捕，本人否認一切指控。其子當時已因殺人、販毒等罪名被羈押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Murder for ratings? Brazil cops suspect TV host",
+          "publisher": "ABC7 Chicago（Associated Press）",
+          "url": "https://abc7chicago.com/archive/6961902/",
+          "publishedAt": "2009-08-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2009-10",
+      "datePrecision": "month",
+      "title": "遭州議會褫奪議員資格，法院下令羈押",
+      "detail": "亞馬遜州議會以違反議員操守為由撤銷蘇薩的議員資格，隨後州法院應檢方請求下令對他預防性羈押，警方表示若找不到他將視為逃犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Juiz manda prender ex-deputado suspeito de encomendar mortes",
+          "publisher": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/pais/noticias/2009/10/05/juiz-manda-prender-ex-deputado-suspeito-de-encomendar-mortes.html",
+          "publishedAt": "2009-10-05",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2009-10-08",
+      "datePrecision": "day",
+      "title": "蘇薩在逃亡4天後自首入獄",
+      "detail": "當局在馬瑙斯搜捕4天後，蘇薩向警方自首，以殺人及販毒等罪嫌被收押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Brazilian TV Host Wanted for Murder Turns Himself In",
+          "publisher": "Fox News（Associated Press）",
+          "url": "https://www.foxnews.com/story/brazilian-tv-host-wanted-for-murder-turns-himself-in",
+          "publishedAt": "2009-10-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-07",
+      "datePrecision": "month",
+      "title": "蘇薩候審期間心臟病發身亡",
+      "detail": "蘇薩自2010年3月起因罕見肝病布加氏症候群在聖保羅住院，2010年7月心臟病發死亡，享年51歲；他至死仍否認指控，案件未及審判。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Awaiting trial in killings-for-ratings scandal, Brazil TV crime-show host dies of heart attack",
+          "publisher": "Fox News（Associated Press）",
+          "url": "https://www.foxnews.com/world/awaiting-trial-in-killings-for-ratings-scandal-brazil-tv-crime-show-host-dies-of-heart-attack",
+          "publishedAt": "2010-07-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012",
+      "datePrecision": "year",
+      "title": "兒子拉斐爾殺人罪成，判囚9年",
+      "detail": "蘇薩之子拉斐爾（Raphael Souza）因2007年殺害一名男子被判處9年封閉式監禁，並另被判販毒結社及非法持有管制槍械等罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Justice dismisses accusation of Wallace Souza's son in case of plot to kill judge",
+          "publisher": "Agência Cenarium",
+          "url": "https://agenciacenarium.com.br/justice-dismisses-accusation-of-wallace-souzas-son-in-case-of-plot-to-kill-judge/?lang=en",
+          "publishedAt": "2022-05-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-18",
+      "datePrecision": "day",
+      "title": "拉斐爾獲准改為開放式服刑",
+      "detail": "亞馬遜州法院裁定拉斐爾餘刑改以開放式制度在收容所執行；他此前在阿尼西奧・若賓監獄以半開放式服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Justiça determina que Raphael Souza cumpra pena em regime aberto no AM",
+          "publisher": "Portal Amazônia",
+          "url": "https://portalamazonia.com/policia/justica-determina-que-raphael-souza-cumpra-pena-em-regime-aberto-no-am/",
+          "publishedAt": "2015-12-18",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-23",
+      "datePrecision": "day",
+      "title": "法院駁回拉斐爾涉謀殺聯邦法官計畫案的起訴",
+      "detail": "檢方2008年起訴拉斐爾參與殺害一名拒絕暗殺聯邦法官的男子；歷經14年，法官以缺乏經法庭檢驗的證據為由駁回起訴。報導指這是涉及拉斐爾的17宗調查之一。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Justice dismisses accusation of Wallace Souza's son in case of plot to kill judge",
+          "publisher": "Agência Cenarium",
+          "url": "https://agenciacenarium.com.br/justice-dismisses-accusation-of-wallace-souzas-son-in-case-of-plot-to-kill-judge/?lang=en",
+          "publishedAt": "2022-05-24",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（巴西亞馬遜、罪案節目主持人為收視率製造案件、Netflix《Killer Ratings》題材）比對，即 Wallace Souza／Canal Livre 案。tsv 的 crimeYear 1990 與實際年份（2007-2009 年的指控）不符，應為誤植。議會撤銷資格日期：JB 報導稱為『上週四』（推算為2009-10-01），故只寫月份。自首日 Fox/AP 寫『週四』，按刊出日推算為2009-10-08。死亡日英文維基為2010-07-27，Fox 報導僅寫『週三宣布』，故只寫月份。TJAM 法院新聞稿（『Caso Wallace』六人被判刑、判決警員離職）兩次連線逾時無法開啟，未引用。義大利 Blitz Quotidiano 稱拉斐爾被控殺害逾15人，未獲巴西來源佐證，未採用。2026-01-13 影片發布後以葡文、英文搜尋，未找到任何新的可靠報導。"
+}

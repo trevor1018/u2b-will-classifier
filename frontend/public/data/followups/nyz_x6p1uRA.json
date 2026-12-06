@@ -1,0 +1,98 @@
+{
+  "id": "nyz_x6p1uRA",
+  "caseName": "瑞典直升機劫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已判決定讞：2009年斯德哥爾摩 Västberga 直升機劫案有7人被判刑，2011年上訴法院加重主犯刑期；約3900萬瑞典克朗贓款大部分始終未尋獲。",
+  "events": [
+    {
+      "date": "2009-09-23",
+      "datePrecision": "day",
+      "title": "劫匪駕直升機降落 G4S 現金庫屋頂行搶",
+      "detail": "2009年9月23日清晨，劫匪駕駛一架偷來的直升機停在斯德哥爾摩 Västberga 的 G4S 現金庫上空約15分鐘，破窗垂降入內，再把錢袋吊上直升機逃走；警方直升機機庫被放置疑似爆裂物，警方直升機因此無法升空追擊。直升機事後在斯德哥爾摩以北湖邊被尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Swedish Thieves Use Chopper in Heist",
+          "publisher": "CBS News (Associated Press)",
+          "url": "https://www.cbsnews.com/news/swedish-thieves-use-chopper-in-heist/",
+          "publishedAt": "2009-09-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2010-10-07",
+      "datePrecision": "day",
+      "title": "地方法院判7人有罪、3人無罪",
+      "detail": "Södertörn 地方法院判10名被告中7人有罪：直升機駕駛與在金庫內被監視器拍到的男子各以重大搶劫罪判7年，被指為主謀者以協助重大搶劫判3年，其餘協助者判1至5年；另3人無罪。約3900萬克朗贓款僅尋回一小部分。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Sju döms till fängelse för helikopterrån",
+          "publisher": "SVT Nyheter",
+          "url": "https://www.svt.se/nyheter/inrikes/sju-doms-till-fangelse-for-helikopterran",
+          "publishedAt": "2010-10-07",
+          "lang": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2011-02-16",
+      "datePrecision": "day",
+      "title": "Svea 上訴法院加重刑期",
+      "detail": "Svea 上訴法院把直升機駕駛與金庫內男子的刑期都加重為8年，主謀者由3年加重為4年；被控在警方直升機機庫放假炸彈的24歲男子維持無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Skärpta straff i helikopterrånet",
+          "publisher": "Realtid",
+          "url": "https://www.realtid.se/skarpta-straff-i-helikopterranet/",
+          "publishedAt": "2011-02-16",
+          "lang": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-22",
+      "datePrecision": "day",
+      "title": "Netflix 影集《Helikopterrånet》全球上線",
+      "detail": "由 Daniel Espinosa 執導、Ronnie Sandahl 編劇、改編自本案的 Netflix 瑞典迷你影集《Helikopterrånet》（The Helicopter Heist），11月15日在斯德哥爾摩影展首映，11月22日全球上線。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "”Helikopterrånet” landar på Netflix i november – se de första bilderna här",
+          "publisher": "MovieZine",
+          "url": "https://www.moviezine.se/nyheter/helikopterranet-netflix-premiar-bilder",
+          "publishedAt": "2024-08-14",
+          "lang": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-26",
+      "datePrecision": "day",
+      "title": "少年在 TikTok 誤指他人為劫匪，被判重大誹謗",
+      "detail": "影集播出後，一名少年於2024年12月在 TikTok 發布影片，點名並附照片把一名與本案無關的男子說成劫匪之一；烏普薩拉地方法院以重大誹謗罪判他30小時青少年社區服務，並賠償受害男子11,460克朗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Tonåring döms efter Tiktok-video",
+          "publisher": "Upsala Nya Tidning",
+          "url": "https://www.unt.se/nyheter/uppsala/artikel/tonaring-doms-efter-tiktok-video/r51mwo3j",
+          "publishedAt": "2025-05-26",
+          "lang": "sv"
+        },
+        {
+          "title": "16-åring hängde ut man som helikopterrånare – döms",
+          "publisher": "Norrtelje Tidning",
+          "url": "https://www.norrteljetidning.se/2025-07-25/16-aring-hangde-ut-man-som-helikopterranare-doms/",
+          "publishedAt": "2025-07-25",
+          "lang": "sv"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "被告人數與刑期各來源寫法不一（7人或8人有罪），這裡以 SVT 一審報導（7人有罪、3人無罪）與 Realtid 二審報導為準。網上多稱本案追訴時效已於2024年9月屆滿、被告均已服刑完畢，但只見於低可信度整理網站，沒有可開啟的可靠來源佐證，未寫入。Netflix 官方新聞稿頁面因憑證問題無法開啟，改用 MovieZine。誹謗案的判決日：UNT 報導日為2025-05-26，Norrtelje Tidning 7月25日引述 Dagens Juridik 再報導，兩者都早於影片發布日。影片發布（2025-08-01）後搜尋至2026-12-06未見新的可靠報導（沒有新逮捕、起訴或尋獲贓款）。基於隱私，未寫出被誤指男子與少年的身分，也未列出已服刑者姓名。"
+}

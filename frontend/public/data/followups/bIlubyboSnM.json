@@ -1,0 +1,96 @@
+{
+  "id": "bIlubyboSnM",
+  "caseName": "鄂霍次克海漂流事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "唯一倖存者Mikhail Pichugin因違反小型船舶安全規定致兩人死亡及使用偽造文件，於2026年4月被烏蘭烏德法院判處3年強制勞動。",
+  "events": [
+    {
+      "date": "2024-08-09",
+      "datePrecision": "day",
+      "title": "三人乘充氣雙體船出海賞鯨",
+      "detail": "2024年8月9日，Mikhail Pichugin與哥哥及15歲的姪子乘坐充氣雙體船「BaiKat 470」在鄂霍次克海出航，前往尚塔爾群島一帶賞鯨；回程時引擎故障，小船開始失控漂流。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Суд вынес приговор выжившему после дрейфа в Охотском море Пичугину",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/sud-vynes-prigovor-vyzhivshemu-posle-drejfa-v-ohotskom-more-pichuginu/",
+          "publishedAt": "2026-04-14",
+          "lang": "ru"
+        },
+        {
+          "title": "After 67 days adrift at sea, man found alive in tiny boat next to bodies of brother and 15-year-old nephew",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-man-rescued-67-days-sea-brother-nephew-dead",
+          "publishedAt": "2024-10-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-14",
+      "datePrecision": "day",
+      "title": "漂流67天後在堪察加外海獲救，兄長與姪子已身亡",
+      "detail": "10月14日，漁船「Angel」號在堪察加邊疆區烏斯季海柳佐沃附近外海發現小船，Pichugin是唯一生還者，被送往馬加丹住院；姪子約在漂流40天後、兄長約10天後相繼死亡，遺體被綁在船上。檢方隨即就兩人死亡展開刑事調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "After 67 days adrift at sea, man found alive in tiny boat next to bodies of brother and 15-year-old nephew",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-man-rescued-67-days-sea-brother-nephew-dead",
+          "publishedAt": "2024-10-15",
+          "lang": "en"
+        },
+        {
+          "title": "Суд вынес приговор выжившему после дрейфа в Охотском море Пичугину",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/sud-vynes-prigovor-vyzhivshemu-posle-drejfa-v-ohotskom-more-pichuginu/",
+          "publishedAt": "2026-04-14",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2026-02",
+      "datePrecision": "month",
+      "title": "庭審中部分認罪",
+      "detail": "2026年2月，Pichugin在庭審中就親屬死亡部分認罪，但否認兩人是因他而死。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Суд вынес приговор выжившему после дрейфа в Охотском море Пичугину",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/sud-vynes-prigovor-vyzhivshemu-posle-drejfa-v-ohotskom-more-pichuginu/",
+          "publishedAt": "2026-04-14",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "datePrecision": "day",
+      "title": "烏蘭烏德法院判處3年強制勞動",
+      "detail": "烏蘭烏德十月區法院認定Pichugin違反小型船舶操作安全規定、過失致兩人死亡（俄刑法第263條第3項），並使用偽造的購船合約登記船隻（第327條第5項），判處3年強制勞動、薪資扣10%歸國庫；法院認定姪子與兄長死於失溫合併嚴重營養不良。檢方原求處3年移民村監禁。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Суд вынес приговор выжившему после дрейфа в Охотском море Пичугину",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/sud-vynes-prigovor-vyzhivshemu-posle-drejfa-v-ohotskom-more-pichuginu/",
+          "publishedAt": "2026-04-14",
+          "lang": "ru"
+        },
+        {
+          "title": "Дрейфовал с телами родственников. Михаилу Пичугину суд вынес приговор",
+          "publisher": "Kaktus.media（引述塔斯社）",
+          "url": "https://kaktus.media/doc/544350_dreyfoval_s_telami_rodstvennikov._mihaily_pichyginy_syd_vynes_prigovor.html",
+          "publishedAt": "2026-04-14",
+          "lang": "ru"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片簡介稱「三名男子」，實為倖存者、其兄長與15歲姪子。出發地說法不一：RTVI寫從薩哈林州莫斯卡利沃出發前往尚塔爾群島，CBS寫8月9日從尚塔爾群島返航薩哈林途中出事。罰金說法不一：RTVI引《消息報》稱另處4萬盧布罰金，其他報導未提及。搜尋摘要顯示：2025年10月（rg.ru）他被正式起訴、手機影像公開（lenta.ru）；判決已生效、他因情緒耗竭未提二審上訴，辯護律師準備向撤銷審（кассация）申訴（rbc.ru、vm.ru、life.ru，2026年5月）；案件因兄弟倆母親的請求由哈巴羅夫斯克移至烏蘭烏德審理（interfax）。但這些.ru網站在研究環境中DNS無法解析、未能開啟，故未寫入時間軸。死者（兄長、姪子）以角色描述。"
+}

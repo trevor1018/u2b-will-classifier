@@ -1,0 +1,171 @@
+{
+  "id": "orW3YdWDS6o",
+  "caseName": "布雷頓莊園灰燼案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已定讞：何塞·布雷頓（José Bretón）殺害並焚燒一對子女，2013年被判40年徒刑、2014年最高法院維持；目前仍在 Herrera de la Mancha 監獄服刑，預計2036年10月刑滿。受本案推動的西班牙「代理暴力」法案2026年7月經內閣通過，但因國會解散、提前大選而失效。",
+  "events": [
+    {
+      "date": "2011-10-08",
+      "datePrecision": "day",
+      "title": "6歲的露絲與2歲的何塞在科爾多瓦「失蹤」",
+      "detail": "布雷頓在科爾多瓦家族莊園殺害兩名子女，並於當天下午謊稱孩子在 Cruz Conde 公園附近走失。莊園篝火中雖找到骨頭殘骸，但警方鑑識人員判定為動物骨頭，全城因此搜尋孩子數月。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15 años del crimen de José Bretón, un preso al que aún le queda una década entre rejas",
+          "publisher": "Cordópolis (elDiario.es)",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/tribunales/15-anos-crimen-jose-breton-preso-le-queda-decada-rejas_1_13570307.html",
+          "publishedAt": "2026-10-07",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2011-10-18",
+      "datePrecision": "day",
+      "title": "布雷頓被捕",
+      "detail": "案發十天後，原本在24小時監視下的布雷頓被警方逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15 años del crimen de José Bretón, un preso al que aún le queda una década entre rejas",
+          "publisher": "Cordópolis (elDiario.es)",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/tribunales/15-anos-crimen-jose-breton-preso-le-queda-decada-rejas_1_13570307.html",
+          "publishedAt": "2026-10-07",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2012-08-27",
+      "datePrecision": "day",
+      "title": "鑑識翻案：骨骸確認屬於兩名孩童",
+      "detail": "母親家屬委託的反證報告經警方 UDEV 確認，篝火中的骨骸是6歲與2歲兩名孩童的遺骸，推翻先前「動物骨頭」的鑑定；篝火高溫如窯，已無法進行DNA檢測。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "La Policía confirma el hallazgo de los restos de Ruth y José",
+          "publisher": "Público",
+          "url": "https://www.publico.es/actualidad/policia-confirma-hallazgo-restos-ruth-jose.html",
+          "publishedAt": "2012-08-27",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2013-07-22",
+      "datePrecision": "day",
+      "title": "陪審團一致認定有罪，判處40年徒刑",
+      "detail": "由七女二男組成的陪審團經三天評議一致認定布雷頓有罪，法院以兩項謀殺罪合計判處40年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bretón, condenado a 40 años de cárcel",
+          "publisher": "LegalToday",
+          "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/breton-condenado-a-40-anos-de-carcel-2013-07-22/",
+          "publishedAt": "2013-07-22",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-28",
+      "datePrecision": "day",
+      "title": "最高法院駁回上訴，40年刑期定讞",
+      "detail": "西班牙最高法院刑事庭駁回布雷頓的上訴，認定篝火骨骸證據有效、並非他人栽贓，維持40年徒刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "El Tribunal Supremo confirma la condena de 40 años de prisión a José Bretón",
+          "publisher": "Poder Judicial de España（Tribunal Supremo）",
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-40-anos-de-prision-a-Jose-Breton",
+          "publishedAt": "2014-07-28",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "datePrecision": "day",
+      "title": "收錄布雷頓自白的書《El odio》遭出版社撤回",
+      "detail": "作家 Luisgé Martín 根據與布雷頓的通信寫成《El odio》，書中收錄他2017年在獄中的私下自白；孩子母親提出法律行動後，Anagrama 出版社於2025年4月16日解約，書始終未上市。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "15 años del crimen de José Bretón, un preso al que aún le queda una década entre rejas",
+          "publisher": "Cordópolis (elDiario.es)",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/tribunales/15-anos-crimen-jose-breton-preso-le-queda-decada-rejas_1_13570307.html",
+          "publishedAt": "2026-10-07",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "datePrecision": "day",
+      "title": "內閣通過「代理暴力」法案，源起與本案相關",
+      "detail": "西班牙內閣通過代理暴力（violencia vicaria）組織法草案，將傷害伴侶或前伴侶的親屬列為加重情節，並新增禁止犯人發布與罪行直接相關內容的從刑，回應《El odio》爭議；報導指此法案源起與布雷頓案相關。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Aprobado el proyecto de Ley de Violencia Vicaria: dañar a los familiares de las parejas o exparejas será un agravante",
+          "publisher": "elDiario.es",
+          "url": "https://www.eldiario.es/1_cc260d",
+          "publishedAt": "2026-07-14",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-26",
+      "datePrecision": "day",
+      "title": "作家宣布出版談論禁書過程的新書",
+      "detail": "Luisgé Martín 宣布將由 Altamarea 出版論述《Desde el odio》，探討《El odio》遭撤回的出版、媒體與社會過程，並非重新出版原書。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "El autor del libro con confesiones de José Bretón publicará un ensayo sobre el proceso que condujo a su paralización",
+          "publisher": "Cordópolis (elDiario.es)",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/autor-libro-confesiones-jose-breton-publicara-ensayo-proceso-condujo-paralizacion_1_13408055.html",
+          "publishedAt": "2026-07-26",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "datePrecision": "day",
+      "title": "案發15週年：布雷頓仍須服刑約十年",
+      "detail": "布雷頓仍關押於雷阿爾城省 Herrera de la Mancha 監獄，預計2036年10月服滿最高刑期，屆時74歲。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "15 años del crimen de José Bretón, un preso al que aún le queda una década entre rejas",
+          "publisher": "Cordópolis (elDiario.es)",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/tribunales/15-anos-crimen-jose-breton-preso-le-queda-decada-rejas_1_13570307.html",
+          "publishedAt": "2026-10-07",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "datePrecision": "day",
+      "title": "國會解散，代理暴力法案隨之失效",
+      "detail": "西班牙宣布提前大選、國會解散，尚在審議中的代理暴力法案等多項法案自動失效。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Varios proyectos clave para las políticas de igualdad decaen con la convocatoria de elecciones",
+          "publisher": "El Salto",
+          "url": "https://www.elsaltodiario.com/feminismos/violencia-vicaria-trata-familias-reforma-lopivi-proyectos-igualdad-decaen-elecciones-anticipadas",
+          "publishedAt": "2026-10-22",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片標題「技術誤判」指警方鑑識人員最初把篝火骨骸判為動物骨頭。來源差異：莊園名稱多數媒體寫 Las Quemadillas，Cordópolis 寫 Las Quemadas；elDiario.es 2026-07-14 報導稱孩子8歲與6歲，與其他來源（6歲與2歲）不符，採後者。最高法院新聞稿稱40年刑由安達魯西亞高等法院（TSJA）維持，一審判決日期採 LegalToday 2013-07-22 報導日。2026-10-22 事件日期為 El Salto 報導日，提前大選的正式召集日未能以來源確認。2012年鑑識翻案的獨立專家（Etxeberria）姓名未見於已開啟的 Público 報導，故不寫入。"
+}

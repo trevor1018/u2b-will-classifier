@@ -1,0 +1,135 @@
+{
+  "id": "FLe4HzM0mHs",
+  "caseName": "蘇格蘭亨廷頓油田潛水事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已落幕：2012年臍帶纜斷裂、在北海海底失去主要供氣約半小時的飽和潛水員克里斯．萊蒙斯（Chris Lemons）獲救且無後遺症，之後重返工作；事件先後拍成紀錄片與2025年好萊塢電影，他至今仍以親身經歷四處演講。",
+  "events": [
+    {
+      "date": "2012-09-18",
+      "datePrecision": "day",
+      "title": "支援船動態定位故障，潛水員臍帶纜在海底斷裂",
+      "detail": "2012年9月18日，在亞伯丁以東約200公里的北海亨廷頓油田作業時，潛水支援船 Bibby Topaz 的動態定位系統當機、在強風大浪中漂離原位，飽和潛水員克里斯．萊蒙斯的臍帶纜卡在海底鋼構上被扯斷，他在約90公尺深處失去主要供氣、照明與保暖熱水，只剩背上的緊急氣瓶。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How to Survive 33 min after the Umbilical of a Saturation Diver Severed at a Depth of 90 msw?",
+          "publisher": "Healthcare (Basel), MDPI（PubMed Central 收錄）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956028/",
+          "publishedAt": "2022-02-28",
+          "lang": "en"
+        },
+        {
+          "title": "Bibby Offshore Provides Lifeline to O&G Industry",
+          "publisher": "Marine Technology News",
+          "url": "https://www.marinetechnologynews.com/news/bibby-offshore-provides-lifeline-521312",
+          "publishedAt": "2015-09-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-09-18",
+      "datePrecision": "day",
+      "title": "約半小時後被救回潛水鐘，昏迷但存活",
+      "detail": "支援船恢復定位後，同伴潛水員把失去意識、呼吸微弱的萊蒙斯拉回潛水鐘，經人工呼吸後甦醒。從斷纜到救回約33分鐘（媒體多報導為約40分鐘）；之後檢查未發現神經損傷，約三週後重返潛水工作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "How to Survive 33 min after the Umbilical of a Saturation Diver Severed at a Depth of 90 msw?",
+          "publisher": "Healthcare (Basel), MDPI（PubMed Central 收錄）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956028/",
+          "publishedAt": "2022-02-28",
+          "lang": "en"
+        },
+        {
+          "title": "Bibby Offshore Provides Lifeline to O&G Industry",
+          "publisher": "Marine Technology News",
+          "url": "https://www.marinetechnologynews.com/news/bibby-offshore-provides-lifeline-521312",
+          "publishedAt": "2015-09-22",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-09",
+      "datePrecision": "month",
+      "title": "Bibby Offshore 推出安全教育片《Lifeline》並改善系統",
+      "detail": "營運公司 Bibby Offshore 以真實影像加重建畫面拍成安全教育片《Lifeline》，供業界研討使用；公司表示事後成立潛水安全工作小組，並為動態定位系統加裝監測機制、修改備援設計與演練程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bibby Offshore Provides Lifeline to O&G Industry",
+          "publisher": "Marine Technology News",
+          "url": "https://www.marinetechnologynews.com/news/bibby-offshore-provides-lifeline-521312",
+          "publishedAt": "2015-09-22",
+          "lang": "en"
+        },
+        {
+          "title": "Lifeline lost: documenting a diver's near death & dramatic rescue in the North Sea",
+          "publisher": "Offshore Technology",
+          "url": "https://www.offshore-technology.com/features/featurelifeline-lost-documenting-a-divers-near-death-dramatic-rescue-in-the-north-sea-4809349/",
+          "publishedAt": "2016-03-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-04",
+      "datePrecision": "month",
+      "title": "紀錄片《Last Breath》上映",
+      "detail": "由 Richard da Costa 與 Alex Parkinson 執導的紀錄片《Last Breath》以現場影像、當事人訪談與重建畫面重現事件，2019年4月在英國上映並獲影評好評。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Movie Review – Last Breath (2019)",
+          "publisher": "Flickering Myth",
+          "url": "https://www.flickeringmyth.com/2019/04/movie-review-last-breath-2019",
+          "publishedAt": "2019-04-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "datePrecision": "day",
+      "title": "改編劇情片《Last Breath》在美國上映",
+      "detail": "Focus Features 發行、由伍迪．哈里遜（Woody Harrelson）、劉思慕（Simu Liu）與芬恩．柯爾（Finn Cole，飾萊蒙斯）主演的同名劇情片，改編自2019年紀錄片，於2025年2月28日在美國院線上映。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Last Breath Starring Woody Harrelson Sets February 28, 2025 Theatrical Release Date",
+          "publisher": "Focus Features",
+          "url": "https://focusfeatures.com/article/last-breath_release-date",
+          "publishedAt": "2024-06-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "datePrecision": "year",
+      "title": "萊蒙斯仍從事飽和潛水，並受邀到各地潛水展演講",
+      "detail": "潛水專業媒體報導，萊蒙斯目前仍是商業潛水員兼主管、專攻油氣業飽和潛水；2026年他先後受邀在美國長灘潛水展（5月30-31日）與雪梨 GO Diving Show ANZ（9月5-6日）主舞台分享這次死裡逃生的經歷。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Last Breath's Chris Lemons takes center stage at Scuba Show",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-diving/last-breaths-chris-lemons-takes-center-stage-at-scuba-show/",
+          "publishedAt": "2026-04-01",
+          "lang": "en"
+        },
+        {
+          "title": "Last Breath's Chris Lemons headlines GO Diving Show ANZ",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-diving/last-breaths-chris-lemons-headlines-go-diving-show-anz/",
+          "publishedAt": "2026-07-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（蘇格蘭、亨廷頓油田、潛水、海底救援奇蹟）比對，即2012年 Bibby Topaz／Chris Lemons 事件。失去主要供氣的時間各來源不一：醫學期刊案例報告計算為33分鐘、深度90公尺；Bibby 公司曾說最多26分鐘；Marine Technology News 與 Divernet 寫約40分鐘、深度約90-100公尺；緊急氣瓶可撐多久，媒體多說約5分鐘，期刊作者則認為實際足夠更久。2012年當時的新聞（AOL、Energy Voice）與 CBC 2025年專訪無法開啟，未引用。影片發布（2025-04-25）後只找到萊蒙斯的演講與媒體活動，沒有新的調查、法律或安全規範進展；2026年8月另有商業會議（Conga Connection 2026）新聞稿宣布邀他主講，屬企業新聞稿，未列入。兩場潛水展的資料是活動前的預告，未另外確認實際演講內容。"
+}

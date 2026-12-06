@@ -1,0 +1,98 @@
+{
+  "id": "OS9cHigBUzM",
+  "caseName": "肯·派雷尼造假畫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "未遭起訴：FBI對肯·派雷尼的調查於2003年結案，他從未被起訴，追訴時效已過；他在2012年出版回憶錄自承造假，此後公開以「複製畫」名義作畫販售。",
+  "events": [
+    {
+      "date": "1994",
+      "datePrecision": "year",
+      "title": "偽造的赫德畫作在蘇富比當真跡售出",
+      "detail": "派雷尼最賺錢的一件偽作是仿美國畫家馬丁·約翰遜·赫德（Martin Johnson Heade）的作品，1994年在蘇富比被當作真跡拍出，他收到65萬美元的款項收據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "A forger of art tells all",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/a-forger-of-art-tells-all-03-03-2013",
+          "publishedAt": "2013-03-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003",
+      "datePrecision": "year",
+      "title": "FBI調查結案，未提起訴",
+      "detail": "1990年代末FBI在調查蘇富比、佳士得的偽作時追查到派雷尼，展開約五年的調查，最終於2003年結案，他從未被起訴，相關行為已過追訴時效。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Forger fooled art circles for decades",
+          "publisher": "The New Zealand Herald（轉載 The Observer）",
+          "url": "https://nzherald.co.nz/entertainment/forger-fooled-art-circles-for-decades/44OLT3FAE7GPRIC2PK5Y3Y3HJA",
+          "publishedAt": "2012-07-09",
+          "lang": "en"
+        },
+        {
+          "title": "This Guy Forged Famous Artists for Decades. Now He's Gone Legit.",
+          "publisher": "VICE",
+          "url": "https://www.vice.com/en/article/this-guy-forged-famous-artists-for-decades-now-hes-gone-legit/",
+          "publishedAt": "2019-09-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-07",
+      "datePrecision": "month",
+      "title": "派雷尼公開自承偽畫，電影改編權售出",
+      "detail": "英國《觀察家報》報導派雷尼將出版自白回憶錄，自稱因追訴時效已過才敢公開；導演朗·霍華已取得其人生故事的改編權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Forger fooled art circles for decades",
+          "publisher": "The New Zealand Herald（轉載 The Observer）",
+          "url": "https://nzherald.co.nz/entertainment/forger-fooled-art-circles-for-decades/44OLT3FAE7GPRIC2PK5Y3Y3HJA",
+          "publishedAt": "2012-07-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2012-08",
+      "datePrecision": "month",
+      "title": "回憶錄《Caveat Emptor》出版",
+      "detail": "回憶錄《Caveat Emptor: The Secret Life of an American Art Forger》出版，他在受訪時表示約30年間賣出逾千幅偽作，最高價一幅赫德偽作售逾70萬美元，並稱自己從未被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'A Contest Of Wits': A Former Forger Recalls His Art",
+          "publisher": "NPR（Texas Public Radio 轉載）",
+          "url": "https://www.tpr.org/2012-08-26/a-contest-of-wits-a-former-forger-recalls-his-art",
+          "publishedAt": "2012-08-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-08-30",
+      "datePrecision": "day",
+      "title": "轉型合法販售複製畫",
+      "detail": "VICE News Tonight報導，派雷尼如今在佛州聖彼得堡以合法方式向客戶出售標明為複製品的畫作。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "This Guy Forged Famous Artists for Decades. Now He's Gone Legit.",
+          "publisher": "VICE",
+          "url": "https://www.vice.com/en/article/this-guy-forged-famous-artists-for-decades-now-hes-gone-legit/",
+          "publishedAt": "2019-09-05",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片簡介稱最著名作品在蘇富比以71萬5000美元成交；CBS稱他收到65萬美元收據，NPR稱售逾70萬美元，部分二手資料稱成交價717,500美元，金額說法不一。《觀察家報》另提到一幅赫德《Ruby Throats with Apple Blossoms》偽作在紐約拍賣約10萬美元，與蘇富比那件是否同一作品不明。FBI調查起始年份（1998年）只見於二手資料，正文以「1990年代末」表述。影片發布（2026-02-17）後搜尋至2026-12-06，未找到任何關於派雷尼的新可靠報導。"
+}

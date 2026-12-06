@@ -1,0 +1,118 @@
+{
+  "id": "ie4Hg72C84o",
+  "caseName": "杜杜潟湖洞穴潛水迷途事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結束：兩名義大利潛水員2019年2月9日在多明尼加共和國卡布雷拉的杜杜潟湖（Laguna Dudú）水下洞穴潛水時迷途身亡，遺體於2月25日至26日由美國洞穴潛水專家與當地洞穴學會尋回。影片發布後未找到新的可靠報導。",
+  "events": [
+    {
+      "date": "2019-02-09",
+      "datePrecision": "day",
+      "title": "兩名義大利潛水員在杜杜潟湖洞穴失蹤",
+      "detail": "義大利潛水員 Carlos Barbieri（57歲）與 Carlos Basso（44歲）週六中午左右潛入多明尼加 María Trinidad Sánchez 省卡布雷拉的杜杜潟湖水下洞穴後未再浮出。潟湖管理方表示兩人入水時未遵守場地安全程序。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Desaparecen dos buzos italianos en el Lago Dudú, municipio de Cabrera",
+          "publisher": "El Día",
+          "url": "https://eldia.com.do/desaparecen-dos-buzos-italianos-en-el-lago-dudu-municipio-de-cabrera/",
+          "publishedAt": "2019-02-10",
+          "lang": "es"
+        },
+        {
+          "title": "Aún no han podido recuperar cuerpos de buzos desaparecidos en laguna Dudú",
+          "publisher": "Diario Libre",
+          "url": "https://www.diariolibre.com/actualidad/sucesos/aun-no-han-podido-recuperar-cuerpos-de-buzos-desaparecidos-en-laguna-dudu-HG12144560",
+          "publishedAt": "2019-02-20",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-12",
+      "datePrecision": "day",
+      "title": "搜救潛水員找到遺體，但洞道狹窄無法帶出",
+      "detail": "搜救潛水員在洞穴內找到遺體，但因通道狹窄、水質混濁、能見度極低，無法帶出水面，搜救多次因安全考量暫停。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Aún no han podido recuperar cuerpos de buzos desaparecidos en laguna Dudú",
+          "publisher": "Diario Libre",
+          "url": "https://www.diariolibre.com/actualidad/sucesos/aun-no-han-podido-recuperar-cuerpos-de-buzos-desaparecidos-en-laguna-dudu-HG12144560",
+          "publishedAt": "2019-02-20",
+          "lang": "es"
+        },
+        {
+          "title": "Recuperan cadáver de uno de los 2 italianos desaparecidos en cueva dominicana",
+          "publisher": "N Digital",
+          "url": "https://n.com.do/2019/02/25/recuperan-cadaver-de-uno-de-los-2-italianos-desaparecidos-en-cueva-dominicana/",
+          "publishedAt": "2019-02-25",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-13",
+      "datePrecision": "day",
+      "title": "景點暫停營運，當局評估是否限制潛水",
+      "detail": "報導指出杜杜潟湖自2014年以來至少已有五人死亡；生態旅遊景點暫停營運至搜救結束，由環境部等組成的委員會評估是否限制潛水。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Al menos cinco personas han muerto en Laguna Dudú; autoridades podrían restringir buceo",
+          "publisher": "El Día",
+          "url": "https://eldia.com.do/al-menos-cinco-personas-han-muerto-en-laguna-dudu/",
+          "publishedAt": "2019-02-13",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-25",
+      "datePrecision": "day",
+      "title": "第一具遺體（Barbieri）被帶出水面",
+      "detail": "在多明尼加洞穴學會（DRSS）等單位協助下，Barbieri 的遺體被尋回並送往國家法醫科學研究所；Basso 仍待尋回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Buzo italiano desaparecido en laguna Dudú es recuperado muerto",
+          "publisher": "El Jacaguero",
+          "url": "https://eljacaguero.com.do/recuperan-cadaver-del-buzo-italiano-desaparecido-en-laguna-dudu/",
+          "publishedAt": "2019-02-25",
+          "lang": "es"
+        },
+        {
+          "title": "Recuperan cadáver de uno de los 2 italianos desaparecidos en cueva dominicana",
+          "publisher": "N Digital",
+          "url": "https://n.com.do/2019/02/25/recuperan-cadaver-de-uno-de-los-2-italianos-desaparecidos-en-cueva-dominicana/",
+          "publishedAt": "2019-02-25",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2019-02-26",
+      "datePrecision": "day",
+      "title": "兩具遺體全數尋回",
+      "detail": "美國洞穴潛水專家 Mike Young 與 Edd Sorenson 在多明尼加洞穴學會與海軍輔助隊支援下，完成兩具遺體的打撈，潛水團隊平安。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Two bodies successfully recovered in Dom Rep",
+          "publisher": "X-Ray Mag",
+          "url": "https://old.xray-mag.com/content/two-bodies-successfully-recovered-dom-rep",
+          "publishedAt": "2019-02-26",
+          "lang": "en"
+        },
+        {
+          "title": "Equipe de Resgate recupera corpos de 2 mergulhadores em caverna na República Dominicana",
+          "publisher": "Divemag",
+          "url": "https://divemag.com/equipe-de-resgate-recupera-corpos-de-2-mergulhadores-em-caverna-na-republica-dominicana/",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "案件資料的國家/城市欄位（巴西、馬托格羅索州）有誤：影片標題的「杜杜潟湖」即多明尼加共和國卡布雷拉的 Laguna Dudú，對應2019年兩名義大利潛水員遇難事件；在巴西馬托格羅索州查無類似事件。人名拼寫各報不一（Carlos/Carlo、Barbieri/Barbiery），Basso 年齡有44與46歲兩說；第二具遺體尋回日有2月25日與26日兩說，X-Ray Mag 2月26日稱兩具皆已尋回。2019年後是否正式限制潛水未找到可靠報導（2026年旅遊指南稱需證照與許可，非新聞來源，未採用）。影片發布（2025-05-23）後未找到任何可靠的後續報導。"
+}

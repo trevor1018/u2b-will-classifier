@@ -1,0 +1,137 @@
+{
+  "id": "lLq27qFF3sA",
+  "caseName": "格雷琴·哈林頓案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "未定罪：2023年被控殺人的前牧師雖曾「認罪」，但2025年1月經陪審團判無罪；他於2025年12月15日去世，所屬教會的紀律程序隨之終止，本案至今無人被定罪。",
+  "events": [
+    {
+      "date": "1975-08-15",
+      "datePrecision": "day",
+      "title": "8歲女童在前往暑期聖經學校途中失蹤",
+      "detail": "賓州德拉瓦郡馬波鎮（布魯莫爾）8歲女童格雷琴・哈林頓獨自步行前往暑期聖經學校途中被擄走。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold case update: Man charged with murder in 1975 death of Delaware County child",
+          "publisher": "6abc Philadelphia (WPVI)",
+          "url": "https://6abc.com/post/gretchen-harrington-1975-murder-cold-case-delaware-county/13541771/",
+          "publishedAt": "2023-07-25",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1975-10",
+      "datePrecision": "month",
+      "title": "約兩個月後在州立公園尋獲遺骸",
+      "detail": "失蹤約兩個月後，她的遺骸在里德利溪州立公園被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Marple Township police chief says \"Good\" prevailed, \"held Evil to account\" in 1975 Gretchen Harrington cold case",
+          "publisher": "CBS Philadelphia",
+          "url": "https://cbsnews.com/philadelphia/news/gretchen-harrington-cold-case-marple-township-police-chief-brandon-graeff-david-zandstra",
+          "publishedAt": "2023-07-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "datePrecision": "year",
+      "title": "賓州州警重啟懸案調查",
+      "detail": "賓州州警於2017年重新調查此案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Former Pennsylvania pastor David Zandstra acquitted in 1975 cold case of 8-year-old Gretchen Harrington",
+          "publisher": "CBS Philadelphia",
+          "url": "https://www.cbsnews.com/philadelphia/news/david-zandstra-gretchen-harrington-acquitted",
+          "publishedAt": "2025-01-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-24",
+      "datePrecision": "day",
+      "title": "檢方宣布起訴當年教會牧師，稱其已認罪",
+      "detail": "德拉瓦郡檢察官宣布起訴一名83歲、住在喬治亞州的退休牧師（1975年時為女童所屬教會牧師），稱他在州警訪談中承認誘女童上車後將其毆打致死。案件突破源於2023年1月一名自稱受害者的人出面，其日記寫著懷疑他就是擄走格雷琴的人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Cold case update: Man charged with murder in 1975 death of Delaware County child",
+          "publisher": "6abc Philadelphia (WPVI)",
+          "url": "https://6abc.com/post/gretchen-harrington-1975-murder-cold-case-delaware-county/13541771/",
+          "publishedAt": "2023-07-25",
+          "lang": "en"
+        },
+        {
+          "title": "Marple Township police chief says \"Good\" prevailed, \"held Evil to account\" in 1975 Gretchen Harrington cold case",
+          "publisher": "CBS Philadelphia",
+          "url": "https://cbsnews.com/philadelphia/news/gretchen-harrington-cold-case-marple-township-police-chief-brandon-graeff-david-zandstra",
+          "publishedAt": "2023-07-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-17",
+      "datePrecision": "day",
+      "title": "陪審團判被告謀殺及綁架罪名不成立",
+      "detail": "經4天審理、約1小時評議，德拉瓦郡陪審團判84歲被告謀殺及綁架罪名均不成立。辯方主張認罪自白是警探施壓、誘騙所得，且無任何物證連結被告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Retired Georgia minister found not guilty in 1975 killing of Delaware County girl",
+          "publisher": "6abc Philadelphia (WPVI)",
+          "url": "https://6abc.com/post/gretchen-harrington-death-retired-georgia-minister-david-zandstra-found-not-guilty-1975-killing-pennsylvania-girl/15811636/",
+          "publishedAt": "2025-01-18",
+          "lang": "en"
+        },
+        {
+          "title": "Former Pennsylvania pastor David Zandstra acquitted in 1975 cold case of 8-year-old Gretchen Harrington",
+          "publisher": "CBS Philadelphia",
+          "url": "https://www.cbsnews.com/philadelphia/news/david-zandstra-gretchen-harrington-acquitted",
+          "publishedAt": "2025-01-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-15",
+      "datePrecision": "day",
+      "title": "獲判無罪的前牧師去世",
+      "detail": "據基督教歸正會（CRC）官方刊物《The Banner》報導，本案獲判無罪的前牧師於2025年12月15日去世。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Classis Watch: Winter 2026",
+          "publisher": "The Banner（Christian Reformed Church）",
+          "url": "https://www.thebanner.org/news/2026/04/classis-watch-winter-2026",
+          "publishedAt": "2026-04-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "datePrecision": "month",
+      "title": "教會因當事人去世終止對其牧職資格的審查",
+      "detail": "他所屬教會在2023年被捕後暫停其牧職資格；區會於2025年10月成立專案小組審視無罪判決後仍未解決的指控，他去世後，該小組於2026年1月解散，3月區會會議通過相關處理；會議議程並指出教派慣例不在當事人死後續行紀律程序。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Classis Watch: Winter 2026",
+          "publisher": "The Banner（Christian Reformed Church）",
+          "url": "https://www.thebanner.org/news/2026/04/classis-watch-winter-2026",
+          "publishedAt": "2026-04-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（賓州、懸案48年後認罪、但結果…）比對，即 1975 年 Gretchen Harrington 案；『但結果』指2025年1月被告獲判無罪。被告已獲判無罪，依隱私規則 prose 不寫其姓名（姓名僅出現在原文新聞標題中，屬早已廣泛報導者），也不寫報導中提及的『其他兒童性侵調查』等未經裁判的指控。遺骸尋獲日期各報導只寫『約兩個月後』，故以月份精度記為1975-10。CBS 報導寫評議3小時，6abc/Inquirer 寫約1小時，採6abc。死亡日期只找到 The Banner（CRC 官方刊物）一處來源，未找到一般新聞或訃聞佐證。"
+}

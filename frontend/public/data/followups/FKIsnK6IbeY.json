@@ -1,0 +1,215 @@
+{
+  "id": "FKIsnK6IbeY",
+  "caseName": "英國巴士站殺手",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已破案：「巴士站殺手」李維·貝爾菲爾德（Levi Bellfield）2008年因謀殺兩名年輕女子及一宗謀殺未遂被判終身監禁不得假釋，2011年再因謀殺13歲少女米莉·道勒被判第二個終身不得假釋；目前仍在獄中服刑。",
+  "events": [
+    {
+      "date": "2002-03",
+      "datePrecision": "month",
+      "title": "13歲少女米莉·道勒放學途中失蹤",
+      "detail": "13歲的米莉·道勒（Milly Dowler）在薩里郡沃爾頓泰晤士放學步行回家途中失蹤，約六個月後遺體在漢普郡一處樹林被採菇人發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bus stop murderer jailed for life in UK",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/bus-stop-murderer-jailed-for-life-in-uk-1.819169",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        },
+        {
+          "title": "UK serial killer is world's first to get two whole life terms",
+          "publisher": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/uk-serial-killer-is-worlds-first-to-get-two-whole-life-terms/",
+          "publishedAt": "2011-06-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2003-02",
+      "datePrecision": "month",
+      "title": "19歲瑪莎·麥克唐奈下公車後遭錘擊身亡",
+      "detail": "19歲的瑪莎·麥克唐奈（Marsha McDonnell）在倫敦西部漢普頓住家附近下公車後，頭部遭鐵鎚重擊身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK: Bus-stop killer faces life in jail",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30350659.html",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-05",
+      "datePrecision": "month",
+      "title": "18歲凱特·希迪遭車輾過倖存",
+      "detail": "18歲的凱特·希迪（Kate Sheedy）在艾爾沃斯住家附近遭貝爾菲爾德駕車輾過，大難不死，日後出庭指證。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK: Bus-stop killer faces life in jail",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30350659.html",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-08",
+      "datePrecision": "month",
+      "title": "法國留學生艾蜜莉·德拉格朗日在特威克納姆綠地遇害",
+      "detail": "22歲的法國學生艾蜜莉·德拉格朗日（Amélie Delagrange）在倫敦西部特威克納姆綠地附近遭鈍器重擊頭部身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK: Bus-stop killer faces life in jail",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30350659.html",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        },
+        {
+          "title": "\"Bus stop killer\" jailed",
+          "publisher": "Gulf News (Reuters)",
+          "url": "https://gulfnews.com/world/europe/bus-stop-killer-jailed-1.86703",
+          "publishedAt": "2008-02-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2004-11",
+      "datePrecision": "month",
+      "title": "白色廂型車線索帶來逮捕",
+      "detail": "警方針對德拉格朗日命案中出現的一輛白色廂型車發出呼籲後，於2004年11月逮捕前夜店保鏢貝爾菲爾德。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK: Bus-stop killer faces life in jail",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30350659.html",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-02-25",
+      "datePrecision": "day",
+      "title": "老貝利法院裁定兩宗謀殺與一宗謀殺未遂罪成",
+      "detail": "陪審團一致裁定貝爾菲爾德謀殺德拉格朗日罪成，並以10比2多數裁定麥克唐奈謀殺案與希迪謀殺未遂案罪成；另兩宗攻擊案未能達成裁決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK: Bus-stop killer faces life in jail",
+          "publisher": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/world/arid-30350659.html",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        },
+        {
+          "title": "Bus stop murderer jailed for life in UK",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/bus-stop-murderer-jailed-for-life-in-uk-1.819169",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2008-02-26",
+      "datePrecision": "day",
+      "title": "被判終身監禁且永不得假釋",
+      "detail": "拉弗蒂法官（Anne Rafferty）判處貝爾菲爾德終身監禁不得假釋（whole life order），他拒絕出庭聆聽判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"Bus stop killer\" jailed",
+          "publisher": "Gulf News (Reuters)",
+          "url": "https://gulfnews.com/world/europe/bus-stop-killer-jailed-1.86703",
+          "publishedAt": "2008-02-27",
+          "lang": "en"
+        },
+        {
+          "title": "Bus stop murderer jailed for life in UK",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/bus-stop-murderer-jailed-for-life-in-uk-1.819169",
+          "publishedAt": "2008-02-26",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-23",
+      "datePrecision": "day",
+      "title": "再被裁定謀殺米莉·道勒罪成",
+      "detail": "老貝利法院陪審團裁定貝爾菲爾德綁架並謀殺米莉·道勒罪成。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Guilty verdict in Milly Dowler case",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/guilty-verdict-in-milly-dowler-case-1.604798",
+          "publishedAt": "2011-06-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2011-06-24",
+      "datePrecision": "day",
+      "title": "成為首位被判兩個終身不得假釋的囚犯",
+      "detail": "貝爾菲爾德因道勒案被判第二個終身監禁不得假釋，報導稱他是首位獲判兩個終身不得假釋令的囚犯。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UK serial killer is world's first to get two whole life terms",
+          "publisher": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/uk-serial-killer-is-worlds-first-to-get-two-whole-life-terms/",
+          "publishedAt": "2011-06-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-01-27",
+      "datePrecision": "day",
+      "title": "薩里警方宣布貝爾菲爾德首度承認殺害道勒",
+      "detail": "薩里警方在調查他是否有共犯期間與他面談，宣布他已承認綁架、性侵並謀殺米莉·道勒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Levi Bellfield Finally Admits To Rape And Murder Of Surrey Schoolgirl Milly Dowler in 2002",
+          "publisher": "HuffPost UK",
+          "url": "https://huffingtonpost.co.uk/amp/entry/levi-bellfield-admits-murder-milly-dowler_n_9091210",
+          "publishedAt": "2016-01-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-02",
+      "datePrecision": "day",
+      "title": "新法生效，貝爾菲爾德在獄中締結民事伴侶關係的申請遭阻",
+      "detail": "《受害者與囚犯法》相關條文生效，禁止被判終身不得假釋者在獄中結婚或締結民事伴侶關係（除非司法大臣特准），貝爾菲爾德先前提出的民事伴侶申請因此被擋下。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Levi Bellfield's civil partnership blocked as new law prevents marriage for most serious offenders",
+          "publisher": "LBC",
+          "url": "https://www.lbc.co.uk/article/levi-bellfield-civil-partnership-blocked-5Hjcp5r_2/",
+          "publishedAt": "2024-08-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（倫敦多名年輕女子接連遇害、兇手開車遊蕩、巴士站殺手）比對，即Levi Bellfield案；TSV狀態標為cold，但本案早已破案定讞。路透（Gulf News）稱三項罪名各判終身不得假釋，Irish Examiner寫「面臨三個終身監禁」，故判刑事件只寫whole life order。2008年判刑日依愛爾蘭時報2008-02-26報導（「法官今日宣判」）定為2月26日。另有一名在2002年3月遭未遂綁架的11歲女童相關指控，2011年陪審團未達成裁決，本檔不列名。貝爾菲爾德另涉及與本案無關、未經判決的其他案件自白爭議（包括1999年一名失蹤學生案，倫敦警察廳已認定其自白不實；以及1996年Chillenden命案的刑案審查委員會（CCRC）覆查），依隱私／未判決指控規則未收錄。影片發布（2026-11-10）後的搜尋（含CCRC新聞頁至2026-11-30）未見新的可靠報導；2026-12-06補做2026年11-12月關鍵字搜尋，亦未見新的可靠報導。"
+}

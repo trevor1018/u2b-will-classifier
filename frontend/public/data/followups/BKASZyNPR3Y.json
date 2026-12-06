@@ -1,0 +1,169 @@
+{
+  "id": "BKASZyNPR3Y",
+  "caseName": "南希失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "未破案：《Today》主持人莎凡娜·格思里（Savannah Guthrie）的84歲母親南希·格思里自2026年2月1日從亞利桑那州圖森住家失蹤，至2026年11月底仍無嫌犯、無人被捕，警方與FBI持續進行DNA分析，家屬與FBI懸賞總額逾100萬美元。",
+  "events": [
+    {
+      "date": "2026-02-01",
+      "datePrecision": "day",
+      "title": "84歲的南希·格思里在圖森住家失蹤",
+      "detail": "南希1月31日晚間被送回圖森 Catalina Foothills 的住家；2月1日凌晨門鈴攝影機與心律調節器App相繼斷線，家人中午發現她不見並報案。警方認為她是在睡夢中被擄走。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy Guthrie abduction: The full timeline",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/nancy-guthrie-abduction-timeline-mysterious-disappearance-savannah-guthries/story?id=129848673",
+          "publishedAt": "2026-08-03",
+          "lang": "en"
+        },
+        {
+          "title": "Nancy Guthrie: FBI gives suspect description as reward increases to $100,000",
+          "publisher": "KTVU FOX 2 (FOX 10 Phoenix)",
+          "url": "https://www.ktvu.com/news/nancy-guthrie-fbi-increases-reward-100000",
+          "publishedAt": "2026-02-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-10",
+      "datePrecision": "day",
+      "title": "FBI公布蒙面持槍者在門口的監控畫面",
+      "detail": "FBI局長公布影像，顯示一名戴面罩、手套、背背包並配槍的人在南希家門口破壞門鈴攝影機；同日一名男子在圖森以南的交通攔查中被短暫拘留後獲釋，未被起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy Guthrie case: Person released as search for 'armed individual' continues",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/nancy-guthrie-disappearance-law-enforcement-release-image-alleged/story?id=130027495",
+          "publishedAt": "2026-02-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-12",
+      "datePrecision": "day",
+      "title": "FBI公布嫌犯特徵並把懸賞提高到10萬美元",
+      "detail": "FBI根據門鈴影像的鑑識分析，描述嫌犯為身高約175至178公分、中等身材的男性，並將懸賞金由5萬美元提高到10萬美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy Guthrie: FBI gives suspect description as reward increases to $100,000",
+          "publisher": "KTVU FOX 2 (FOX 10 Phoenix)",
+          "url": "https://www.ktvu.com/news/nancy-guthrie-fbi-increases-reward-100000",
+          "publishedAt": "2026-02-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "datePrecision": "day",
+      "title": "家屬懸賞100萬美元，總懸賞達120萬美元",
+      "detail": "莎凡娜在 Instagram 宣布家屬提供最高100萬美元懸賞，只在尋回母親時支付；連同執法單位的懸賞合計約120萬美元。家屬另捐50萬美元給美國失蹤及受剝削兒童中心。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'We still believe in a miracle': Nancy Guthrie's family offers $1 million reward for 'recovery' of their mom",
+          "publisher": "KTVU FOX 2",
+          "url": "https://www.ktvu.com/news/we-still-believe-miracle-nancy-guthries-family-offers-1-million-reward-recovery-mom",
+          "publishedAt": "2026-02-24",
+          "lang": "en"
+        },
+        {
+          "title": "Nancy Guthrie abduction: The full timeline",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/nancy-guthrie-abduction-timeline-mysterious-disappearance-savannah-guthries/story?id=129848673",
+          "publishedAt": "2026-08-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-16",
+      "datePrecision": "day",
+      "title": "FBI以新技術分析屋內DNA",
+      "detail": "消息人士向ABC新聞透露，FBI正以新技術分析數月前從南希家中採得、可能關鍵的DNA證據。先前在住家附近發現的手套DNA已證實屬於附近餐廳員工，與本案無關。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Nancy Guthrie abduction: The full timeline",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/nancy-guthrie-abduction-timeline-mysterious-disappearance-savannah-guthries/story?id=129848673",
+          "publishedAt": "2026-08-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-22",
+      "datePrecision": "day",
+      "title": "披露第二封勒索信稱南希被擄後不久已死亡",
+      "detail": "消息人士披露，2月6日寄給家屬的第二封勒索信聲稱南希被擄走後不久就已死亡；此信先前應執法單位要求未公開。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Nancy Guthrie abduction: The full timeline",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/nancy-guthrie-abduction-timeline-mysterious-disappearance-savannah-guthries/story?id=129848673",
+          "publishedAt": "2026-08-03",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "datePrecision": "day",
+      "title": "警方公開兩封勒索信，請民眾協助辨認寫信者",
+      "detail": "皮馬郡警長辦公室公開兩封經遮蔽的勒索信：第一封索要數百萬美元比特幣，第二封稱南希已死、「葬在大自然中」。警方認為信件用字有獨特語言風格，盼認識寫信者的人提供線索；信件真實性未獲證實，仍無嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ransom notes in Nancy Guthrie case released as sheriff's office seeks public's help",
+          "publisher": "ABC7 News (ABC)",
+          "url": "https://abc7news.com/post/ransom-notes-nancy-guthrie-case-released-sheriffs-office-seeks-publics-help/19607968/",
+          "publishedAt": "2026-07-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "datePrecision": "day",
+      "title": "警方說明DNA分析進度，曾赴佛州與實驗室會商",
+      "detail": "皮馬郡警長辦公室表示正與專案小組進行DNA分析，10月初調查人員前往佛羅里達州與實驗室科學家討論下一步；報導指出當局仍未鎖定嫌犯或關係人。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sheriff's department gives update on status of Nancy Guthrie kidnapping case",
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/us/sheriffs-department-gives-update-nancy-guthrie-case-9-months-after-kidnapping",
+          "publishedAt": "2026-10-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "datePrecision": "day",
+      "title": "失蹤滿300天，仍無嫌犯與逮捕",
+      "detail": "南希失蹤滿300天，當局仍未破案、未有人被捕；莎凡娜11月2日再度在 Instagram 公開呼籲，家屬與FBI的懸賞仍逾100萬美元。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Nancy Guthrie: Mother of NBC Today Show host has been missing for 300 days",
+          "publisher": "FOX 10 Phoenix",
+          "url": "https://www.fox10phoenix.com/news/nancy-guthrie-mother-nbc-today-show-host-has-been-missing-300-days",
+          "publishedAt": "2026-11-28",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "失蹤日期報導不一：多數媒體寫1月31日晚間最後被看到、2月1日報案，ABC時間軸以2月1日凌晨為擄人時間，本檔採2月1日。懸賞總額：ABC稱家屬100萬＋執法單位共120萬，部分報導稱逾130萬（可能含其他民間懸賞），採ABC說法。2026年12月初TMZ稱收到新的勒索信、FBI似存疑，僅見八卦/娛樂媒體轉述，未納入。FOX 10提到FBI曾於7月1日稱部分勒索訊息屬「無正當性的勒索企圖」，未找到原始說明，未單列。"
+}

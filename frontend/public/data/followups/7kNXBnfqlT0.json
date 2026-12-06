@@ -1,0 +1,160 @@
+{
+  "id": "7kNXBnfqlT0",
+  "caseName": "里斯本開膛手案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "懸案未破：1992至1993年三名女子遇害案兇手始終未落網，三起命案均已過15年追訴時效；曾自稱是「里斯本開膛手」的男子在另一起命案中被判無罪。",
+  "events": [
+    {
+      "date": "1992-07-31",
+      "datePrecision": "day",
+      "title": "第一名被害人在波沃阿聖阿德里昂被發現",
+      "detail": "1992年7月31日，22歲女子被發現陳屍於奧迪韋拉什（Odivelas）波沃阿聖阿德里昂（Póvoa de Santo Adrião）的一間木屋內，遺體有極端暴力痕跡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Estripador já não paga pelo primeiro homicídio",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/estripador-ja-nao-paga-pelo-primeiro-homicidio",
+          "publishedAt": "2007-07-31",
+          "lang": "pt"
+        },
+        {
+          "title": "Os crimes, as vítimas e uma perseguição que durou anos: a história de \"A Caça ao Estripador de Lisboa\"",
+          "publisher": "Observador",
+          "url": "https://observador.pt/especiais/os-crimes-as-vitimas-e-uma-perseguicao-que-durou-anos-a-historia-de-a-caca-ao-estripador-de-lisboa/",
+          "publishedAt": "2024-12-21",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1993-01-02",
+      "datePrecision": "day",
+      "title": "第二名被害人在恩特雷坎普斯車站附近被發現",
+      "detail": "24歲女子於1993年1月1日夜間遇害，翌日被發現陳屍於里斯本恩特雷坎普斯（Entrecampos）車站附近一間廢棄小屋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Os crimes, as vítimas e uma perseguição que durou anos: a história de \"A Caça ao Estripador de Lisboa\"",
+          "publisher": "Observador",
+          "url": "https://observador.pt/especiais/os-crimes-as-vitimas-e-uma-perseguicao-que-durou-anos-a-historia-de-a-caca-ao-estripador-de-lisboa/",
+          "publishedAt": "2024-12-21",
+          "lang": "pt"
+        },
+        {
+          "title": "Estripador já não paga pelo primeiro homicídio",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/estripador-ja-nao-paga-pelo-primeiro-homicidio",
+          "publishedAt": "2007-07-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "1993-03-15",
+      "datePrecision": "day",
+      "title": "第三名被害人遇害，司法警察請FBI協助",
+      "detail": "27歲女子於1993年3月14日至15日夜間在波沃阿聖阿德里昂遇害，離第一案地點不遠；此後媒體才大幅報導。司法警察（PJ）於1993年春成立專案組織、聘請心理學家，並請美國FBI派員協助，訊問數百人、列出十多名嫌犯，但始終找不到決定性證據。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Os crimes, as vítimas e uma perseguição que durou anos: a história de \"A Caça ao Estripador de Lisboa\"",
+          "publisher": "Observador",
+          "url": "https://observador.pt/especiais/os-crimes-as-vitimas-e-uma-perseguicao-que-durou-anos-a-historia-de-a-caca-ao-estripador-de-lisboa/",
+          "publishedAt": "2024-12-21",
+          "lang": "pt"
+        },
+        {
+          "title": "\"A Caça ao Estripador de Lisboa\". Novo Podcast Plus conta a história da investigação ao assassino em série que há 30 anos aterrorizou o país",
+          "publisher": "Observador",
+          "url": "https://observador.pt/2024/12/16/a-caca-ao-estripador-de-lisboa-novo-podcast-plus-conta-a-historia-da-investigacao-ao-assassino-em-serie-que-ha-30-anos-aterrorizou-o-pais/",
+          "publishedAt": "2024-12-16",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2007-07-31",
+      "datePrecision": "day",
+      "title": "第一起命案追訴時效屆滿",
+      "detail": "第一起命案滿15年，追訴時效屆滿，兇手仍未落網。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Estripador já não paga pelo primeiro homicídio",
+          "publisher": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/portugal/detalhe/estripador-ja-nao-paga-pelo-primeiro-homicidio",
+          "publishedAt": "2007-07-31",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2011-11",
+      "datePrecision": "month",
+      "title": "自稱「里斯本開膛手」的男子因另案被捕",
+      "detail": "一名曾自稱是「里斯本開膛手」的男子，2011年11月被司法警察逮捕，涉嫌2000年在阿威羅（Aveiro）近郊殺害一名年輕女子；他後來向警方與司法機關否認自己是開膛手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Alegado 'estripador de Lisboa' julgado em novembro",
+          "publisher": "Diário de Notícias",
+          "url": "https://www.dn.pt/arquivo/diario-de-noticias/alegado-'estripador-de-lisboa'-julgado-em-novembro.html",
+          "publishedAt": "2012-09-17",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2013-01-16",
+      "datePrecision": "day",
+      "title": "該男子在阿威羅命案中獲判無罪",
+      "detail": "阿威羅法院認定加重殺人與縱火罪名不成立，判該男子無罪；報導指阿威羅案是當時唯一尚未過追訴時效的相關命案，里斯本三案則無人能再被追訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Estripador de Lisboa' absolvido pelo tribunal",
+          "publisher": "Diário de Notícias",
+          "url": "https://www.dn.pt/arquivo/diario-de-noticias/'estripador-de-lisboa'-absolvido-pelo-tribunal.html",
+          "publishedAt": "2013-01-16",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-17",
+      "datePrecision": "day",
+      "title": "Observador推出調查播客《A Caça ao Estripador de Lisboa》",
+      "detail": "葡萄牙媒體Observador推出六集調查播客，重新訪談前司法警察人員、回顧當年偵查過程。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"A Caça ao Estripador de Lisboa\". Novo Podcast Plus conta a história da investigação ao assassino em série que há 30 anos aterrorizou o país",
+          "publisher": "Observador",
+          "url": "https://observador.pt/2024/12/16/a-caca-ao-estripador-de-lisboa-novo-podcast-plus-conta-a-historia-da-investigacao-ao-assassino-em-serie-que-ha-30-anos-aterrorizou-o-pais/",
+          "publishedAt": "2024-12-16",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "datePrecision": "day",
+      "title": "改編沉浸式劇場在里斯本首演",
+      "detail": "由播客改編的沉浸式劇場《A Caça ao Estripador de Lisboa》於2026年10月28日在里斯本首演，演出至2026年底；報導未提及任何新的偵查進展。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"A Caça ao Estripador de Lisboa\": de que é feito o teatro imersivo?",
+          "publisher": "Observador",
+          "url": "https://observador.pt/especiais/a-caca-ao-estripador-de-lisboa-de-que-e-feito-o-teatro-imersivo/",
+          "publishedAt": "2026-10-18",
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片2026-11-06發布後，以葡文、英文搜尋均未找到新的偵查或司法進展；沉浸式劇場在影片發布前已首演、演出至2026年12月26日。自稱開膛手的男子已在阿威羅案獲判無罪，依隱私規則不寫其姓名，只以角色描述；他自稱開膛手的時間與經過（維基百科稱先向《Sol》週報透露）未找到可開啟的可靠報導核實。前司法警察人員Barra da Costa聲稱一枚指紋已指認出真兇（Correio da Manhã），未獲官方證實，未列入。被害人在報導中被描述為性工作者，三人名字都叫Maria；時間軸只寫年齡。Observador另提到1992年11月、1993年2月特茹河南岸兩名女子遇害，但不在官方三案之列。"
+}

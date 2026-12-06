@@ -1,0 +1,158 @@
+{
+  "id": "G5pBZHf4d0E",
+  "caseName": "奧地利黑寡婦案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已結案：「黑寡婦」艾芙麗德・布勞恩施泰納兩度被判謀殺罪成（共3宗），判處無期徒刑，2003年死於獄中；2026年1月《Falter》總編輯克倫克依據司法精神科訪談紀錄出版新書，重新檢視本案。",
+  "events": [
+    {
+      "date": "1995-11",
+      "datePrecision": "month",
+      "title": "克雷姆斯縣一名退休老人死亡，親屬報案引發調查",
+      "detail": "1995年11月，克雷姆斯縣羅薩茨巴赫一名男子死亡後，其姪子報案。維也納法醫經開棺驗屍與化驗，證實死者服下約治療劑量20倍的抗憂鬱藥Anafranil中毒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "11.1.1996: Das Ende der „Schwarzen Witwe“",
+          "publisher": "ORF Niederösterreich",
+          "url": "https://noe.orf.at/stories/3084195/",
+          "publishedAt": "2021-01-11",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1996-01-11",
+      "datePrecision": "day",
+      "title": "布勞恩施泰納在維也納寓所被捕",
+      "detail": "64歲的布勞恩施泰納在維也納瑪格麗滕區寓所被捕。警方懷疑1992至1995年間共6宗死亡與她有關，她在偵訊中一度承認5宗謀殺，其後全部翻供。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "11.1.1996: Das Ende der „Schwarzen Witwe“",
+          "publisher": "ORF Niederösterreich",
+          "url": "https://noe.orf.at/stories/3084195/",
+          "publishedAt": "2021-01-11",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "1997-02-10",
+      "datePrecision": "day",
+      "title": "克雷姆斯法院開審",
+      "detail": "布勞恩施泰納在克雷姆斯受審，被控以致命劑量藥物毒殺一名退休男子；警方仍在調查另外3宗可能相關的死亡。警方懷疑她為支應賭癮而謀財害命，她則堅稱無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Trial Begins in Austria for \"Black Widow\" Suspect",
+          "publisher": "Deseret News（Reuters）",
+          "url": "https://www.deseret.com/1997/2/10/19294357/trial-begins-in-austria-for-black-widow-suspect/",
+          "publishedAt": "1997-02-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1997-03-07",
+      "datePrecision": "day",
+      "title": "克雷姆斯一審判處無期徒刑",
+      "detail": "克雷姆斯法院判定布勞恩施泰納謀殺該名退休男子罪成，判處無期徒刑；最高法院於同年9月維持判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "11.1.1996: Das Ende der „Schwarzen Witwe“",
+          "publisher": "ORF Niederösterreich",
+          "url": "https://noe.orf.at/stories/3084195/",
+          "publishedAt": "2021-01-11",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2001-04-20",
+      "datePrecision": "day",
+      "title": "維也納二審再判兩宗謀殺罪成",
+      "detail": "維也納刑事法院判定她以降血糖藥Euglucon及Anafranil毒殺一名女鄰居及一名男性熟人，另成立兩宗謀殺罪；最高法院其後駁回上訴，她以「三重謀殺犯」身分判決確定，本人至終否認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "11.1.1996: Das Ende der „Schwarzen Witwe“",
+          "publisher": "ORF Niederösterreich",
+          "url": "https://noe.orf.at/stories/3084195/",
+          "publishedAt": "2021-01-11",
+          "lang": "de"
+        },
+        {
+          "title": "Elfriede Blauensteiner als Dreifachmörderin rechtskräftig verurteilt",
+          "publisher": "Der Standard",
+          "url": "https://www.derstandard.at/story/810234/elfriede-blauensteiner-als-dreifachmoerderin-rechtskraeftig-verurteilt",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2003-11-16",
+      "datePrecision": "day",
+      "title": "布勞恩施泰納服刑期間因腦瘤病逝",
+      "detail": "在施瓦爾措（Schwarzau am Steinfelde）監獄服刑的布勞恩施泰納因腦瘤併發症去世，終年72歲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "11.1.1996: Das Ende der „Schwarzen Witwe“",
+          "publisher": "ORF Niederösterreich",
+          "url": "https://noe.orf.at/stories/3084195/",
+          "publishedAt": "2021-01-11",
+          "lang": "de"
+        },
+        {
+          "title": "Elfriede Blauensteiner gestorben",
+          "publisher": "Der Standard",
+          "url": "https://www.derstandard.at/story/1486456/elfriede-blauensteiner-gestorben",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-13",
+      "datePrecision": "day",
+      "title": "《Falter》刊出依未公開精神鑑定檔案撰寫的長篇報導",
+      "detail": "維也納週報《Falter》總編輯克倫克（Florian Klenk）根據未曾公開的精神鑑定檔案及與其家屬的訪談，發表長篇報導，探討她如何從受男性虐待者變成加害者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "„Weibsteufel“ Elfriede Blauensteiner: Bekenntnisse einer geschundenen Mörderin",
+          "publisher": "FALTER",
+          "url": "https://www.falter.at/zeitung/20260113/bekenntnisse-einer-geschundenen-moerderin",
+          "publishedAt": "2026-01-13",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-27",
+      "datePrecision": "day",
+      "title": "新書《Ausreden》出版，公開她與司法精神科醫師的對話",
+      "detail": "克倫克將布勞恩施泰納2001年翻供後與法院精神科醫師對談的紀錄，整理成獨白形式出版為《Ausreden: Elfriede Blauensteiner – Ein Bekenntnis》（Zsolnay出版社），內容揭露她充滿暴力與貧困的童年；書中重申另有3宗她最初承認的死亡案從未起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "„Ausreden“ der Mörderin Elfriede Blauensteiner in neuem Buch",
+          "publisher": "Tiroler Tageszeitung（tt.com）",
+          "url": "https://www.tt.com/artikel/30926548/ausreden-der-moerderin-elfriede-blauensteiner-in-neuem-buch",
+          "publishedAt": "2026-01-27",
+          "lang": "de"
+        },
+        {
+          "title": "Das Böse lesen. Florian Klenks Buch über Elfriede Blauensteiner.",
+          "publisher": "FALTER",
+          "url": "https://www.falter.at/seuchenkolumne/20260330/das-boese-lesen-florian-klenks-buch-ueber-elfriede-blauensteiner",
+          "publishedAt": "2026-03-30",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片標題（奧地利、黑寡婦、多條人命）及 tsv 城市克雷姆斯比對，即 Elfriede Blauensteiner 案。第一名死者名字來源不一：ORF 與英文維基、Deseret/Reuters 寫 Alois Pichler，Der Standard 寫 Anton Pichler；毒物亦不一：ORF 寫 Anafranil，Der Standard 寫 Euglucon，故 prose 只寫『退休男子』『致命劑量藥物』。Der Standard 兩篇報導頁面未顯示刊出日期，未填 publishedAt。英文維基稱克雷姆斯判決為1997-03-07，另有來源寫3月8日，採 ORF 的3月7日。Sessler Verlag 傳單顯示該書已開放劇場改編權，但未找到任何實際演出資訊，未列入。Independent、Telegraph、El Mundo 無法開啟，未引用。"
+}

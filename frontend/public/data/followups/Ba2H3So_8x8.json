@@ -1,0 +1,121 @@
+{
+  "id": "Ba2H3So_8x8",
+  "caseName": "香港五桂山凶殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已定讞：周正賢2019年謀殺20歲野戰迷郭葦諾罪成判終身監禁，2021年1月上訴被駁回；嚴汝衡誤殺罪成判囚7年半；另外兩名被告分別於2019年及2020年獲判無罪。",
+  "events": [
+    {
+      "date": "2017-05-28",
+      "datePrecision": "day",
+      "title": "20歲野戰迷夜間登山時遇害",
+      "detail": "20歲的Wargame野戰發燒友郭葦諾與野戰群組成員夜間到將軍澳一帶山頭進行「夜間行動」，遭同行戰友殺害。案件起因是郭被指在代購裝備交易中貨不對辦及拖欠款項，引起群組成員不滿。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hong Kong war-gamer faces life behind bars after being found guilty of companion's brutal murder, while accomplice is convicted of manslaughter",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3039878/hong-kong-war-gamer-faces-life-behind-bars-after-being",
+          "publishedAt": "2019-11-29",
+          "lang": "en"
+        },
+        {
+          "title": "五桂山兇殺案│野戰迷食差價惹不滿  遭戰友誘上山割頸殺害",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3568383/",
+          "publishedAt": "2026-05-10",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2017-05-29",
+      "datePrecision": "day",
+      "title": "廢棄梯田尋獲遺體，兩名戰友認罪落網",
+      "detail": "警方翌日清晨在一處荒廢梯田尋獲郭的遺體，頭部套着麻包袋，身上有數十處刀傷，附近找到染血鐵通及摺刀。警方鎖定野戰群組成員，很快找到周正賢及嚴汝衡，兩人承認犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "五桂山兇殺案│野戰迷食差價惹不滿  遭戰友誘上山割頸殺害",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3568383/",
+          "publishedAt": "2026-05-10",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-28",
+      "datePrecision": "day",
+      "title": "周正賢謀殺罪成判終身監禁，嚴汝衡誤殺罪成",
+      "detail": "高等法院陪審團一致裁定周正賢（23歲）謀殺罪成，判處終身監禁；嚴汝衡（29歲）以5比2裁定謀殺罪不成立，但嚴重疏忽誤殺罪成，其後判囚7年半。另一名被指協助的被告獲判無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Hong Kong war-gamer faces life behind bars after being found guilty of companion's brutal murder, while accomplice is convicted of manslaughter",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3039878/hong-kong-war-gamer-faces-life-behind-bars-after-being",
+          "publishedAt": "2019-11-29",
+          "lang": "en"
+        },
+        {
+          "title": "五桂山兇殺案│野戰迷食差價惹不滿  遭戰友誘上山割頸殺害",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3568383/",
+          "publishedAt": "2026-05-10",
+          "lang": "zh-Hant"
+        }
+      ]
+    },
+    {
+      "date": "2020-09-17",
+      "datePrecision": "day",
+      "title": "第三次審訊：最後一名被告獲判無罪，案件審結",
+      "detail": "一名曾處理死者手機及財物的21歲被告，被控妨礙司法公正及處理贓物，陪審團一致裁定罪名不成立，全案審結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Final defendant in case of murdered Hong Kong war game enthusiast cleared of charges",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3101969/final-defendant-case-murdered-hong-kong-war-game",
+          "publishedAt": "2020-09-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-01-22",
+      "datePrecision": "day",
+      "title": "上訴庭駁回周正賢謀殺定罪上訴",
+      "detail": "高等法院上訴庭三位法官聆訊後拒絕周正賢就謀殺定罪申請上訴許可並駁回上訴，書面理由於2021年2月9日頒布，指原審毋須向陪審團引導「受激怒」的替代裁決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "HKSAR v. CHOW CHING YIN [2021] HKCA 157 (CACC 351/2019)",
+          "publisher": "香港高等法院上訴法庭（HKLII）",
+          "url": "https://www.hklii.hk/en/cases/hkca/2021/157",
+          "publishedAt": "2021-02-09",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-10",
+      "datePrecision": "day",
+      "title": "警方出版《香港重案解密》公開偵查內情",
+      "detail": "香港警務處出版的《香港重案解密》收錄本案，由當年東九龍重案組探員講述偵查過程及死者家屬對警方的致謝，星島頭條同日刊出專題報道。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "五桂山兇殺案│野戰迷食差價惹不滿  遭戰友誘上山割頸殺害",
+          "publisher": "星島頭條",
+          "url": "https://www.stheadline.com/breaking-news/3568383/",
+          "publishedAt": "2026-05-10",
+          "lang": "zh-Hant"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "SCMP稱案發地點為將軍澳Black Hill（五桂山英文名），案發日期為2017年5月28日夜間；英文報道也稱遺體於5月29日發現（只見於搜尋摘要）。SCMP標題頁正文被付費牆截斷，嚴汝衡7年半刑期只見於星島頭條，判刑確切日期未能確認。依隱私規則，兩名獲判無罪的被告不具名（星島頭條有列出姓名）。周正賢上訴結果以上訴庭判詞（HKLII [2021] HKCA 157，判決日2021-01-22，理由2021-02-09）佐證。SCMP 2019年報道指周「jailed for life」，謀殺罪為強制終身監禁，故判刑日取裁決日2019-11-28。影片發布（2026-10-09）後至2026-12-06以中英文搜尋未找到新的可靠報道。"
+}

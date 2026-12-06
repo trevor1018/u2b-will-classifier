@@ -1,0 +1,119 @@
+{
+  "id": "yH9m8SeV7iQ",
+  "caseName": "佐川一政事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "已終結：佐川一政在法國因精神鑑定被認定心神喪失而未受審，1984年被遣返日本後獲自由，從未因本案服刑；2022年11月24日因肺炎在東京病逝，享年73歲。",
+  "events": [
+    {
+      "date": "1981-06",
+      "datePrecision": "month",
+      "title": "巴黎留學生殺害荷蘭女同學並食其屍體，棄屍時被捕",
+      "detail": "在巴黎第三大學留學的佐川一政邀請荷蘭籍女留學生到住處，從背後開槍將她殺害，並吃下部分屍體，其餘遺體裝入行李箱。他在布洛涅森林試圖丟棄遺體時被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「パリ人肉事件」の佐川一政氏が死去、実弟が語る素顔「包丁を手に、楽器壊され、晩年寝たきりも仲良く」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/subculture/2022/12/02/0015859615.shtml",
+          "publishedAt": "2022-12-02",
+          "lang": "ja"
+        },
+        {
+          "title": "Japanese cannibal who walked free dies age 73",
+          "publisher": "Philstar.com（AFP）",
+          "url": "https://philstar.com/world/2022/12/02/2228037/japanese-cannibal-who-walked-free-dies-age-73",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1983",
+      "datePrecision": "year",
+      "title": "法國精神鑑定判定心神喪失、不予起訴；出版手記《霧の中》",
+      "detail": "法國精神科專家認定他不適合受審，案件不起訴，他被收容於法國精神病院；同年他在日本出版以事件為題材的小說體手記《霧の中》。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japanese cannibal who walked free dies age 73",
+          "publisher": "Philstar.com（AFP）",
+          "url": "https://philstar.com/world/2022/12/02/2228037/japanese-cannibal-who-walked-free-dies-age-73",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        },
+        {
+          "title": "「パリ人肉事件」の佐川一政氏が死去、実弟が語る素顔「包丁を手に、楽器壊され、晩年寝たきりも仲良く」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/subculture/2022/12/02/0015859615.shtml",
+          "publishedAt": "2022-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "1984",
+      "datePrecision": "year",
+      "title": "被遣返日本，其後獲得自由",
+      "detail": "佐川於1984年被遣返日本。日本當局認定他精神正常，但因法國已撤銷指控，他得以自由生活，此後以作家身分活動並上電視評論案件。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「パリ人肉事件」の佐川一政氏が死去、実弟が語る素顔「包丁を手に、楽器壊され、晩年寝たきりも仲良く」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/subculture/2022/12/02/0015859615.shtml",
+          "publishedAt": "2022-12-02",
+          "lang": "ja"
+        },
+        {
+          "title": "Japanese cannibal who walked free dies age 73",
+          "publisher": "Philstar.com（AFP）",
+          "url": "https://philstar.com/world/2022/12/02/2228037/japanese-cannibal-who-walked-free-dies-age-73",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "晚年病倒，2015年起臥床",
+      "detail": "2013年底他疑因腦中風等病住院，2015年起臥床，2019年曾出現在紀錄片《カニバ》（Caniba）中。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「パリ人肉事件」の佐川一政氏が死去、実弟が語る素顔「包丁を手に、楽器壊され、晩年寝たきりも仲良く」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/subculture/2022/12/02/0015859615.shtml",
+          "publishedAt": "2022-12-02",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-11-24",
+      "datePrecision": "day",
+      "title": "佐川一政因肺炎病逝東京",
+      "detail": "佐川一政於2022年11月24日因肺炎在東京都內醫院去世，享年73歲；家屬於12月1日公布死訊，喪禮僅限親屬參加。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「パリ人肉事件」の佐川一政氏が死去、実弟が語る素顔「包丁を手に、楽器壊され、晩年寝たきりも仲良く」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/subculture/2022/12/02/0015859615.shtml",
+          "publishedAt": "2022-12-02",
+          "lang": "ja"
+        },
+        {
+          "title": "Japanese cannibal who walked free dies age 73",
+          "publisher": "Philstar.com（AFP）",
+          "url": "https://philstar.com/world/2022/12/02/2228037/japanese-cannibal-who-walked-free-dies-age-73",
+          "publishedAt": "2022-12-02",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（殺人食人不用坐牢、日本富二代、成為明星）及 tsv（巴黎、1981）比對，即「パリ人肉事件」佐川一政。被害人姓名（Renée Hartevelt）見於 AFP 等報導，但為減少受害者細節未寫入 prose。1983年不起訴與出版《霧の中》：AFP 只寫『被認定不適合受審、收容於法國精神病院』未給年份，日本報導寫手記出版於1983年；英文維基稱法國法官於1983年認定其無法受審，故事件年份標為1983，屬推定。日本回國後在松澤醫院住院至1985/1986年出院的細節未找到可開啟的可靠來源，未列入。死因：台灣 NOWnews 稱新冠肺炎，日本與 AFP 報導僅寫肺炎，採後者。nippon.com、SCMP 頁面無法開啟。2026-10-15 影片發布後以日文、英文搜尋，未找到任何新的可靠報導。"
+}
