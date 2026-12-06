@@ -1,0 +1,198 @@
+{
+  "id": "ODtoSj1KAM8",
+  "caseName": "贝西谋杀案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "貝西（Betsy Faria）的丈夫羅斯．法里亞已於2015年重審獲判無罪；其友人潘．哈普（Pam Hupp）2021年被控一級謀殺，2026年4月放棄陪審團審判以換取檢方撤回死刑求處，案件移至聖路易郡，法官審判（bench trial）預定2028年1月開庭。",
+  "events": [
+    {
+      "date": "2011-12-27",
+      "datePrecision": "day",
+      "title": "貝西．法里亞在家中遇刺身亡",
+      "detail": "2011年12月27日，伊莉莎白（貝西）．法里亞在美國密蘇里州特洛伊（Troy）的自宅遭刺身亡，身中55刀。好友潘．哈普是已知最後見到她的人，且在案發4天前成為她15萬美元壽險的唯一受益人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pam Hupp charged with first degree murder in 2011 stabbing death of Betsy Faria",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/dateline/pam-hupp-charged-first-degree-murder-2011-stabbing-death-betsy-n1273772",
+          "publishedAt": "2021-07-12",
+          "lang": "en"
+        },
+        {
+          "title": "Pam Hupp's murder trial moved to St. Louis County",
+          "publisher": "First Alert 4 (KMOV)",
+          "url": "https://www.firstalert4.com/2026/10/19/pam-hupps-murder-trial-moved-st-louis-county/",
+          "publishedAt": "2026-10-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-11",
+      "datePrecision": "month",
+      "title": "丈夫羅斯．法里亞被判有罪並處終身監禁",
+      "detail": "羅斯．法里亞2012年被起訴，2013年11月經陪審團判定有罪並處終身監禁；檢方論據部分倚賴哈普的證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pam Hupp charged with first degree murder in 2011 stabbing death of Betsy Faria",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/dateline/pam-hupp-charged-first-degree-murder-2011-stabbing-death-betsy-n1273772",
+          "publishedAt": "2021-07-12",
+          "lang": "en"
+        },
+        {
+          "title": "Pam Hupp's trial has been transferred to Greene County",
+          "publisher": "KSDK",
+          "url": "https://www.ksdk.com/article/news/crime/pam-hupp-trial-moved-greene-county-she-faces-the-death-penalty/63-7fd06c3c-2161-4132-a2c5-4aec9a3cae29",
+          "publishedAt": "2022-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2015-11",
+      "datePrecision": "month",
+      "title": "羅斯．法里亞重審獲判無罪",
+      "detail": "羅斯．法里亞爭取到重審，2015年11月重審判決無罪，在服刑約3年多後獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pam Hupp charged with first degree murder in 2011 stabbing death of Betsy Faria",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/dateline/pam-hupp-charged-first-degree-murder-2011-stabbing-death-betsy-n1273772",
+          "publishedAt": "2021-07-12",
+          "lang": "en"
+        },
+        {
+          "title": "Pam Hupp's trial has been transferred to Greene County",
+          "publisher": "KSDK",
+          "url": "https://www.ksdk.com/article/news/crime/pam-hupp-trial-moved-greene-county-she-faces-the-death-penalty/63-7fd06c3c-2161-4132-a2c5-4aec9a3cae29",
+          "publishedAt": "2022-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-08-12",
+      "datePrecision": "day",
+      "title": "哈普因2016年另一宗謀殺被判終身監禁不得假釋",
+      "detail": "哈普2016年槍殺陌生男子路易斯．岡本伯格（Louis Gumpenberger），被認為意在轉移外界對法里亞案的懷疑。她放棄陪審團審判並以阿爾福德答辯（Alford plea）認罪，2019年8月12日被判一級謀殺等罪，處終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Waiving a death-penalty trial, Pam Hupp was sentenced today",
+          "publisher": "St. Louis Magazine",
+          "url": "https://www.stlmag.com/news/waiving-a-death-penalty-trial-pam-hupp-was-sentenced-today/",
+          "publishedAt": "2019-08-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-04",
+      "datePrecision": "month",
+      "title": "羅斯．法里亞與林肯郡警方達成200萬美元和解",
+      "detail": "林肯郡警長辦公室及三名現任或前任警員與羅斯．法里亞就其冤獄訴訟達成200萬美元和解，由保險公司支付，警方未承認過失。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Missouri Sheriff's Dept. Settles with Wrongfully Imprisoned Man for $2M",
+          "publisher": "Insurance Journal (Associated Press)",
+          "url": "https://www.insurancejournal.com/news/midwest/2020/04/01/563029.htm",
+          "publishedAt": "2020-04-01",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-07-12",
+      "datePrecision": "day",
+      "title": "哈普被控謀殺貝西．法里亞",
+      "detail": "林肯郡檢察官麥克．伍德宣布以一級謀殺及武裝犯罪起訴哈普，並表示將求處死刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Pam Hupp charged with first degree murder in 2011 stabbing death of Betsy Faria",
+          "publisher": "NBC News (Dateline)",
+          "url": "https://www.nbcnews.com/dateline/pam-hupp-charged-first-degree-murder-2011-stabbing-death-betsy-n1273772",
+          "publishedAt": "2021-07-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-28",
+      "datePrecision": "day",
+      "title": "案件改移格林郡審理",
+      "detail": "經控辯雙方同意，林肯郡巡迴法院批准將哈普案移至格林郡（第31司法巡迴區）審理。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Pam Hupp's trial has been transferred to Greene County",
+          "publisher": "KSDK",
+          "url": "https://www.ksdk.com/article/news/crime/pam-hupp-trial-moved-greene-county-she-faces-the-death-penalty/63-7fd06c3c-2161-4132-a2c5-4aec9a3cae29",
+          "publishedAt": "2022-11-02",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-10",
+      "datePrecision": "month",
+      "title": "檢方撤案後重新起訴以爭取較近的審判地點",
+      "detail": "伍德表示，原案移至約4小時車程外的斯普林菲爾德，對檢方、證人與家屬造成經濟和交通負擔，因此撤回並重新起訴哈普，請求較近的審判地點，並仍將求處死刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Prosecutor refiles murder case against Missouri woman in killing that inspired TV miniseries",
+          "publisher": "CBS News (Associated Press)",
+          "url": "https://www.cbsnews.com/news/pamela-hupp-murder-case-refiled-missouri-tv-miniseries-the-thing-about-pam/",
+          "publishedAt": "2023-10-30",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "datePrecision": "month",
+      "title": "哈普放棄陪審團審判，檢方撤回死刑求處",
+      "detail": "2026年4月，哈普同意放棄陪審團審判、改由法官審理，檢方則以撤回死刑求處作為交換；羅斯．法里亞表示支持此安排。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Where Is Pam Hupp Now? The Betsy Faria Murder Case, Explained",
+          "publisher": "Biography.com",
+          "url": "https://www.biography.com/crime/a74037485/pam-hupp-betsy-faria-murder",
+          "lang": "en"
+        },
+        {
+          "title": "Pam Hupp's murder trial moved to St. Louis County",
+          "publisher": "First Alert 4 (KMOV)",
+          "url": "https://www.firstalert4.com/2026/10/19/pam-hupps-murder-trial-moved-st-louis-county/",
+          "publishedAt": "2026-10-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "datePrecision": "day",
+      "title": "審判移至聖路易郡，預定2028年1月開庭",
+      "detail": "法院批准將哈普的謀殺案審判移至聖路易郡，審判預定於2028年1月24日開始。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Pam Hupp's murder trial moved to St. Louis County",
+          "publisher": "First Alert 4 (KMOV)",
+          "url": "https://www.firstalert4.com/2026/10/19/pam-hupps-murder-trial-moved-st-louis-county/",
+          "publishedAt": "2026-10-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "辨識依據：影片標題「女子在家遭遇不測，閨蜜指證是女子丈夫所為」、2011年，與Betsy Faria案（好友Pam Hupp指證丈夫Russ Faria）高度吻合；但TSV城市欄「蒙特维斯塔」與實際案發地密蘇里州特洛伊不符，可能是影片資料誤植，辨識有一定不確定性。Biography.com報導未標日期；開庭日期另有報導寫2028年1月31日（Biography.com），此處採First Alert 4的1月24日。Fox 2 相關報導（死刑撤回、2028年開庭）無法開啟（403），未引用。"
+}

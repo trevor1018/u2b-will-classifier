@@ -1,0 +1,144 @@
+{
+  "id": "TNjqP6PxoJg",
+  "caseName": "大學教授車庫遇襲案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "影片發布後，牽線人Katherine Magbanua於重審被定罪，幕後主使Charlie Adelson與其母Donna Adelson也相繼被判謀殺罪處無期徒刑；Charlie的上訴於2026年7月遭駁回，Donna的上訴仍在進行，前妻Wendi Adelson否認涉案且未被起訴。",
+  "events": [
+    {
+      "date": "2014-07-18",
+      "datePrecision": "day",
+      "title": "佛州州立大學法學教授丹·馬克爾自宅中槍",
+      "detail": "佛羅里達州立大學法學教授丹·馬克爾（Dan Markel）於週五上午約11點在塔拉哈西自宅遭槍擊頭部，翌日（7月19日）清晨在醫院不治。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "FSU law prof Dan Markel died from gunshot wound to the head; police pursue leads from tip line",
+          "publisher": "ABA Journal",
+          "url": "https://www.abajournal.com/news/article/fsu_law_prof_dan_markel_died_from_gunshot_wound_to_the_head",
+          "publishedAt": "2014-07-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-10",
+      "datePrecision": "month",
+      "title": "槍手Garcia被定罪，共犯Rivera認罪；Magbanua首審陪審團僵持",
+      "detail": "共犯Luis Rivera於2019年10月7日承認二級謀殺並被判19年；槍手Sigfredo Garcia於10月17日被判一級謀殺等罪成立，處無期徒刑。與他同案受審的前女友Katherine Magbanua則因陪審團無法達成一致而未審結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Florida appeals court upholds Charlie Adelson's conviction in Dan Markel murder-for-hire case",
+          "publisher": "WTXL ABC 27",
+          "url": "https://www.wtxl.com/news/local-news/florida-appeals-court-upholds-charlie-adelsons-conviction-in-dan-markel-murder-for-hire-case",
+          "publishedAt": "2026-07",
+          "lang": "en"
+        },
+        {
+          "title": "Magbanua Trial Day 9: Jury returns guilty verdicts on murder, conspiracy, and solicitation charges in the death of Dan Markel",
+          "publisher": "WFSU News",
+          "url": "https://news.wfsu.org/2022-05-27/magbanua-trial-day-9-jury-returns-guilty-verdicts-on-murder-conspiracy-and-solicitation-charges-in-the-death-of-dan-markel",
+          "publishedAt": "2022-05-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-27",
+      "datePrecision": "day",
+      "title": "牽線人Magbanua重審被判有罪",
+      "detail": "萊昂郡陪審團審議約8小時後，裁定Katherine Magbanua一級謀殺、共謀與教唆謀殺罪成立；檢方指她是Adelson家與兩名殺手之間的中間人。前妻之兄Charlie Adelson則已於前一個月被捕。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Magbanua Trial Day 9: Jury returns guilty verdicts on murder, conspiracy, and solicitation charges in the death of Dan Markel",
+          "publisher": "WFSU News",
+          "url": "https://news.wfsu.org/2022-05-27/magbanua-trial-day-9-jury-returns-guilty-verdicts-on-murder-conspiracy-and-solicitation-charges-in-the-death-of-dan-markel",
+          "publishedAt": "2022-05-27",
+          "lang": "en"
+        },
+        {
+          "title": "Katherine Magbanua found guilty of all charges in murder of Dan Markel",
+          "publisher": "WTXL ABC 27",
+          "url": "https://www.wtxl.com/news/dan-markel-murder-trial/katherine-magbanua-found-guilty-of-all-charges-in-murder-of-dan-markel",
+          "publishedAt": "2022-05-28",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-11-13",
+      "datePrecision": "day",
+      "title": "Charlie Adelson定罪後一週，其母在機場被捕",
+      "detail": "牙醫Charlie Adelson於2023年11月上旬被陪審團判定謀殺等罪成立。一週後的11月13日晚間，其母Donna Adelson（73歲）在邁阿密國際機場準備搭乘經杜拜飛往越南的單程班機時被捕，被控一級謀殺、共謀與教唆，羈押不得交保。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Ex mother-in-law of murdered FSU professor arrested just days after her son's conviction",
+          "publisher": "ABC7 (ABC News)",
+          "url": "https://abc7.com/post/dan-markel-murder-fsu-donna-adelson/14063981/",
+          "publishedAt": "2023-11-15",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "datePrecision": "day",
+      "title": "Donna Adelson被判謀殺罪成立",
+      "detail": "經數週審理，陪審團裁定Donna Adelson一級謀殺、共謀及教唆謀殺罪成立，成為本案第五名被定罪者。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Jury convicts Florida matriarch in murder-for-hire killing of her former son-in-law",
+          "publisher": "ABC7 (ABC News)",
+          "url": "https://abc7.com/post/jury-convicts-donna-adelson-murder-hire-killing-former-son-law-daniel-markel/17747136/",
+          "publishedAt": "2025-09-05",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-13",
+      "datePrecision": "day",
+      "title": "Donna Adelson被判終身監禁不得假釋",
+      "detail": "巡迴法官Stephen Everett以「毫無悔意」判處75歲的Donna Adelson終身監禁不得假釋，另就共謀與教唆各加30年、連續執行；她堅稱無辜並表示將上訴。Wendi Adelson否認涉案，未被起訴。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Donna Adelson sentenced to life in prison for hired killing of ex-son-in-law",
+          "publisher": "ABC7 Chicago (ABC News)",
+          "url": "https://abc7chicago.com/post/donna-adelson-sentencing-south-florida-matriarch-sentenced-life-prison-hired-killing-ex-son-law-daniel-markel/18004344/",
+          "publishedAt": "2025-10-14",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "datePrecision": "day",
+      "title": "上訴法院維持Charlie Adelson有罪判決",
+      "detail": "佛州第一區上訴法院（案號1D2024-0004）駁回Charlie Adelson的全部上訴理由，認定其變更審判地與撤換陪審員名單的主張未依規定以書面提出、且無根本性錯誤，維持一級謀殺等罪與終身監禁加兩個連續30年刑期。報導指Donna Adelson的上訴仍待審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Florida appeals court upholds Charlie Adelson's conviction in Dan Markel murder-for-hire case",
+          "publisher": "WTXL ABC 27",
+          "url": "https://www.wtxl.com/news/local-news/florida-appeals-court-upholds-charlie-adelsons-conviction-in-dan-markel-murder-for-hire-case",
+          "publishedAt": "2026-07",
+          "lang": "en"
+        },
+        {
+          "title": "Adelson v. State, No. 1D2024-0004 — Case Brief & Full Opinion",
+          "publisher": "Florida Court Rules.com",
+          "url": "https://floridacourtrules.com/caselaw/adelson-v-state-2026/",
+          "publishedAt": "2026-07-01",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（佛州塔拉哈西大學教授在自家車庫遇襲、另有幕後主使）比對為2014年Dan Markel命案。WTXL 2026年上訴報導將Magbanua定罪日誤記為2022年9月1日，與WFSU當日報導（2022-05-27）不符，採WFSU；Magbanua於2022年8月被判無期徒刑（ABS-CBN報導，未開啟故未列入）。WTXL上訴報導頁面未顯示確切發布日，以「週三」推算裁決日為2026-07-01，並以Florida Court Rules案例摘要佐證（該站為法律資料彙整站，非法院官方）。Charlie Adelson確切定罪日（各報導稱2023-11-06）未由已開啟來源直接確認，故併入11月13日事件。Court TV有關Donna上訴因醫療緊急狀況延誤的報導無法開啟（403），未採用。"
+}

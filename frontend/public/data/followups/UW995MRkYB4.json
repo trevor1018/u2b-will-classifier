@@ -1,0 +1,98 @@
+{
+  "id": "UW995MRkYB4",
+  "caseName": "華裔房東夫婦案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兇手王卓斌（Zhuobin Wang）已在2024年11月被陪審團判定五項死罪謀殺（capital murder）成立，判處終身監禁不得假釋；影片發布後未見上訴或其他新進展的報導。",
+  "events": [
+    {
+      "date": "2020-10-22",
+      "datePrecision": "day",
+      "title": "奧本大學留學生闖入房東家持刀行兇",
+      "detail": "2020年10月22日晚間約7時15分，阿拉巴馬州奧本市 Monroe Drive 700號街區發生持刀傷人案。21歲的奧本大學交換生王卓斌闖入曾經租屋的房東夫婦家中，刺傷40歲的Lijun Xuan 博士與41歲的妻子ZhengZheng Wu，Xuan 當天送醫不治。警方表示這不是隨機犯案，嫌犯與被害人彼此認識。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UPDATE: Man charged with capital murder after stabbing Auburn man, woman inside their home",
+          "publisher": "WTVM",
+          "url": "https://www.wtvm.com/2020/10/23/two-people-assaulted-monroe-dr-auburn-police-investigate/",
+          "publishedAt": "2020-10-23",
+          "lang": "en"
+        },
+        {
+          "title": "Man sentenced for the tragic murder of Auburn couple",
+          "publisher": "WTVM",
+          "url": "https://www.wtvm.com/2024/11/19/man-sentenced-tragic-murder-auburn-couple/",
+          "publishedAt": "2024-11-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-23",
+      "datePrecision": "day",
+      "title": "王卓斌被控死罪謀殺，不得交保",
+      "detail": "奧本警方以兩項死罪謀殺及一項謀殺未遂罪名起訴王卓斌，將他羈押於李郡（Lee County）看守所，不得交保。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man charged with capital murder after 2 stabbed in Auburn",
+          "publisher": "WSFA 12 News",
+          "url": "https://www.wsfa.com/2020/10/23/man-charged-with-capital-murder-after-stabbed-auburn/",
+          "publishedAt": "2020-10-23",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021-02",
+      "datePrecision": "month",
+      "title": "妻子 ZhengZheng Wu 傷重不治",
+      "detail": "重傷的 Wu在醫院救治數月後，於2021年2月死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man sentenced for the tragic murder of Auburn couple",
+          "publisher": "WTVM",
+          "url": "https://www.wtvm.com/2024/11/19/man-sentenced-tragic-murder-auburn-couple/",
+          "publishedAt": "2024-11-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-07",
+      "datePrecision": "day",
+      "title": "審判中揭露犯案動機",
+      "detail": "審判於2024年11月第一週開始。替王卓斌做過評估的神經精神科醫師作證，指王卓斌與房東夫婦同住期間發生衝突，他認為房東「邪惡」、自認站在正義一方。辯方主張因精神疾病無罪，檢方則不求處死刑，改求處終身監禁不得假釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Inside the courtroom: New details emerge in Auburn couple’s tragic murder",
+          "publisher": "WTVM",
+          "url": "https://www.wtvm.com/2024/11/08/inside-courtroom-new-details-emerge-auburn-couples-tragic-murder/",
+          "publishedAt": "2024-11-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-11-19",
+      "datePrecision": "day",
+      "title": "判處終身監禁不得假釋",
+      "detail": "李郡陪審團一致裁定王卓斌五項死罪謀殺罪名成立，法院判處他終身監禁不得假釋。官方表示，他向調查人員供稱是因租約問題殺害夫婦二人，也曾考慮殺害兩名孩子。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Man sentenced for the tragic murder of Auburn couple",
+          "publisher": "WTVM",
+          "url": "https://www.wtvm.com/2024/11/19/man-sentenced-tragic-murder-auburn-couple/",
+          "publishedAt": "2024-11-19",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（美國奧本、2020年、華裔房東與留學生租屋糾紛）比對，確認為阿拉巴馬州奧本市王卓斌殺害房東 Lijun Xuan、ZhengZheng Wu 夫婦案。「王卓斌」這個中文姓名來自中文媒體的搜尋摘要（網易文章因憑證錯誤無法開啟，未引用）；被害人只有英文拼音，無法確認中文寫法，故不寫中文名。有罪裁決的確切日期（約2024-11-08，OANow 報導）因網站阻擋無法開啟確認，因此併入11-19的判刑事件。影片發布（2025-09-19）後以英文搜尋上訴（Alabama Court of Criminal Appeals）及其他新聞，都沒有找到相關結果。"
+}

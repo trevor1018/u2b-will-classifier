@@ -1,0 +1,121 @@
+{
+  "id": "DBqUi4JxFyk",
+  "caseName": "韓國水泥藏屍案三則",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "巨濟屋塔房水泥藏屍案凶手已於2025年10月由大法院確定判處殺人罪14年（另毒品罪2年6個月）；應岩洞地下室案凶手早已判刑確定；影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1997-05-27",
+      "datePrecision": "day",
+      "title": "首爾應岩洞債務糾紛殺人",
+      "detail": "據SBS報導，嫌犯周某於1997年5月27日在首爾應岩洞多戶住宅內殺害前來討債的女子，將遺體以塑膠布包裹藏於地下室樓梯下方空間，再以水泥磚與水泥封住。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[꼬꼬무 찐리뷰] 지하실 콘크리트를 깼더니 시신이 나왔다…'응암동 괴담'의 진실은?",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008201584",
+          "publishedAt": "2025-08-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2002-09-17",
+      "datePrecision": "day",
+      "title": "房東整修地下室發現水泥中的遺體",
+      "detail": "2002年9月17日，應岩洞房東與工人在地下室打碎水泥結構時發現已呈木乃伊狀的遺體；警方約半個月後在坡州紺岳山一處巫堂逮捕嫌犯，一審以強盜殺人判處15年，上訴遭駁回後確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "[꼬꼬무 찐리뷰] 지하실 콘크리트를 깼더니 시신이 나왔다…'응암동 괴담'의 진실은?",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008201584",
+          "publishedAt": "2025-08-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2008-10-10",
+      "datePrecision": "day",
+      "title": "巨濟屋塔房同居女友遇害",
+      "detail": "2008年10月10日，一名男子在慶南巨濟的屋塔房以鈍器殺害同居女友，將遺體裝入行李箱，在戶外陽台砌磚並灌入約10公分厚水泥偽裝成結構物，之後仍在該處居住約8年。被害人家屬約於2011年才報失蹤，案件長年未解。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "베란다 콘크리트 속에 시체가…알고보니 16년 전 세입자가 살해한 동거녀",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/202409231001001",
+          "publishedAt": "2024-09-23",
+          "lang": "ko"
+        },
+        {
+          "title": "“베란다 깨니 시체가…” 동거녀 암매장한 집에 8년간 산 남성 [사건파일]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2025/07/06/20250706500005",
+          "publishedAt": "2025-07-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-08",
+      "datePrecision": "month",
+      "title": "防水工程打碎陽台水泥，遺體重見天日",
+      "detail": "2024年8月左右，工人為屋頂漏水進行防水工程、打碎陽台水泥結構時發現裝有遺體的行李箱，遺體指紋仍可辨識。嫌犯（58歲）於9月在梁山住處被捕，因遺棄屍體罪追訴時效已過，僅以殺人等罪起訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "베란다 콘크리트 속에 시체가…알고보니 16년 전 세입자가 살해한 동거녀",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/202409231001001",
+          "publishedAt": "2024-09-23",
+          "lang": "ko"
+        },
+        {
+          "title": "옥탑방 시멘트 속 여자 시신이…16년 만에 드러난 '동거녀 살해'[뉴스속오늘]",
+          "publisher": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026100811051054921",
+          "publishedAt": "2026-10-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-01",
+      "datePrecision": "month",
+      "title": "巨濟案一審判處殺人罪14年",
+      "detail": "昌原地方法院統營支院判處被告殺人罪14年，並命完成40小時毒品戒治課程；檢方原求刑30年，但因2008年時有期徒刑上限為15年而調整求刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“베란다 깨니 시체가…” 동거녀 암매장한 집에 8년간 산 남성 [사건파일]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2025/07/06/20250706500005",
+          "publishedAt": "2025-07-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-10",
+      "datePrecision": "month",
+      "title": "大法院確定巨濟案14年刑期",
+      "detail": "二審維持原判後，大法院於2025年10月確定被告殺人罪14年、違反毒品管理法2年6個月的刑期。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "14-year sentence confirmed for man who killed girlfriend, hid body in cement",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/amp/southkorea/law-crime/20251030/14-year-sentence-confirmed-for-man-who-killed-girlfriend-hid-body-in-cement",
+          "publishedAt": "2025-10-30",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片涵蓋三則案件（地下室、屋塔房、廁所）。依描述（房東整修地下室、漏水／暴雨使陽台秘密曝光、租客與「石棺」同住8年）辨識出首爾應岩洞地下室案（1997年殺人、2002年發現）與巨濟屋塔房案（2008年殺人、2024年發現，即crimeYear 2008、resolveYear 2025）。第三則「廁所」案件無法可靠辨識（候選如仁川富平工廠／廁所工地水泥中的無名遺骨，但無法確認即影片所指），故未列入。巨濟案的發現年份，首爾新聞寫2023年8月，京鄉新聞、Korea Times、Money Today均為2024年8月，採後者。大法院確定日僅知為2025年10月底報導前（Korea Times 2025-10-30），以月為精度。影片發布（2026-04-07）後，僅見首爾新聞（2026-05-31）與Money Today（2026-10-10）的回顧性報導，無新事實，故不列為後續進展。"
+}

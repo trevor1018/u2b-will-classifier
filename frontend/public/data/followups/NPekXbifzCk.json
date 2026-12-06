@@ -1,0 +1,75 @@
+{
+  "id": "NPekXbifzCk",
+  "caseName": "丈夫吵架後離家失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2022年搜索隊在布蘭登·勞森（Brandon Lawson）最後出現地點附近尋獲人類遺骸，2024年12月DNA確認為本人，證實其已死亡，但死因仍未公開。",
+  "events": [
+    {
+      "date": "2013-08-09",
+      "datePrecision": "day",
+      "title": "車輛沒油後撥出詭異報警電話，隨即失蹤",
+      "detail": "26歲的布蘭登·勞森與伴侶Ladessa Lofton爭吵後駕車離家，凌晨約12點半在德州聖安吉洛外的277號公路沒油，先打電話向哥哥求助，約12點50分撥打911，語無倫次地說有東西被帶進樹林、他不是一個人、需要警察。科克郡副警長約凌晨1點抵達時只發現他的貨卡，人已不見。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family Says The Remains Of A Man Who Called 911 Then Vanished In 2013 Have Been Found",
+          "publisher": "Oxygen True Crime",
+          "url": "https://www.oxygen.com/crime-news/brandon-lawson-who-vanished-in-2013-after-911-call-found",
+          "publishedAt": "2022-02-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-08-13",
+      "datePrecision": "day",
+      "title": "正式報案失蹤，直升機搜索無果",
+      "detail": "警方於8月12日認為勞森可能已不在科克郡；Lofton於8月13日提出失蹤報案，同日德州遊騎兵直升機搜索也未發現遺體。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Family Says The Remains Of A Man Who Called 911 Then Vanished In 2013 Have Been Found",
+          "publisher": "Oxygen True Crime",
+          "url": "https://www.oxygen.com/crime-news/brandon-lawson-who-vanished-in-2013-after-911-call-found",
+          "publishedAt": "2022-02-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-02-04",
+      "datePrecision": "day",
+      "title": "民間搜索隊尋獲衣物，警方在附近發現遺骸",
+      "detail": "由Jason Watts帶領的民間搜索隊發現與勞森當晚穿著相符的鞋子與短褲，執法單位隨後在距其貨卡停放處約1英里內找到人類遺骸；科克郡警長辦公室表示需待法醫鑑定確認身分。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Family Says The Remains Of A Man Who Called 911 Then Vanished In 2013 Have Been Found",
+          "publisher": "Oxygen True Crime",
+          "url": "https://www.oxygen.com/crime-news/brandon-lawson-who-vanished-in-2013-after-911-call-found",
+          "publishedAt": "2022-02-07",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-25",
+      "datePrecision": "day",
+      "title": "DNA確認遺骸為勞森本人",
+      "detail": "負責本案的德州遊騎兵在聖誕節前致電家屬，告知DNA檢驗確認2022年2月尋獲的部分遺骸屬於勞森；家屬於聖誕節在「Help Find Brandon Lawson」臉書專頁公布。報導未提及死因或嫌犯。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "DNA confirms remains of missing Texas man Brandon Lawson",
+          "publisher": "KIDY Fox West Texas (myfoxzone.com)",
+          "url": "https://www.myfoxzone.com/article/news/local/dna-confirms-remains-of-missing-texas-man-brandon-lawson/504-227b3261-9918-4e4b-b1f0-632e60341979",
+          "publishedAt": "2024-12-27",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依標題（與妻子吵架後半夜離家、詭異報警電話、德州Bronte、US-277）比對為2013年布蘭登·勞森失蹤案；TSV的crimeYear 2023有誤（實為2013）。各報導對Ladessa Lofton稱為妻子或長期伴侶不一。德州DPS懸案頁面（編號285）連線逾時，未能開啟；聖安吉洛標準時報2022年報導網站拒絕擷取，未引用。至2026-12-06未找到死因公布或刑事調查新進展的可靠報導。"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "Fnz8acb9JZs",
+  "caseName": "女孩放學後失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "吉川友梨（失蹤時9歲）至今下落不明，大阪府警視為誘拐案持續偵辦，2026年7月將最高300萬日圓的公費懸賞再延長一年。",
+  "events": [
+    {
+      "date": "2003-05-20",
+      "datePrecision": "day",
+      "title": "小四女童吉川友梨放學途中失蹤",
+      "detail": "2003年5月20日下午3時左右，大阪府泉南郡熊取町北小學四年級的吉川友梨（當時9歲）放學途中，與朋友分開後在距家約400公尺處向同班男同學打招呼，此後下落不明。大阪府警以未成年人略取誘拐案偵辦。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉川友梨さん行方不明事件から間もなく15年で新証言　家族は7000万円の詐欺被害にも",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/4148207",
+          "publishedAt": "2018-05-07",
+          "lang": "ja"
+        },
+        {
+          "title": "泉南郡熊取町における小学生女児に対する未成年者略取誘拐事件",
+          "publisher": "大阪府警察",
+          "url": "https://www.police.pref.osaka.lg.jp/topics/18284.html",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-05",
+      "datePrecision": "month",
+      "title": "失蹤將滿15年時傳出新目擊證詞",
+      "detail": "ABEMA TIMES報導，失蹤將滿15年之際有新的目擊情報提供給警方；報導也提到家屬曾遭7000萬日圓詐騙。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "吉川友梨さん行方不明事件から間もなく15年で新証言　家族は7000万円の詐欺被害にも",
+          "publisher": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/4148207",
+          "publishedAt": "2018-05-07",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-02",
+      "datePrecision": "day",
+      "title": "公費懸賞延長一年，警方與父母在車站發傳單",
+      "detail": "公費懸賞（搜查特別報獎金）受理期間延長一年，有力情報最高可獲300萬日圓。大阪府警與吉川友梨的父母在JR熊取站發放傳單；警方累計投入延人次約12萬人偵辦。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "不明の吉川友梨さん、情報を　懸賞金延長、チラシ配布",
+          "publisher": "秋田魁新報（共同通信）",
+          "url": "https://www.sakigake.jp/news/article/20260702CO0097/",
+          "publishedAt": "2026-07-02",
+          "lang": "ja"
+        },
+        {
+          "title": "吉川友梨さんを捜しています",
+          "publisher": "大阪府警察",
+          "url": "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/63/1/15184.html",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片描述（熊取町、放學後在離家約400公尺處失蹤）與吉川友梨案吻合；但TSV的crimeYear為2011，實際失蹤年份為2003（或為影片製作時資料誤植，「十年後出現新線索」可能指2013年前後的情報）。影片標題所稱「十年後新線索」的具體內容未能找到可開啟的可靠來源。ABEMA TIMES 2018年報導僅取得部分內文，新證詞具體內容未能確認。大阪府警頁面未標示更新日期，2026-12-06仍在線上。"
+}

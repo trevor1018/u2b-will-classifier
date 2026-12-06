@@ -1,0 +1,143 @@
+{
+  "id": "PLCgKwhPanQ",
+  "caseName": "富蘭克林探險隊北極迷航",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "兩艘船艦殘骸已分別於2014、2016年尋獲；DNA比對至2026年5月已確認129名船員中6人的身分，包括艦長Fitzjames，研究團隊仍持續徵求後裔協助；加拿大公園管理局自2025年起由主動發掘轉為與因紐特人共同監測。",
+  "events": [
+    {
+      "date": "1845",
+      "datePrecision": "year",
+      "title": "富蘭克林率幽冥號、驚恐號出發尋找西北航道",
+      "detail": "1845年，約翰·富蘭克林爵士率皇家海軍幽冥號（HMS Erebus）與驚恐號（HMS Terror）出發，嘗試穿越西北航道，全隊129人最終無人生還。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA reveals 4 lost men from the doomed Franklin polar expedition",
+          "publisher": "National Geographic",
+          "url": "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified",
+          "publishedAt": "2026-05-13",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "1848-04",
+      "datePrecision": "month",
+      "title": "105名倖存者棄船徒步，全數罹難",
+      "detail": "船隻受困冰中後，1848年4月105名倖存者棄船，試圖徒步穿越今努納武特的威廉王島求生，最終全部死亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA matches identify four more sailors from Franklin expedition",
+          "publisher": "University of Waterloo",
+          "url": "https://uwaterloo.ca/news/media/dna-matches-identify-four-more-sailors-franklin-expedition",
+          "publishedAt": "2026-05-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-09",
+      "datePrecision": "month",
+      "title": "尋獲幽冥號殘骸",
+      "detail": "2014年9月，加拿大公園管理局主導的搜尋隊在威廉王島以南約80公里處找到幽冥號殘骸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Discoveries - Wrecks of HMS Erebus and HMS Terror National Historic Site",
+          "publisher": "Parks Canada",
+          "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-09",
+      "datePrecision": "month",
+      "title": "尋獲驚恐號殘骸",
+      "detail": "2016年9月，驚恐號殘骸在更北方的驚恐灣（Terror Bay）被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Discoveries - Wrecks of HMS Erebus and HMS Terror National Historic Site",
+          "publisher": "Parks Canada",
+          "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2021",
+      "datePrecision": "year",
+      "title": "首位船員John Gregory經DNA確認身分",
+      "detail": "滑鐵盧大學與湖首大學團隊以DNA比對，確認威廉王島遺骸之一為幽冥號輪機員John Gregory，是首位經此方式確認身分的隊員。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Another Franklin expedition crew member has been identified",
+          "publisher": "University of Waterloo",
+          "url": "https://uwaterloo.ca/news/media/another-franklin-expedition-crew-member-has-been-identified",
+          "publishedAt": "2024-09-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09",
+      "datePrecision": "month",
+      "title": "幽冥號第十年調查季，發現蒸汽機",
+      "detail": "加拿大公園管理局水下考古隊於2024年8月31日至9月13日在幽冥號完成50次潛水，並記錄1845年安裝、大半埋於泥沙中的蒸汽機；9月14至15日重返驚恐號，為2019年以來首次。官方表示2025年起將由主動考古發掘轉為與因紐特人共同制定的定期監測計畫。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Exploration 2024 - Wrecks of HMS Erebus and HMS Terror National Historic Site",
+          "publisher": "Parks Canada",
+          "url": "https://www.parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/explore/2024",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-24",
+      "datePrecision": "day",
+      "title": "艦長James Fitzjames經DNA確認，骨骸有食人痕跡",
+      "detail": "研究團隊在《Journal of Archaeological Science: Reports》發表，以後裔的Y染色體DNA比對確認威廉王島一具遺骸為幽冥號艦長James Fitzjames；其下顎有多道切痕，顯示死後遭同伴食用，說明階級並未決定最後的生存。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Another Franklin expedition crew member has been identified",
+          "publisher": "University of Waterloo",
+          "url": "https://uwaterloo.ca/news/media/another-franklin-expedition-crew-member-has-been-identified",
+          "publishedAt": "2024-09-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-06",
+      "datePrecision": "day",
+      "title": "再確認4名船員身分，累計6人",
+      "detail": "滑鐵盧大學宣布以DNA確認另外4名隊員：驚恐號前桅樓長Harry Peglar（解開1859年那具攜帶其文件、衣著卻不符身分的遺體之謎），以及幽冥號的William Orren、David Young與John Bridgens，已確認身分者累計6人；新確認的4人遺骸未見食人痕跡。研究發表於《Journal of Archaeological Science: Reports》與《Polar Record》。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "DNA matches identify four more sailors from Franklin expedition",
+          "publisher": "University of Waterloo",
+          "url": "https://uwaterloo.ca/news/media/dna-matches-identify-four-more-sailors-franklin-expedition",
+          "publishedAt": "2026-05-06",
+          "lang": "en"
+        },
+        {
+          "title": "DNA reveals 4 lost men from the doomed Franklin polar expedition",
+          "publisher": "National Geographic",
+          "url": "https://www.nationalgeographic.com/history/article/franklin-expedition-sailors-identified",
+          "publishedAt": "2026-05-13",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "ScienceDaily於2026-09-10轉載的滑鐵盧大學新聞與2026年5月公布的4人為同一批鑑定，非新發現。Parks Canada「Exploration 2024」頁面最後修改日為2025-09-15；未找到2025年後官方潛水季報告。Erebus與Terror尋獲的精確日期各來源略有出入（Terror有9月3日、12日等說法），故以月為精度。"
+}

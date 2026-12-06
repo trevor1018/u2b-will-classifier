@@ -1,0 +1,80 @@
+{
+  "id": "67R2hGYoM_E",
+  "caseName": "威利湖畔豪宅迷案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "妻子 Lana Clayton 已在2020年1月就故意殺人（voluntary manslaughter）等罪名認罪，被判25年徒刑，目前仍在服刑；影片發布後未見上訴、假釋或其他新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2018-07-21",
+      "datePrecision": "day",
+      "title": "退休富商 Steven Clayton 在威利湖畔豪宅死亡",
+      "detail": "64歲的退休商人 Steven（亦拼作 Stephen）Clayton 於2018年7月21日在南卡羅來納州約克郡克洛弗（Clover，威利湖畔）的住家死亡。他的妻子 Lana Clayton 在7月19日至21日間，連續三天把眼藥水 Visine 摻進他的飲料。他的喪禮在住家後院舉行，之後驗屍報告才出爐，發現體內有致命濃度的四氫唑啉（tetrahydrozoline）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "South Carolina wife gets 25 years for killing husband with eye drops",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/south-carolina-wife-gets-25-years-killing-husband-eye-drops-n1117561",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        },
+        {
+          "title": "Lana Clayton gets 25 years for poisoning husband Steven Clayton with eye drops: \"I never thought it would kill him\"",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/lana-clayton-sentenced-25-years-prison-poisoning-husband-steven-clayton-eye-drops-york-south-carolina/",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2018-08",
+      "datePrecision": "month",
+      "title": "妻子 Lana Clayton 被捕並坦承下毒",
+      "detail": "約克郡警長辦公室在2018年8月逮捕 Lana Clayton，最初以謀殺等罪名起訴。據警方表示，她坦承在丈夫不知情的情況下讓他服用這種物質。同月，她在調查期間曾企圖自殺。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "South Carolina wife gets 25 years for killing husband with eye drops",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/south-carolina-wife-gets-25-years-killing-husband-eye-drops-n1117561",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        },
+        {
+          "title": "Lana Clayton gets 25 years for poisoning husband Steven Clayton with eye drops: \"I never thought it would kill him\"",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/lana-clayton-sentenced-25-years-prison-poisoning-husband-steven-clayton-eye-drops-york-south-carolina/",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-01-16",
+      "datePrecision": "day",
+      "title": "認罪協商後被判25年徒刑",
+      "detail": "Lana Clayton 透過認罪協商，就故意殺人及污染食品或藥物罪認罪，被判處25年徒刑。她在庭上稱只是想讓丈夫不舒服，沒想到會害死他；檢方則指控她為了繼承遺產下毒，並銷毀丈夫的遺囑。法官斥責她「讓他痛苦了三天」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Lana Clayton gets 25 years for poisoning husband Steven Clayton with eye drops: \"I never thought it would kill him\"",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/lana-clayton-sentenced-25-years-prison-poisoning-husband-steven-clayton-eye-drops-york-south-carolina/",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        },
+        {
+          "title": "South Carolina wife gets 25 years for killing husband with eye drops",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/south-carolina-wife-gets-25-years-killing-husband-eye-drops-n1117561",
+          "publishedAt": "2020-01-17",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "依影片標題（南卡羅來納州、2018年、富豪倒在家中樓梯邊、威利湖）比對，確認為 Lake Wylie／Clover 的 Steven Clayton 眼藥水毒殺案。「倒在樓梯底部」的細節只出現在 true-crime 文章（Substack 等），未作為來源。各報導對被害人名字拼法不一（Steven／Stephen Delvalle Clayton）。有報導稱檢方求處最高50年，但已開啟的來源未能確認，故未寫入。影片發布（2024-06-18）後只找到 Sportskeeda 談 ID 頻道《American Monster》的文章，不屬可靠來源；也沒有找到上訴、假釋或出獄的報導。"
+}

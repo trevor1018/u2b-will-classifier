@@ -1,0 +1,153 @@
+{
+  "id": "jVoNxxPhZc0",
+  "caseName": "荷蘭皮滕謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "真兇 Ron P. 已因 DNA 證據定罪，仍在服刑中，法院在2022年及2024年兩度駁回他的提前假釋；遭誤判的兩名男子早在2002年獲判無罪，政府並於2021年公開道歉。影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "1994-01-09",
+      "datePrecision": "day",
+      "title": "空服員克莉斯黛·安布羅修斯在祖母家遇害",
+      "detail": "23歲空服員 Christel Ambrosius 騎車前往皮滕（Putten）村邊緣的祖母家，當晚祖母返家時發現她陳屍客廳，遭性侵、勒頸並割喉。遺體上採集到一滴精液和兩根毛髮。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "De Puttense moordzaak",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/312199-de-puttense-moordzaak",
+          "publishedAt": "2011-11-10",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2002-04-24",
+      "datePrecision": "day",
+      "title": "遭誤判的 Viets 與 Du Bois 再審獲判無罪",
+      "detail": "當地男子 Wilco Viets 與 Herman du Bois 原被判刑10年。檢方以「拖曳理論」解釋 DNA 不符的問題，但毛髮的 DNA 鑑定顯示其來源與精液為同一名不明男子，推翻了這套說法。呂伐登上訴法院重審後於2002年4月24日判兩人無罪，兩人當時已服完刑期，各獲賠償逾90萬歐元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "De Puttense moordzaak",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/312199-de-puttense-moordzaak",
+          "publishedAt": "2011-11-10",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2008-05-20",
+      "datePrecision": "day",
+      "title": "DNA 資料庫比對成功，Ron P. 被捕",
+      "detail": "Ron P. 在2005年因傷害女友被定罪時遭採集 DNA，荷蘭法醫研究所（NFI）比對後發現與1994年遺體上的跡證相符。他於2008年5月20日在台夫特被捕，案發時他住在皮滕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "De Puttense moordzaak",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/312199-de-puttense-moordzaak",
+          "publishedAt": "2011-11-10",
+          "lang": "nl"
+        },
+        {
+          "title": "Veroordeelde 'Puttense moordzaak' komt niet vervroegd vrij",
+          "publisher": "Rechtspraak (Rechtbank Gelderland)",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-gelderland/nieuws/2022/04/veroordeelde-puttense-moordzaak-komt-niet-vervroegd-vrij",
+          "publishedAt": "2022-04-15",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2009",
+      "datePrecision": "year",
+      "title": "聚特芬地方法院一審判處15年",
+      "detail": "2009年8月底檢方求處15年徒刑，聚特芬（Zutphen）地方法院認定 Ron P. 性侵並殺害 Christel，照檢方求刑判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "De Puttense moordzaak",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/312199-de-puttense-moordzaak",
+          "publishedAt": "2011-11-10",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2011-11-10",
+      "datePrecision": "day",
+      "title": "上訴法院改判18年",
+      "detail": "被告與檢方都提起上訴，上訴法院改判 Ron P. 18年徒刑。他否認殺人，只承認曾與被害人有性關係，辯護律師表示將再上訴。2013年最高法院確定他的有罪判決。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Appeal court hands down 18-year jail term for Putten murder",
+          "publisher": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/news/2011/11/appeal_court_hands_down_18-yea/",
+          "publishedAt": "2011-11-10",
+          "lang": "en"
+        },
+        {
+          "title": "Veroordeelde 'Puttense moordzaak' komt niet vervroegd vrij",
+          "publisher": "Rechtspraak (Rechtbank Gelderland)",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-gelderland/nieuws/2022/04/veroordeelde-puttense-moordzaak-komt-niet-vervroegd-vrij",
+          "publishedAt": "2022-04-15",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2021-11-25",
+      "datePrecision": "day",
+      "title": "司法部長代表內閣向兩名冤案當事人公開道歉",
+      "detail": "看守內閣司法部長 Ferd Grapperhaus 在國會代表內閣向 Wilco Viets 與 Herman du Bois 公開道歉，承認政府讓兩人及其家人孤立無援、道歉來得太晚。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Excuus kabinet aan onterecht veroordeelden Puttense moordzaak",
+          "publisher": "ANP / nieuws.nl",
+          "url": "https://nieuws.nl/algemeen/20211125/excuus-kabinet-aan-onterecht-veroordeelden-puttense-moordzaak",
+          "publishedAt": "2021-11-25",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-15",
+      "datePrecision": "day",
+      "title": "法院駁回 Ron P. 的提前假釋",
+      "detail": "海爾德蘭地方法院認為，Ron P. 拒絕配合相關評估，法院無法設定適當的假釋條件，因此不准他提前出獄。他另因2005年的殺人案被定罪，合計服刑20年，並始終否認涉案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Veroordeelde 'Puttense moordzaak' komt niet vervroegd vrij",
+          "publisher": "Rechtspraak (Rechtbank Gelderland)",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-gelderland/nieuws/2022/04/veroordeelde-puttense-moordzaak-komt-niet-vervroegd-vrij",
+          "publishedAt": "2022-04-15",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-06",
+      "datePrecision": "day",
+      "title": "法院再度駁回提前假釋",
+      "detail": "阿納姆法院再次裁定 Ron P. 不得提前出獄，理由是他不配合人格評估，無法擬定降低再犯風險的條件。報導指出他還須服刑約3年半。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Rechtbank: veroordeelde Puttense moordzaak niet vervroegd vrij",
+          "publisher": "Hart van Nederland (ANP)",
+          "url": "https://www.hartvannederland.nl/112/crime/artikelen/rechtbank-veroordeelde-puttense-moordzaak-niet-vervroegd-vrij",
+          "publishedAt": "2024-08-06",
+          "lang": "nl"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "確認為荷蘭「Puttense moordzaak」（1994-01-09，Christel Ambrosius）。影片發布於2025-04-08，之後以荷蘭文、英文搜尋 Ron P. 獲釋、再審聲請及當事人近況，都沒有找到可靠的新報導。依2024-08「還須服刑3年半」推算，他約在2028年刑滿，但這是推算，沒有來源明確寫出。2017年 Ton Derksen 出書主張 Ron P. 也是冤案，律師曾表示考慮聲請再審，但沒有找到正式提出的報導，因此未列為事件。最高法院2013年確定判決的事實以 Rechtspraak 2022 新聞稿所引 ECLI:NL:PHR:2013:BZ9992 為據；最終刑期（有報導稱為15.5年）未能找到可開啟的來源確認，故未寫入。"
+}

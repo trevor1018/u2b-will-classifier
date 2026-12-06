@@ -1,0 +1,82 @@
+{
+  "id": "vz7OR3mGubs",
+  "caseName": "栃木縣搶劫殺人事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "4名實行少年與指示役竹前海斗夫婦均已被以強盜殺人等罪起訴、尚待審判；負責介紹實行者的18歲高中生於2026年11月獲判緩刑，為本案首宗判決；主導者益田和彥逃往海外，仍遭國際通緝、下落不明。",
+  "events": [
+    {
+      "date": "2026-05-14",
+      "datePrecision": "day",
+      "title": "上三川町民宅遭闖入，69歲婦人遇害",
+      "detail": "2026年5月14日上午約9時25分，栃木縣上三川町69歲婦人富山英子遭闖入者以刀刺殺，屋內遭翻找財物；警方在現場扣押刀具與鐵撬。當天在現場附近逮捕一名來自相模原市的16歲少年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "3 More Boys Arrested over Robbery-Murder in Japan’s Tochigi",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2026/05/16/3-more-boys-arrested-over-robbery-murder-in-japans-tochigi-2/",
+          "publishedAt": "2026-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-17",
+      "datePrecision": "day",
+      "title": "4名16歲少年及指示役夫婦相繼被捕",
+      "detail": "5月15、16日警方再逮捕3名16歲少年，4人均為神奈川縣高中生；5月17日，疑似遠端下達指示的竹前海斗（28歲）在羽田機場欲出境時被捕，其妻美結（25歲）也在神奈川縣飯店被捕。警方認為少年們是經「匿名流動型犯罪集團」（特殊詐欺式的闇打工）招募。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Possible Handlers Arrested in Tochigi Robbery-Murder Case",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2026/05/17/possible-handlers-arrested-in-tochigi-robbery-murder-case/",
+          "publishedAt": "2026-05-17",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-06",
+      "datePrecision": "day",
+      "title": "主導者益田和彥遭國際刑警紅色通緝",
+      "detail": "警方認定主導本案的益田和彥（48歲）在案發3天後從成田機場飛往中國，之後疑轉往東南亞；栃木縣警5月29日將其列入公開通緝，外務省6月3日下令其繳回護照，國際刑警組織6月6日應日本警方要求發布紅色通緝。據報他曾透過匿名通訊軟體以「1億日圓的四成」為報酬，委託竹前招募人手。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Key Suspect in Tochigi Murder-Robbery Put on Interpol Wanted List",
+          "publisher": "Jiji Press（Adnkronos轉載）",
+          "url": "https://english.adnkronos.com/2026/06/06/key-suspect-in-tochigi-murder-robbery-put-on-interpol-wanted-list/",
+          "publishedAt": "2026-06-06",
+          "lang": "en"
+        },
+        {
+          "title": "疑經中國轉機潛逃！益田和彥涉栃木縣強盜殺人案 日警發布國際通緝",
+          "publisher": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5463056",
+          "publishedAt": "2026-06-06",
+          "lang": "zh-TW"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "datePrecision": "day",
+      "title": "介紹實行者的高中生獲判緩刑，本案首宗判決",
+      "detail": "宇都宮地方法院以職業安定法違反（以有害業務為目的之介紹）罪，判處在案發前一天介紹川崎市16歲少年參與犯案的相模原市18歲高中生拘禁刑1年6個月、緩刑4年，為本案逮捕者中首宗判決。報導並指出竹前海斗夫婦與4名實行少年均已被以強盜殺人等罪起訴，主導者益田和彥仍遭國際通緝。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "栃木の強盗殺人、勧誘役の高校生に有罪判決 宇都宮地裁",
+          "publisher": "日本経済新聞（共同通信）",
+          "url": "https://www.nikkei.com/article/DGXZQOUD19BN80Z11C26A1000000/",
+          "publishedAt": "2026-11-20",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "依影片（2026年、栃木縣、16歲實行者、層層外包、潛逃幕後主使）比對為2026年5月14日上三川町強盜殺人事件。Adnkronos文章為時事通信英文稿轉載。竹前夫婦起訴（報導指6月29日）及少年逆送（7月）、起訴（7月24日起）等日文報導（熊本日日、NHK、Daily、nippon.com）在2026-12-06開啟時多為403/404，無法驗證，故不單列事件，只依日經11月報導敘述「均已起訴」。另有報導指10月栃木縣警移送逮捕與益田相識的寮國詐騙據點成員，該頁面已404未能驗證，未收錄。截至2026-12-06未見竹前夫婦或少年開庭、益田落網的可靠報導。"
+}

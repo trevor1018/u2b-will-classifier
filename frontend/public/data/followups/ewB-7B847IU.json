@@ -1,0 +1,114 @@
+{
+  "id": "ewB-7B847IU",
+  "caseName": "大西有紀失蹤事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "大西有紀（失蹤時5歲）至今下落不明；香川縣警每年在失蹤紀念日前後搜索並發傳單，2026年4月動員警力150人、警犬9頭進行史上最大規模搜索，仍無有力線索。",
+  "events": [
+    {
+      "date": "2005-04-29",
+      "datePrecision": "day",
+      "title": "5歲女童在五色台挖竹筍活動中失蹤",
+      "detail": "2005年4月29日，當時5歲的大西有紀與家人參加香川縣坂出市五色台的挖竹筍活動，最後在「五色台遊客中心」附近被目擊後下落不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "五色台・女児行方不明から20年　警察が情報提供を呼び掛け　これまで延べ3400人近くが捜索　香川・坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/15735191",
+          "publishedAt": "2025-04-29",
+          "lang": "ja"
+        },
+        {
+          "title": "山中で女児が行方不明になって21年　香川県警が過去最大規模で現場を捜索　坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/16531377",
+          "publishedAt": "2026-04-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2018-04-29",
+      "datePrecision": "day",
+      "title": "失蹤13年，警方發放18歲推定畫像",
+      "detail": "坂出警察署員在JR坂出站發放附有失蹤時特徵及13年後推定畫像的傳單約300份；警方累計動員延人次3200人，有力情報在2014年的一則之後即告中斷。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "5歳女児・大西有紀ちゃん不明から13年「18歳の推定似顔絵」も配布し情報呼びかけ　香川・坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/13834671",
+          "publishedAt": "2018-04-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-04-29",
+      "datePrecision": "day",
+      "title": "失蹤17年，警方於坂出站呼籲提供情報",
+      "detail": "警方在JR坂出站發放附有當時服裝與成長後推定畫像的傳單，表示已動員延人次3300人以上，2015年以後幾乎沒有情報，擔心案件被淡忘。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "五色台で女児行方不明から17年　警察が情報提供呼び掛け　香川・坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/14610451",
+          "publishedAt": "2022-04-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-20",
+      "datePrecision": "day",
+      "title": "應家屬要求投入警視廳警犬再搜索",
+      "detail": "香川縣警應家屬要求，與警視廳約20人及父母一同出動警視廳警犬2頭，再度搜索五色台山區，為2006年以來的大規模搜索，但未發現線索。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "17年前の5歳女児行方不明　警視庁の警察犬を投入し再捜索　香川・坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/14797079",
+          "publishedAt": "2022-12-20",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-29",
+      "datePrecision": "day",
+      "title": "失蹤20年，警方再度發傳單",
+      "detail": "坂出警察署16名警員在超市發放傳單呼籲提供情報；警方、消防與居民累計延人次約3400人搜索，仍無發現。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "五色台・女児行方不明から20年　警察が情報提供を呼び掛け　これまで延べ3400人近くが捜索　香川・坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/15735191",
+          "publishedAt": "2025-04-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-28",
+      "datePrecision": "day",
+      "title": "香川縣警史上最大規模搜索",
+      "detail": "失蹤21年前夕，香川縣警出動警員150人、警犬9頭，並以潛水員與無人機搜索現場周邊陸地與池塘，為每年例行搜索中規模最大的一次，但未找到有力線索；警方表示2014年以後未再收到有力情報。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "山中で女児が行方不明になって21年　香川県警が過去最大規模で現場を捜索　坂出市",
+          "publisher": "KSB瀬戸内海放送",
+          "url": "https://news.ksb.co.jp/article/16531377",
+          "publishedAt": "2026-04-28",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片描述（坂出市、2005年、與家人在山中參加活動時失蹤）與KSB報導完全吻合。累計搜索人數各報導略有差異（3200／3300／約3400人），依各報導原文記載。"
+}
