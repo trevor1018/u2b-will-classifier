@@ -1,0 +1,144 @@
+{
+  "id": "qr1vozP-nOk",
+  "caseName": "荷蘭妮可謀殺案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "Jos de G. 強姦並殺害妮可・范登赫克（Nicole van den Hurk）罪名已於2020年經荷蘭最高法院確定（刑期11年8個月）；2026年10月失蹤31週年時父親發布AI模擬照引發關注，案件本身無新司法進展。",
+  "events": [
+    {
+      "date": "1995-10-06",
+      "datePrecision": "day",
+      "title": "15歲少女妮可在上班途中失蹤",
+      "detail": "15歲的妮可・范登赫克清晨騎腳踏車前往埃因霍溫一家超市打工途中失蹤，腳踏車後來在多默爾河（Dommel）中被發現。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Celstraf Jos de G. voor verkrachten en doden Nicole van den Hurk blijft staan, op 4 maanden na",
+          "publisher": "Omroep Brabant",
+          "url": "https://www.omroepbrabant.nl/nieuws/3219986/celstraf-jos-de-g-voor-verkrachten-en-doden-nicole-van-den-hurk-blijft-staan-op-4-maanden-na",
+          "publishedAt": "2020-06-16",
+          "lang": "nl"
+        },
+        {
+          "title": "Twaalf jaar voor doden en verkrachten Nicole van den Hurk",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2254067-twaalf-jaar-voor-doden-en-verkrachten-nicole-van-den-hurk",
+          "publishedAt": "2018-10-09",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "1995-11",
+      "datePrecision": "month",
+      "title": "遺體在米爾洛與利羅普之間的樹林被發現",
+      "detail": "失蹤約六週後，妮可的遺體在北布拉班特省米爾洛（Mierlo）與利羅普（Lierop）之間的樹林中被發現，她曾遭強姦並被刺。此後多年兇手身分不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Twaalf jaar voor doden en verkrachten Nicole van den Hurk",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2254067-twaalf-jaar-voor-doden-en-verkrachten-nicole-van-den-hurk",
+          "publishedAt": "2018-10-09",
+          "lang": "nl"
+        },
+        {
+          "title": "Vijf jaar cel voor verkrachting Van den Hurk, doodslag niet bewezen",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2144326-vijf-jaar-cel-voor-verkrachting-van-den-hurk-doodslag-niet-bewezen",
+          "publishedAt": "2016-11-21",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2014-01",
+      "datePrecision": "month",
+      "title": "DNA比對鎖定Jos de G.並將其逮捕",
+      "detail": "新DNA技術將調查導向來自海爾蒙德、因另一宗強姦案在TBS機構收治的Jos de G.，他於2014年1月以涉嫌殺害妮可被捕；其DNA與死者身上精液及外套上的毛髮相符。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Jos de G suspected in Van Den Hurk murder",
+          "publisher": "NL Times",
+          "url": "https://nltimes.nl/node/16437",
+          "publishedAt": "2014-01-23",
+          "lang": "en"
+        },
+        {
+          "title": "Vijf jaar cel voor verkrachting Van den Hurk, doodslag niet bewezen",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2144326-vijf-jaar-cel-voor-verkrachting-van-den-hurk-doodslag-niet-bewezen",
+          "publishedAt": "2016-11-21",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2016-11-21",
+      "datePrecision": "day",
+      "title": "一審僅認定強姦，判刑5年",
+      "detail": "法院認定Jos de G.強姦罪成立，判處5年徒刑；但因死者身上另有一名身分不明男子的DNA，認為殺人罪證據不足。檢方原求刑14年，家屬對此判決表達憤怒。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Vijf jaar cel voor verkrachting Van den Hurk, doodslag niet bewezen",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2144326-vijf-jaar-cel-voor-verkrachting-van-den-hurk-doodslag-niet-bewezen",
+          "publishedAt": "2016-11-21",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2018-10-09",
+      "datePrecision": "day",
+      "title": "上訴審改判強姦與殺人罪成立，判刑12年",
+      "detail": "斯海爾托亨博斯（Den Bosch）上訴法院認定Jos de G.強姦並殺害妮可，判處12年徒刑（檢方求刑14年）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Twaalf jaar voor doden en verkrachten Nicole van den Hurk",
+          "publisher": "NOS",
+          "url": "https://nos.nl/artikel/2254067-twaalf-jaar-voor-doden-en-verkrachten-nicole-van-den-hurk",
+          "publishedAt": "2018-10-09",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2020-06-16",
+      "datePrecision": "day",
+      "title": "荷蘭最高法院維持有罪判決，刑期減4個月後定讞",
+      "detail": "最高法院（Hoge Raad）駁回Jos de G.主張審判不公的上訴，維持強姦及殺人罪判決；因訴訟程序過長，刑期減為11年8個月，判決確定。他始終否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Celstraf Jos de G. voor verkrachten en doden Nicole van den Hurk blijft staan, op 4 maanden na",
+          "publisher": "Omroep Brabant",
+          "url": "https://www.omroepbrabant.nl/nieuws/3219986/celstraf-jos-de-g-voor-verkrachten-en-doden-nicole-van-den-hurk-blijft-staan-op-4-maanden-na",
+          "publishedAt": "2020-06-16",
+          "lang": "nl"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "datePrecision": "day",
+      "title": "失蹤31週年，父親發布AI模擬照引起廣泛迴響",
+      "detail": "在妮可失蹤31週年當天，父親在Facebook發布以AI生成、模擬女兒如今模樣的照片，獲得逾6000個讚與近800則留言；報導指出當地已將她遺體被發現處列為紀念地點，至今仍有人獻花。報導未提及案件有新的司法進展。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Zo zou Nicole van den Hurk er nu uitzien: AI-beeld van vader raakt velen in Lierop",
+          "publisher": "Omroep Brabant",
+          "url": "https://www.omroepbrabant.nl/nieuws/6030106/zo-zou-nicole-van-den-hurk-er-nu-uitzien-ai-beeld-van-vader-raakt-velen",
+          "publishedAt": "2026-10-07",
+          "lang": "nl"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "逮捕日期：NL Times 2014-01-23報導稱於「上週五」被捕，故以月份表示。Omroep Brabant 2026年10月報導頁面僅顯示「7 oktober」，年份依文中「31 jaar geleden」及頁尾推定為2026年。未找到Jos de G.出獄、聲請再審或其他新的司法進展的可靠報導。rechtspraak.nl案件頁面無法開啟（403）。"
+}

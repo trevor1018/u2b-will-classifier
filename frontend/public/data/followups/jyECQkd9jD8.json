@@ -1,0 +1,73 @@
+{
+  "id": "jyECQkd9jD8",
+  "caseName": "印度北方邦婚禮軼事三則",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "標題所指的阿里格爾「岳母與準女婿私奔」事件：兩人2025年4月投案後經警方以成年人自願為由放行並同居於比哈爾邦；2026年2月準女婿指控女方又攜現金首飾與他人離開，其後未見可靠後續報導。",
+  "events": [
+    {
+      "date": "2025-04-06",
+      "datePrecision": "day",
+      "title": "女兒婚禮前夕，母親與準女婿私奔",
+      "detail": "北方邦阿里格爾縣一名婦女在女兒預定4月16日舉行的婚禮前約十天，與準女婿一同失蹤。丈夫報案指她帶走為婚禮準備的現金與首飾，警方立案並組隊搜尋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "9 days before daughter's wedding, UP woman elopes with would-be son-in-law",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/trending/9-days-before-daughters-wedding-up-woman-elopes-with-would-be-son-in-law",
+          "publishedAt": "2025-04-10",
+          "lang": "en"
+        },
+        {
+          "title": "UP: Runaway mother who eloped with daughter's fiancé released after 48-hour questioning",
+          "publisher": "The Tribune (PTI)",
+          "url": "https://www.tribuneindia.com/news/aligarh/up-runaway-mother-who-eloped-with-daughters-fiance-released-after-48-hour-questioning",
+          "publishedAt": "2025-04-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-18",
+      "datePrecision": "day",
+      "title": "兩人投案後經訊問獲警方放行",
+      "detail": "兩人逃亡約十天、曾經比哈爾邦前往尼泊爾後回來向警方投案；經約48小時訊問與輔導後，警方以「兩人皆為成年人，法律無法強迫他們改變心意」為由於週五晚間放行。女方否認拿走首飾與現金，稱兩人是「一輩子的關係」。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UP: Runaway mother who eloped with daughter's fiancé released after 48-hour questioning",
+          "publisher": "The Tribune (PTI)",
+          "url": "https://www.tribuneindia.com/news/aligarh/up-runaway-mother-who-eloped-with-daughters-fiance-released-after-48-hour-questioning",
+          "publishedAt": "2025-04-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-06",
+      "datePrecision": "day",
+      "title": "同居十個月後，女方又攜款離開",
+      "detail": "據準女婿向警方投訴，兩人在比哈爾邦同居約十個月後，女方於2026年2月6日帶著約20萬盧比現金與首飾，與他的姻親兄弟離開。阿里格爾警方以事發地在比哈爾邦為由未受理，相關指控未經警方證實。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "UP Woman Who Eloped With Son-In-Law Now Goes Missing from Bihar, Fled With Cash, Jewellery",
+          "publisher": "Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/gallery/india/up-shocker-aligarh-woman-who-eloped-with-son-in-law-goes-missing-from-bihar-with-2-lakh-cash-jewellery-mryqvbd",
+          "publishedAt": "2026-02-12",
+          "lang": "en"
+        },
+        {
+          "title": "अलीगढ़: दामाद संग भागने वाली सास अब 10 महीने बाद जीजा के साथ भागी, दो लाख कैश भी ले गई",
+          "publisher": "Aaj Tak",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/aligarh-saas-damad-case-new-twist-ab-jija-ke-sath-bhagi-lclg-strc-2465630-2026-02-12",
+          "publishedAt": "2026-02-12",
+          "lang": "hi"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片為三則軼事合集，僅標題所述的阿里格爾岳母與準女婿私奔事件可明確辨識；其餘兩則無法從標題與欄位資訊可靠辨識，未研究。女方姓名與年齡各報導不一，此處不寫姓名。投案日依 PTI「週三晚間投案、約48小時後週五晚間放行」推算放行日為2025-04-18。所攜現金金額各報導不同（25萬至35萬盧比不等）。影片發布（2026-02-20）後以英文、印地文搜尋未找到新進展。"
+}

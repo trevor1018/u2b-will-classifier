@@ -1,0 +1,66 @@
+{
+  "id": "yDAsONrTJRA",
+  "caseName": "日本皇族婚宴詐騙案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "冒充有栖川宮後裔舉辦假皇族婚宴的Yasuyuki Kitano（北野）與 Harumi Sakamoto（坂本），2006年9月被東京地方法院各判2年2個月實刑，協助的活動公司人員獲判緩刑；此後未見新進展。",
+  "events": [
+    {
+      "date": "2003-04-06",
+      "datePrecision": "day",
+      "title": "東京港區舉辦假「有栖川宮」婚宴",
+      "detail": "自稱有栖川宮繼承人「有栖川識仁」的男子與其「新娘」在東京港區一處地下會員制俱樂部舉辦「有栖川宮紀念奉祝晚餐會」，向約2000人發出邀請、約400人出席，其中包括藝人；並無皇族或政府要員出席。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "皇族の「後継者」になりすまして“結婚披露宴”を開催… 有名芸能人も出席した、デタラメだらけの「有栖川宮詐称事件」とは",
+          "publisher": "弁護士JPニュース",
+          "url": "https://www.ben54.jp/news/3147",
+          "publishedAt": "2026-01-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2003-10-21",
+      "datePrecision": "day",
+      "title": "警視廳以詐欺罪逮捕三人",
+      "detail": "警視廳逮捕自稱皇族的男子、其「新娘」及一名活動策劃公司人員，指他們以假婚宴向賓客騙取禮金與畫作；兩人並非夫妻，也與皇室毫無關係。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "ダイアモンド☆ユカイ　有栖川宮詐欺事件を回顧　「お札がちりばめられて」",
+          "publisher": "デイリースポーツ",
+          "url": "https://www.daily.co.jp/gossip/2018/01/15/0010898854.shtml",
+          "publishedAt": "2018-01-15",
+          "lang": "ja"
+        },
+        {
+          "title": "皇族の「後継者」になりすまして“結婚披露宴”を開催… 有名芸能人も出席した、デタラメだらけの「有栖川宮詐称事件」とは",
+          "publisher": "弁護士JPニュース",
+          "url": "https://www.ben54.jp/news/3147",
+          "publishedAt": "2026-01-31",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2006-09-11",
+      "datePrecision": "day",
+      "title": "東京地院判兩名主嫌各2年2個月",
+      "detail": "東京地方法院判處Yasuyuki Kitano（北野）與 Harumi Sakamoto（坂本）各2年2個月有期徒刑。審判長 Takaaki Oshima指此案利用民眾對皇室的敬愛，屬惡質犯罪；北野辯稱獲授權使用有栖川名號，坂本則稱她相信對方是皇族。有栖川宮家早在九十多年前即因無男嗣而斷絕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Japan couple jailed over 'royal' wedding rip-off",
+          "publisher": "Oneindia (Reuters)",
+          "url": "https://www.oneindia.com/2006/09/11/japan-couple-jailed-over-royal-wedding-rip-off-1157956700.html",
+          "publishedAt": "2006-09-11",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "被害金額與出席人數各報導不一：逮捕時報導約1300萬日圓、約400人出席；Daily Sports 稱賓客327人、約1200萬日圓禮金與美術品；Japan Times（搜尋摘要，頁面403無法開啟）稱法院認定自137名受害者中61人收取294萬日圓。協助的活動公司人員於2004年11月獲判緩刑（據 Japan Times 摘要為1年6個月緩刑），因原文無法開啟未單獨列為事件。未找到控訴審結果的可靠報導。影片發布（2025-08-22）後僅有2026年1月的回顧文章，無新進展。"
+}

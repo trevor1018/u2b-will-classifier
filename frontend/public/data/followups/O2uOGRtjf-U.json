@@ -1,0 +1,107 @@
+{
+  "id": "O2uOGRtjf-U",
+  "caseName": "錢培琛偽畫案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "錢培琛2014年在紐約遭聯邦起訴，但據報住在中國、美中無引渡條約，至今未受審；共犯羅薩萊斯已認罪判刑，諾德勒畫廊相關民事訴訟已和解，影片發布後未見新進展報導。",
+  "events": [
+    {
+      "date": "2011-11-30",
+      "datePrecision": "day",
+      "title": "百年老店諾德勒畫廊關門",
+      "detail": "經營約165年的紐約諾德勒畫廊（Knoedler & Company）於2011年11月30日結業，官方稱屬商業決定；在此之前，收藏家拉格朗日（Pierre Lagrange）控告畫廊賣給他一幅1700萬美元的假波洛克作品，畫廊在其鑑定報告提交法院翌日關門。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Knoedler Gallery Shuts 165 Years Selling Art",
+          "publisher": "Antiques and The Arts Weekly",
+          "url": "https://antiquesandthearts.com/knoedler-gallery-shuts-165-years-selling-art/",
+          "publishedAt": "2011-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2013-09-16",
+      "datePrecision": "day",
+      "title": "畫商羅薩萊斯認罪",
+      "detail": "畫商葛拉菲拉·羅薩萊斯（Glafira Rosales）在曼哈頓聯邦法院承認共謀出售假畫、洗錢及多項稅務罪；她經手的60多件冒充羅斯科、波洛克、德庫寧、馬瑟韋爾的假畫，買家總計付出逾8000萬美元。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Dealer pleads guilty to selling Abstract Expressionist fakes",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2013/09/16/dealer-pleads-guilty-to-selling-abstract-expressionist-fakes",
+          "publishedAt": "2013-09-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-04-21",
+      "datePrecision": "day",
+      "title": "聯邦起訴書公開，錢培琛被列為被告",
+      "detail": "紐約南區聯邦檢察官公開12項罪名的起訴書，控告錢培琛與西班牙籍的貝爾甘蒂尼奧斯·迪亞斯兄弟策劃3300萬美元假畫詐騙，錢培琛另被控對FBI說謊。兄弟兩人於4月在西班牙被捕，錢培琛則據信身在中國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Three Defendants Charged In Manhattan Federal Court In Connection With $33 Million Art Fraud Scheme",
+          "publisher": "U.S. Attorney's Office, Southern District of New York",
+          "url": "https://www.justice.gov/archive/usao/nys/pressreleases/April14/BergantinosDiazandQianIndictment.php",
+          "publishedAt": "2014-04-21",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2014-07-16",
+      "datePrecision": "day",
+      "title": "錢培琛在上海接受ABC專訪喊冤",
+      "detail": "ABC新聞在上海郊區找到錢培琛，他在首次電視專訪中表示得知作品被當成名作出售時感到「震驚」，原意只是畫給人掛在家中的仿作；報導指出美國與中國之間沒有引渡條約。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Accused Master Art Forger Tracked Down in Shanghai",
+          "publisher": "ABC11 / ABC News",
+          "url": "https://abc11.com/post/accused-master-art-forger-tracked-down-in-shanghai/189333/",
+          "publishedAt": "2014-07-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2016-02-10",
+      "datePrecision": "day",
+      "title": "假羅斯科案審判中途和解",
+      "detail": "蘇富比董事長德索萊（Domenico De Sole）夫婦控告諾德勒畫廊以830萬美元賣給他們假羅斯科一案，在聯邦法院審理期間先與諾德勒畫廊前總裁和解，隨後畫廊也達成和解，條件未公開。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "New York Art Gallery Settles Lawsuit Over Fake Rothko",
+          "publisher": "Insurance Journal / Reuters",
+          "url": "https://www.insurancejournal.com/news/east/2016/02/11/398395.htm",
+          "publishedAt": "2016-02-11",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2017-01-31",
+      "datePrecision": "day",
+      "title": "羅薩萊斯判刑，免再入獄",
+      "detail": "聯邦法官判處羅薩萊斯以已羈押的82天折抵刑期，另加9個月居家監禁及3年監督釋放；報導仍指錢培琛據信身在中國。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "No further jail time for Glafira Rosales for her role in $80m Knoedler forgery scandal",
+          "publisher": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/news/no-further-jail-time-for-glafira-rosales-for-her-role-in-dollar80m-knoedler-forgery-scandal",
+          "publishedAt": "2017-01-31",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布（2025-01-28）後以英文、中文（錢培琛）搜尋，未找到錢培琛本人或此案的新報導。西班牙法院對貝爾甘蒂尼奧斯兄弟引渡的裁定（2016年起，據報其中José Carlos因健康理由未被引渡）因 artnet 頁面無法開啟而未列入。騙局金額說法不一：檢方起訴書稱3300萬美元，買家實付逾8000萬美元。"
+}

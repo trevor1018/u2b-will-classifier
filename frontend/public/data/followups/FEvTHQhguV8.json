@@ -1,0 +1,57 @@
+{
+  "id": "FEvTHQhguV8",
+  "caseName": "班卡假警局案件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2022年8月比哈爾邦班卡警方破獲設於旅館內的假警局，包括主謀在內共7人被捕；之後未見起訴、審判或判決的可靠報導。",
+  "events": [
+    {
+      "date": "2022-08-17",
+      "datePrecision": "day",
+      "title": "警方突襲旅館，破獲假警局",
+      "detail": "比哈爾邦班卡（Banka）警方突襲鎮上的Anurag Guest House，逮捕身穿警服、持假警察文件的人員；該處被當作「警局」受理民眾報案並收取費用。據《每日電訊報》報導，這個假警局距真警局約500公尺，已運作約八個月，因真警局主管Shambhu Yadav察覺一名「女警」攜帶土製手槍而起疑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fake police station busted in Bihar's Banka",
+          "publisher": "ETV Bharat",
+          "url": "https://etvbharat.com/english/bharat/fake-police-station-busted-in-bihars-banka/na20220817205222613613997",
+          "publishedAt": "2022-08-17",
+          "lang": "en"
+        },
+        {
+          "title": "Indian gang ran fake police station out of hotel for eight months",
+          "publisher": "The Telegraph（Yahoo News UK 轉載）",
+          "url": "https://uk.news.yahoo.com/indian-gang-ran-fake-police-192850141.html",
+          "publishedAt": "2022-08-18",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2022-08-23",
+      "datePrecision": "day",
+      "title": "主謀等人落網，共7人被捕",
+      "detail": "警方在先逮捕5名成員後，再逮捕主謀及一名女性同夥，被捕者共7人。班卡警察首長Satya Prakash表示，該集團以協助申請政府福利（如PM Awas Yojana住房補助）為名詐騙民眾；警方起獲土製手槍、警服、逾500份住房補助申請表、銀行支票簿及手機等物。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Bihar: Police bust fake police station in Banka, seven arrested so far",
+          "publisher": "Dynamite News",
+          "url": "https://www.dynamitenews.com/story/bihar-police-bust-fake-police-station-in-banka-seven-arrested-so-far",
+          "publishedAt": "2022-08-23",
+          "lang": "en"
+        },
+        {
+          "title": "Bihar Police arrest 'masterminds' behind fake police station",
+          "publisher": "Editorji",
+          "url": "https://www.editorji.com/crime-news/bihar-police-arrest-masterminds-behind-fake-police-station-1661252593367",
+          "publishedAt": "2022-08-23",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "第二則事件日期採報導發布日（2022-08-23）；有報導稱7人皆於8月17日被捕，與Editorji所稱主謀起初在逃的說法不一。運作期間「八個月」出自《每日電訊報》，ETV Bharat當時則稱運作時間未明。以英文與印地文搜尋2024年12月影片發布後的起訴、審判或判決消息，未找到可靠報導。ThePrint（PTI）原文因瀏覽器驗證無法開啟，未引用。"
+}

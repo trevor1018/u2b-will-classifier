@@ -1,0 +1,201 @@
+{
+  "id": "CrB5xi_V3iY",
+  "caseName": "韓國仁川層間噪音事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "加害者殺人未遂罪22年徒刑已於2023年確定；兩名離開現場的警察遭免職並以職務遺棄罪各判有期徒刑1年緩刑3年；2026年6月民事一審判國家與兩名前警察連帶賠償約3億5000萬韓元，兩名前警察已上訴，二審結果尚未見報導。",
+  "events": [
+    {
+      "date": "2021-11-15",
+      "datePrecision": "day",
+      "title": "仁川南東區住宅層間噪音糾紛持刀傷人",
+      "detail": "仁川南東區一處多戶住宅，因層間噪音糾紛，樓上男子下樓持刀攻擊鄰居一家，妻子頸部被刺重傷、丈夫與女兒亦受傷。到場的論峴警察署兩名警察（一名巡警、一名警衛）未制止加害人，反而離開現場。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“내가 흉기에 찔렸어야 했나” 女경찰의 항변, 그날 그 현장에서 국민들에게 공권력은 부재했다 [듣는 그날의 사건현장 - 전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/plan/listenthecase/2025/11/01/20251101500035",
+          "publishedAt": "2025-11-01",
+          "lang": "ko"
+        },
+        {
+          "title": "‘흉기난동’ 피해자 보호 대신 현장 이탈한 경찰관 “해임까진 아니야” 주장했지만...",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/view/20240610509317",
+          "publishedAt": "2024-06-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-03",
+      "datePrecision": "day",
+      "title": "兩名警察以職務遺棄嫌疑移送檢方",
+      "detail": "警方將應對不力的兩名警察以職務遺棄嫌疑移送檢方；同時檢方已對加害者求處有期徒刑30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "인천 ‘층간소음 흉기난동’ 부실대응 경찰관 직무유기 혐의 검찰 송치",
+          "publisher": "경향신문",
+          "url": "https://www.khan.co.kr/article/202205031601001",
+          "publishedAt": "2022-05-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2022-05-27",
+      "datePrecision": "day",
+      "title": "加害者一審判處有期徒刑22年",
+      "detail": "仁川地方法院第13刑事部以殺人未遂罪判處加害者有期徒刑22年，並命令配戴電子腳鐐10年（檢方求刑30年）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Incheon Interfloor Noise Weapon Rampage' 40s Sentenced to 22 Years in Prison",
+          "publisher": "아시아경제",
+          "url": "https://view.asiae.co.kr/en/article/2022052715042612571",
+          "publishedAt": "2022-05-27",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-03",
+      "datePrecision": "day",
+      "title": "加害者撤回上告，22年徒刑確定",
+      "detail": "二審於2022年11月維持22年徒刑；加害者於2023年1月3日撤回向大法院的上告，刑期確定，法院於1月12日公布。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "22-year prison sentence for man convicted of homicide attempt over noise dispute",
+          "publisher": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20230112/22-year-prison-sentence-for-man-convicted-of-homicide-attempt-over-noise-dispute",
+          "publishedAt": "2023-01-12",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-06",
+      "datePrecision": "day",
+      "title": "兩名前警察撤銷免職訴訟一審敗訴",
+      "detail": "兩名警察因應對不力遭免職後提起撤銷免職行政訴訟，仁川地方法院判兩人敗訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'인천 흉기 난동' 부실대응 전직 경찰관 2명, 해임 취소 소송 패소",
+          "publisher": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20230706580118",
+          "publishedAt": "2023-07-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2023-09",
+      "datePrecision": "month",
+      "title": "兩名前警察職務遺棄罪一審判緩刑",
+      "detail": "一審法院以職務遺棄罪判處兩名前警察各有期徒刑1年、緩刑2年，並命令社會服務120小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘흉기난동’ 피해자 보호 대신 현장 이탈한 경찰관 “해임까진 아니야” 주장했지만...",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/view/20240610509317",
+          "publishedAt": "2024-06-10",
+          "lang": "ko"
+        },
+        {
+          "title": "“내가 흉기에 찔렸어야 했나” 女경찰의 항변, 그날 그 현장에서 국민들에게 공권력은 부재했다 [듣는 그날의 사건현장 - 전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/plan/listenthecase/2025/11/01/20251101500035",
+          "publishedAt": "2025-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-03",
+      "datePrecision": "month",
+      "title": "女警免職處分經大法院確定",
+      "detail": "當時的巡警（女警）撤銷免職訴訟經大法院判決敗訴確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘흉기난동’ 피해자 보호 대신 현장 이탈한 경찰관 “해임까진 아니야” 주장했지만...",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/view/20240610509317",
+          "publishedAt": "2024-06-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-06",
+      "datePrecision": "month",
+      "title": "前警衛免職訴訟二審敗訴",
+      "detail": "首爾高等法院行政3部駁回前警衛撤銷免職的上訴，指出兩人持有手槍與電擊槍且人數占優，仍未制止加害者。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "‘흉기난동’ 피해자 보호 대신 현장 이탈한 경찰관 “해임까진 아니야” 주장했지만...",
+          "publisher": "세계일보",
+          "url": "https://www.segye.com/view/20240610509317",
+          "publishedAt": "2024-06-10",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2024-07",
+      "datePrecision": "month",
+      "title": "刑事二審加重為緩刑3年",
+      "detail": "仁川地方法院刑事抗訴部撤銷一審判決，改判兩名前警察各有期徒刑1年、緩刑3年，社會服務時數分別提高為280小時與400小時。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "“내가 흉기에 찔렸어야 했나” 女경찰의 항변, 그날 그 현장에서 국민들에게 공권력은 부재했다 [듣는 그날의 사건현장 - 전국부 사건창고]",
+          "publisher": "서울신문",
+          "url": "https://www.seoul.co.kr/news/plan/listenthecase/2025/11/01/20251101500035",
+          "publishedAt": "2025-11-01",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "datePrecision": "month",
+      "title": "民事一審判國家與兩名前警察賠償約3億5000萬韓元",
+      "detail": "仁川地方法院民事13部就受害者一方對國家及兩名前警察的損害賠償訴訟作出原告部分勝訴判決，判命連帶賠償約3億5000萬韓元（原告請求約20億韓元）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "칼 맞은 시민 버려두고 떠난 경찰…법원 “3억 5000만원 배상하라”",
+          "publisher": "위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1142494",
+          "publishedAt": "2026-06-22",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "datePrecision": "day",
+      "title": "兩名前警察就民事判決提起上訴",
+      "detail": "兩名前警察不服民事一審判決提起上訴，國家未上訴；仁川警察廳表示深感遺憾，並稱若最終判決須賠償，將積極考慮向兩人行使求償權。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'인천 흉기난동' 부실 대응 경찰관, 1심 손해배상 명령에 항소",
+          "publisher": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202607161957389566",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布日2026-10-27之後，以韓文搜尋民事二審（首爾高法仁川院外裁判部）進度，未找到可靠報導。刑事一審宣判日依世界日報為2023年9月；女警與前警衛的身分（巡警／警衛）在各報導中以A、B指稱且順序不一，本檔僅依報導內容描述。民事一審宣判日部分報導作6月19日，未能開啟該原文，故以月份表示。另有報導稱前警衛免職處分於2024年10月經大法院確定，但該報導（國民日報系）無法開啟，未採用。"
+}

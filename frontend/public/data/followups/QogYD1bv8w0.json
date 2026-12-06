@@ -1,0 +1,82 @@
+{
+  "id": "QogYD1bv8w0",
+  "caseName": "美國YouTuber菲律賓失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "美國佛蒙特州YouTuber艾略特·伊斯特曼2024年10月在三寶顏北部省錫布科被綁架，警方認定他在被擄當晚死亡、遺體被拋入海中，遺體至今未尋獲；多名嫌犯被捕並遭起訴，未見判決的可靠報導。",
+  "events": [
+    {
+      "date": "2024-10-17",
+      "datePrecision": "day",
+      "title": "伊斯特曼在錫布科住家遭持槍男子擄走",
+      "detail": "26歲的佛蒙特州男子艾略特·奧尼爾·伊斯特曼在三寶顏北部省錫布科鎮住家被數名持槍男子擄走，他試圖逃脫時腿部中槍，被拖上快艇，綁匪往巴西蘭或蘇祿方向逃逸。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "An American was kidnapped from a southern Philippine town and a search is underway",
+          "publisher": "NBC News (AP)",
+          "url": "https://www.nbcnews.com/news/world/american-was-kidnapped-southern-philippine-town-search-underway-rcna176212",
+          "publishedAt": "2024-10-19",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-30",
+      "datePrecision": "day",
+      "title": "三名嫌犯落網，六人被提告",
+      "detail": "警方宣布已拘押三名嫌犯：兩人分別自首並供出第三人，後者在錫布科被捕；警方並對六名嫌犯提出綁架刑事告訴，稱涉案者屬犯罪集團而非穆斯林叛軍組織。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Philippine police arrest suspects in the kidnapping of an American",
+          "publisher": "NBC News (AP)",
+          "url": "https://www.nbcnews.com/news/world/philippine-police-arrest-suspects-kidnapping-american-rcna178169",
+          "publishedAt": "2024-10-31",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-06",
+      "datePrecision": "day",
+      "title": "警方認定伊斯特曼已在被擄當晚死亡",
+      "detail": "三寶顏半島警方根據一名證人說法，認定伊斯特曼在被以船隻帶走的當晚因腿部與腹部槍傷失血死亡，遺體被綁匪拋入海中；遺體尚未尋獲，搜尋持續。當時六名嫌犯已被起訴，其中四人在押。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "American vlogger died during abduction – PNP",
+          "publisher": "Philippine Daily Inquirer",
+          "url": "https://newsinfo.inquirer.net/2012797/american-vlogger-died-during-abduction-pnp",
+          "publishedAt": "2024-12-06",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-07",
+      "datePrecision": "day",
+      "title": "涉嫌主謀在海上被捕",
+      "detail": "菲律賓國家警察第9區辦公室持綁架及嚴重非法拘禁罪逮捕令，在三寶顏市與巴西蘭海峽交界海域逮捕涉嫌策劃綁架的35歲男子，法院不准交保。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "PNP nabs suspect in kidnapping of US vlogger Elliot Eastman",
+          "publisher": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/regions/932372/pnp-nabs-suspect-in-kidnapping-of-us-vlogger-elliot-eastman/story/",
+          "publishedAt": "2025-01-09",
+          "lang": "en"
+        },
+        {
+          "title": "Alleged leader of group in Eastman kidnapping nabbed",
+          "publisher": "GMA Regional TV",
+          "url": "https://www.gmanetwork.com/regionaltv/news/106035/alleged-leader-of-group-in-eastman-kidnapping-nabbed/story",
+          "publishedAt": "2025-01-10",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "以英文搜尋 Inquirer、GMA、Rappler、Manila Bulletin 等菲律賓媒體，未找到影片發布（2025-11-18）後的審判、判決或尋獲遺體等可靠報導。Rappler 與 Manila Bulletin 頁面無法開啟（403）。菲律賓通訊社（PNA）一篇報導稱伊斯特曼50歲，與多數媒體的26歲不符，採用多數說法。"
+}

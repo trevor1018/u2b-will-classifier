@@ -1,0 +1,352 @@
+{
+  "id": "SNG2c7WhpRE",
+  "caseName": "義大利樓梯懸案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "斯塔西的16年徒刑雖已定讞（現以社會服務觀護執行），但米蘭檢察總署與辯方已於2026年11月30日向布雷西亞上訴法院聲請再審；帕維亞檢方則已聲請將安德烈亞·桑皮奧以謀殺罪交付審判，預審庭訂於2027年2月25日。",
+  "events": [
+    {
+      "date": "2007-08-13",
+      "datePrecision": "day",
+      "title": "琪亞拉·波吉在加爾拉斯科家中遇害",
+      "detail": "26歲的琪亞拉·波吉（Chiara Poggi）被發現陳屍於加爾拉斯科（Garlasco）自家別墅，報警的是其男友阿爾貝托·斯塔西（Alberto Stasi）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2009-12-17",
+      "datePrecision": "day",
+      "title": "斯塔西一審獲判無罪",
+      "detail": "斯塔西以簡易程序受審，檢方求處30年，一審判決無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2011",
+      "datePrecision": "year",
+      "title": "二審再判無罪",
+      "detail": "上訴審維持斯塔西無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2013",
+      "datePrecision": "year",
+      "title": "最高法院撤銷無罪判決",
+      "detail": "義大利最高法院（Cassazione）撤銷無罪判決，發回重審上訴。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2014-12-17",
+      "datePrecision": "day",
+      "title": "發回重審改判斯塔西16年",
+      "detail": "米蘭重罪上訴法院認定斯塔西殺害琪亞拉，判處16年有期徒刑（未認定殘忍加重情節）。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, Cassazione conferma: \"16 anni a Stasi\". Condanna definitiva",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2015/12/12/garlasco-cassazione-conferma-condanna-stasi",
+          "publishedAt": "2015-12-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2015-12-12",
+      "datePrecision": "day",
+      "title": "最高法院維持16年刑期定讞",
+      "detail": "最高法院駁回辯方與米蘭檢察總署雙方上訴，斯塔西16年徒刑定讞，他已自行至博拉泰（Bollate）監獄報到服刑。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Garlasco, Cassazione conferma: \"16 anni a Stasi\". Condanna definitiva",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2015/12/12/garlasco-cassazione-conferma-condanna-stasi",
+          "publishedAt": "2015-12-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2017-03",
+      "datePrecision": "month",
+      "title": "首次針對桑皮奧的調查遭簽結",
+      "detail": "斯塔西辯護律師2016年依被害人指甲下DNA檢舉琪亞拉之兄的朋友安德烈亞·桑皮奧（Andrea Sempio），帕維亞檢方偵查後於2017年3月由法官裁定簽結。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Chiara Poggi, Andrea Sempio indagato per il delitto di Garlasco: si attende test Dna",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2025/03/12/chiara-poggi-andrea-sempio-delitto-garlasco-indagini-news",
+          "publishedAt": "2025-03-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-11",
+      "datePrecision": "day",
+      "title": "桑皮奧再度成為謀殺案被告",
+      "detail": "帕維亞檢方依新的DNA分析，對桑皮奧發出偵查通知，涉嫌與不明人士或斯塔西共同殺害琪亞拉，此舉並獲最高法院准許。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Chiara Poggi, Andrea Sempio indagato per il delitto di Garlasco: si attende test Dna",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2025/03/12/chiara-poggi-andrea-sempio-delitto-garlasco-indagini-news",
+          "publishedAt": "2025-03-12",
+          "lang": "it"
+        },
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-11",
+      "datePrecision": "day",
+      "title": "斯塔西獲准半自由",
+      "detail": "米蘭監督法院准許斯塔西半自由（semilibertà），白天外出工作、晚間返監；檢察總署曾以他接受電視節目採訪為由反對。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Omicidio Garlasco, il Tribunale concede la semilibertà ad Alberto Stasi",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2025/04/11/delitto-garlasco-alberto-stasi-semiliberta",
+          "publishedAt": "2025-04-11",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-26",
+      "datePrecision": "day",
+      "title": "前帕維亞副檢察長涉貪遭調查",
+      "detail": "布雷西亞檢方以司法貪污罪嫌調查前帕維亞副檢察長，懷疑他收受款項促成2017年桑皮奧案簽結，並搜索其住處及桑皮奧父母家等處；前帕維亞副檢察長否認。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Mario Venditti, chi è l'ex procuratore di Pavia indagato per il delitto di Garlasco",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2025/09/26/mario-venditti-ex-procuratore-indagato-delitto-garlasco",
+          "publishedAt": "2025-09-26",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-03",
+      "datePrecision": "day",
+      "title": "法院鑑定：指甲DNA與桑皮奧父系相符",
+      "detail": "證據保全程序中，遺傳學家Denise Albani提交鑑定：琪亞拉指甲上的DNA與桑皮奧父系Y染色體相容、排除斯塔西，但無法鎖定特定個人，也無法確定是在指甲上方或下方、如何沉積。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Garlasco, la perizia sul Dna attribuito a Sempio: era sopra o sotto le unghie di Chiara Poggi?",
+          "publisher": "Il Giorno",
+          "url": "https://www.ilgiorno.it/cronaca/dna-unghie-chiara-poggi-andrea-sempio-linea-paterna-perizia-denise-albani-dg3kkhdf",
+          "publishedAt": "2025-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-18",
+      "datePrecision": "day",
+      "title": "帕維亞證據保全庭，斯塔西意外出席",
+      "detail": "帕維亞法院就鑑定報告舉行證據保全程序庭期，處於半自由狀態的斯塔西在律師陪同下到場旁聽。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Garlasco, in aula a Pavia c'è (a sorpresa) anche Alberto Stasi",
+          "publisher": "Avvenire",
+          "url": "https://www.avvenire.it/attualita/garlasco-in-aula-a-pavia-ce-a-sorpresa-anche-alberto-stasi_102270",
+          "publishedAt": "2025-12-18",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-29",
+      "datePrecision": "day",
+      "title": "指控改為桑皮奧單獨行兇",
+      "detail": "檢方傳喚桑皮奧，並將罪名由「與他人或斯塔西共同殺人」改為由他單獨殺害琪亞拉。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "La procura di Pavia ha chiesto il rinvio a giudizio per Andrea Sempio",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/11/03/procura-pavia-rinvio-a-giudizio-andrea-sempio-chiara-poggi-omicidio-garlasco/",
+          "publishedAt": "2026-11-03",
+          "lang": "it"
+        },
+        {
+          "title": "Garlasco, la morte di Chiara Poggi, la condanna di Stasi, l'indagine su Sempio. Le tappe",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/approfondimenti/delitto-garlasco-omicidio-chiara-poggi-storia",
+          "publishedAt": "2026-12-04",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "datePrecision": "day",
+      "title": "檢方首次結束偵查",
+      "detail": "帕維亞檢方向桑皮奧送達偵查終結通知，指控其以鈍器多次重擊殺害琪亞拉並具卑劣動機與殘忍加重情節；同時表示將把結果送交米蘭檢察總署以推動斯塔西案再審。桑皮奧否認犯案。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto Garlasco, Procura chiude indagine su Sempio e solleciterà revisione processo Stasi",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2026/05/07/delitto-garlasco-sempio-news",
+          "publishedAt": "2026-05-07",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "datePrecision": "day",
+      "title": "斯塔西出獄改為社會服務觀護",
+      "detail": "米蘭監督法院准許斯塔西改以社會服務觀護（affidamento in prova）方式執行剩餘刑期，他當天離開博拉泰監獄，刑期預計2028年屆滿。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Garlasco, Stasi ha lasciato il carcere: concesso l'affidamento in prova",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/cronaca/2026/06/13/garlasco-stasi-lascera-il-carcere-il-tribunale-di-sorveglianza-concede-laffidamento-in-prova/",
+          "publishedAt": "2026-06-13",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "datePrecision": "day",
+      "title": "前帕維亞副檢察長貪污指控獲簽結",
+      "detail": "布雷西亞初審法官接受檢方聲請，以查無收賄證據為由簽結前帕維亞副檢察長的貪污罪嫌；桑皮奧之父仍以行賄嫌疑被調查，案卷移交帕維亞。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Garlasco: archiviata l'accusa di corruzione per l'ex procuratore di Pavia Venditti: 'Non ce n'è traccia, tanto meno di contatti con i Sempio'",
+          "publisher": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/cronaca/procuratore-venditti-accolta-richiesta-archiviazione-corruzione-bons44k6",
+          "publishedAt": "2026-09-17",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "datePrecision": "day",
+      "title": "檢方第二度結束偵查",
+      "detail": "在補充偵查與辯方鑑定後，帕維亞檢方第二度結束對桑皮奧的偵查，新增地下室樓梯牆面掌印、42號鞋印等證據。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Caso Garlasco, ecco perché Sempio è più vicino al processo",
+          "publisher": "Avvenire",
+          "url": "https://www.avvenire.it/caso-garlasco-ecco-perche-sempio-e-piu-vicino-al-processo_113588",
+          "publishedAt": "2026-09-28",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "datePrecision": "day",
+      "title": "檢方聲請將桑皮奧交付審判",
+      "detail": "帕維亞檢方正式聲請對桑皮奧提起謀殺審判，指其因性示好遭拒而以鈍器重擊琪亞拉致死；需由預審法官決定是否開審。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "La procura di Pavia ha chiesto il rinvio a giudizio per Andrea Sempio",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/11/03/procura-pavia-rinvio-a-giudizio-andrea-sempio-chiara-poggi-omicidio-garlasco/",
+          "publishedAt": "2026-11-03",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "datePrecision": "day",
+      "title": "預審庭訂於2027年2月25日",
+      "detail": "帕維亞法院院長宣布，預審法官Luigi Umberto Riganti將於2027年2月25日開預審庭；桑皮奧辯方擬聲請在斯塔西再審結果出爐前暫停程序。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Garlasco, c'è la data dell'udienza preliminare: Sempio davanti al gip il 25 febbraio",
+          "publisher": "Affaritaliani",
+          "url": "https://www.affaritaliani.it/milano/garlasco-il-25-febbraio-ludienza-preliminare-per-andrea-sempio.html",
+          "publishedAt": "2026-11-12",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "datePrecision": "day",
+      "title": "米蘭檢察總署聲請斯塔西再審；桑皮奧父子與前律師遭搜索",
+      "detail": "米蘭檢察總署向布雷西亞上訴法院聲請再審斯塔西定讞判決，斯塔西辯方同日亦提出聲請；被害人家屬表示信任原判決。同日帕維亞檢方搜索桑皮奧前律師住處，桑皮奧父子、三名前律師及一名前憲兵軍官被列為被告，懷疑曾支付4.5萬歐元現金以加速2017年簽結。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Delitto Garlasco, la procura generale chiede la revisione del processo per Alberto Stasi",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2026/11/30/stasi-revisione-garlasco",
+          "publishedAt": "2026-11-30",
+          "lang": "it"
+        },
+        {
+          "title": "Garlasco: indagati Sempio, il padre, e tre ex legali",
+          "publisher": "La Nazione",
+          "url": "https://www.lanazione.it/ultimaora/garlasco-indagati-sempio-il-padre-d842b348",
+          "publishedAt": "2026-11-30",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "影片（2025-01-14）發布後兩個月桑皮奧即再度成為被告，之後發展極多，此處僅列主要里程碑；另有「Ignoto 3」DNA（後經檢方認定為驗屍污染）、搜得鐵鎚等枝節未列入。2011年二審無罪與2013年最高法院撤銷判決僅取得年份。Sky TG24時間軸對最高法院定讞日期有內部矛盾（另提2017年），此處以2015-12-12當日報導為準；2017年6月為最高法院駁回非常上訴。第二度結束偵查日期依Avvenire 2026-09-28報導「昨日」推算為9月27日，Sky時間軸則記為9月28日。2025-03-11為消息公開日，偵查通知實際送達約在前一週。所有涉及桑皮奧的指控均尚未經法院判決。"
+}

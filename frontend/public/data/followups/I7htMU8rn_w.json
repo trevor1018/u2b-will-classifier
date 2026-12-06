@@ -1,0 +1,114 @@
+{
+  "id": "I7htMU8rn_w",
+  "caseName": "馬爾代夫鯊魚洞事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2026年5月五名義大利潛水員在瓦武環礁水下洞穴罹難，遺體已全數尋回；羅馬檢方以過失致死立案偵查，10月公布的鑑定結論為缺氧致死、排除中毒與鯊魚攻擊，確切經過仍待分析裝備資料。",
+  "events": [
+    {
+      "date": "2026-05-14",
+      "datePrecision": "day",
+      "title": "五名義大利潛水員在瓦武環礁洞穴內罹難",
+      "detail": "五名義大利潛水員（包括熱那亞大學生態學副教授蒙妮卡·蒙特法爾科內及其女兒、海洋生物學家、研究員與潛水教練）在瓦武環礁阿利馬塔島附近一處約49至60公尺深的水下洞穴潛水時未能浮出；馬爾代夫休閒潛水深度上限為30公尺。教練貝內代蒂的遺體首先尋獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Maldives suspends search for remains of 4 Italians who perished in scuba accident after military diver dies",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/tourists-killed-maldives-cave-diving-accident-italy/",
+          "publishedAt": "2026-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-16",
+      "datePrecision": "day",
+      "title": "搜救軍方潛水員殉職，搜索一度暫停",
+      "detail": "參與搜尋其餘四人的馬爾代夫國防軍潛水員穆罕默德·馬胡迪因減壓症送醫後死亡，搜索暫停；觀光部並暫停涉事潛水船「Duke of York」號的營運執照以待調查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Maldives suspends search for remains of 4 Italians who perished in scuba accident after military diver dies",
+          "publisher": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/tourists-killed-maldives-cave-diving-accident-italy/",
+          "publishedAt": "2026-05-16",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-20",
+      "datePrecision": "day",
+      "title": "芬蘭深潛隊尋回最後遺體，羅馬檢方立案",
+      "detail": "芬蘭深潛專家於5月19日尋回兩具遺體，20日再尋回最後兩具，五人遺體全數出水。羅馬檢察署以過失致死罪對不明人士立案偵查。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Recuperati alle Maldive ultimi due corpi sub italiani, procura di Roma indaga per omicidio colposo",
+          "publisher": "Euronews",
+          "url": "https://it.euronews.com/my-europe/2026/05/20/recuperati-alle-maldive-ultimi-due-corpi-sub-italiani-procura-di-roma-indaga-per-omicidio-",
+          "publishedAt": "2026-05-20",
+          "lang": "it"
+        },
+        {
+          "title": "Maldive, sub italiani morti: possibile violazione dei limiti di profondità",
+          "publisher": "LaPresse",
+          "url": "https://www.lapresse.it/esteri/2026/05/21/maldive-la-procura-di-roma-dispone-le-autopsie-sui-corpi-dei-sub-possibile-violazione-dei-limiti-di-profondita/",
+          "publishedAt": "2026-05-21",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-24",
+      "datePrecision": "day",
+      "title": "馬爾代夫收緊潛水規範",
+      "detail": "馬爾代夫推出新規，限制僅具進階資格者以標準裝備潛水，高風險的技術沉船潛水須另行申請許可。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Maldive, arriva la stretta sulle immersioni: ecco la nuova legge",
+          "publisher": "Tgcom24",
+          "url": "https://www.tgcom24.mediaset.it/mondo/maldive-sub-morti-nuova-legge-tech-wreck_112462780-202602k.shtml",
+          "publishedAt": "2026-05-24",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-27",
+      "datePrecision": "day",
+      "title": "遺體運回義大利完成解剖，初步指向溺水或缺氧",
+      "detail": "遺體於5月25至26日在加拉拉泰解剖，初步結果指向溺水或缺氧，尚待組織學與毒物檢驗。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Maldive, i sub morti annegati o per anossia",
+          "publisher": "Tgcom24",
+          "url": "https://www.tgcom24.mediaset.it/mondo/maldive-autopsie-sub-causa-morte_112587456-202602k.shtml",
+          "publishedAt": "2026-05-27",
+          "lang": "it"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "datePrecision": "day",
+      "title": "鑑定結論：五人均因缺氧死亡",
+      "detail": "受檢方委任的帕維亞大學法醫等專家認定，五人在約60公尺深處耗盡可呼吸氣體、因缺氧死亡；毒物檢驗無異常，也未發現鯊魚攻擊或其他外傷。專家推測可能迷失方向，但確切經過仍須分析GoPro、氣瓶與潛水電腦等裝備資料，羅馬檢方續行偵查。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Sub italiani morti alle Maldive per mancanza di ossigeno: cosa è successo nella grotta",
+          "publisher": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2026/10/05/sub-morti-maldive-ultime-notizie",
+          "publishedAt": "2026-10-05",
+          "lang": "it"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "事故深度各報導不一（約49、50、60公尺以上）。維基百科稱軍方潛水員死亡日為5月18日，但 AP/CBS 報導為5月16日（週六），採 AP。義大利總統表揚芬蘭潛水員等消息的來源（sun.mv）無法開啟，未列入。Tgcom24 2026-10-29 報導兩名罹難者骨灰撒於薩丁尼亞外海，屬家屬私事未列入。截至2026-12-06 未見起訴或檢方結案報導。"
+}

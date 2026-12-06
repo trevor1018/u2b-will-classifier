@@ -1,0 +1,199 @@
+{
+  "id": "FyTQvN_YmOk",
+  "caseName": "德國佩吉失蹤案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "拜羅伊特檢察署已於2020年終止偵查，至今無人被定罪；母親對曾自白運屍男子的民事求償於2025年敗訴確定。2026年5月失蹤25週年時檢方表示已無新的偵查方向，影片發布後未見新進展。",
+  "events": [
+    {
+      "date": "2001-05-07",
+      "datePrecision": "day",
+      "title": "9歲女孩佩吉在放學途中失蹤",
+      "detail": "上弗蘭肯地區利希滕貝格（Lichtenberg，霍夫縣）9歲女孩佩吉・克諾布洛赫在放學回家途中失蹤，大規模搜索與聯邦國防軍龍捲風戰機空拍皆無所獲。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mordfall Peggy: Vor 25 Jahren verschwunden - bis heute fehlt ein Täter",
+          "publisher": "inFranken.de (dpa)",
+          "url": "https://www.infranken.de/lk/bayreuth/mordfall-peggy-vor-25-jahren-verschwunden-bis-heute-fehlt-ein-taeter-art-6351981,PRINT",
+          "publishedAt": "2026-05-06",
+          "lang": "de"
+        },
+        {
+          "title": "Fall Peggy: Deutschland stellt Ermittlungen ein",
+          "publisher": "ORF",
+          "url": "https://orf.at/stories/3186272/",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2004",
+      "datePrecision": "year",
+      "title": "智能障礙男子被判謀殺罪、無期徒刑",
+      "detail": "霍夫地方法院認定當地一名有智能障礙的年輕男子為掩蓋性侵而殺害佩吉，判處無期徒刑；但始終未尋獲遺體，定罪主要依據其後撤回的自白及證人證詞。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fall Peggy: Deutschland stellt Ermittlungen ein",
+          "publisher": "ORF",
+          "url": "https://orf.at/stories/3186272/",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        },
+        {
+          "title": "LG Bayreuth urteilt im Fall \"Peggy\": Freispruch für Ulvi K.",
+          "publisher": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/lg-bayreuth-urteil-mordfall-peggy-freispruch-ulvi-k",
+          "publishedAt": "2014-05-14",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2014-05-14",
+      "datePrecision": "day",
+      "title": "再審改判無罪",
+      "detail": "拜羅伊特地方法院再審宣判該男子無罪：關鍵證人承認作偽證，自白前後矛盾、無物證支持，且可能是依他人暗示的版本所作；檢辯雙方均請求無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "LG Bayreuth urteilt im Fall \"Peggy\": Freispruch für Ulvi K.",
+          "publisher": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/lg-bayreuth-urteil-mordfall-peggy-freispruch-ulvi-k",
+          "publishedAt": "2014-05-14",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2016-07",
+      "datePrecision": "month",
+      "title": "遺骸在圖林根森林被發現",
+      "detail": "採菇民眾在距利希滕貝格約20公里、圖林根邦羅達赫布倫（Rodacherbrunn）附近森林中發現佩吉的部分骨骸，死因至今不明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fall Peggy: Deutschland stellt Ermittlungen ein",
+          "publisher": "ORF",
+          "url": "https://orf.at/stories/3186272/",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2016-10",
+      "datePrecision": "month",
+      "title": "現場驗出NSU成員DNA，後證實為污染",
+      "detail": "警方與檢方公布在遺骸發現處的一塊布料上驗出新納粹恐怖組織NSU一名已故成員的DNA；由於兩者遺體在同一法醫機構檢驗，當時即懷疑污染，其後確認為鑑識器材污染所致。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "DNA-Spur von NSU-Terrorist Böhnhardt taucht im Fall Peggy auf",
+          "publisher": "t-online",
+          "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_79259944/dna-spur-von-nsu-terrorist-boehnhardt-taucht-im-fall-peggy-auf.html",
+          "publishedAt": "2016-10-14",
+          "lang": "de"
+        },
+        {
+          "title": "Fall Peggy: Staatsanwaltschaft stellt Ermittlungen ein",
+          "publisher": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/fall-peggy-staatsanwaltschaft-bayreuth-stellt-ermittlungen-ein",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2018-09",
+      "datePrecision": "month",
+      "title": "一名男子自白曾將遺體運往森林",
+      "detail": "一名41歲男子在警詢中供稱，有人在公車站把已無生命跡象的佩吉交給他，他用紅毯包裹後載往森林掩埋並燒毀衣物書包，但否認殺人；土壤微粒等證據將調查導向他。他後來撤回自白。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Geständnis im Fall Peggy: Mann brachte Leiche in Wald",
+          "publisher": "Abendzeitung München",
+          "url": "https://www.abendzeitung-muenchen.de/inhalt.17-jahre-nach-ihrem-verschwinden-gestaendnis-im-fall-peggy-mann-brachte-leiche-in-wald.5567d696-e2af-474e-88ca-733d848d294a.html",
+          "publishedAt": "2018-09-21",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2020-10-22",
+      "datePrecision": "day",
+      "title": "檢察署終止偵查",
+      "detail": "拜羅伊特檢察署宣布終止偵查：對該男子的殺人嫌疑無法坐實、證據不足以起訴謀殺，其他罪名（如妨礙刑事追訴）已逾追訴時效。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Fall Peggy: Staatsanwaltschaft stellt Ermittlungen ein",
+          "publisher": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/fall-peggy-staatsanwaltschaft-bayreuth-stellt-ermittlungen-ein",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        },
+        {
+          "title": "Fall Peggy: Deutschland stellt Ermittlungen ein",
+          "publisher": "ORF",
+          "url": "https://orf.at/stories/3186272/",
+          "publishedAt": "2020-10-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-22",
+      "datePrecision": "day",
+      "title": "母親民事求償一審敗訴",
+      "detail": "佩吉的母親向曾自白運屍的男子求償至少7萬5000歐元精神慰撫金，霍夫地方法院以無法證明他曾將遺體運往森林、其2018年陳述可信度存疑為由駁回。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Peggys Mutter scheitert endgültig in Bamberg - kein Schmerzensgeld",
+          "publisher": "inFranken.de (dpa)",
+          "url": "https://www.infranken.de/lk/hof/oberlandesgericht-bamberg-schmerzensgeld-klage-peggys-verschinden-psychische-beeintraechtigungen-zivilprozess-verdacht-gerichtsurteil-verhandlungen-art-5631481",
+          "publishedAt": "2025-09-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-14",
+      "datePrecision": "day",
+      "title": "班貝格高等法院維持敗訴判決，後確定",
+      "detail": "班貝格高等法院駁回上訴，認定該男子的部分自白因受壓力、內容矛盾且欠缺只有犯人才知的細節而不可採；母親未在期限內上訴聯邦最高法院，判決於2025年9月確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Peggys Mutter scheitert endgültig in Bamberg - kein Schmerzensgeld",
+          "publisher": "inFranken.de (dpa)",
+          "url": "https://www.infranken.de/lk/hof/oberlandesgericht-bamberg-schmerzensgeld-klage-peggys-verschinden-psychische-beeintraechtigungen-zivilprozess-verdacht-gerichtsurteil-verhandlungen-art-5631481",
+          "publishedAt": "2025-09-22",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-06",
+      "datePrecision": "day",
+      "title": "失蹤25週年，檢方稱已無偵查方向",
+      "detail": "失蹤屆滿25年前夕，拜羅伊特檢察署表示「已無任何進一步偵查方向」，新偵查技術目前也不期望能帶來新發現，兇手仍未查明。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Mordfall Peggy: Vor 25 Jahren verschwunden - bis heute fehlt ein Täter",
+          "publisher": "inFranken.de (dpa)",
+          "url": "https://www.infranken.de/lk/bayreuth/mordfall-peggy-vor-25-jahren-verschwunden-bis-heute-fehlt-ein-taeter-art-6351981,PRINT",
+          "publishedAt": "2026-05-06",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "原審定罪年份：ORF與LTO（2020）作2004年，LTO（2014）僅稱失蹤「兩年後」，本檔採2004年。DNA污染的確認時間（一般記載為2017年3月）未能以可開啟來源確認日期，故併入2016-10事件。依隱私規則，未寫出再審獲判無罪男子及未被起訴男子的姓名（來源標題中原有的縮寫除外）。影片發布日2026-08-14之後以德文搜尋，未找到新的可靠報導；BR、SZ、tagesschau等網站無法以本工具存取。"
+}

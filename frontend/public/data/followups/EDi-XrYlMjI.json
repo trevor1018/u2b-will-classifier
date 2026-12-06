@@ -1,0 +1,123 @@
+{
+  "id": "EDi-XrYlMjI",
+  "caseName": "西班牙水之洞潛水事故",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2026年9月，穆爾西亞第一暴力侵害婦女法庭裁定同行潛水的男友以過失殺人罪嫌受審，死者家屬上訴要求改以故意殺人或謀殺論處；截至查核日未見上訴結果或開庭日期的報導。",
+  "events": [
+    {
+      "date": "2025-01-18",
+      "datePrecision": "day",
+      "title": "37歲女潛水員夜潛水之洞身亡",
+      "detail": "一名37歲女子與男友夜間在卡塔赫納附近伊斯拉普拉納（Isla Plana）的水之洞（Cueva del Agua）潛水時失聯，男友上岸後於晚間11時許報警；國民警衛隊GEAS潛水隊等搜尋約兩小時後，於凌晨1時45分左右尋獲遺體。這是該洞穴35年來第五宗死亡事故。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Spanish cave-diver’s death prompts calls for controls",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-news/health-safety/spanish-cave-divers-death-prompts-calls-for-controls/",
+          "publishedAt": "2025-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-24",
+      "datePrecision": "day",
+      "title": "卡塔赫納市府研擬限制洞穴進入",
+      "detail": "國民警衛隊封鎖洞口，卡塔赫納市議會表示正諮詢專家，研擬管制潛水者進入並訂定資格要求。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Spanish cave-diver’s death prompts calls for controls",
+          "publisher": "Divernet",
+          "url": "https://divernet.com/scuba-news/health-safety/spanish-cave-divers-death-prompts-calls-for-controls/",
+          "publishedAt": "2025-01-24",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-29",
+      "datePrecision": "day",
+      "title": "同行男友以過失殺人罪嫌受調查",
+      "detail": "報導指同行的41歲潛水教練男友以過失殺人罪嫌受調查但未被捕，調查重點包括死者是否具備洞穴潛水資格，以及男友是否使她暴露於不當風險。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Investigation into diver's death in Cueva del Agua focuses on her boyfriend",
+          "publisher": "Spanish News Today",
+          "url": "https://spanishnewstoday.com/investigation-into-divers-death-in-cueva-del-agua-focuses-on-her-boyfriend_1000186894-a.html?",
+          "publishedAt": "2025-01-29",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-10",
+      "datePrecision": "day",
+      "title": "專家報告：備用調節器卡石、安全措施闕如",
+      "detail": "國民警衛隊GEAS與海軍潛水中心的報告指出，死者備用調節器排氣閥卡入石頭，屬極罕見故障；兩人潛至洞頂以下30多公尺、超出休閒潛水範圍，照明不足、未使用導引線與出口標記，死者誤入死巷迷失。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Freak equipment failure and safety lapses led to Cueva del Agua diver tragedy",
+          "publisher": "Murcia Today",
+          "url": "https://m.murciatoday.com/freak-equipment-failure-and-safety-lapses-led-to-cueva-del-agua-diver-tragedy_1000250893-a.html",
+          "publishedAt": "2025-12-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "datePrecision": "day",
+      "title": "法庭將卡塔赫納市府列為補充民事責任方",
+      "detail": "應男友辯護律師請求，負責本案的暴力侵害婦女法庭將卡塔赫納市議會列為補充民事責任方，理由是市府未在洞口設安全措施或限制進入。報導並引述GEAS報告指死者至少獨處33分鐘。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "El juzgado de Violencia señala al Ayuntamiento de Cartagena como responsable civil subsidiario por la muerte de la buceadora en Isla Plana",
+          "publisher": "Onda Regional de Murcia",
+          "url": "https://www.orm.es/informativos/el-juzgado-de-violencia-senala-al-ayuntamiento-de-cartagena-como-responsable-civil-subsidiario-por-la-muerte-de-la-buceadora-en-isla-plana/",
+          "publishedAt": "2026-02-05",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-16",
+      "datePrecision": "day",
+      "title": "男友出庭陳述曾嘗試救援約40分鐘",
+      "detail": "男友在穆爾西亞第一暴力侵害婦女法庭作證約兩個半小時，稱曾兩度進入死巷、試圖協助陷入恐慌的女友約40分鐘，因氣量僅剩約30 bar才上浮，並稱是悲劇意外；法官隨後結束偵查階段。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "El novio de la buceadora que murió en la Cueva del Agua de Cartagena asegura que trató de auxiliarla durante 40 minutos",
+          "publisher": "Mazarrón Noticias",
+          "url": "https://www.mazarronnoticias.org/2026/05/el-novio-de-la-buceadora-que-murio-en-la-cueva-del-agua-de-cartagena-asegura-que-trato-de-auxiliarla-durante-40-minutos/",
+          "publishedAt": "2026-05-16",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "datePrecision": "month",
+      "title": "法官裁定男友以過失殺人罪嫌受審，家屬上訴",
+      "detail": "法官認為死者準備不足，而男友經驗與資格較高、負有較大安全保障責任，裁定其以過失殺人罪嫌受審（屬暫定定性）。家屬不服上訴，以兩人在最深處獨處九分鐘、可能有拉扯等理由，要求改以故意殺人或謀殺論處。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "El novio de la buceadora muerta en la Cueva del Agua, al banquillo por homicidio imprudente",
+          "publisher": "Mazarrón Noticias",
+          "url": "https://www.mazarronnoticias.org/2026/09/el-novio-de-la-buceadora-muerta-en-la-cueva-del-agua-al-banquillo-por-homicidio-imprudente/",
+          "publishedAt": "2026-09-17",
+          "lang": "es"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "事發日期：Divernet與Murcia Today（2025-12）作1月18日（週六），Spanish News Today作1月19日（遺體於19日凌晨尋獲），本檔採18日。2026年9月裁定的報導亦見於Telecinco（引述La Opinión de Murcia），但該頁無法開啟（403），故以Mazarrón Noticias為來源。案件轉由暴力侵害婦女法庭審理的原因（2025年2月Artículo 14報導）因網頁無法開啟未列入。依隱私規則，未寫出男友姓名。"
+}

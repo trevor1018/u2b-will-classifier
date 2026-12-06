@@ -1,0 +1,114 @@
+{
+  "id": "v614KWq4f9E",
+  "caseName": "福岡博多站前事件",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "2024年6月28日福岡地方法院以殺人及違反跟蹤騷擾規制法判處被害人前男友有期徒刑20年（求刑30年）；影片發布後未見新進展的可靠報導。",
+  "events": [
+    {
+      "date": "2022-10",
+      "datePrecision": "month",
+      "title": "被害人向福岡縣警求助，警方警告前男友",
+      "detail": "被害人向福岡縣警表示前男友不接受分手、拿走她的手機；警方要求男子到案並予以警告。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「彼女は加害者」自身を正当化するストーカーたち　法廷で見た身勝手すぎる言い訳",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_15575/",
+          "publishedAt": "2023-01-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2022-11",
+      "datePrecision": "month",
+      "title": "警方依跟蹤騷擾規制法發出緊急禁止命令",
+      "detail": "11月下旬被害人報案稱男子到她工作地點質問她為何報警，警方隨即依《跟蹤騷擾規制法》對男子發出緊急禁止命令。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「彼女は加害者」自身を正当化するストーカーたち　法廷で見た身勝手すぎる言い訳",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_15575/",
+          "publishedAt": "2023-01-29",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-16",
+      "datePrecision": "day",
+      "title": "38歲女性在JR博多站前遭前男友刺殺",
+      "detail": "週一晚間約6時，38歲女性公司職員在福岡市JR博多站前路上遭前男友以菜刀多次刺殺身亡。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "「彼女は加害者」自身を正当化するストーカーたち　法廷で見た身勝手すぎる言い訳",
+          "publisher": "弁護士ドットコムニュース",
+          "url": "https://www.bengo4.com/c_18/n_15575/",
+          "publishedAt": "2023-01-29",
+          "lang": "ja"
+        },
+        {
+          "title": "博多ストーカー殺人　求刑下回る懲役20年判決　福岡地裁“待ち伏せ”認めずも「反省の言葉は表面的」",
+          "publisher": "TNCテレビ西日本",
+          "url": "https://news.tnc.co.jp/news/articles/NID2024062821686",
+          "publishedAt": "2024-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2023-01-18",
+      "datePrecision": "day",
+      "title": "嫌犯在博多區被發現並以殺人罪嫌被捕",
+      "detail": "案發兩天後，31歲嫌犯在福岡市博多區路上被警察發現，當晚以殺人罪嫌被逮捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "《博多女性刺殺事件》「彼女は中洲の高級ラウンジの人気者、容疑者の男は…」",
+          "publisher": "文春オンライン",
+          "url": "https://bunshun.jp/articles/-/72100",
+          "publishedAt": "2024-07-16",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-17",
+      "datePrecision": "day",
+      "title": "福岡地方法院裁判員審判開庭",
+      "detail": "被告承認刺殺，但否認埋伏及違反跟蹤騷擾規制法，辯稱是偶然相遇；檢方求處有期徒刑上限30年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "博多ストーカー殺人　求刑下回る懲役20年判決　福岡地裁“待ち伏せ”認めずも「反省の言葉は表面的」",
+          "publisher": "TNCテレビ西日本",
+          "url": "https://news.tnc.co.jp/news/articles/NID2024062821686",
+          "publishedAt": "2024-06-28",
+          "lang": "ja"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-28",
+      "datePrecision": "day",
+      "title": "一審判處有期徒刑20年",
+      "detail": "福岡地方法院（冨田敦史審判長）認為是否埋伏仍有疑問，但認定追趕被害人構成跟蹤騷擾規制法上的糾纏行為；指其在被害人倒地後仍持續刺殺、殺意強烈且手段殘忍，反省流於表面，判處有期徒刑20年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "博多ストーカー殺人　求刑下回る懲役20年判決　福岡地裁“待ち伏せ”認めずも「反省の言葉は表面的」",
+          "publisher": "TNCテレビ西日本",
+          "url": "https://news.tnc.co.jp/news/articles/NID2024062821686",
+          "publishedAt": "2024-06-28",
+          "lang": "ja"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "多家媒體（東京新聞、FNN）報導檢辯雙方均未於2024年7月12日期限前上訴、一審判決確定，但相關網頁已下架（404）而無法開啟，故未列為事件；確定日報導亦有13日與16日之差。courts.go.jp搜尋結果中的福岡高院令和8年判決經查為另一宗案件（商業設施內刺殺高齡女性），與本案無關。影片發布日2026-06-30之後以日文搜尋，未找到新的可靠報導。"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "YJHMRoqt1N0",
+  "caseName": "索科洛夫教授案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "歷史學者奧列格·索科洛夫因殺害並肢解女研究生安娜斯塔西婭·葉先科，2020年被判12年半嚴格制監禁，二審維持原判；2026年4月他申請改為強制勞動，法院以其已達退休年齡為由不予受理，目前仍在服刑。",
+  "events": [
+    {
+      "date": "2019-11-09",
+      "datePrecision": "day",
+      "title": "索科洛夫自莫伊卡河被救起，背包內發現女性斷臂",
+      "detail": "聖彼得堡大學歷史講師、拿破崙研究者奧列格·索科洛夫（63歲）落入莫伊卡河後被救起，背包內有女性斷臂；警方隨後在其住處發現24歲前學生、曾與他合著的安娜斯塔西婭·葉先科的遺體。據當地媒體報導，他是在試圖棄屍時醉酒落水。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russia’s Napoleon scholar confesses to dismembering young lover",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/11/10/russias-napoleon-scholar-confesses-to-dismembering-young-lover",
+          "publishedAt": "2019-11-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2019-11-10",
+      "datePrecision": "day",
+      "title": "律師稱索科洛夫已認罪",
+      "detail": "索科洛夫的律師亞歷山大·波丘耶夫表示，索科洛夫已承認犯罪、對此感到後悔並配合警方調查；據報他向偵查人員供稱是在爭吵中槍殺女友後分屍。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Russia’s Napoleon scholar confesses to dismembering young lover",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/11/10/russias-napoleon-scholar-confesses-to-dismembering-young-lover",
+          "publishedAt": "2019-11-10",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "date": "2020-12-25",
+      "datePrecision": "day",
+      "title": "一審判處12年半嚴格制監禁",
+      "detail": "聖彼得堡十月區法院認定索科洛夫謀殺及非法持有武器罪成立，判處12年半、於嚴格制勞改營服刑。檢方求刑15年，辯方要求減半；索科洛夫認罪，但稱是在爭吵中一時衝動犯案。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'Russian Napoleon' Jailed for Dismembering Lover",
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2020/12/25/russian-napoleon-jailed-for-dismembering-lover-a72487",
+          "publishedAt": "2020-12-25",
+          "lang": "en"
+        },
+        {
+          "title": "Russia Historian Gets More Than 12 Years For Murdering, Dismembering Girlfriend",
+          "publisher": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-jails-historian-sokolov-12-5-years-for-murdering-dismembering-girlfriend/31019103.html",
+          "publishedAt": "2020-12-25",
+          "lang": "en"
+        },
+        {
+          "title": "Историк Соколов получил 12 с половиной лет лишения свободы за убийство аспирантки Анастасии Ещенко",
+          "publisher": "Meduza",
+          "url": "https://meduza.io/news/2020/12/25/istorik-sokolov-poluchil-12-s-polovinoy-let-lisheniya-svobody-za-ubiystvo-aspirantki-anastasii-eschenko",
+          "publishedAt": "2020-12-25",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2021-09",
+      "datePrecision": "month",
+      "title": "二審駁回上訴，維持原判",
+      "detail": "辯方主張應改以激情殺人論處，但上訴於2021年9月被駁回，12年半刑期維持不變。索科洛夫其後於聖彼得堡附近的第6號勞改營「奧布霍沃」服刑，2022年監察專員曾透露他在營中負責圖書館。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "Расчленивший любовницу-аспирантку историк Соколов попросился на волю",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/raschlenivshij-lyubovniczu-aspirantku-istorik-sokolov-poprosilsya-na-volyu/",
+          "publishedAt": "2026-04-21",
+          "lang": "ru"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-21",
+      "datePrecision": "day",
+      "title": "申請改判強制勞動遭法院拒絕",
+      "detail": "索科洛夫於4月6日向聖彼得堡伏龍芝區法院申請將剩餘刑期改為強制勞動，法院以他已達退休年齡（2026年7月滿70歲）、依法不得判處強制勞動為由予以拒絕，他須繼續在勞改營服刑。",
+      "afterVideo": true,
+      "sources": [
+        {
+          "title": "Расчленивший любовницу-аспирантку историк Соколов попросился на волю",
+          "publisher": "RTVI",
+          "url": "https://rtvi.com/news/raschlenivshij-lyubovniczu-aspirantku-istorik-sokolov-poprosilsya-na-volyu/",
+          "publishedAt": "2026-04-21",
+          "lang": "ru"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": false,
+  "notes": "俄羅斯 .ru 網域（Fontanka、Izvestia、KP、news.ru、RIA 等）在研究環境中均無法連線，故改用 RTVI、Meduza、Moscow Times 等可開啟來源。一審法院名稱有出入：Moscow Times 稱十月區法院（Oktyabrsky），Meduza 稱聖彼得堡市法院；此處採 Moscow Times。2026年4月的裁定，部分報導稱是「不予受理申請」而非實體駁回，結果相同。2025年10月 news.ru 有一篇關於他在營中生活與想上戰場的報導，因無法開啟未採用。"
+}

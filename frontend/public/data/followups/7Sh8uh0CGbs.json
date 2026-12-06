@@ -1,0 +1,139 @@
+{
+  "id": "7Sh8uh0CGbs",
+  "caseName": "韓國金信惠案",
+  "researchedAt": "2026-12-06",
+  "statusAsOf": "2026-12-06",
+  "currentStatus": "金信惠於2025年1月再審一審獲判無罪並當庭獲釋；檢方上訴，光州高等法院二審仍在審理中，截至查核日未見二審宣判的可靠報導。",
+  "events": [
+    {
+      "date": "2000-03-07",
+      "datePrecision": "day",
+      "title": "全南莞島父親陳屍路旁，金信惠兩天後被捕",
+      "detail": "金信惠的父親在全羅南道莞島被發現死亡，起初看似肇事逃逸，但驗屍未見外傷並驗出安眠藥成分，警方認定為殺人後偽裝；兩天後金信惠以嫌疑人身分被捕。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'존속살해' 25년째 수감 무기수 김신혜 재심서 무죄",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20250106_0003021693",
+          "publishedAt": "2025-01-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2000-08",
+      "datePrecision": "month",
+      "title": "一審判處無期徒刑",
+      "detail": "光州地方法院海南支院以殺害直系尊親屬等罪判處金信惠無期徒刑；她在偵查階段曾自白，但在法庭上否認犯行。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'존속살해' 25년째 수감 무기수 김신혜 재심서 무죄",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20250106_0003021693",
+          "publishedAt": "2025-01-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2001-03",
+      "datePrecision": "month",
+      "title": "大法院確定無期徒刑",
+      "detail": "大法院駁回上訴，金信惠的無期徒刑判決確定。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'존속살해' 25년째 수감 무기수 김신혜 재심서 무죄",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20250106_0003021693",
+          "publishedAt": "2025-01-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2015-11",
+      "datePrecision": "month",
+      "title": "法院以警方違法偵查疑慮裁定開啟再審",
+      "detail": "法院以警方涉嫌違法偵查為由，裁定開啟再審，成為韓國首例無期徒刑受刑人獲准再審；但未接受停止執行刑罰的請求。其後再審審理因更換代理人、聲請法官迴避等延宕約七年。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'존속살해' 25년째 수감 무기수 김신혜 재심서 무죄",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20250106_0003021693",
+          "publishedAt": "2025-01-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-06",
+      "datePrecision": "day",
+      "title": "再審一審宣判無罪，服刑近25年後獲釋",
+      "detail": "光州地方法院海南支院認定警方無令狀扣押筆記等屬違法取得證據，自白可信度不足、服藥及犯罪動機亦難以證明，以「犯罪事實未獲證明」宣判無罪；金信惠當天自長興監獄獲釋。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'존속살해' 25년째 수감 무기수 김신혜 재심서 무죄",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20250106_0003021693",
+          "publishedAt": "2025-01-06",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-13",
+      "datePrecision": "day",
+      "title": "檢方以事實誤認等理由提起上訴",
+      "detail": "檢方以事實誤認及法理誤解為由，對再審無罪判決提起上訴。同期媒體報導金信惠獲釋後出現嚴重妄想症狀、曾緊急住院。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "\"경찰이 누드 사진 돌려보며 조롱\"... 24년 억울한 옥살이 후 풀려난 김신혜의 안타까운 근황",
+          "publisher": "인사이트",
+          "url": "https://www.insight.co.kr/news/490865",
+          "publishedAt": "2025-02-03",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-21",
+      "datePrecision": "day",
+      "title": "光州高等法院二審首次開庭",
+      "detail": "光州高等法院刑事2部開庭審理檢方上訴，檢方主張自白具任意性且程序瑕疵屬違法證據排除法則的例外；辯方則主張警方扣押違反令狀主義、動機證詞捏造，並將申請藥理專家等證人。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "'父 살해' 재심 무죄받은 무기수 김신혜…2심도 진실공방",
+          "publisher": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20251021_0003370363",
+          "publishedAt": "2025-10-21",
+          "lang": "ko"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "datePrecision": "day",
+      "title": "二審傳喚原審辯護律師為檢方證人",
+      "detail": "二審公判中，原審（再審前）辯護律師以檢方證人身分出庭，證稱金信惠自案發初期即否認犯行、審判中始終主張無罪。",
+      "afterVideo": false,
+      "sources": [
+        {
+          "title": "무기수 첫 재심 '무죄' 김신혜씨 항소심…원심 변호인 \"처음부터 무죄 주장\"",
+          "publisher": "뉴스1",
+          "url": "https://www.news1.kr/local/gwangju-jeonnam/6230828",
+          "publishedAt": "2026-07-16",
+          "lang": "ko"
+        }
+      ]
+    }
+  ],
+  "noFollowupFound": true,
+  "notes": "影片發布日2026-08-04之後，以韓文搜尋二審後續（據其他報導下次公判排定於9月17日）及宣判消息，未找到可開啟的可靠報導。二審審判部報導不一（新聞社稱光州高法刑事2部，2026年7月部分報導稱刑事1部），可能因法院人事調整。2025-02-03 Insight報導其妄想症狀內容源自SBS節目訪談。"
+}
